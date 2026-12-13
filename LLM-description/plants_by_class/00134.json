@@ -1,0 +1,40 @@
+{
+  "class_id": "00134",
+  "class_name": "Plantae Tracheophyta Magnoliopsida Sapindales Sapindaceae Amesiodendron chinense",
+  "scientific_name": "Amesiodendron chinense",
+  "taxonomy": {
+    "kingdom": "Plantae",
+    "phylum": "Tracheophyta",
+    "class": "Magnoliopsida",
+    "order": "Sapindales",
+    "family": "Sapindaceae",
+    "genus": "Amesiodendron",
+    "species": "chinense"
+  },
+  "family": "Sapindaceae",
+  "global_description": "The plant has the silhouette of a pinnate-leaved canopy tree. The visible palette features green shiny foliage and glossy seeds. Close views show its pinnate compound leaves, glossy toothed leaflets, rounded lobed capsules, and shiny exposed seeds. The glossy seeds are visible inside opened capsule lobes.",
+  "discriminative_attributes": [
+    "pinnate-leaved canopy tree",
+    "pinnate compound leaves",
+    "glossy toothed leaflets",
+    "rounded lobed capsules",
+    "shiny exposed seeds"
+  ],
+  "part_details": {
+    "leaves": "pinnate compound leaves",
+    "leaflets": "glossy toothed leaflets",
+    "capsules": "rounded lobed capsules",
+    "seeds": "shiny exposed seeds"
+  },
+  "spatial_relations": [
+    "The glossy seeds are visible inside opened capsule lobes."
+  ],
+  "clip_prompt": "Plantae Tracheophyta Magnoliopsida Sapindales Sapindaceae Amesiodendron chinense",
+  "visual_prompt": "Amesiodendron chinense, pinnate-leaved canopy tree, green shiny foliage and glossy seeds, pinnate compound leaves, glossy toothed leaflets, rounded lobed capsules, shiny exposed seeds",
+  "_metadata": {
+    "#vietnamese_name": "Trường sâng",
+    "taxonomic_rank": "species",
+    "identification_status": "vernacular_match",
+    "gbif_taxon_key": 3784591
+  }
+}

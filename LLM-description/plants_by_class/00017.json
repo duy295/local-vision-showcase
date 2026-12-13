@@ -1,0 +1,39 @@
+{
+  "class_id": "00017",
+  "class_name": "Plantae Tracheophyta Magnoliopsida Magnoliales Annonaceae Miliusa",
+  "scientific_name": "Miliusa",
+  "taxonomy": {
+    "kingdom": "Plantae",
+    "phylum": "Tracheophyta",
+    "class": "Magnoliopsida",
+    "order": "Magnoliales",
+    "family": "Annonaceae",
+    "genus": "Miliusa"
+  },
+  "family": "Annonaceae",
+  "global_description": "The plant has the silhouette of a broad-leaved woody plant. The visible palette features green leaves with smooth surfaces. Close views show its alternate unlobed leaf blades, small axillary flowers, separate rounded monocarps, and compact clusters of monocarps. The flowers are positioned in the angles between the leaves and their supporting twigs.",
+  "discriminative_attributes": [
+    "broad-leaved woody plant",
+    "alternate unlobed leaf blades",
+    "small axillary flowers",
+    "separate rounded monocarps",
+    "compact clusters of monocarps"
+  ],
+  "part_details": {
+    "leaf blades": "alternate unlobed leaf blades",
+    "flowers": "small axillary flowers",
+    "fruit units": "separate rounded monocarps",
+    "fruit clusters": "compact clusters of monocarps"
+  },
+  "spatial_relations": [
+    "The flowers are positioned in the angles between the leaves and their supporting twigs."
+  ],
+  "clip_prompt": "Plantae Tracheophyta Magnoliopsida Magnoliales Annonaceae Miliusa",
+  "visual_prompt": "Miliusa, broad-leaved woody plant, green leaves with smooth surfaces, alternate unlobed leaf blades, small axillary flowers, separate rounded monocarps, compact clusters of monocarps",
+  "_metadata": {
+    "#vietnamese_name": "Màu cau",
+    "taxonomic_rank": "genus",
+    "identification_status": "unresolved_species",
+    "gbif_taxon_key": 3156567
+  }
+}

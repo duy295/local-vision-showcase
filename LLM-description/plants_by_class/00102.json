@@ -1,0 +1,41 @@
+{
+  "class_id": "00102",
+  "class_name": "Plantae Tracheophyta Magnoliopsida Sapindales Meliaceae Chukrasia tabularis (Chittagong wood)",
+  "scientific_name": "Chukrasia tabularis",
+  "taxonomy": {
+    "kingdom": "Plantae",
+    "phylum": "Tracheophyta",
+    "class": "Magnoliopsida",
+    "order": "Sapindales",
+    "family": "Meliaceae",
+    "genus": "Chukrasia",
+    "species": "tabularis"
+  },
+  "english_common_name": "Chittagong wood",
+  "family": "Meliaceae",
+  "global_description": "The plant has the silhouette of a pinnate-leaved canopy tree. The visible palette features green foliage, cream flower clusters, and brown capsules. Close views show its large pinnate compound leaves, pointed leaflets, panicles of small pale flowers, and hard ovoid capsules with winged seeds. The winged seeds lie in layers inside the splitting capsule.",
+  "discriminative_attributes": [
+    "pinnate-leaved canopy tree",
+    "large pinnate compound leaves",
+    "pointed leaflets",
+    "panicles of small pale flowers",
+    "hard ovoid capsules with winged seeds"
+  ],
+  "part_details": {
+    "leaves": "large pinnate compound leaves",
+    "leaflets": "pointed leaflets",
+    "flowers": "panicles of small pale flowers",
+    "capsules": "hard ovoid capsules with winged seeds"
+  },
+  "spatial_relations": [
+    "The winged seeds lie in layers inside the splitting capsule."
+  ],
+  "clip_prompt": "Plantae Tracheophyta Magnoliopsida Sapindales Meliaceae Chukrasia tabularis (Chittagong wood)",
+  "visual_prompt": "Chukrasia tabularis, pinnate-leaved canopy tree, green foliage, cream flower clusters, brown capsules, large pinnate compound leaves, pointed leaflets, panicles of small pale flowers, hard ovoid capsules with winged seeds",
+  "_metadata": {
+    "#vietnamese_name": "Lát hoa",
+    "taxonomic_rank": "species",
+    "identification_status": "vernacular_match",
+    "gbif_taxon_key": 4934732
+  }
+}

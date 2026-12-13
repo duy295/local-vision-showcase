@@ -1,0 +1,39 @@
+{
+  "class_id": "00010",
+  "class_name": "Plantae Tracheophyta Magnoliopsida Cornales Cornaceae Alangium",
+  "scientific_name": "Alangium",
+  "taxonomy": {
+    "kingdom": "Plantae",
+    "phylum": "Tracheophyta",
+    "class": "Magnoliopsida",
+    "order": "Cornales",
+    "family": "Cornaceae",
+    "genus": "Alangium"
+  },
+  "family": "Cornaceae",
+  "global_description": "The plant has the silhouette of a branching broad-leaved plant. The visible palette features green leaves and pale flowers. Close views show its alternate simple leaf blades, strong basal veins, slender pale flowers, and small fleshy drupes. Several of the strongest leaf veins originate close to the base.",
+  "discriminative_attributes": [
+    "branching broad-leaved plant",
+    "alternate simple leaf blades",
+    "strong basal veins",
+    "slender pale flowers",
+    "small fleshy drupes"
+  ],
+  "part_details": {
+    "leaves": "alternate simple leaf blades",
+    "leaf veins": "strong basal veins",
+    "flowers": "slender pale flowers",
+    "fruits": "small fleshy drupes"
+  },
+  "spatial_relations": [
+    "Several of the strongest leaf veins originate close to the base."
+  ],
+  "clip_prompt": "Plantae Tracheophyta Magnoliopsida Cornales Cornaceae Alangium",
+  "visual_prompt": "Alangium, branching broad-leaved plant, green leaves and pale flowers, alternate simple leaf blades, strong basal veins, slender pale flowers, small fleshy drupes",
+  "_metadata": {
+    "#vietnamese_name": "Thôi ba",
+    "taxonomic_rank": "genus",
+    "identification_status": "unresolved_species",
+    "gbif_taxon_key": 7326259
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "class_id": "00069",
+  "class_name": "Plantae Tracheophyta Magnoliopsida Fabales Fabaceae Ormosia balansae",
+  "scientific_name": "Ormosia balansae",
+  "taxonomy": {
+    "kingdom": "Plantae",
+    "phylum": "Tracheophyta",
+    "class": "Magnoliopsida",
+    "order": "Fabales",
+    "family": "Fabaceae",
+    "genus": "Ormosia",
+    "species": "balansae"
+  },
+  "family": "Fabaceae",
+  "global_description": "The plant has the silhouette of a leathery-leaved compound-leaved tree. The visible palette features green leaflets, brown pods, and brightly colored seeds. Close views show its pinnate compound leaves, broad leathery leaflets, thick woody pods, and hard brightly colored seeds. The contrasting seeds are visible inside split woody pods.",
+  "discriminative_attributes": [
+    "leathery-leaved compound-leaved tree",
+    "pinnate compound leaves",
+    "broad leathery leaflets",
+    "thick woody pods",
+    "hard brightly colored seeds"
+  ],
+  "part_details": {
+    "leaves": "pinnate compound leaves",
+    "leaflets": "broad leathery leaflets",
+    "pods": "thick woody pods",
+    "seeds": "hard brightly colored seeds"
+  },
+  "spatial_relations": [
+    "The contrasting seeds are visible inside split woody pods."
+  ],
+  "clip_prompt": "Plantae Tracheophyta Magnoliopsida Fabales Fabaceae Ormosia balansae",
+  "visual_prompt": "Ormosia balansae, leathery-leaved compound-leaved tree, green leaflets, brown pods, brightly colored seeds, pinnate compound leaves, broad leathery leaflets, thick woody pods, hard brightly colored seeds",
+  "_metadata": {
+    "#vietnamese_name": "Ràng ràng mít",
+    "taxonomic_rank": "species",
+    "identification_status": "vernacular_match",
+    "gbif_taxon_key": 5355550
+  }
+}

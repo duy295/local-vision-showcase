@@ -1,0 +1,40 @@
+{
+  "class_id": "00089",
+  "class_name": "Plantae Tracheophyta Magnoliopsida Laurales Lauraceae Phoebe pallida",
+  "scientific_name": "Phoebe pallida",
+  "taxonomy": {
+    "kingdom": "Plantae",
+    "phylum": "Tracheophyta",
+    "class": "Magnoliopsida",
+    "order": "Laurales",
+    "family": "Lauraceae",
+    "genus": "Phoebe",
+    "species": "pallida"
+  },
+  "family": "Lauraceae",
+  "global_description": "The plant has the silhouette of a pale-backed evergreen tree. The visible palette features green foliage, pale undersides, and dark fruit. Close views show its simple smooth-edged leaves, pale leaf undersides, small dark fruits, and persistent perianth lobes. The persistent perianth lobes sit immediately below each dark fruit.",
+  "discriminative_attributes": [
+    "pale-backed evergreen tree",
+    "simple smooth-edged leaves",
+    "pale leaf undersides",
+    "small dark fruits",
+    "persistent perianth lobes"
+  ],
+  "part_details": {
+    "leaves": "simple smooth-edged leaves",
+    "leaf undersides": "pale leaf undersides",
+    "fruits": "small dark fruits",
+    "fruit bases": "persistent perianth lobes"
+  },
+  "spatial_relations": [
+    "The persistent perianth lobes sit immediately below each dark fruit."
+  ],
+  "clip_prompt": "Plantae Tracheophyta Magnoliopsida Laurales Lauraceae Phoebe pallida",
+  "visual_prompt": "Phoebe pallida, pale-backed evergreen tree, green foliage, pale undersides, dark fruit, simple smooth-edged leaves, pale leaf undersides, small dark fruits, persistent perianth lobes",
+  "_metadata": {
+    "#vietnamese_name": "Kháo nước",
+    "taxonomic_rank": "species",
+    "identification_status": "vernacular_match",
+    "gbif_taxon_key": 5686156
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "class_id": "00144",
+  "class_name": "Plantae Tracheophyta Magnoliopsida Ericales Theaceae Schima superba (Chinese gugertree)",
+  "scientific_name": "Schima superba",
+  "taxonomy": {
+    "kingdom": "Plantae",
+    "phylum": "Tracheophyta",
+    "class": "Magnoliopsida",
+    "order": "Ericales",
+    "family": "Theaceae",
+    "genus": "Schima",
+    "species": "superba"
+  },
+  "english_common_name": "Chinese gugertree",
+  "family": "Theaceae",
+  "global_description": "The plant has the silhouette of a serrated-leaved evergreen tree. The visible palette features green leathery foliage, white cups, and yellow stamens. Close views show its leathery elliptic leaf blades, clearly serrated edges, white cup-shaped flowers with yellow stamens, and dry rounded capsules. Yellow stamens stand in the center of the cupped white petals.",
+  "discriminative_attributes": [
+    "serrated-leaved evergreen tree",
+    "leathery elliptic leaf blades",
+    "clearly serrated edges",
+    "white cup-shaped flowers with yellow stamens",
+    "dry rounded capsules"
+  ],
+  "part_details": {
+    "leaves": "leathery elliptic leaf blades",
+    "leaf edges": "clearly serrated edges",
+    "flowers": "white cup-shaped flowers with yellow stamens",
+    "capsules": "dry rounded capsules"
+  },
+  "spatial_relations": [
+    "Yellow stamens stand in the center of the cupped white petals."
+  ],
+  "clip_prompt": "Plantae Tracheophyta Magnoliopsida Ericales Theaceae Schima superba (Chinese gugertree)",
+  "visual_prompt": "Schima superba, serrated-leaved evergreen tree, green leathery foliage, white cups, yellow stamens, leathery elliptic leaf blades, clearly serrated edges, white cup-shaped flowers with yellow stamens, dry rounded capsules",
+  "_metadata": {
+    "#vietnamese_name": "Vối thuốc răng cưa",
+    "taxonomic_rank": "species",
+    "identification_status": "vernacular_match",
+    "gbif_taxon_key": 3591410
+  }
+}

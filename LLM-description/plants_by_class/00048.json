@@ -1,0 +1,41 @@
+{
+  "class_id": "00048",
+  "class_name": "Plantae Tracheophyta Magnoliopsida Myrtales Combretaceae Terminalia phillyreifolia (axlewood)",
+  "scientific_name": "Terminalia phillyreifolia",
+  "taxonomy": {
+    "kingdom": "Plantae",
+    "phylum": "Tracheophyta",
+    "class": "Magnoliopsida",
+    "order": "Myrtales",
+    "family": "Combretaceae",
+    "genus": "Terminalia",
+    "species": "phillyreifolia"
+  },
+  "english_common_name": "axlewood",
+  "family": "Combretaceae",
+  "global_description": "The plant has the silhouette of a fine-branched leafy tree. The visible palette features green leaves and pale dry seed clusters. Close views show its small oval leaves, dense round flower heads, buttonlike clusters, and small dry winged fruits. The minute fruits are tightly grouped into rounded heads.",
+  "discriminative_attributes": [
+    "fine-branched leafy tree",
+    "small oval leaves",
+    "dense round flower heads",
+    "buttonlike clusters",
+    "small dry winged fruits"
+  ],
+  "part_details": {
+    "leaves": "small oval leaves",
+    "flower heads": "dense round flower heads",
+    "fruit clusters": "buttonlike clusters",
+    "fruits": "small dry winged fruits"
+  },
+  "spatial_relations": [
+    "The minute fruits are tightly grouped into rounded heads."
+  ],
+  "clip_prompt": "Plantae Tracheophyta Magnoliopsida Myrtales Combretaceae Terminalia phillyreifolia (axlewood)",
+  "visual_prompt": "Terminalia phillyreifolia, fine-branched leafy tree, green leaves and pale dry seed clusters, small oval leaves, dense round flower heads, buttonlike clusters, small dry winged fruits",
+  "_metadata": {
+    "#vietnamese_name": "Chò nhai",
+    "taxonomic_rank": "species",
+    "identification_status": "vernacular_match",
+    "gbif_taxon_key": 9357375
+  }
+}

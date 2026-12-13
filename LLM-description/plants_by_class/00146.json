@@ -1,0 +1,40 @@
+{
+  "class_id": "00146",
+  "class_name": "Plantae Tracheophyta Magnoliopsida Malvales Malvaceae Excentrodendron tonkinense",
+  "scientific_name": "Excentrodendron tonkinense",
+  "taxonomy": {
+    "kingdom": "Plantae",
+    "phylum": "Tracheophyta",
+    "class": "Magnoliopsida",
+    "order": "Malvales",
+    "family": "Malvaceae",
+    "genus": "Excentrodendron",
+    "species": "tonkinense"
+  },
+  "family": "Malvaceae",
+  "global_description": "The plant has the silhouette of a leathery-leaved canopy tree. The visible palette features green foliage, pale flowers, and brown angled fruits. Close views show its alternate leathery leaves, several strong basal veins, small pale flower clusters, and dry angled fruits. Several prominent veins radiate from close to the leaf base.",
+  "discriminative_attributes": [
+    "leathery-leaved canopy tree",
+    "alternate leathery leaves",
+    "several strong basal veins",
+    "small pale flower clusters",
+    "dry angled fruits"
+  ],
+  "part_details": {
+    "leaves": "alternate leathery leaves",
+    "leaf veins": "several strong basal veins",
+    "flowers": "small pale flower clusters",
+    "fruits": "dry angled fruits"
+  },
+  "spatial_relations": [
+    "Several prominent veins radiate from close to the leaf base."
+  ],
+  "clip_prompt": "Plantae Tracheophyta Magnoliopsida Malvales Malvaceae Excentrodendron tonkinense",
+  "visual_prompt": "Excentrodendron tonkinense, leathery-leaved canopy tree, green foliage, pale flowers, brown angled fruits, alternate leathery leaves, several strong basal veins, small pale flower clusters, dry angled fruits",
+  "_metadata": {
+    "#vietnamese_name": "Nghiến",
+    "taxonomic_rank": "species",
+    "identification_status": "vernacular_match",
+    "gbif_taxon_key": 4261570
+  }
+}

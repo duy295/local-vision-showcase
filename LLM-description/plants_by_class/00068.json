@@ -1,0 +1,40 @@
+{
+  "class_id": "00068",
+  "class_name": "Plantae Tracheophyta Magnoliopsida Fabales Fabaceae Millettia ichthyochtona",
+  "scientific_name": "Millettia ichthyochtona",
+  "taxonomy": {
+    "kingdom": "Plantae",
+    "phylum": "Tracheophyta",
+    "class": "Magnoliopsida",
+    "order": "Fabales",
+    "family": "Fabaceae",
+    "genus": "Millettia",
+    "species": "ichthyochtona"
+  },
+  "family": "Fabaceae",
+  "global_description": "The plant has the silhouette of a pinnate-leaved flowering tree. The visible palette features green foliage and brown woody pods. Close views show its pinnate compound leaves, paired smooth-edged leaflets, elongated clusters of pea flowers, and flat woody seed pods. The pea flowers sit along an elongated central stalk.",
+  "discriminative_attributes": [
+    "pinnate-leaved flowering tree",
+    "pinnate compound leaves",
+    "paired smooth-edged leaflets",
+    "elongated clusters of pea flowers",
+    "flat woody seed pods"
+  ],
+  "part_details": {
+    "leaves": "pinnate compound leaves",
+    "leaflets": "paired smooth-edged leaflets",
+    "flowers": "elongated clusters of pea flowers",
+    "pods": "flat woody seed pods"
+  },
+  "spatial_relations": [
+    "The pea flowers sit along an elongated central stalk."
+  ],
+  "clip_prompt": "Plantae Tracheophyta Magnoliopsida Fabales Fabaceae Millettia ichthyochtona",
+  "visual_prompt": "Millettia ichthyochtona, pinnate-leaved flowering tree, green foliage and brown woody pods, pinnate compound leaves, paired smooth-edged leaflets, elongated clusters of pea flowers, flat woody seed pods",
+  "_metadata": {
+    "#vietnamese_name": "Thàn mát",
+    "taxonomic_rank": "species",
+    "identification_status": "vernacular_match",
+    "gbif_taxon_key": 5355812
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "class_id": "00044",
+  "class_name": "Plantae Tracheophyta Magnoliopsida Fabales Fabaceae Saraca dives (common saraca)",
+  "scientific_name": "Saraca dives",
+  "taxonomy": {
+    "kingdom": "Plantae",
+    "phylum": "Tracheophyta",
+    "class": "Magnoliopsida",
+    "order": "Fabales",
+    "family": "Fabaceae",
+    "genus": "Saraca",
+    "species": "dives"
+  },
+  "english_common_name": "common saraca",
+  "family": "Fabaceae",
+  "global_description": "The plant has the silhouette of a flowering pinnate-leaved tree. The visible palette features green foliage and yellow-orange to red flowers. Close views show its pinnate compound leaves, broad drooping new leaflets, bright orange-red small flowers, and dense flower clusters on branches. The new leaflets hang downward on either side of the central leaf axis.",
+  "discriminative_attributes": [
+    "flowering pinnate-leaved tree",
+    "pinnate compound leaves",
+    "broad drooping new leaflets",
+    "bright orange-red small flowers",
+    "dense flower clusters on branches"
+  ],
+  "part_details": {
+    "leaves": "pinnate compound leaves",
+    "new leaflets": "broad drooping new leaflets",
+    "flowers": "bright orange-red small flowers",
+    "flower clusters": "dense flower clusters on branches"
+  },
+  "spatial_relations": [
+    "The new leaflets hang downward on either side of the central leaf axis."
+  ],
+  "clip_prompt": "Plantae Tracheophyta Magnoliopsida Fabales Fabaceae Saraca dives (common saraca)",
+  "visual_prompt": "Saraca dives, flowering pinnate-leaved tree, green foliage and yellow-orange to red flowers, pinnate compound leaves, broad drooping new leaflets, bright orange-red small flowers, dense flower clusters on branches",
+  "_metadata": {
+    "#vietnamese_name": "Vàng anh",
+    "taxonomic_rank": "species",
+    "identification_status": "vernacular_match",
+    "gbif_taxon_key": 9671576
+  }
+}

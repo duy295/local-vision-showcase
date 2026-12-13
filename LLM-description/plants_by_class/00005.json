@@ -1,0 +1,41 @@
+{
+  "class_id": "00005",
+  "class_name": "Plantae Tracheophyta Pinopsida Pinales Pinaceae Pinus caribaea (Caribbean pine)",
+  "scientific_name": "Pinus caribaea",
+  "taxonomy": {
+    "kingdom": "Plantae",
+    "phylum": "Tracheophyta",
+    "class": "Pinopsida",
+    "order": "Pinales",
+    "family": "Pinaceae",
+    "genus": "Pinus",
+    "species": "caribaea"
+  },
+  "english_common_name": "Caribbean pine",
+  "family": "Pinaceae",
+  "global_description": "The plant has the silhouette of an upright pine tree. The visible palette features green needles and brown cones. Close views show its long stiff three-needle bundles, tufted twig tips, narrow ovoid cones, and pointed brown cone scales. The needles arise together in small bundles along the twig.",
+  "discriminative_attributes": [
+    "upright pine tree",
+    "long stiff three-needle bundles",
+    "tufted twig tips",
+    "narrow ovoid cones",
+    "pointed brown cone scales"
+  ],
+  "part_details": {
+    "needle bundles": "long stiff three-needle bundles",
+    "twigs": "tufted twig tips",
+    "cones": "narrow ovoid cones",
+    "cone scales": "pointed brown cone scales"
+  },
+  "spatial_relations": [
+    "The needles arise together in small bundles along the twig."
+  ],
+  "clip_prompt": "Plantae Tracheophyta Pinopsida Pinales Pinaceae Pinus caribaea (Caribbean pine)",
+  "visual_prompt": "Pinus caribaea, upright pine tree, green needles and brown cones, long stiff three-needle bundles, tufted twig tips, narrow ovoid cones, pointed brown cone scales",
+  "_metadata": {
+    "#vietnamese_name": "Thông caribeae",
+    "taxonomic_rank": "species",
+    "identification_status": "vernacular_match",
+    "gbif_taxon_key": 5285740
+  }
+}

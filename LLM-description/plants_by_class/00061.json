@@ -1,0 +1,41 @@
+{
+  "class_id": "00061",
+  "class_name": "Plantae Tracheophyta Magnoliopsida Malpighiales Phyllanthaceae Bischofia javanica (bishopwood)",
+  "scientific_name": "Bischofia javanica",
+  "taxonomy": {
+    "kingdom": "Plantae",
+    "phylum": "Tracheophyta",
+    "class": "Magnoliopsida",
+    "order": "Malpighiales",
+    "family": "Phyllanthaceae",
+    "genus": "Bischofia",
+    "species": "javanica"
+  },
+  "english_common_name": "bishopwood",
+  "family": "Phyllanthaceae",
+  "global_description": "The plant has the silhouette of a trifoliate canopy tree. The visible palette features shiny green foliage and dark rounded fruit. Close views show its three-part compound leaves, oval leaflets with toothed edges, branching clusters of fruit, and small rounded drupes. Three leaflets spread from the end of each main leaf stalk.",
+  "discriminative_attributes": [
+    "trifoliate canopy tree",
+    "three-part compound leaves",
+    "oval leaflets with toothed edges",
+    "branching clusters of fruit",
+    "small rounded drupes"
+  ],
+  "part_details": {
+    "leaves": "three-part compound leaves",
+    "leaflets": "oval leaflets with toothed edges",
+    "fruit clusters": "branching clusters of fruit",
+    "fruits": "small rounded drupes"
+  },
+  "spatial_relations": [
+    "Three leaflets spread from the end of each main leaf stalk."
+  ],
+  "clip_prompt": "Plantae Tracheophyta Magnoliopsida Malpighiales Phyllanthaceae Bischofia javanica (bishopwood)",
+  "visual_prompt": "Bischofia javanica, trifoliate canopy tree, shiny green foliage and dark rounded fruit, three-part compound leaves, oval leaflets with toothed edges, branching clusters of fruit, small rounded drupes",
+  "_metadata": {
+    "#vietnamese_name": "Nhội",
+    "taxonomic_rank": "species",
+    "identification_status": "vernacular_match",
+    "gbif_taxon_key": 5383085
+  }
+}

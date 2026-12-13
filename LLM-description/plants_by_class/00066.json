@@ -1,0 +1,41 @@
+{
+  "class_id": "00066",
+  "class_name": "Plantae Tracheophyta Magnoliopsida Malpighiales Euphorbiaceae Vernicia montana (mu oil tree)",
+  "scientific_name": "Vernicia montana",
+  "taxonomy": {
+    "kingdom": "Plantae",
+    "phylum": "Tracheophyta",
+    "class": "Magnoliopsida",
+    "order": "Malpighiales",
+    "family": "Euphorbiaceae",
+    "genus": "Vernicia",
+    "species": "montana"
+  },
+  "english_common_name": "mu oil tree",
+  "family": "Euphorbiaceae",
+  "global_description": "The plant has the silhouette of a broad heart-leaved tree. The visible palette features green foliage, pale blossoms, and hard brown fruit shells. Close views show its broad heart-shaped or lobed leaves, pale five-petalled flowers, round hard-shelled fruits, and broad pale petals. Five pale petals spread from the center of an open flower.",
+  "discriminative_attributes": [
+    "broad heart-leaved tree",
+    "broad heart-shaped or lobed leaves",
+    "pale five-petalled flowers",
+    "round hard-shelled fruits",
+    "broad pale petals"
+  ],
+  "part_details": {
+    "leaves": "broad heart-shaped or lobed leaves",
+    "flowers": "pale five-petalled flowers",
+    "fruits": "round hard-shelled fruits",
+    "petals": "broad pale petals"
+  },
+  "spatial_relations": [
+    "Five pale petals spread from the center of an open flower."
+  ],
+  "clip_prompt": "Plantae Tracheophyta Magnoliopsida Malpighiales Euphorbiaceae Vernicia montana (mu oil tree)",
+  "visual_prompt": "Vernicia montana, broad heart-leaved tree, green foliage, pale blossoms, hard brown fruit shells, broad heart-shaped or lobed leaves, pale five-petalled flowers, round hard-shelled fruits, broad pale petals",
+  "_metadata": {
+    "#vietnamese_name": "Trẩu",
+    "taxonomic_rank": "species",
+    "identification_status": "vernacular_match",
+    "gbif_taxon_key": 3074918
+  }
+}

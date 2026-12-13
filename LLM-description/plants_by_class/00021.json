@@ -1,0 +1,41 @@
+{
+  "class_id": "00021",
+  "class_name": "Plantae Tracheophyta Magnoliopsida Malpighiales Hypericaceae Cratoxylum cochinchinense (yellow cow wood)",
+  "scientific_name": "Cratoxylum cochinchinense",
+  "taxonomy": {
+    "kingdom": "Plantae",
+    "phylum": "Tracheophyta",
+    "class": "Magnoliopsida",
+    "order": "Malpighiales",
+    "family": "Hypericaceae",
+    "genus": "Cratoxylum",
+    "species": "cochinchinense"
+  },
+  "english_common_name": "yellow cow wood",
+  "family": "Hypericaceae",
+  "global_description": "The plant has the silhouette of a pointed-leaved tree. The visible palette features green foliage, reddish flowers, and brown capsules. Close views show its opposite pointed leaf blades, clusters of pink to reddish flowers, pointed brown seed capsules, and separated hard capsule valves. Opposite leaf blades emerge from the same node on either side of the twig.",
+  "discriminative_attributes": [
+    "pointed-leaved tree",
+    "opposite pointed leaf blades",
+    "clusters of pink to reddish flowers",
+    "pointed brown seed capsules",
+    "separated hard capsule valves"
+  ],
+  "part_details": {
+    "leaves": "opposite pointed leaf blades",
+    "flowers": "clusters of pink to reddish flowers",
+    "capsules": "pointed brown seed capsules",
+    "capsule valves": "separated hard capsule valves"
+  },
+  "spatial_relations": [
+    "Opposite leaf blades emerge from the same node on either side of the twig."
+  ],
+  "clip_prompt": "Plantae Tracheophyta Magnoliopsida Malpighiales Hypericaceae Cratoxylum cochinchinense (yellow cow wood)",
+  "visual_prompt": "Cratoxylum cochinchinense, pointed-leaved tree, green foliage, reddish flowers, brown capsules, opposite pointed leaf blades, clusters of pink to reddish flowers, pointed brown seed capsules, separated hard capsule valves",
+  "_metadata": {
+    "#vietnamese_name": "Thừng mực lông",
+    "taxonomic_rank": "species",
+    "identification_status": "vernacular_match",
+    "gbif_taxon_key": 3712064
+  }
+}

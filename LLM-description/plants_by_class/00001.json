@@ -1,0 +1,41 @@
+{
+  "class_id": "00001",
+  "class_name": "Plantae Tracheophyta Pinopsida Pinales Cupressaceae Fokienia hodginsii (Fujian cypress)",
+  "scientific_name": "Fokienia hodginsii",
+  "taxonomy": {
+    "kingdom": "Plantae",
+    "phylum": "Tracheophyta",
+    "class": "Pinopsida",
+    "order": "Pinales",
+    "family": "Cupressaceae",
+    "genus": "Fokienia",
+    "species": "hodginsii"
+  },
+  "english_common_name": "Fujian cypress",
+  "family": "Cupressaceae",
+  "global_description": "The plant has the silhouette of a finely branched evergreen tree. The visible palette features deep green foliage, pale leaf markings, and brown cones. Close views show its flat fanlike sprays, tiny overlapping scale leaves, pale bands on the lower foliage, and small round woody cones. The scale leaves overlap in rows along the flattened branchlets.",
+  "discriminative_attributes": [
+    "finely branched evergreen tree",
+    "flat fanlike sprays",
+    "tiny overlapping scale leaves",
+    "pale bands on the lower foliage",
+    "small round woody cones"
+  ],
+  "part_details": {
+    "branchlets": "flat fanlike sprays",
+    "leaves": "tiny overlapping scale leaves",
+    "leaf undersides": "pale bands on the lower foliage",
+    "cones": "small round woody cones"
+  },
+  "spatial_relations": [
+    "The scale leaves overlap in rows along the flattened branchlets."
+  ],
+  "clip_prompt": "Plantae Tracheophyta Pinopsida Pinales Cupressaceae Fokienia hodginsii (Fujian cypress)",
+  "visual_prompt": "Fokienia hodginsii, finely branched evergreen tree, deep green foliage, pale leaf markings, brown cones, flat fanlike sprays, tiny overlapping scale leaves, pale bands on the lower foliage, small round woody cones",
+  "_metadata": {
+    "#vietnamese_name": "Pơ mu",
+    "taxonomic_rank": "species",
+    "identification_status": "vernacular_match",
+    "gbif_taxon_key": 2684887
+  }
+}

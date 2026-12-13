@@ -1,0 +1,41 @@
+{
+  "class_id": "00004",
+  "class_name": "Plantae Tracheophyta Pinopsida Pinales Pinaceae Pinus latteri (Tenasserim pine)",
+  "scientific_name": "Pinus latteri",
+  "taxonomy": {
+    "kingdom": "Plantae",
+    "phylum": "Tracheophyta",
+    "class": "Pinopsida",
+    "order": "Pinales",
+    "family": "Pinaceae",
+    "genus": "Pinus",
+    "species": "latteri"
+  },
+  "english_common_name": "Tenasserim pine",
+  "family": "Pinaceae",
+  "global_description": "The plant has the silhouette of an open needle-crowned pine tree. The visible palette features green needles and dark brown bark. Close views show its long stiff paired needles, deeply fissured bark, elongated brown woody cones, and overlapping rigid cone scales. The needle pairs cluster along the ends of woody shoots.",
+  "discriminative_attributes": [
+    "open needle-crowned pine tree",
+    "long stiff paired needles",
+    "deeply fissured bark",
+    "elongated brown woody cones",
+    "overlapping rigid cone scales"
+  ],
+  "part_details": {
+    "needles": "long stiff paired needles",
+    "bark": "deeply fissured bark",
+    "cones": "elongated brown woody cones",
+    "cone scales": "overlapping rigid cone scales"
+  },
+  "spatial_relations": [
+    "The needle pairs cluster along the ends of woody shoots."
+  ],
+  "clip_prompt": "Plantae Tracheophyta Pinopsida Pinales Pinaceae Pinus latteri (Tenasserim pine)",
+  "visual_prompt": "Pinus latteri, open needle-crowned pine tree, green needles and dark brown bark, long stiff paired needles, deeply fissured bark, elongated brown woody cones, overlapping rigid cone scales",
+  "_metadata": {
+    "#vietnamese_name": "Thông nhựa",
+    "taxonomic_rank": "species",
+    "identification_status": "provisional_species",
+    "gbif_taxon_key": 5285128
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "class_id": "00079",
+  "class_name": "Plantae Tracheophyta Magnoliopsida Fagales Juglandaceae Carya sinensis (beaked hickory)",
+  "scientific_name": "Carya sinensis",
+  "taxonomy": {
+    "kingdom": "Plantae",
+    "phylum": "Tracheophyta",
+    "class": "Magnoliopsida",
+    "order": "Fagales",
+    "family": "Juglandaceae",
+    "genus": "Carya",
+    "species": "sinensis"
+  },
+  "english_common_name": "beaked hickory",
+  "family": "Juglandaceae",
+  "global_description": "The plant has the silhouette of a large pinnate-leaved canopy tree. The visible palette features green leaflets and thick brown nut husks. Close views show its large pinnate compound leaves, many elongated leaflets, rounded beaked nuts, and thick woody husks. The rounded beaked nut sits inside the thick husk.",
+  "discriminative_attributes": [
+    "large pinnate-leaved canopy tree",
+    "large pinnate compound leaves",
+    "many elongated leaflets",
+    "rounded beaked nuts",
+    "thick woody husks"
+  ],
+  "part_details": {
+    "leaves": "large pinnate compound leaves",
+    "leaflets": "many elongated leaflets",
+    "nuts": "rounded beaked nuts",
+    "husks": "thick woody husks"
+  },
+  "spatial_relations": [
+    "The rounded beaked nut sits inside the thick husk."
+  ],
+  "clip_prompt": "Plantae Tracheophyta Magnoliopsida Fagales Juglandaceae Carya sinensis (beaked hickory)",
+  "visual_prompt": "Carya sinensis, large pinnate-leaved canopy tree, green leaflets and thick brown nut husks, large pinnate compound leaves, many elongated leaflets, rounded beaked nuts, thick woody husks",
+  "_metadata": {
+    "#vietnamese_name": "Chò đãi",
+    "taxonomic_rank": "species",
+    "identification_status": "vernacular_match",
+    "gbif_taxon_key": 4205598
+  }
+}

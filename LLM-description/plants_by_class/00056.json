@@ -1,0 +1,41 @@
+{
+  "class_id": "00056",
+  "class_name": "Plantae Tracheophyta Magnoliopsida Ericales Ebenaceae Diospyros mun (Vietnamese ebony)",
+  "scientific_name": "Diospyros mun",
+  "taxonomy": {
+    "kingdom": "Plantae",
+    "phylum": "Tracheophyta",
+    "class": "Magnoliopsida",
+    "order": "Ericales",
+    "family": "Ebenaceae",
+    "genus": "Diospyros",
+    "species": "mun"
+  },
+  "english_common_name": "Vietnamese ebony",
+  "family": "Ebenaceae",
+  "global_description": "The plant has the silhouette of an evergreen broad-leaved tree. The visible palette features dark glossy leaves and pale small flowers. Close views show its alternate thick glossy leaves, smooth entire leaf margins, small pale flowers, and enlarged persistent calyx. The broad calyx cups the base of the fruit.",
+  "discriminative_attributes": [
+    "evergreen broad-leaved tree",
+    "alternate thick glossy leaves",
+    "smooth entire leaf margins",
+    "small pale flowers",
+    "enlarged persistent calyx"
+  ],
+  "part_details": {
+    "leaves": "alternate thick glossy leaves",
+    "leaf margins": "smooth entire leaf margins",
+    "flowers": "small pale flowers",
+    "fruit calyx": "enlarged persistent calyx"
+  },
+  "spatial_relations": [
+    "The broad calyx cups the base of the fruit."
+  ],
+  "clip_prompt": "Plantae Tracheophyta Magnoliopsida Ericales Ebenaceae Diospyros mun (Vietnamese ebony)",
+  "visual_prompt": "Diospyros mun, evergreen broad-leaved tree, dark glossy leaves and pale small flowers, alternate thick glossy leaves, smooth entire leaf margins, small pale flowers, enlarged persistent calyx",
+  "_metadata": {
+    "#vietnamese_name": "Mun",
+    "taxonomic_rank": "species",
+    "identification_status": "vernacular_match",
+    "gbif_taxon_key": 7848330
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "class_id": "00095",
+  "class_name": "Plantae Tracheophyta Magnoliopsida Magnoliales Magnoliaceae Magnolia balansae",
+  "scientific_name": "Magnolia balansae",
+  "taxonomy": {
+    "kingdom": "Plantae",
+    "phylum": "Tracheophyta",
+    "class": "Magnoliopsida",
+    "order": "Magnoliales",
+    "family": "Magnoliaceae",
+    "genus": "Magnolia",
+    "species": "balansae"
+  },
+  "family": "Magnoliaceae",
+  "global_description": "The plant has the silhouette of an elongated-leaved flowering tree. The visible palette features green leaves and pale flower parts. Close views show its elongated smooth-edged leaves, pale magnolia flowers, elongated strap-shaped tepals, and aggregate fruits of clustered follicles. Several follicles form a compact aggregate on a central fruit axis.",
+  "discriminative_attributes": [
+    "elongated-leaved flowering tree",
+    "elongated smooth-edged leaves",
+    "pale magnolia flowers",
+    "elongated strap-shaped tepals",
+    "aggregate fruits of clustered follicles"
+  ],
+  "part_details": {
+    "leaves": "elongated smooth-edged leaves",
+    "flowers": "pale magnolia flowers",
+    "tepals": "elongated strap-shaped tepals",
+    "fruits": "aggregate fruits of clustered follicles"
+  },
+  "spatial_relations": [
+    "Several follicles form a compact aggregate on a central fruit axis."
+  ],
+  "clip_prompt": "Plantae Tracheophyta Magnoliopsida Magnoliales Magnoliaceae Magnolia balansae",
+  "visual_prompt": "Magnolia balansae, elongated-leaved flowering tree, green leaves and pale flower parts, elongated smooth-edged leaves, pale magnolia flowers, elongated strap-shaped tepals, aggregate fruits of clustered follicles",
+  "_metadata": {
+    "#vietnamese_name": "Giổi bà",
+    "taxonomic_rank": "species",
+    "identification_status": "vernacular_match",
+    "gbif_taxon_key": 7631076
+  }
+}

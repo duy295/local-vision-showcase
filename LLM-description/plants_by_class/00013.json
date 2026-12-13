@@ -1,0 +1,40 @@
+{
+  "class_id": "00013",
+  "class_name": "Plantae Tracheophyta Magnoliopsida Sapindales Anacardiaceae Dracontomelon duperreanum",
+  "scientific_name": "Dracontomelon duperreanum",
+  "taxonomy": {
+    "kingdom": "Plantae",
+    "phylum": "Tracheophyta",
+    "class": "Magnoliopsida",
+    "order": "Sapindales",
+    "family": "Anacardiaceae",
+    "genus": "Dracontomelon",
+    "species": "duperreanum"
+  },
+  "family": "Anacardiaceae",
+  "global_description": "The plant has the silhouette of a pinnate-leaved tree. The visible palette features green foliage and yellowish drupes. Close views show its pointed leaflets with smooth edges, pinnate compound leaves, rounded yellowish drupes, and loose branched fruit clusters. The rounded drupes sit at the ends of short branchlets in loose bunches.",
+  "discriminative_attributes": [
+    "pinnate-leaved tree",
+    "pointed leaflets with smooth edges",
+    "pinnate compound leaves",
+    "rounded yellowish drupes",
+    "loose branched fruit clusters"
+  ],
+  "part_details": {
+    "leaflets": "pointed leaflets with smooth edges",
+    "leaf form": "pinnate compound leaves",
+    "fruit shape": "rounded yellowish drupes",
+    "fruit clusters": "loose branched fruit clusters"
+  },
+  "spatial_relations": [
+    "The rounded drupes sit at the ends of short branchlets in loose bunches."
+  ],
+  "clip_prompt": "Plantae Tracheophyta Magnoliopsida Sapindales Anacardiaceae Dracontomelon duperreanum",
+  "visual_prompt": "Dracontomelon duperreanum, pinnate-leaved tree, green foliage and yellowish drupes, pointed leaflets with smooth edges, pinnate compound leaves, rounded yellowish drupes, loose branched fruit clusters",
+  "_metadata": {
+    "#vietnamese_name": "Sấu",
+    "taxonomic_rank": "species",
+    "identification_status": "vernacular_match",
+    "gbif_taxon_key": 3660297
+  }
+}

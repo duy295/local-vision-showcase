@@ -1,0 +1,41 @@
+{
+  "class_id": "00011",
+  "class_name": "Plantae Tracheophyta Magnoliopsida Saxifragales Altingiaceae Liquidambar formosana (Chinese sweet gum)",
+  "scientific_name": "Liquidambar formosana",
+  "taxonomy": {
+    "kingdom": "Plantae",
+    "phylum": "Tracheophyta",
+    "class": "Magnoliopsida",
+    "order": "Saxifragales",
+    "family": "Altingiaceae",
+    "genus": "Liquidambar",
+    "species": "formosana"
+  },
+  "english_common_name": "Chinese sweet gum",
+  "family": "Altingiaceae",
+  "global_description": "The plant has the silhouette of a lobed-leaved tree. The visible palette features green leaf blades and brown rough fruit heads. Close views show its three sharp leaf lobes, fine serrated edges, round spiny fruit heads, and long dangling fruit stalks. The spiny fruit heads hang singly from slender stalks.",
+  "discriminative_attributes": [
+    "lobed-leaved tree",
+    "three sharp leaf lobes",
+    "fine serrated edges",
+    "round spiny fruit heads",
+    "long dangling fruit stalks"
+  ],
+  "part_details": {
+    "leaf lobes": "three sharp leaf lobes",
+    "leaf margins": "fine serrated edges",
+    "fruit heads": "round spiny fruit heads",
+    "fruit stalks": "long dangling fruit stalks"
+  },
+  "spatial_relations": [
+    "The spiny fruit heads hang singly from slender stalks."
+  ],
+  "clip_prompt": "Plantae Tracheophyta Magnoliopsida Saxifragales Altingiaceae Liquidambar formosana (Chinese sweet gum)",
+  "visual_prompt": "Liquidambar formosana, lobed-leaved tree, green leaf blades and brown rough fruit heads, three sharp leaf lobes, fine serrated edges, round spiny fruit heads, long dangling fruit stalks",
+  "_metadata": {
+    "#vietnamese_name": "Sau sau",
+    "taxonomic_rank": "species",
+    "identification_status": "vernacular_match",
+    "gbif_taxon_key": 3702542
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "class_id": "00107",
+  "class_name": "Plantae Tracheophyta Magnoliopsida Fabales Fabaceae Albizia lucidior",
+  "scientific_name": "Albizia lucidior",
+  "taxonomy": {
+    "kingdom": "Plantae",
+    "phylum": "Tracheophyta",
+    "class": "Magnoliopsida",
+    "order": "Fabales",
+    "family": "Fabaceae",
+    "genus": "Albizia",
+    "species": "lucidior"
+  },
+  "family": "Fabaceae",
+  "global_description": "The plant has the silhouette of a feathery-leaved spreading tree. The visible palette features green foliage and pale flower heads. Close views show its feathery bipinnate compound leaves, globose pale flower heads, long fine stamens, and thin strap-shaped flat pods. The long stamens fan outward from the globose flower heads.",
+  "discriminative_attributes": [
+    "feathery-leaved spreading tree",
+    "feathery bipinnate compound leaves",
+    "globose pale flower heads",
+    "long fine stamens",
+    "thin strap-shaped flat pods"
+  ],
+  "part_details": {
+    "leaves": "feathery bipinnate compound leaves",
+    "flowers": "globose pale flower heads",
+    "stamens": "long fine stamens",
+    "pods": "thin strap-shaped flat pods"
+  },
+  "spatial_relations": [
+    "The long stamens fan outward from the globose flower heads."
+  ],
+  "clip_prompt": "Plantae Tracheophyta Magnoliopsida Fabales Fabaceae Albizia lucidior",
+  "visual_prompt": "Albizia lucidior, feathery-leaved spreading tree, green foliage and pale flower heads, feathery bipinnate compound leaves, globose pale flower heads, long fine stamens, thin strap-shaped flat pods",
+  "_metadata": {
+    "#vietnamese_name": "Bản xe",
+    "taxonomic_rank": "species",
+    "identification_status": "vernacular_match",
+    "gbif_taxon_key": 7985477
+  }
+}

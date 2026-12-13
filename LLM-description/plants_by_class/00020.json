@@ -1,0 +1,41 @@
+{
+  "class_id": "00020",
+  "class_name": "Plantae Tracheophyta Magnoliopsida Malpighiales Hypericaceae Cratoxylum formosum (pink mempat)",
+  "scientific_name": "Cratoxylum formosum",
+  "taxonomy": {
+    "kingdom": "Plantae",
+    "phylum": "Tracheophyta",
+    "class": "Magnoliopsida",
+    "order": "Malpighiales",
+    "family": "Hypericaceae",
+    "genus": "Cratoxylum",
+    "species": "formosum"
+  },
+  "english_common_name": "pink mempat",
+  "family": "Hypericaceae",
+  "global_description": "The plant has the silhouette of a flowering broad-leaved tree. The visible palette features green leaves, reddish new growth, and pink flowers. Close views show its opposite thin oval leaf blades, reddish young leaves, clustered pink flowers, and conspicuous central stamens. The stamens cluster at the center of each pink flower.",
+  "discriminative_attributes": [
+    "flowering broad-leaved tree",
+    "opposite thin oval leaf blades",
+    "reddish young leaves",
+    "clustered pink flowers",
+    "conspicuous central stamens"
+  ],
+  "part_details": {
+    "leaves": "opposite thin oval leaf blades",
+    "new growth": "reddish young leaves",
+    "flowers": "clustered pink flowers",
+    "stamens": "conspicuous central stamens"
+  },
+  "spatial_relations": [
+    "The stamens cluster at the center of each pink flower."
+  ],
+  "clip_prompt": "Plantae Tracheophyta Magnoliopsida Malpighiales Hypericaceae Cratoxylum formosum (pink mempat)",
+  "visual_prompt": "Cratoxylum formosum, flowering broad-leaved tree, green leaves, reddish new growth, pink flowers, opposite thin oval leaf blades, reddish young leaves, clustered pink flowers, conspicuous central stamens",
+  "_metadata": {
+    "#vietnamese_name": "Thừng mực mỡ",
+    "taxonomic_rank": "species",
+    "identification_status": "vernacular_match",
+    "gbif_taxon_key": 7330024
+  }
+}

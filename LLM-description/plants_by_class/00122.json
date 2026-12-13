@@ -1,0 +1,40 @@
+{
+  "class_id": "00122",
+  "class_name": "Plantae Tracheophyta Magnoliopsida Myrtales Myrtaceae Syzygium wightianum",
+  "scientific_name": "Syzygium wightianum",
+  "taxonomy": {
+    "kingdom": "Plantae",
+    "phylum": "Tracheophyta",
+    "class": "Magnoliopsida",
+    "order": "Myrtales",
+    "family": "Myrtaceae",
+    "genus": "Syzygium",
+    "species": "wightianum"
+  },
+  "family": "Myrtaceae",
+  "global_description": "The plant has the silhouette of an elliptic-leaved flowering tree. The visible palette features green foliage and pale floral clusters. Close views show its opposite elliptic leaves, fine intramarginal veins, small pale clustered flowers, and small berry-like fruits. An intramarginal vein runs just inside each leaf edge.",
+  "discriminative_attributes": [
+    "elliptic-leaved flowering tree",
+    "opposite elliptic leaves",
+    "fine intramarginal veins",
+    "small pale clustered flowers",
+    "small berry-like fruits"
+  ],
+  "part_details": {
+    "leaves": "opposite elliptic leaves",
+    "leaf veins": "fine intramarginal veins",
+    "flowers": "small pale clustered flowers",
+    "fruits": "small berry-like fruits"
+  },
+  "spatial_relations": [
+    "An intramarginal vein runs just inside each leaf edge."
+  ],
+  "clip_prompt": "Plantae Tracheophyta Magnoliopsida Myrtales Myrtaceae Syzygium wightianum",
+  "visual_prompt": "Syzygium wightianum, elliptic-leaved flowering tree, green foliage and pale floral clusters, opposite elliptic leaves, fine intramarginal veins, small pale clustered flowers, small berry-like fruits",
+  "_metadata": {
+    "#vietnamese_name": "Trâm trắng",
+    "taxonomic_rank": "species",
+    "identification_status": "vernacular_match",
+    "gbif_taxon_key": 8305293
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "class_id": "00039",
+  "class_name": "Plantae Tracheophyta Magnoliopsida Fabales Fabaceae Delonix regia (royal poinciana)",
+  "scientific_name": "Delonix regia",
+  "taxonomy": {
+    "kingdom": "Plantae",
+    "phylum": "Tracheophyta",
+    "class": "Magnoliopsida",
+    "order": "Fabales",
+    "family": "Fabaceae",
+    "genus": "Delonix",
+    "species": "regia"
+  },
+  "english_common_name": "royal poinciana",
+  "family": "Fabaceae",
+  "global_description": "The plant has the silhouette of a broad-spreading flowering tree. The visible palette features green fernlike foliage, scarlet blooms, and brown pods. Close views show its finely bipinnate fernlike foliage, large scarlet blossoms, contrasting upper petal, and broad woody flattened pods. The contrasting petal lies above the other petals in the open flower.",
+  "discriminative_attributes": [
+    "broad-spreading flowering tree",
+    "finely bipinnate fernlike foliage",
+    "large scarlet blossoms",
+    "contrasting upper petal",
+    "broad woody flattened pods"
+  ],
+  "part_details": {
+    "leaves": "finely bipinnate fernlike foliage",
+    "flowers": "large scarlet blossoms",
+    "upper petal": "contrasting upper petal",
+    "pods": "broad woody flattened pods"
+  },
+  "spatial_relations": [
+    "The contrasting petal lies above the other petals in the open flower."
+  ],
+  "clip_prompt": "Plantae Tracheophyta Magnoliopsida Fabales Fabaceae Delonix regia (royal poinciana)",
+  "visual_prompt": "Delonix regia, broad-spreading flowering tree, green fernlike foliage, scarlet blooms, brown pods, finely bipinnate fernlike foliage, large scarlet blossoms, contrasting upper petal, broad woody flattened pods",
+  "_metadata": {
+    "#vietnamese_name": "Phượng vĩ",
+    "taxonomic_rank": "species",
+    "identification_status": "vernacular_match",
+    "gbif_taxon_key": 2956176
+  }
+}

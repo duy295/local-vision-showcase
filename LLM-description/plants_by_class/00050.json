@@ -1,0 +1,41 @@
+{
+  "class_id": "00050",
+  "class_name": "Plantae Tracheophyta Magnoliopsida Myrtales Combretaceae Terminalia catappa (tropical almond)",
+  "scientific_name": "Terminalia catappa",
+  "taxonomy": {
+    "kingdom": "Plantae",
+    "phylum": "Tracheophyta",
+    "class": "Magnoliopsida",
+    "order": "Myrtales",
+    "family": "Combretaceae",
+    "genus": "Terminalia",
+    "species": "catappa"
+  },
+  "english_common_name": "tropical almond",
+  "family": "Combretaceae",
+  "global_description": "The plant has the silhouette of a tiered spreading tree. The visible palette features green to red foliage and smooth oval fruits. Close views show its tiered horizontal branches, large spoon-shaped leaves, red aging leaves, and flattened almond-shaped fruits. The horizontal branches form visible levels around the trunk.",
+  "discriminative_attributes": [
+    "tiered spreading tree",
+    "tiered horizontal branches",
+    "large spoon-shaped leaves",
+    "red aging leaves",
+    "flattened almond-shaped fruits"
+  ],
+  "part_details": {
+    "branches": "tiered horizontal branches",
+    "leaves": "large spoon-shaped leaves",
+    "older leaves": "red aging leaves",
+    "drupes": "flattened almond-shaped fruits"
+  },
+  "spatial_relations": [
+    "The horizontal branches form visible levels around the trunk."
+  ],
+  "clip_prompt": "Plantae Tracheophyta Magnoliopsida Myrtales Combretaceae Terminalia catappa (tropical almond)",
+  "visual_prompt": "Terminalia catappa, tiered spreading tree, green to red foliage and smooth oval fruits, tiered horizontal branches, large spoon-shaped leaves, red aging leaves, flattened almond-shaped fruits",
+  "_metadata": {
+    "#vietnamese_name": "Bàng",
+    "taxonomic_rank": "species",
+    "identification_status": "vernacular_match",
+    "gbif_taxon_key": 3189394
+  }
+}

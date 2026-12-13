@@ -1,0 +1,41 @@
+{
+  "class_id": "00118",
+  "class_name": "Plantae Tracheophyta Magnoliopsida Rosales Moraceae Ficus religiosa (sacred fig)",
+  "scientific_name": "Ficus religiosa",
+  "taxonomy": {
+    "kingdom": "Plantae",
+    "phylum": "Tracheophyta",
+    "class": "Magnoliopsida",
+    "order": "Rosales",
+    "family": "Moraceae",
+    "genus": "Ficus",
+    "species": "religiosa"
+  },
+  "english_common_name": "sacred fig",
+  "family": "Moraceae",
+  "global_description": "The plant has the silhouette of a heart-leaved fig tree. The visible palette features green leaf blades and smooth rounded figs. Close views show its heart-shaped leaf blades, very long tapering drip tips, small round figs, and paired figs. The long narrow drip tip continues outward from the broad leaf blade.",
+  "discriminative_attributes": [
+    "heart-leaved fig tree",
+    "heart-shaped leaf blades",
+    "very long tapering drip tips",
+    "small round figs",
+    "paired figs"
+  ],
+  "part_details": {
+    "leaves": "heart-shaped leaf blades",
+    "leaf tips": "very long tapering drip tips",
+    "figs": "small round figs",
+    "fruit arrangement": "paired figs"
+  },
+  "spatial_relations": [
+    "The long narrow drip tip continues outward from the broad leaf blade."
+  ],
+  "clip_prompt": "Plantae Tracheophyta Magnoliopsida Rosales Moraceae Ficus religiosa (sacred fig)",
+  "visual_prompt": "Ficus religiosa, heart-leaved fig tree, green leaf blades and smooth rounded figs, heart-shaped leaf blades, very long tapering drip tips, small round figs, paired figs",
+  "_metadata": {
+    "#vietnamese_name": "Đề",
+    "taxonomic_rank": "species",
+    "identification_status": "vernacular_match",
+    "gbif_taxon_key": 5361935
+  }
+}

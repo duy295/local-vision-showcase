@@ -1,0 +1,41 @@
+{
+  "class_id": "00018",
+  "class_name": "Plantae Tracheophyta Magnoliopsida Magnoliales Annonaceae Cananga odorata (ylang-ylang)",
+  "scientific_name": "Cananga odorata",
+  "taxonomy": {
+    "kingdom": "Plantae",
+    "phylum": "Tracheophyta",
+    "class": "Magnoliopsida",
+    "order": "Magnoliales",
+    "family": "Annonaceae",
+    "genus": "Cananga",
+    "species": "odorata"
+  },
+  "english_common_name": "ylang-ylang",
+  "family": "Annonaceae",
+  "global_description": "The plant has the silhouette of a broad-leaved flowering tree. The visible palette features glossy green leaves and yellow-green flowers. Close views show its oblong glossy leaf blades, slightly wavy edges, drooping yellow-green flowers, and six long twisted petals. The elongated petals radiate from the center of each hanging flower.",
+  "discriminative_attributes": [
+    "broad-leaved flowering tree",
+    "oblong glossy leaf blades",
+    "slightly wavy edges",
+    "drooping yellow-green flowers",
+    "six long twisted petals"
+  ],
+  "part_details": {
+    "leaves": "oblong glossy leaf blades",
+    "leaf margins": "slightly wavy edges",
+    "flowers": "drooping yellow-green flowers",
+    "petals": "six long twisted petals"
+  },
+  "spatial_relations": [
+    "The elongated petals radiate from the center of each hanging flower."
+  ],
+  "clip_prompt": "Plantae Tracheophyta Magnoliopsida Magnoliales Annonaceae Cananga odorata (ylang-ylang)",
+  "visual_prompt": "Cananga odorata, broad-leaved flowering tree, glossy green leaves and yellow-green flowers, oblong glossy leaf blades, slightly wavy edges, drooping yellow-green flowers, six long twisted petals",
+  "_metadata": {
+    "#vietnamese_name": "Hoàng Lan",
+    "taxonomic_rank": "species",
+    "identification_status": "vernacular_match",
+    "gbif_taxon_key": 5407583
+  }
+}

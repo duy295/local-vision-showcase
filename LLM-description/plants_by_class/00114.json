@@ -1,0 +1,39 @@
+{
+  "class_id": "00114",
+  "class_name": "Plantae Tracheophyta Magnoliopsida Rosales Moraceae Ficus",
+  "scientific_name": "Ficus",
+  "taxonomy": {
+    "kingdom": "Plantae",
+    "phylum": "Tracheophyta",
+    "class": "Magnoliopsida",
+    "order": "Rosales",
+    "family": "Moraceae",
+    "genus": "Ficus"
+  },
+  "family": "Moraceae",
+  "global_description": "The plant has the silhouette of a wide-spreading banyan-form fig tree. The visible palette features green foliage, gray-brown trunks, and smooth figs. Close views show its wide spreading woody trunk, descending aerial roots, whole oval leaf blades, and small rounded figs near twigs. Aerial roots descend vertically from the lower surfaces of branches.",
+  "discriminative_attributes": [
+    "wide-spreading banyan-form fig tree",
+    "wide spreading woody trunk",
+    "descending aerial roots",
+    "whole oval leaf blades",
+    "small rounded figs near twigs"
+  ],
+  "part_details": {
+    "trunk": "wide spreading woody trunk",
+    "aerial roots": "descending aerial roots",
+    "leaves": "whole oval leaf blades",
+    "figs": "small rounded figs near twigs"
+  },
+  "spatial_relations": [
+    "Aerial roots descend vertically from the lower surfaces of branches."
+  ],
+  "clip_prompt": "Plantae Tracheophyta Magnoliopsida Rosales Moraceae Ficus",
+  "visual_prompt": "Ficus, wide-spreading banyan-form fig tree, green foliage, gray-brown trunks, smooth figs, wide spreading woody trunk, descending aerial roots, whole oval leaf blades, small rounded figs near twigs",
+  "_metadata": {
+    "#vietnamese_name": "Đa",
+    "taxonomic_rank": "genus",
+    "identification_status": "unresolved_species",
+    "gbif_taxon_key": 2984588
+  }
+}

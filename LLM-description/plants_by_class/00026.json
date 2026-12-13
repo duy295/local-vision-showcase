@@ -1,0 +1,40 @@
+{
+  "class_id": "00026",
+  "class_name": "Plantae Tracheophyta Magnoliopsida Lamiales Bignoniaceae Stereospermum annamense",
+  "scientific_name": "Stereospermum annamense",
+  "taxonomy": {
+    "kingdom": "Plantae",
+    "phylum": "Tracheophyta",
+    "class": "Magnoliopsida",
+    "order": "Lamiales",
+    "family": "Bignoniaceae",
+    "genus": "Stereospermum",
+    "species": "annamense"
+  },
+  "family": "Bignoniaceae",
+  "global_description": "The plant has the silhouette of a pinnate-leaved flowering tree. The visible palette features green leaflets and pale-toned floral surfaces. Close views show its pinnate compound leaves, pointed oval leaflets, clusters of tubular flowers, and long narrow seed capsules. The leaflets sit along a single axis within each compound leaf.",
+  "discriminative_attributes": [
+    "pinnate-leaved flowering tree",
+    "pinnate compound leaves",
+    "pointed oval leaflets",
+    "clusters of tubular flowers",
+    "long narrow seed capsules"
+  ],
+  "part_details": {
+    "leaves": "pinnate compound leaves",
+    "leaflets": "pointed oval leaflets",
+    "flowers": "clusters of tubular flowers",
+    "capsules": "long narrow seed capsules"
+  },
+  "spatial_relations": [
+    "The leaflets sit along a single axis within each compound leaf."
+  ],
+  "clip_prompt": "Plantae Tracheophyta Magnoliopsida Lamiales Bignoniaceae Stereospermum annamense",
+  "visual_prompt": "Stereospermum annamense, pinnate-leaved flowering tree, green leaflets and pale-toned floral surfaces, pinnate compound leaves, pointed oval leaflets, clusters of tubular flowers, long narrow seed capsules",
+  "_metadata": {
+    "#vietnamese_name": "Quao xanh",
+    "taxonomic_rank": "species",
+    "identification_status": "vernacular_match",
+    "gbif_taxon_key": 4092445
+  }
+}

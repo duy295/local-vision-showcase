@@ -1,0 +1,40 @@
+{
+  "class_id": "00119",
+  "class_name": "Plantae Tracheophyta Magnoliopsida Magnoliales Myristicaceae Knema pierrei",
+  "scientific_name": "Knema pierrei",
+  "taxonomy": {
+    "kingdom": "Plantae",
+    "phylum": "Tracheophyta",
+    "class": "Magnoliopsida",
+    "order": "Magnoliales",
+    "family": "Myristicaceae",
+    "genus": "Knema",
+    "species": "pierrei"
+  },
+  "family": "Myristicaceae",
+  "global_description": "The plant has the silhouette of a broad-leaved evergreen tree. The visible palette features green upper leaves, pale lower leaves, and bright arils. Close views show its broad alternate leaf blades, unbroken smooth leaf margins, pale leaf undersides, and splitting fruits with brightly coated seeds. A bright aril surrounds the seed inside the split fruit.",
+  "discriminative_attributes": [
+    "broad-leaved evergreen tree",
+    "broad alternate leaf blades",
+    "unbroken smooth leaf margins",
+    "pale leaf undersides",
+    "splitting fruits with brightly coated seeds"
+  ],
+  "part_details": {
+    "leaves": "broad alternate leaf blades",
+    "leaf margins": "unbroken smooth leaf margins",
+    "leaf undersides": "pale leaf undersides",
+    "fruits": "splitting fruits with brightly coated seeds"
+  },
+  "spatial_relations": [
+    "A bright aril surrounds the seed inside the split fruit."
+  ],
+  "clip_prompt": "Plantae Tracheophyta Magnoliopsida Magnoliales Myristicaceae Knema pierrei",
+  "visual_prompt": "Knema pierrei, broad-leaved evergreen tree, green upper leaves, pale lower leaves, bright arils, broad alternate leaf blades, unbroken smooth leaf margins, pale leaf undersides, splitting fruits with brightly coated seeds",
+  "_metadata": {
+    "#vietnamese_name": "Máu chó lá lớn",
+    "taxonomic_rank": "species",
+    "identification_status": "vernacular_match",
+    "gbif_taxon_key": 3742979
+  }
+}

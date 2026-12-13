@@ -1,0 +1,45 @@
+{
+  "class_id": "00080",
+  "class_name": "Plantae Tracheophyta Magnoliopsida Laurales Lauraceae Camphora parthenoxylon (Martaban camphor wood)",
+  "scientific_name": "Camphora parthenoxylon",
+  "taxonomy": {
+    "kingdom": "Plantae",
+    "phylum": "Tracheophyta",
+    "class": "Magnoliopsida",
+    "order": "Laurales",
+    "family": "Lauraceae",
+    "genus": "Camphora",
+    "species": "parthenoxylon"
+  },
+  "english_common_name": "Martaban camphor wood",
+  "family": "Lauraceae",
+  "global_description": "The plant has the silhouette of a glossy broad-leaved evergreen tree. The visible palette features green foliage and dark round drupes. Close views show its glossy alternate elliptic leaves, pointed leaf tips, small dark rounded drupes, and shallow green to reddish cups. Each small dark fruit sits on a shallow cup.",
+  "discriminative_attributes": [
+    "glossy broad-leaved evergreen tree",
+    "glossy alternate elliptic leaves",
+    "pointed leaf tips",
+    "small dark rounded drupes",
+    "shallow green to reddish cups"
+  ],
+  "part_details": {
+    "leaves": "glossy alternate elliptic leaves",
+    "leaf tips": "pointed leaf tips",
+    "fruits": "small dark rounded drupes",
+    "fruit cups": "shallow green to reddish cups"
+  },
+  "spatial_relations": [
+    "Each small dark fruit sits on a shallow cup."
+  ],
+  "clip_prompt": "Plantae Tracheophyta Magnoliopsida Laurales Lauraceae Camphora parthenoxylon (Martaban camphor wood)",
+  "visual_prompt": "Camphora parthenoxylon, glossy broad-leaved evergreen tree, green foliage and dark round drupes, glossy alternate elliptic leaves, pointed leaf tips, small dark rounded drupes, shallow green to reddish cups",
+  "_metadata": {
+    "#vietnamese_name": "Xá xị",
+    "taxonomic_rank": "species",
+    "identification_status": "vernacular_match",
+    "same_taxon_class_ids": [
+      "00081",
+      "00082"
+    ],
+    "gbif_taxon_key": 4180736
+  }
+}

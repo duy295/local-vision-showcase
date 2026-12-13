@@ -1,0 +1,41 @@
+{
+  "class_id": "00096",
+  "class_name": "Plantae Tracheophyta Magnoliopsida Magnoliales Magnoliaceae Magnolia champaca (champak)",
+  "scientific_name": "Magnolia champaca",
+  "taxonomy": {
+    "kingdom": "Plantae",
+    "phylum": "Tracheophyta",
+    "class": "Magnoliopsida",
+    "order": "Magnoliales",
+    "family": "Magnoliaceae",
+    "genus": "Magnolia",
+    "species": "champaca"
+  },
+  "english_common_name": "champak",
+  "family": "Magnoliaceae",
+  "global_description": "The plant has the silhouette of a yellow-flowering broad-leaved tree. The visible palette features green foliage and yellow to orange flowers. Close views show its oblong pointed leaf blades, yellow-orange flowers, slender elongated tepals, and radial clusters of narrow tepals. The slender yellow-orange tepals spread around the central column.",
+  "discriminative_attributes": [
+    "yellow-flowering broad-leaved tree",
+    "oblong pointed leaf blades",
+    "yellow-orange flowers",
+    "slender elongated tepals",
+    "radial clusters of narrow tepals"
+  ],
+  "part_details": {
+    "leaves": "oblong pointed leaf blades",
+    "flowers": "yellow-orange flowers",
+    "tepals": "slender elongated tepals",
+    "flower shape": "radial clusters of narrow tepals"
+  },
+  "spatial_relations": [
+    "The slender yellow-orange tepals spread around the central column."
+  ],
+  "clip_prompt": "Plantae Tracheophyta Magnoliopsida Magnoliales Magnoliaceae Magnolia champaca (champak)",
+  "visual_prompt": "Magnolia champaca, yellow-flowering broad-leaved tree, green foliage and yellow to orange flowers, oblong pointed leaf blades, yellow-orange flowers, slender elongated tepals, radial clusters of narrow tepals",
+  "_metadata": {
+    "#vietnamese_name": "Ngọc lan vàng",
+    "taxonomic_rank": "species",
+    "identification_status": "vernacular_match",
+    "gbif_taxon_key": 3153099
+  }
+}

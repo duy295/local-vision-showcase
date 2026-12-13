@@ -1,0 +1,40 @@
+{
+  "class_id": "00153",
+  "class_name": "Plantae Tracheophyta Magnoliopsida Lamiales Lamiaceae Vitex quinata",
+  "scientific_name": "Vitex quinata",
+  "taxonomy": {
+    "kingdom": "Plantae",
+    "phylum": "Tracheophyta",
+    "class": "Magnoliopsida",
+    "order": "Lamiales",
+    "family": "Lamiaceae",
+    "genus": "Vitex",
+    "species": "quinata"
+  },
+  "family": "Lamiaceae",
+  "global_description": "The plant has the silhouette of a palmate-leaved woody plant. The visible palette features green foliage, pale flowers, and dark fruits. Close views show its palmate compound leaves, three to five pointed leaflets, terminal panicles of pale flowers, and small rounded dark fruits. Three to five leaflets radiate from the end of a common leaf stalk.",
+  "discriminative_attributes": [
+    "palmate-leaved woody plant",
+    "palmate compound leaves",
+    "three to five pointed leaflets",
+    "terminal panicles of pale flowers",
+    "small rounded dark fruits"
+  ],
+  "part_details": {
+    "leaves": "palmate compound leaves",
+    "leaflets": "three to five pointed leaflets",
+    "flowers": "terminal panicles of pale flowers",
+    "fruits": "small rounded dark fruits"
+  },
+  "spatial_relations": [
+    "Three to five leaflets radiate from the end of a common leaf stalk."
+  ],
+  "clip_prompt": "Plantae Tracheophyta Magnoliopsida Lamiales Lamiaceae Vitex quinata",
+  "visual_prompt": "Vitex quinata, palmate-leaved woody plant, green foliage, pale flowers, dark fruits, palmate compound leaves, three to five pointed leaflets, terminal panicles of pale flowers, small rounded dark fruits",
+  "_metadata": {
+    "#vietnamese_name": "Đẻn năm lá",
+    "taxonomic_rank": "species",
+    "identification_status": "vernacular_match",
+    "gbif_taxon_key": 8276186
+  }
+}

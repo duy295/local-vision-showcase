@@ -1,0 +1,41 @@
+{
+  "class_id": "00053",
+  "class_name": "Plantae Tracheophyta Magnoliopsida Malvales Dipterocarpaceae Hopea odorata (ironwood)",
+  "scientific_name": "Hopea odorata",
+  "taxonomy": {
+    "kingdom": "Plantae",
+    "phylum": "Tracheophyta",
+    "class": "Magnoliopsida",
+    "order": "Malvales",
+    "family": "Dipterocarpaceae",
+    "genus": "Hopea",
+    "species": "odorata"
+  },
+  "english_common_name": "ironwood",
+  "family": "Dipterocarpaceae",
+  "global_description": "The plant has the silhouette of a tall buttressed canopy tree. The visible palette features glossy green foliage and brown winged fruits. Close views show its straight buttressed trunk, shiny lance-shaped leaves, long tapering drip tips, and small fruits with two long narrow wings. The buttresses widen at the base of the vertical trunk.",
+  "discriminative_attributes": [
+    "tall buttressed canopy tree",
+    "straight buttressed trunk",
+    "shiny lance-shaped leaves",
+    "long tapering drip tips",
+    "small fruits with two long narrow wings"
+  ],
+  "part_details": {
+    "trunk": "straight buttressed trunk",
+    "leaves": "shiny lance-shaped leaves",
+    "leaf tips": "long tapering drip tips",
+    "fruits": "small fruits with two long narrow wings"
+  },
+  "spatial_relations": [
+    "The buttresses widen at the base of the vertical trunk."
+  ],
+  "clip_prompt": "Plantae Tracheophyta Magnoliopsida Malvales Dipterocarpaceae Hopea odorata (ironwood)",
+  "visual_prompt": "Hopea odorata, tall buttressed canopy tree, glossy green foliage and brown winged fruits, straight buttressed trunk, shiny lance-shaped leaves, long tapering drip tips, small fruits with two long narrow wings",
+  "_metadata": {
+    "#vietnamese_name": "Sao đen",
+    "taxonomic_rank": "species",
+    "identification_status": "vernacular_match",
+    "gbif_taxon_key": 5669231
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "class_id": "00029",
+  "class_name": "Plantae Tracheophyta Magnoliopsida Malvales Malvaceae Ceiba pentandra (kapok tree)",
+  "scientific_name": "Ceiba pentandra",
+  "taxonomy": {
+    "kingdom": "Plantae",
+    "phylum": "Tracheophyta",
+    "class": "Magnoliopsida",
+    "order": "Malvales",
+    "family": "Malvaceae",
+    "genus": "Ceiba",
+    "species": "pentandra"
+  },
+  "english_common_name": "kapok tree",
+  "family": "Malvaceae",
+  "global_description": "The plant has the silhouette of a broad buttressed tree. The visible palette features green leaflets, gray-brown bark, and white floss. Close views show its palmate compound leaves, narrow individual leaflets, broad buttressed trunk base, and dangling pods with white floss. The broad buttresses flare outward from the lower trunk.",
+  "discriminative_attributes": [
+    "broad buttressed tree",
+    "palmate compound leaves",
+    "narrow individual leaflets",
+    "broad buttressed trunk base",
+    "dangling pods with white floss"
+  ],
+  "part_details": {
+    "leaves": "palmate compound leaves",
+    "leaflets": "narrow individual leaflets",
+    "trunk": "broad buttressed trunk base",
+    "pods": "dangling pods with white floss"
+  },
+  "spatial_relations": [
+    "The broad buttresses flare outward from the lower trunk."
+  ],
+  "clip_prompt": "Plantae Tracheophyta Magnoliopsida Malvales Malvaceae Ceiba pentandra (kapok tree)",
+  "visual_prompt": "Ceiba pentandra, broad buttressed tree, green leaflets, gray-brown bark, white floss, palmate compound leaves, narrow individual leaflets, broad buttressed trunk base, dangling pods with white floss",
+  "_metadata": {
+    "#vietnamese_name": "Bông Gòn",
+    "taxonomic_rank": "species",
+    "identification_status": "vernacular_match",
+    "gbif_taxon_key": 5406697
+  }
+}

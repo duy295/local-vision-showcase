@@ -1,0 +1,41 @@
+{
+  "class_id": "00064",
+  "class_name": "Plantae Tracheophyta Magnoliopsida Malpighiales Phyllanthaceae Phyllanthus emblica (Indian gooseberry)",
+  "scientific_name": "Phyllanthus emblica",
+  "taxonomy": {
+    "kingdom": "Plantae",
+    "phylum": "Tracheophyta",
+    "class": "Magnoliopsida",
+    "order": "Malpighiales",
+    "family": "Phyllanthaceae",
+    "genus": "Phyllanthus",
+    "species": "emblica"
+  },
+  "english_common_name": "Indian gooseberry",
+  "family": "Phyllanthaceae",
+  "global_description": "The plant has the silhouette of a fine-leaved fruit tree. The visible palette features small green leaves and pale translucent fruits. Close views show its slender leafy branchlets, many narrow leaf blades, round pale green fruits, and shallow vertical grooves. Small leaves line both sides of each slender branchlet.",
+  "discriminative_attributes": [
+    "fine-leaved fruit tree",
+    "slender leafy branchlets",
+    "many narrow leaf blades",
+    "round pale green fruits",
+    "shallow vertical grooves"
+  ],
+  "part_details": {
+    "branchlets": "slender leafy branchlets",
+    "leaves": "many narrow leaf blades",
+    "fruit shape": "round pale green fruits",
+    "fruit grooves": "shallow vertical grooves"
+  },
+  "spatial_relations": [
+    "Small leaves line both sides of each slender branchlet."
+  ],
+  "clip_prompt": "Plantae Tracheophyta Magnoliopsida Malpighiales Phyllanthaceae Phyllanthus emblica (Indian gooseberry)",
+  "visual_prompt": "Phyllanthus emblica, fine-leaved fruit tree, small green leaves and pale translucent fruits, slender leafy branchlets, many narrow leaf blades, round pale green fruits, shallow vertical grooves",
+  "_metadata": {
+    "#vietnamese_name": "Me rừng",
+    "taxonomic_rank": "species",
+    "identification_status": "vernacular_match",
+    "gbif_taxon_key": 5381660
+  }
+}

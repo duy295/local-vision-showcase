@@ -1,0 +1,41 @@
+{
+  "class_id": "00133",
+  "class_name": "Plantae Tracheophyta Magnoliopsida Sapindales Sapindaceae Pometia pinnata (Fijian longan)",
+  "scientific_name": "Pometia pinnata",
+  "taxonomy": {
+    "kingdom": "Plantae",
+    "phylum": "Tracheophyta",
+    "class": "Magnoliopsida",
+    "order": "Sapindales",
+    "family": "Sapindaceae",
+    "genus": "Pometia",
+    "species": "pinnata"
+  },
+  "english_common_name": "Fijian longan",
+  "family": "Sapindaceae",
+  "global_description": "The plant has the silhouette of a large pinnate-leaved fruit tree. The visible palette features green foliage and smooth-skinned fruits. Close views show its large pinnate compound leaves, toothed leaflets, prominent leaflet veins, and clusters of smooth rounded fruits. The prominent veins run from the midrib toward the toothed leaflet edges.",
+  "discriminative_attributes": [
+    "large pinnate-leaved fruit tree",
+    "large pinnate compound leaves",
+    "toothed leaflets",
+    "prominent leaflet veins",
+    "clusters of smooth rounded fruits"
+  ],
+  "part_details": {
+    "leaves": "large pinnate compound leaves",
+    "leaflets": "toothed leaflets",
+    "leaf veins": "prominent leaflet veins",
+    "fruits": "clusters of smooth rounded fruits"
+  },
+  "spatial_relations": [
+    "The prominent veins run from the midrib toward the toothed leaflet edges."
+  ],
+  "clip_prompt": "Plantae Tracheophyta Magnoliopsida Sapindales Sapindaceae Pometia pinnata (Fijian longan)",
+  "visual_prompt": "Pometia pinnata, large pinnate-leaved fruit tree, green foliage and smooth-skinned fruits, large pinnate compound leaves, toothed leaflets, prominent leaflet veins, clusters of smooth rounded fruits",
+  "_metadata": {
+    "#vietnamese_name": "Trường mật",
+    "taxonomic_rank": "species",
+    "identification_status": "vernacular_match",
+    "gbif_taxon_key": 5577338
+  }
+}

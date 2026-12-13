@@ -1,0 +1,41 @@
+{
+  "class_id": "00103",
+  "class_name": "Plantae Tracheophyta Magnoliopsida Sapindales Meliaceae Khaya senegalensis (Senegal mahogany)",
+  "scientific_name": "Khaya senegalensis",
+  "taxonomy": {
+    "kingdom": "Plantae",
+    "phylum": "Tracheophyta",
+    "class": "Magnoliopsida",
+    "order": "Sapindales",
+    "family": "Meliaceae",
+    "genus": "Khaya",
+    "species": "senegalensis"
+  },
+  "english_common_name": "Senegal mahogany",
+  "family": "Meliaceae",
+  "global_description": "The plant has the silhouette of a pinnate-leaved canopy tree. The visible palette features glossy green leaflets and woody brown fruits. Close views show its pinnate compound leaves, opposite or nearly opposite glossy leaflets, spherical woody capsules, and thick split valves. The heavy valves of the woody capsule open around its central axis.",
+  "discriminative_attributes": [
+    "pinnate-leaved canopy tree",
+    "pinnate compound leaves",
+    "opposite or nearly opposite glossy leaflets",
+    "spherical woody capsules",
+    "thick split valves"
+  ],
+  "part_details": {
+    "leaves": "pinnate compound leaves",
+    "leaflets": "opposite or nearly opposite glossy leaflets",
+    "fruits": "spherical woody capsules",
+    "capsule valves": "thick split valves"
+  },
+  "spatial_relations": [
+    "The heavy valves of the woody capsule open around its central axis."
+  ],
+  "clip_prompt": "Plantae Tracheophyta Magnoliopsida Sapindales Meliaceae Khaya senegalensis (Senegal mahogany)",
+  "visual_prompt": "Khaya senegalensis, pinnate-leaved canopy tree, glossy green leaflets and woody brown fruits, pinnate compound leaves, opposite or nearly opposite glossy leaflets, spherical woody capsules, thick split valves",
+  "_metadata": {
+    "#vietnamese_name": "Xà cừ",
+    "taxonomic_rank": "species",
+    "identification_status": "vernacular_match",
+    "gbif_taxon_key": 3190508
+  }
+}

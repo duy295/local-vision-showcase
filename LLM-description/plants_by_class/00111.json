@@ -1,0 +1,41 @@
+{
+  "class_id": "00111",
+  "class_name": "Plantae Tracheophyta Magnoliopsida Rosales Moraceae Artocarpus heterophyllus (jackfruit)",
+  "scientific_name": "Artocarpus heterophyllus",
+  "taxonomy": {
+    "kingdom": "Plantae",
+    "phylum": "Tracheophyta",
+    "class": "Magnoliopsida",
+    "order": "Rosales",
+    "family": "Moraceae",
+    "genus": "Artocarpus",
+    "species": "heterophyllus"
+  },
+  "english_common_name": "jackfruit",
+  "family": "Moraceae",
+  "global_description": "The plant has the silhouette of a large-fruited evergreen tree. The visible palette features dark glossy leaves and rough green fruits. Close views show its thick glossy oval leaves, very large oblong multiple fruits, bumpy green rind, and stout fruit stalks. Large fruits attach by stout stalks to the trunk or major branches.",
+  "discriminative_attributes": [
+    "large-fruited evergreen tree",
+    "thick glossy oval leaves",
+    "very large oblong multiple fruits",
+    "bumpy green rind",
+    "stout fruit stalks"
+  ],
+  "part_details": {
+    "leaves": "thick glossy oval leaves",
+    "fruit shape": "very large oblong multiple fruits",
+    "fruit rind": "bumpy green rind",
+    "fruit stalks": "stout fruit stalks"
+  },
+  "spatial_relations": [
+    "Large fruits attach by stout stalks to the trunk or major branches."
+  ],
+  "clip_prompt": "Plantae Tracheophyta Magnoliopsida Rosales Moraceae Artocarpus heterophyllus (jackfruit)",
+  "visual_prompt": "Artocarpus heterophyllus, large-fruited evergreen tree, dark glossy leaves and rough green fruits, thick glossy oval leaves, very large oblong multiple fruits, bumpy green rind, stout fruit stalks",
+  "_metadata": {
+    "#vietnamese_name": "Mít",
+    "taxonomic_rank": "species",
+    "identification_status": "vernacular_match",
+    "gbif_taxon_key": 2984565
+  }
+}

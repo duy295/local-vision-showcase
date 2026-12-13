@@ -1,0 +1,41 @@
+{
+  "class_id": "00033",
+  "class_name": "Plantae Tracheophyta Magnoliopsida Fabales Fabaceae Bauhinia variegata (mountain ebony)",
+  "scientific_name": "Bauhinia variegata",
+  "taxonomy": {
+    "kingdom": "Plantae",
+    "phylum": "Tracheophyta",
+    "class": "Magnoliopsida",
+    "order": "Fabales",
+    "family": "Fabaceae",
+    "genus": "Bauhinia",
+    "species": "variegata"
+  },
+  "english_common_name": "mountain ebony",
+  "family": "Fabaceae",
+  "global_description": "The plant has the silhouette of a two-lobed-leaved flowering tree. The visible palette features green foliage and white flowers. Close views show its broad two-lobed leaf blades, deep upper notch, large white orchidlike flowers, and long flat seed pods. The notch at the tip divides each broad leaf into two lobes.",
+  "discriminative_attributes": [
+    "two-lobed-leaved flowering tree",
+    "broad two-lobed leaf blades",
+    "deep upper notch",
+    "large white orchidlike flowers",
+    "long flat seed pods"
+  ],
+  "part_details": {
+    "leaves": "broad two-lobed leaf blades",
+    "leaf margin": "deep upper notch",
+    "flowers": "large white orchidlike flowers",
+    "pods": "long flat seed pods"
+  },
+  "spatial_relations": [
+    "The notch at the tip divides each broad leaf into two lobes."
+  ],
+  "clip_prompt": "Plantae Tracheophyta Magnoliopsida Fabales Fabaceae Bauhinia variegata (mountain ebony)",
+  "visual_prompt": "Bauhinia variegata, two-lobed-leaved flowering tree, green foliage and white flowers, broad two-lobed leaf blades, deep upper notch, large white orchidlike flowers, long flat seed pods",
+  "_metadata": {
+    "#vietnamese_name": "Ban trắng",
+    "taxonomic_rank": "species",
+    "identification_status": "vernacular_match",
+    "gbif_taxon_key": 2953251
+  }
+}

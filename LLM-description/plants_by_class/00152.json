@@ -1,0 +1,41 @@
+{
+  "class_id": "00152",
+  "class_name": "Plantae Tracheophyta Magnoliopsida Lamiales Lamiaceae Tectona grandis (teak)",
+  "scientific_name": "Tectona grandis",
+  "taxonomy": {
+    "kingdom": "Plantae",
+    "phylum": "Tracheophyta",
+    "class": "Magnoliopsida",
+    "order": "Lamiales",
+    "family": "Lamiaceae",
+    "genus": "Tectona",
+    "species": "grandis"
+  },
+  "english_common_name": "teak",
+  "family": "Lamiaceae",
+  "global_description": "The plant has the silhouette of a large rough-leaved canopy tree. The visible palette features green leaves, white flowers, and tan papery fruits. Close views show its very large rough opposite leaves, broad panicles of small white flowers, rounded fruits, and inflated papery fruit calyx. The round fruit sits inside the inflated papery calyx.",
+  "discriminative_attributes": [
+    "large rough-leaved canopy tree",
+    "very large rough opposite leaves",
+    "broad panicles of small white flowers",
+    "rounded fruits",
+    "inflated papery fruit calyx"
+  ],
+  "part_details": {
+    "leaves": "very large rough opposite leaves",
+    "panicles": "broad panicles of small white flowers",
+    "fruits": "rounded fruits",
+    "calyx": "inflated papery fruit calyx"
+  },
+  "spatial_relations": [
+    "The round fruit sits inside the inflated papery calyx."
+  ],
+  "clip_prompt": "Plantae Tracheophyta Magnoliopsida Lamiales Lamiaceae Tectona grandis (teak)",
+  "visual_prompt": "Tectona grandis, large rough-leaved canopy tree, green leaves, white flowers, tan papery fruits, very large rough opposite leaves, broad panicles of small white flowers, rounded fruits, inflated papery fruit calyx",
+  "_metadata": {
+    "#vietnamese_name": "Tếch",
+    "taxonomic_rank": "species",
+    "identification_status": "vernacular_match",
+    "gbif_taxon_key": 2925649
+  }
+}

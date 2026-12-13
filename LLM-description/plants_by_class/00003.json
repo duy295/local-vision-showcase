@@ -1,0 +1,41 @@
+{
+  "class_id": "00003",
+  "class_name": "Plantae Tracheophyta Pinopsida Pinales Pinaceae Pinus massoniana (Masson pine)",
+  "scientific_name": "Pinus massoniana",
+  "taxonomy": {
+    "kingdom": "Plantae",
+    "phylum": "Tracheophyta",
+    "class": "Pinopsida",
+    "order": "Pinales",
+    "family": "Pinaceae",
+    "genus": "Pinus",
+    "species": "massoniana"
+  },
+  "english_common_name": "Masson pine",
+  "family": "Pinaceae",
+  "global_description": "The plant has the silhouette of a needle-crowned pine tree. The visible palette features green needles and rough gray-brown bark. Close views show its long slender needles in pairs, coarse fissured bark, short ovoid woody cones, and small pointed scale tips. The two needles in each bundle share a base on a twig.",
+  "discriminative_attributes": [
+    "needle-crowned pine tree",
+    "long slender needles in pairs",
+    "coarse fissured bark",
+    "short ovoid woody cones",
+    "small pointed scale tips"
+  ],
+  "part_details": {
+    "needles": "long slender needles in pairs",
+    "bark": "coarse fissured bark",
+    "cones": "short ovoid woody cones",
+    "cone scales": "small pointed scale tips"
+  },
+  "spatial_relations": [
+    "The two needles in each bundle share a base on a twig."
+  ],
+  "clip_prompt": "Plantae Tracheophyta Pinopsida Pinales Pinaceae Pinus massoniana (Masson pine)",
+  "visual_prompt": "Pinus massoniana, needle-crowned pine tree, green needles and rough gray-brown bark, long slender needles in pairs, coarse fissured bark, short ovoid woody cones, small pointed scale tips",
+  "_metadata": {
+    "#vietnamese_name": "Thông đuôi ngựa",
+    "taxonomic_rank": "species",
+    "identification_status": "vernacular_match",
+    "gbif_taxon_key": 5285215
+  }
+}

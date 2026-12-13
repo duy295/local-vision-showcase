@@ -1,0 +1,40 @@
+{
+  "class_id": "00067",
+  "class_name": "Plantae Tracheophyta Magnoliopsida Fabales Fabaceae Dalbergia tonkinensis",
+  "scientific_name": "Dalbergia tonkinensis",
+  "taxonomy": {
+    "kingdom": "Plantae",
+    "phylum": "Tracheophyta",
+    "class": "Magnoliopsida",
+    "order": "Fabales",
+    "family": "Fabaceae",
+    "genus": "Dalbergia",
+    "species": "tonkinensis"
+  },
+  "family": "Fabaceae",
+  "global_description": "The plant has the silhouette of a pinnate-leaved flowering tree. The visible palette features green leaflets, pale flowers, and dry flat pods. Close views show its pinnate compound leaves, rounded to pointed alternate leaflets, small pale branched flowers, and thin flat seed pods. The leaflets alternate along the main leaf axis.",
+  "discriminative_attributes": [
+    "pinnate-leaved flowering tree",
+    "pinnate compound leaves",
+    "rounded to pointed alternate leaflets",
+    "small pale branched flowers",
+    "thin flat seed pods"
+  ],
+  "part_details": {
+    "leaves": "pinnate compound leaves",
+    "leaflets": "rounded to pointed alternate leaflets",
+    "flowers": "small pale branched flowers",
+    "pods": "thin flat seed pods"
+  },
+  "spatial_relations": [
+    "The leaflets alternate along the main leaf axis."
+  ],
+  "clip_prompt": "Plantae Tracheophyta Magnoliopsida Fabales Fabaceae Dalbergia tonkinensis",
+  "visual_prompt": "Dalbergia tonkinensis, pinnate-leaved flowering tree, green leaflets, pale flowers, dry flat pods, pinnate compound leaves, rounded to pointed alternate leaflets, small pale branched flowers, thin flat seed pods",
+  "_metadata": {
+    "#vietnamese_name": "Sưa",
+    "taxonomic_rank": "species",
+    "identification_status": "vernacular_match",
+    "gbif_taxon_key": 2968740
+  }
+}

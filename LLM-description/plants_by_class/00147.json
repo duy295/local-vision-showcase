@@ -1,0 +1,42 @@
+{
+  "class_id": "00147",
+  "class_name": "Plantae Tracheophyta Magnoliopsida Malvales Malvaceae Grewia tomentosa",
+  "scientific_name": "Grewia tomentosa",
+  "taxonomy": {
+    "kingdom": "Plantae",
+    "phylum": "Tracheophyta",
+    "class": "Magnoliopsida",
+    "order": "Malvales",
+    "family": "Malvaceae",
+    "genus": "Grewia",
+    "species": "tomentosa"
+  },
+  "family": "Malvaceae",
+  "global_description": "The plant has the silhouette of a rough-leaved woody plant. The visible palette features green foliage and pale hairy undersides. Close views show its rough toothed leaf blades, three strong basal veins, hairy lower surfaces, lobed fleshy fruits, and five-petalled flowers. Three prominent veins spread outward from near the leaf base.",
+  "discriminative_attributes": [
+    "rough-leaved woody plant",
+    "rough toothed leaf blades",
+    "three strong basal veins",
+    "hairy lower surfaces",
+    "lobed fleshy fruits",
+    "five-petalled flowers"
+  ],
+  "part_details": {
+    "leaves": "rough toothed leaf blades",
+    "leaf veins": "three strong basal veins",
+    "leaf undersides": "hairy lower surfaces",
+    "fruits": "lobed fleshy fruits",
+    "flowers": "five-petalled flowers"
+  },
+  "spatial_relations": [
+    "Three prominent veins spread outward from near the leaf base."
+  ],
+  "clip_prompt": "Plantae Tracheophyta Magnoliopsida Malvales Malvaceae Grewia tomentosa",
+  "visual_prompt": "Grewia tomentosa, rough-leaved woody plant, green foliage and pale hairy undersides, rough toothed leaf blades, three strong basal veins, hairy lower surfaces, lobed fleshy fruits, five-petalled flowers",
+  "_metadata": {
+    "#vietnamese_name": "Cò ke",
+    "taxonomic_rank": "species",
+    "identification_status": "vernacular_match",
+    "gbif_taxon_key": 4259981
+  }
+}

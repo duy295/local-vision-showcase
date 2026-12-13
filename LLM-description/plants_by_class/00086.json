@@ -1,0 +1,41 @@
+{
+  "class_id": "00086",
+  "class_name": "Plantae Tracheophyta Magnoliopsida Laurales Lauraceae Litsea glutinosa (bolly beech)",
+  "scientific_name": "Litsea glutinosa",
+  "taxonomy": {
+    "kingdom": "Plantae",
+    "phylum": "Tracheophyta",
+    "class": "Magnoliopsida",
+    "order": "Laurales",
+    "family": "Lauraceae",
+    "genus": "Litsea",
+    "species": "glutinosa"
+  },
+  "english_common_name": "bolly beech",
+  "family": "Lauraceae",
+  "global_description": "The plant has the silhouette of a broad oval-leaved tree. The visible palette features green foliage and purple-black fruits. Close views show its broad oval leaf blades, soft hairy young shoots, small clustered flowers, and rounded purple-black fruits on shallow cups. The rounded fruits sit on small cup-shaped bases.",
+  "discriminative_attributes": [
+    "broad oval-leaved tree",
+    "broad oval leaf blades",
+    "soft hairy young shoots",
+    "small clustered flowers",
+    "rounded purple-black fruits on shallow cups"
+  ],
+  "part_details": {
+    "leaves": "broad oval leaf blades",
+    "young shoots": "soft hairy young shoots",
+    "flowers": "small clustered flowers",
+    "fruits": "rounded purple-black fruits on shallow cups"
+  },
+  "spatial_relations": [
+    "The rounded fruits sit on small cup-shaped bases."
+  ],
+  "clip_prompt": "Plantae Tracheophyta Magnoliopsida Laurales Lauraceae Litsea glutinosa (bolly beech)",
+  "visual_prompt": "Litsea glutinosa, broad oval-leaved tree, green foliage and purple-black fruits, broad oval leaf blades, soft hairy young shoots, small clustered flowers, rounded purple-black fruits on shallow cups",
+  "_metadata": {
+    "#vietnamese_name": "Bời lời nhớt",
+    "taxonomic_rank": "species",
+    "identification_status": "vernacular_match",
+    "gbif_taxon_key": 7304140
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "class_id": "00115",
+  "class_name": "Plantae Tracheophyta Magnoliopsida Rosales Moraceae Ficus auriculata (elephant ear fig)",
+  "scientific_name": "Ficus auriculata",
+  "taxonomy": {
+    "kingdom": "Plantae",
+    "phylum": "Tracheophyta",
+    "class": "Magnoliopsida",
+    "order": "Rosales",
+    "family": "Moraceae",
+    "genus": "Ficus",
+    "species": "auriculata"
+  },
+  "english_common_name": "elephant ear fig",
+  "family": "Moraceae",
+  "global_description": "The plant has the silhouette of a very broad-leaved fig tree. The visible palette features green foliage and smooth to finely textured figs. Close views show its very large nearly round leaf blades, deeply heart-shaped leaf bases, flattened rounded figs, and dense low trunk fruit clusters. Fruit clusters sit on the trunk or on branches near ground level.",
+  "discriminative_attributes": [
+    "very broad-leaved fig tree",
+    "very large nearly round leaf blades",
+    "deeply heart-shaped leaf bases",
+    "flattened rounded figs",
+    "dense low trunk fruit clusters"
+  ],
+  "part_details": {
+    "leaves": "very large nearly round leaf blades",
+    "leaf bases": "deeply heart-shaped leaf bases",
+    "figs": "flattened rounded figs",
+    "fruit clusters": "dense low trunk fruit clusters"
+  },
+  "spatial_relations": [
+    "Fruit clusters sit on the trunk or on branches near ground level."
+  ],
+  "clip_prompt": "Plantae Tracheophyta Magnoliopsida Rosales Moraceae Ficus auriculata (elephant ear fig)",
+  "visual_prompt": "Ficus auriculata, very broad-leaved fig tree, green foliage and smooth to finely textured figs, very large nearly round leaf blades, deeply heart-shaped leaf bases, flattened rounded figs, dense low trunk fruit clusters",
+  "_metadata": {
+    "#vietnamese_name": "Vả",
+    "taxonomic_rank": "species",
+    "identification_status": "vernacular_match",
+    "gbif_taxon_key": 5571773
+  }
+}

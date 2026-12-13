@@ -1,0 +1,41 @@
+{
+  "class_id": "00014",
+  "class_name": "Plantae Tracheophyta Magnoliopsida Sapindales Anacardiaceae Mangifera indica (mango)",
+  "scientific_name": "Mangifera indica",
+  "taxonomy": {
+    "kingdom": "Plantae",
+    "phylum": "Tracheophyta",
+    "class": "Magnoliopsida",
+    "order": "Sapindales",
+    "family": "Anacardiaceae",
+    "genus": "Mangifera",
+    "species": "indica"
+  },
+  "english_common_name": "mango",
+  "family": "Anacardiaceae",
+  "global_description": "The plant has the silhouette of a broad-crowned leafy tree. The visible palette features glossy green foliage and coppery young leaves. Close views show its long lance-shaped leaves, coppery leaf flush, branched flower panicles, and large fleshy drupes. The small flowers are grouped along branching panicles.",
+  "discriminative_attributes": [
+    "broad-crowned leafy tree",
+    "long lance-shaped leaves",
+    "coppery leaf flush",
+    "branched flower panicles",
+    "large fleshy drupes"
+  ],
+  "part_details": {
+    "leaf blades": "long lance-shaped leaves",
+    "new foliage": "coppery leaf flush",
+    "flowers": "branched flower panicles",
+    "fruits": "large fleshy drupes"
+  },
+  "spatial_relations": [
+    "The small flowers are grouped along branching panicles."
+  ],
+  "clip_prompt": "Plantae Tracheophyta Magnoliopsida Sapindales Anacardiaceae Mangifera indica (mango)",
+  "visual_prompt": "Mangifera indica, broad-crowned leafy tree, glossy green foliage and coppery young leaves, long lance-shaped leaves, coppery leaf flush, branched flower panicles, large fleshy drupes",
+  "_metadata": {
+    "#vietnamese_name": "Xoài",
+    "taxonomic_rank": "species",
+    "identification_status": "vernacular_match",
+    "gbif_taxon_key": 3190638
+  }
+}

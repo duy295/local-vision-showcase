@@ -1,0 +1,41 @@
+{
+  "class_id": "00129",
+  "class_name": "Plantae Tracheophyta Magnoliopsida Sapindales Rutaceae Citrus maxima (pomelo)",
+  "scientific_name": "Citrus maxima",
+  "taxonomy": {
+    "kingdom": "Plantae",
+    "phylum": "Tracheophyta",
+    "class": "Magnoliopsida",
+    "order": "Sapindales",
+    "family": "Rutaceae",
+    "genus": "Citrus",
+    "species": "maxima"
+  },
+  "english_common_name": "pomelo",
+  "family": "Rutaceae",
+  "global_description": "The plant has the silhouette of a large-fruited broad-leaved tree. The visible palette features glossy green foliage, white blossoms, and green-yellow rind. Close views show its large glossy leaf blades, broad winged leaf stalks, white citrus blossoms, and large round to pear-shaped fruits. The winged leaf stalk forms a flattened section between the blade and twig.",
+  "discriminative_attributes": [
+    "large-fruited broad-leaved tree",
+    "large glossy leaf blades",
+    "broad winged leaf stalks",
+    "white citrus blossoms",
+    "large round to pear-shaped fruits"
+  ],
+  "part_details": {
+    "leaves": "large glossy leaf blades",
+    "petioles": "broad winged leaf stalks",
+    "flowers": "white citrus blossoms",
+    "fruits": "large round to pear-shaped fruits"
+  },
+  "spatial_relations": [
+    "The winged leaf stalk forms a flattened section between the blade and twig."
+  ],
+  "clip_prompt": "Plantae Tracheophyta Magnoliopsida Sapindales Rutaceae Citrus maxima (pomelo)",
+  "visual_prompt": "Citrus maxima, large-fruited broad-leaved tree, glossy green foliage, white blossoms, green-yellow rind, large glossy leaf blades, broad winged leaf stalks, white citrus blossoms, large round to pear-shaped fruits",
+  "_metadata": {
+    "#vietnamese_name": "Bưởi",
+    "taxonomic_rank": "species",
+    "identification_status": "vernacular_match",
+    "gbif_taxon_key": 3190160
+  }
+}

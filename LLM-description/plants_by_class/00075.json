@@ -1,0 +1,40 @@
+{
+  "class_id": "00075",
+  "class_name": "Plantae Tracheophyta Magnoliopsida Fagales Fagaceae Lithocarpus pseudosundaicus",
+  "scientific_name": "Lithocarpus pseudosundaicus",
+  "taxonomy": {
+    "kingdom": "Plantae",
+    "phylum": "Tracheophyta",
+    "class": "Magnoliopsida",
+    "order": "Fagales",
+    "family": "Fagaceae",
+    "genus": "Lithocarpus",
+    "species": "pseudosundaicus"
+  },
+  "family": "Fagaceae",
+  "global_description": "The plant has the silhouette of an evergreen nut-bearing tree. The visible palette features green leathery leaves and brown woody cups. Close views show its simple evergreen leaf blades, firm leathery surface, woody fruit cups, and rounded acornlike nuts. The acornlike nut sits in the woody cup.",
+  "discriminative_attributes": [
+    "evergreen nut-bearing tree",
+    "simple evergreen leaf blades",
+    "firm leathery surface",
+    "woody fruit cups",
+    "rounded acornlike nuts"
+  ],
+  "part_details": {
+    "leaves": "simple evergreen leaf blades",
+    "leaf surface": "firm leathery surface",
+    "cupules": "woody fruit cups",
+    "nuts": "rounded acornlike nuts"
+  },
+  "spatial_relations": [
+    "The acornlike nut sits in the woody cup."
+  ],
+  "clip_prompt": "Plantae Tracheophyta Magnoliopsida Fagales Fagaceae Lithocarpus pseudosundaicus",
+  "visual_prompt": "Lithocarpus pseudosundaicus, evergreen nut-bearing tree, green leathery leaves and brown woody cups, simple evergreen leaf blades, firm leathery surface, woody fruit cups, rounded acornlike nuts",
+  "_metadata": {
+    "#vietnamese_name": "Sồi xanh",
+    "taxonomic_rank": "species",
+    "identification_status": "vernacular_match",
+    "gbif_taxon_key": 5332528
+  }
+}

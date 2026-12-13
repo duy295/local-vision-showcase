@@ -1,0 +1,41 @@
+{
+  "class_id": "00085",
+  "class_name": "Plantae Tracheophyta Magnoliopsida Laurales Lauraceae Litsea cubeba (mountain pepper)",
+  "scientific_name": "Litsea cubeba",
+  "taxonomy": {
+    "kingdom": "Plantae",
+    "phylum": "Tracheophyta",
+    "class": "Magnoliopsida",
+    "order": "Laurales",
+    "family": "Lauraceae",
+    "genus": "Litsea",
+    "species": "cubeba"
+  },
+  "english_common_name": "mountain pepper",
+  "family": "Lauraceae",
+  "global_description": "The plant has the silhouette of a slender-leaved woody plant. The visible palette features green foliage, yellowish flowers, and dark fruits. Close views show its slender pointed leaves, clusters of small yellowish flowers, round peppercornlike fruits, and green to black fruit clusters. The small fruits sit in tight clusters along the twigs.",
+  "discriminative_attributes": [
+    "slender-leaved woody plant",
+    "slender pointed leaves",
+    "clusters of small yellowish flowers",
+    "round peppercornlike fruits",
+    "green to black fruit clusters"
+  ],
+  "part_details": {
+    "leaves": "slender pointed leaves",
+    "flowers": "clusters of small yellowish flowers",
+    "fruit shape": "round peppercornlike fruits",
+    "fruit color": "green to black fruit clusters"
+  },
+  "spatial_relations": [
+    "The small fruits sit in tight clusters along the twigs."
+  ],
+  "clip_prompt": "Plantae Tracheophyta Magnoliopsida Laurales Lauraceae Litsea cubeba (mountain pepper)",
+  "visual_prompt": "Litsea cubeba, slender-leaved woody plant, green foliage, yellowish flowers, dark fruits, slender pointed leaves, clusters of small yellowish flowers, round peppercornlike fruits, green to black fruit clusters",
+  "_metadata": {
+    "#vietnamese_name": "Màng tang",
+    "taxonomic_rank": "species",
+    "identification_status": "vernacular_match",
+    "gbif_taxon_key": 3033977
+  }
+}

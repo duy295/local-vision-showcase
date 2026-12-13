@@ -1,0 +1,40 @@
+{
+  "class_id": "00062",
+  "class_name": "Plantae Tracheophyta Magnoliopsida Malpighiales Euphorbiaceae Endospermum chinense",
+  "scientific_name": "Endospermum chinense",
+  "taxonomy": {
+    "kingdom": "Plantae",
+    "phylum": "Tracheophyta",
+    "class": "Magnoliopsida",
+    "order": "Malpighiales",
+    "family": "Euphorbiaceae",
+    "genus": "Endospermum",
+    "species": "chinense"
+  },
+  "family": "Euphorbiaceae",
+  "global_description": "The plant has the silhouette of a broad-leaved canopy tree. The visible palette features green foliage and smooth round fruit surfaces. Close views show its broad simple leaf blades, long leaf stalks, prominent basal veins, and elongated clusters of small rounded fruits. The stronger veins spread outward near the base of each leaf.",
+  "discriminative_attributes": [
+    "broad-leaved canopy tree",
+    "broad simple leaf blades",
+    "long leaf stalks",
+    "prominent basal veins",
+    "elongated clusters of small rounded fruits"
+  ],
+  "part_details": {
+    "leaves": "broad simple leaf blades",
+    "petioles": "long leaf stalks",
+    "leaf veins": "prominent basal veins",
+    "fruits": "elongated clusters of small rounded fruits"
+  },
+  "spatial_relations": [
+    "The stronger veins spread outward near the base of each leaf."
+  ],
+  "clip_prompt": "Plantae Tracheophyta Magnoliopsida Malpighiales Euphorbiaceae Endospermum chinense",
+  "visual_prompt": "Endospermum chinense, broad-leaved canopy tree, green foliage and smooth round fruit surfaces, broad simple leaf blades, long leaf stalks, prominent basal veins, elongated clusters of small rounded fruits",
+  "_metadata": {
+    "#vietnamese_name": "Vạng trứng",
+    "taxonomic_rank": "species",
+    "identification_status": "vernacular_match",
+    "gbif_taxon_key": 3063650
+  }
+}

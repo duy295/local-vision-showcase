@@ -1,0 +1,41 @@
+{
+  "class_id": "00024",
+  "class_name": "Plantae Tracheophyta Magnoliopsida Lamiales Bignoniaceae Oroxylum indicum (Indian trumpet tree)",
+  "scientific_name": "Oroxylum indicum",
+  "taxonomy": {
+    "kingdom": "Plantae",
+    "phylum": "Tracheophyta",
+    "class": "Magnoliopsida",
+    "order": "Lamiales",
+    "family": "Bignoniaceae",
+    "genus": "Oroxylum",
+    "species": "indicum"
+  },
+  "english_common_name": "Indian trumpet tree",
+  "family": "Bignoniaceae",
+  "global_description": "The plant has the silhouette of a large-leaved flowering tree. The visible palette features green foliage, dark purple flowers, and dark pods. Close views show its very large divided leaves, purplish trumpet flowers, upright flower racemes, and long wide sword-shaped pods. The dark trumpet flowers occupy the upper portion of upright flower stalks.",
+  "discriminative_attributes": [
+    "large-leaved flowering tree",
+    "very large divided leaves",
+    "purplish trumpet flowers",
+    "upright flower racemes",
+    "long wide sword-shaped pods"
+  ],
+  "part_details": {
+    "leaves": "very large divided leaves",
+    "flowers": "purplish trumpet flowers",
+    "flower stalks": "upright flower racemes",
+    "pods": "long wide sword-shaped pods"
+  },
+  "spatial_relations": [
+    "The dark trumpet flowers occupy the upper portion of upright flower stalks."
+  ],
+  "clip_prompt": "Plantae Tracheophyta Magnoliopsida Lamiales Bignoniaceae Oroxylum indicum (Indian trumpet tree)",
+  "visual_prompt": "Oroxylum indicum, large-leaved flowering tree, green foliage, dark purple flowers, dark pods, very large divided leaves, purplish trumpet flowers, upright flower racemes, long wide sword-shaped pods",
+  "_metadata": {
+    "#vietnamese_name": "Núc nác",
+    "taxonomic_rank": "species",
+    "identification_status": "vernacular_match",
+    "gbif_taxon_key": 7414934
+  }
+}

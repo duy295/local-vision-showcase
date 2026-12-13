@@ -1,0 +1,41 @@
+{
+  "class_id": "00063",
+  "class_name": "Plantae Tracheophyta Magnoliopsida Malpighiales Euphorbiaceae Mallotus philippensis (kamala tree)",
+  "scientific_name": "Mallotus philippensis",
+  "taxonomy": {
+    "kingdom": "Plantae",
+    "phylum": "Tracheophyta",
+    "class": "Magnoliopsida",
+    "order": "Malpighiales",
+    "family": "Euphorbiaceae",
+    "genus": "Mallotus",
+    "species": "philippensis"
+  },
+  "english_common_name": "kamala tree",
+  "family": "Euphorbiaceae",
+  "global_description": "The plant has the silhouette of an oval-leaved tree. The visible palette features green leaves and orange-red powdery capsules. Close views show its oval pointed leaves, three clear basal veins, small rounded capsules, and orange-red powdery coating. Three strong veins emerge close together at the base of each leaf.",
+  "discriminative_attributes": [
+    "oval-leaved tree",
+    "oval pointed leaves",
+    "three clear basal veins",
+    "small rounded capsules",
+    "orange-red powdery coating"
+  ],
+  "part_details": {
+    "leaves": "oval pointed leaves",
+    "leaf veins": "three clear basal veins",
+    "fruits": "small rounded capsules",
+    "fruit surface": "orange-red powdery coating"
+  },
+  "spatial_relations": [
+    "Three strong veins emerge close together at the base of each leaf."
+  ],
+  "clip_prompt": "Plantae Tracheophyta Magnoliopsida Malpighiales Euphorbiaceae Mallotus philippensis (kamala tree)",
+  "visual_prompt": "Mallotus philippensis, oval-leaved tree, green leaves and orange-red powdery capsules, oval pointed leaves, three clear basal veins, small rounded capsules, orange-red powdery coating",
+  "_metadata": {
+    "#vietnamese_name": "Cánh kiến",
+    "taxonomic_rank": "species",
+    "identification_status": "vernacular_match",
+    "gbif_taxon_key": 5378605
+  }
+}

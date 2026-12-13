@@ -1,0 +1,39 @@
+{
+  "class_id": "00156",
+  "class_name": "Plantae Tracheophyta Liliopsida Liliales Melanthiaceae Paris",
+  "scientific_name": "Paris",
+  "taxonomy": {
+    "kingdom": "Plantae",
+    "phylum": "Tracheophyta",
+    "class": "Liliopsida",
+    "order": "Liliales",
+    "family": "Melanthiaceae",
+    "genus": "Paris"
+  },
+  "family": "Melanthiaceae",
+  "global_description": "The plant has the silhouette of a single-stemmed upright woodland herb. The visible palette features green leaf whorl and slender green flower parts. Close views show its single upright herbaceous stem, whorl of broad green leaves, solitary star-shaped green flower, and narrow elongated inner tepals. The solitary terminal flower stands above a whorl of broad leaves.",
+  "discriminative_attributes": [
+    "single-stemmed upright woodland herb",
+    "single upright herbaceous stem",
+    "whorl of broad green leaves",
+    "solitary star-shaped green flower",
+    "narrow elongated inner tepals"
+  ],
+  "part_details": {
+    "stem": "single upright herbaceous stem",
+    "leaves": "whorl of broad green leaves",
+    "flower": "solitary star-shaped green flower",
+    "inner tepals": "narrow elongated inner tepals"
+  },
+  "spatial_relations": [
+    "The solitary terminal flower stands above a whorl of broad leaves."
+  ],
+  "clip_prompt": "Plantae Tracheophyta Liliopsida Liliales Melanthiaceae Paris",
+  "visual_prompt": "Paris, single-stemmed upright woodland herb, green leaf whorl and slender green flower parts, single upright herbaceous stem, whorl of broad green leaves, solitary star-shaped green flower, narrow elongated inner tepals",
+  "_metadata": {
+    "#vietnamese_name": "Bảy lá một hoa",
+    "taxonomic_rank": "genus",
+    "identification_status": "unresolved_species",
+    "gbif_taxon_key": 2741835
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "class_id": "00074",
+  "class_name": "Plantae Tracheophyta Magnoliopsida Fagales Fagaceae Castanopsis fissa",
+  "scientific_name": "Castanopsis fissa",
+  "taxonomy": {
+    "kingdom": "Plantae",
+    "phylum": "Tracheophyta",
+    "class": "Magnoliopsida",
+    "order": "Fagales",
+    "family": "Fagaceae",
+    "genus": "Castanopsis",
+    "species": "fissa"
+  },
+  "family": "Fagaceae",
+  "global_description": "The plant has the silhouette of an elongated-leaved nut-bearing tree. The visible palette features green leathery foliage and woody brown cups. Close views show its thick elongated leaf blades, strong lateral veins, woody cupules, and rounded nuts. The woody cup partly encloses the lower portion of the nut.",
+  "discriminative_attributes": [
+    "elongated-leaved nut-bearing tree",
+    "thick elongated leaf blades",
+    "strong lateral veins",
+    "woody cupules",
+    "rounded nuts"
+  ],
+  "part_details": {
+    "leaves": "thick elongated leaf blades",
+    "leaf veins": "strong lateral veins",
+    "cupules": "woody cupules",
+    "nuts": "rounded nuts"
+  },
+  "spatial_relations": [
+    "The woody cup partly encloses the lower portion of the nut."
+  ],
+  "clip_prompt": "Plantae Tracheophyta Magnoliopsida Fagales Fagaceae Castanopsis fissa",
+  "visual_prompt": "Castanopsis fissa, elongated-leaved nut-bearing tree, green leathery foliage and woody brown cups, thick elongated leaf blades, strong lateral veins, woody cupules, rounded nuts",
+  "_metadata": {
+    "#vietnamese_name": "Sồi phảng",
+    "taxonomic_rank": "species",
+    "identification_status": "provisional_species",
+    "gbif_taxon_key": 5332934
+  }
+}

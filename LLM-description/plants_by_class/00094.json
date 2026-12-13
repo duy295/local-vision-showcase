@@ -1,0 +1,41 @@
+{
+  "class_id": "00094",
+  "class_name": "Plantae Tracheophyta Magnoliopsida Magnoliales Magnoliaceae Magnolia × alba (white champaca)",
+  "scientific_name": "Magnolia × alba",
+  "taxonomy": {
+    "kingdom": "Plantae",
+    "phylum": "Tracheophyta",
+    "class": "Magnoliopsida",
+    "order": "Magnoliales",
+    "family": "Magnoliaceae",
+    "genus": "Magnolia",
+    "species": "alba"
+  },
+  "english_common_name": "white champaca",
+  "family": "Magnoliaceae",
+  "global_description": "The plant has the silhouette of a large-leaved white-flowering tree. The visible palette features glossy green foliage and white flowers. Close views show its long glossy leaf blades, pointed leaf tips, white starburst flowers, and numerous narrow elongated white tepals. The narrow white tepals radiate outward from the flower center.",
+  "discriminative_attributes": [
+    "large-leaved white-flowering tree",
+    "long glossy leaf blades",
+    "pointed leaf tips",
+    "white starburst flowers",
+    "numerous narrow elongated white tepals"
+  ],
+  "part_details": {
+    "leaves": "long glossy leaf blades",
+    "leaf tips": "pointed leaf tips",
+    "flowers": "white starburst flowers",
+    "tepals": "numerous narrow elongated white tepals"
+  },
+  "spatial_relations": [
+    "The narrow white tepals radiate outward from the flower center."
+  ],
+  "clip_prompt": "Plantae Tracheophyta Magnoliopsida Magnoliales Magnoliaceae Magnolia × alba (white champaca)",
+  "visual_prompt": "Magnolia × alba, large-leaved white-flowering tree, glossy green foliage and white flowers, long glossy leaf blades, pointed leaf tips, white starburst flowers, numerous narrow elongated white tepals",
+  "_metadata": {
+    "#vietnamese_name": "Ngọc lan trắng",
+    "taxonomic_rank": "hybrid",
+    "identification_status": "vernacular_match",
+    "gbif_taxon_key": 3987892
+  }
+}

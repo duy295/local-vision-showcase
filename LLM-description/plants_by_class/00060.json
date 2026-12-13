@@ -1,0 +1,41 @@
+{
+  "class_id": "00060",
+  "class_name": "Plantae Tracheophyta Magnoliopsida Malpighiales Phyllanthaceae Baccaurea ramiflora (Burmese grape)",
+  "scientific_name": "Baccaurea ramiflora",
+  "taxonomy": {
+    "kingdom": "Plantae",
+    "phylum": "Tracheophyta",
+    "class": "Magnoliopsida",
+    "order": "Malpighiales",
+    "family": "Phyllanthaceae",
+    "genus": "Baccaurea",
+    "species": "ramiflora"
+  },
+  "english_common_name": "Burmese grape",
+  "family": "Phyllanthaceae",
+  "global_description": "The plant has the silhouette of an oblong-leaved fruit tree. The visible palette features shiny green leaves and yellow to pink round fruit. Close views show its glossy oblong leaf blades, long hanging fruit strands, rounded yellow-pink fruits, and exposed woody trunk and older branches. Fruit strands hang directly from the trunk and older branches.",
+  "discriminative_attributes": [
+    "oblong-leaved fruit tree",
+    "glossy oblong leaf blades",
+    "long hanging fruit strands",
+    "rounded yellow-pink fruits",
+    "exposed woody trunk and older branches"
+  ],
+  "part_details": {
+    "leaves": "glossy oblong leaf blades",
+    "fruit stalks": "long hanging fruit strands",
+    "fruits": "rounded yellow-pink fruits",
+    "bark": "exposed woody trunk and older branches"
+  },
+  "spatial_relations": [
+    "Fruit strands hang directly from the trunk and older branches."
+  ],
+  "clip_prompt": "Plantae Tracheophyta Magnoliopsida Malpighiales Phyllanthaceae Baccaurea ramiflora (Burmese grape)",
+  "visual_prompt": "Baccaurea ramiflora, oblong-leaved fruit tree, shiny green leaves and yellow to pink round fruit, glossy oblong leaf blades, long hanging fruit strands, rounded yellow-pink fruits, exposed woody trunk and older branches",
+  "_metadata": {
+    "#vietnamese_name": "Dâu da đất",
+    "taxonomic_rank": "species",
+    "identification_status": "vernacular_match",
+    "gbif_taxon_key": 3082142
+  }
+}

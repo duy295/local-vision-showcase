@@ -1,0 +1,38 @@
+{
+  "class_id": "00128",
+  "class_name": "Plantae Tracheophyta Magnoliopsida Sapindales Rutaceae",
+  "scientific_name": "Rutaceae",
+  "taxonomy": {
+    "kingdom": "Plantae",
+    "phylum": "Tracheophyta",
+    "class": "Magnoliopsida",
+    "order": "Sapindales",
+    "family": "Rutaceae"
+  },
+  "family": "Rutaceae",
+  "global_description": "The plant has the silhouette of a glossy-leaved woody citrus relative. The visible palette features green foliage and white flowers. Close views show its shiny citruslike leaves, small white flower clusters, small white petals, and small rounded fruit. The pale petals sit on small flowers grouped in clusters among the glossy leaves.",
+  "discriminative_attributes": [
+    "glossy-leaved woody citrus relative",
+    "shiny citruslike leaves",
+    "small white flower clusters",
+    "small white petals",
+    "small rounded fruit"
+  ],
+  "part_details": {
+    "leaves": "shiny citruslike leaves",
+    "flower clusters": "small white flower clusters",
+    "flowers": "small white petals",
+    "fruits": "small rounded fruit"
+  },
+  "spatial_relations": [
+    "The pale petals sit on small flowers grouped in clusters among the glossy leaves."
+  ],
+  "clip_prompt": "Plantae Tracheophyta Magnoliopsida Sapindales Rutaceae",
+  "visual_prompt": "Rutaceae, glossy-leaved woody citrus relative, green foliage and white flowers, shiny citruslike leaves, small white flower clusters, small white petals, small rounded fruit",
+  "_metadata": {
+    "#vietnamese_name": "Bưởi bung",
+    "taxonomic_rank": "family",
+    "identification_status": "unresolved_species",
+    "gbif_taxon_key": 2396
+  }
+}

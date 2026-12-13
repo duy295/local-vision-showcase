@@ -1,0 +1,40 @@
+{
+  "class_id": "00142",
+  "class_name": "Plantae Tracheophyta Magnoliopsida Ericales Theaceae Camellia amplexicaulis",
+  "scientific_name": "Camellia amplexicaulis",
+  "taxonomy": {
+    "kingdom": "Plantae",
+    "phylum": "Tracheophyta",
+    "class": "Magnoliopsida",
+    "order": "Ericales",
+    "family": "Theaceae",
+    "genus": "Camellia",
+    "species": "amplexicaulis"
+  },
+  "family": "Theaceae",
+  "global_description": "The plant has the silhouette of a glossy-leaved camellia shrub. The visible palette features dark green foliage, pink-red petals, and gold stamens. Close views show its large shiny finely serrated leaves, thick curved pink-red petals, golden central stamens, and round grooved fruits. The cupped petals surround the golden central stamens.",
+  "discriminative_attributes": [
+    "glossy-leaved camellia shrub",
+    "large shiny finely serrated leaves",
+    "thick curved pink-red petals",
+    "golden central stamens",
+    "round grooved fruits"
+  ],
+  "part_details": {
+    "leaves": "large shiny finely serrated leaves",
+    "petals": "thick curved pink-red petals",
+    "stamens": "golden central stamens",
+    "capsules": "round grooved fruits"
+  },
+  "spatial_relations": [
+    "The cupped petals surround the golden central stamens."
+  ],
+  "clip_prompt": "Plantae Tracheophyta Magnoliopsida Ericales Theaceae Camellia amplexicaulis",
+  "visual_prompt": "Camellia amplexicaulis, glossy-leaved camellia shrub, dark green foliage, pink-red petals, gold stamens, large shiny finely serrated leaves, thick curved pink-red petals, golden central stamens, round grooved fruits",
+  "_metadata": {
+    "#vietnamese_name": "Hải đường",
+    "taxonomic_rank": "species",
+    "identification_status": "vernacular_match",
+    "gbif_taxon_key": 3591183
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "class_id": "00087",
+  "class_name": "Plantae Tracheophyta Magnoliopsida Laurales Lauraceae Machilus bonii",
+  "scientific_name": "Machilus bonii",
+  "taxonomy": {
+    "kingdom": "Plantae",
+    "phylum": "Tracheophyta",
+    "class": "Magnoliopsida",
+    "order": "Laurales",
+    "family": "Lauraceae",
+    "genus": "Machilus",
+    "species": "bonii"
+  },
+  "family": "Lauraceae",
+  "global_description": "The plant has the silhouette of a leathery-leaved evergreen tree. The visible palette features green leaves, and pale undersides and smooth drupes. Close views show its leathery smooth-edged leaf blades, pointed tips, paler lower leaf surfaces, and small round drupes on branched stalks. The fruit stalk divides into several branches bearing rounded drupes.",
+  "discriminative_attributes": [
+    "leathery-leaved evergreen tree",
+    "leathery smooth-edged leaf blades",
+    "pointed tips",
+    "paler lower leaf surfaces",
+    "small round drupes on branched stalks"
+  ],
+  "part_details": {
+    "leaves": "leathery smooth-edged leaf blades",
+    "leaf tips": "pointed tips",
+    "leaf undersides": "paler lower leaf surfaces",
+    "fruits": "small round drupes on branched stalks"
+  },
+  "spatial_relations": [
+    "The fruit stalk divides into several branches bearing rounded drupes."
+  ],
+  "clip_prompt": "Plantae Tracheophyta Magnoliopsida Laurales Lauraceae Machilus bonii",
+  "visual_prompt": "Machilus bonii, leathery-leaved evergreen tree, green leaves, pale undersides and smooth drupes, leathery smooth-edged leaf blades, pointed tips, paler lower leaf surfaces, small round drupes on branched stalks",
+  "_metadata": {
+    "#vietnamese_name": "Kháo vàng",
+    "taxonomic_rank": "species",
+    "identification_status": "vernacular_match",
+    "gbif_taxon_key": 4179394
+  }
+}

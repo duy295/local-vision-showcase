@@ -1,0 +1,41 @@
+{
+  "class_id": "00016",
+  "class_name": "Plantae Tracheophyta Magnoliopsida Sapindales Anacardiaceae Toxicodendron succedaneum (wax tree)",
+  "scientific_name": "Toxicodendron succedaneum",
+  "taxonomy": {
+    "kingdom": "Plantae",
+    "phylum": "Tracheophyta",
+    "class": "Magnoliopsida",
+    "order": "Sapindales",
+    "family": "Anacardiaceae",
+    "genus": "Toxicodendron",
+    "species": "succedaneum"
+  },
+  "english_common_name": "wax tree",
+  "family": "Anacardiaceae",
+  "global_description": "The plant has the silhouette of a pinnate-leaved tree. The visible palette features green foliage and pale fruits. Close views show its elongated pinnate compound leaves, narrow smooth-edged leaflets, branched clusters of small drupes, and pale flattened fruits. The narrow leaflets form two rows along each compound leaf.",
+  "discriminative_attributes": [
+    "pinnate-leaved tree",
+    "elongated pinnate compound leaves",
+    "narrow smooth-edged leaflets",
+    "branched clusters of small drupes",
+    "pale flattened fruits"
+  ],
+  "part_details": {
+    "leaf form": "elongated pinnate compound leaves",
+    "leaflets": "narrow smooth-edged leaflets",
+    "fruit clusters": "branched clusters of small drupes",
+    "fruit shape": "pale flattened fruits"
+  },
+  "spatial_relations": [
+    "The narrow leaflets form two rows along each compound leaf."
+  ],
+  "clip_prompt": "Plantae Tracheophyta Magnoliopsida Sapindales Anacardiaceae Toxicodendron succedaneum (wax tree)",
+  "visual_prompt": "Toxicodendron succedaneum, pinnate-leaved tree, green foliage and pale fruits, elongated pinnate compound leaves, narrow smooth-edged leaflets, branched clusters of small drupes, pale flattened fruits",
+  "_metadata": {
+    "#vietnamese_name": "Sơn ta",
+    "taxonomic_rank": "species",
+    "identification_status": "vernacular_match",
+    "gbif_taxon_key": 3190624
+  }
+}

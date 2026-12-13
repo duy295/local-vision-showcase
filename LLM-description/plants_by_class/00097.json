@@ -1,0 +1,40 @@
+{
+  "class_id": "00097",
+  "class_name": "Plantae Tracheophyta Magnoliopsida Magnoliales Magnoliaceae Magnolia mediocris",
+  "scientific_name": "Magnolia mediocris",
+  "taxonomy": {
+    "kingdom": "Plantae",
+    "phylum": "Tracheophyta",
+    "class": "Magnoliopsida",
+    "order": "Magnoliales",
+    "family": "Magnoliaceae",
+    "genus": "Magnolia",
+    "species": "mediocris"
+  },
+  "family": "Magnoliaceae",
+  "global_description": "The plant has the silhouette of a glossy evergreen flowering tree. The visible palette features green foliage, pale flowers, and bright seed coats. Close views show its shiny evergreen leaves, pale flowers, clusters of opening follicles, and bright seed coats. Bright seeds are visible between the open valves of the aggregate fruit.",
+  "discriminative_attributes": [
+    "glossy evergreen flowering tree",
+    "shiny evergreen leaves",
+    "pale flowers",
+    "clusters of opening follicles",
+    "bright seed coats"
+  ],
+  "part_details": {
+    "leaves": "shiny evergreen leaves",
+    "flowers": "pale flowers",
+    "fruits": "clusters of opening follicles",
+    "seeds": "bright seed coats"
+  },
+  "spatial_relations": [
+    "Bright seeds are visible between the open valves of the aggregate fruit."
+  ],
+  "clip_prompt": "Plantae Tracheophyta Magnoliopsida Magnoliales Magnoliaceae Magnolia mediocris",
+  "visual_prompt": "Magnolia mediocris, glossy evergreen flowering tree, green foliage, pale flowers, bright seed coats, shiny evergreen leaves, pale flowers, clusters of opening follicles, bright seed coats",
+  "_metadata": {
+    "#vietnamese_name": "Giổi xanh",
+    "taxonomic_rank": "species",
+    "identification_status": "vernacular_match",
+    "gbif_taxon_key": 3153460
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "class_id": "00006",
+  "class_name": "Plantae Tracheophyta Pinopsida Pinales Podocarpaceae Dacrycarpus imbricatus (Java dacryberry)",
+  "scientific_name": "Dacrycarpus imbricatus",
+  "taxonomy": {
+    "kingdom": "Plantae",
+    "phylum": "Tracheophyta",
+    "class": "Pinopsida",
+    "order": "Pinales",
+    "family": "Podocarpaceae",
+    "genus": "Dacrycarpus",
+    "species": "imbricatus"
+  },
+  "english_common_name": "Java dacryberry",
+  "family": "Podocarpaceae",
+  "global_description": "The plant has the silhouette of a feathery evergreen conifer. The visible palette features green foliage with fine leafy textures. Close views show its feathery two-ranked juvenile leaves, small overlapping adult leaves, slender leafy branchlets, and solitary seeds on fleshy bases. The juvenile leaves line opposite sides of the fine branchlets.",
+  "discriminative_attributes": [
+    "feathery evergreen conifer",
+    "feathery two-ranked juvenile leaves",
+    "small overlapping adult leaves",
+    "slender leafy branchlets",
+    "solitary seeds on fleshy bases"
+  ],
+  "part_details": {
+    "juvenile foliage": "feathery two-ranked juvenile leaves",
+    "adult foliage": "small overlapping adult leaves",
+    "branchlets": "slender leafy branchlets",
+    "seed structures": "solitary seeds on fleshy bases"
+  },
+  "spatial_relations": [
+    "The juvenile leaves line opposite sides of the fine branchlets."
+  ],
+  "clip_prompt": "Plantae Tracheophyta Pinopsida Pinales Podocarpaceae Dacrycarpus imbricatus (Java dacryberry)",
+  "visual_prompt": "Dacrycarpus imbricatus, feathery evergreen conifer, green foliage with fine leafy textures, feathery two-ranked juvenile leaves, small overlapping adult leaves, slender leafy branchlets, solitary seeds on fleshy bases",
+  "_metadata": {
+    "#vietnamese_name": "Thông nàng",
+    "taxonomic_rank": "species",
+    "identification_status": "vernacular_match",
+    "gbif_taxon_key": 2687843
+  }
+}

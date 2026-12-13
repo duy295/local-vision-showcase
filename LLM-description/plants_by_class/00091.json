@@ -1,0 +1,41 @@
+{
+  "class_id": "00091",
+  "class_name": "Plantae Tracheophyta Magnoliopsida Myrtales Lythraceae Lagerstroemia indica (common crape myrtle)",
+  "scientific_name": "Lagerstroemia indica",
+  "taxonomy": {
+    "kingdom": "Plantae",
+    "phylum": "Tracheophyta",
+    "class": "Magnoliopsida",
+    "order": "Myrtales",
+    "family": "Lythraceae",
+    "genus": "Lagerstroemia",
+    "species": "indica"
+  },
+  "english_common_name": "common crape myrtle",
+  "family": "Lythraceae",
+  "global_description": "The plant has the silhouette of a small-leaved flowering tree. The visible palette features green foliage, mottled bark, and pink to white flower clusters. Close views show its smooth mottled bark, small oval leaves, crinkled pink purple or white petals, and branched flower clusters. The flowers are arranged on branching stalks above the foliage.",
+  "discriminative_attributes": [
+    "small-leaved flowering tree",
+    "smooth mottled bark",
+    "small oval leaves",
+    "crinkled pink purple or white petals",
+    "branched flower clusters"
+  ],
+  "part_details": {
+    "bark": "smooth mottled bark",
+    "leaves": "small oval leaves",
+    "petals": "crinkled pink purple or white petals",
+    "flower clusters": "branched flower clusters"
+  },
+  "spatial_relations": [
+    "The flowers are arranged on branching stalks above the foliage."
+  ],
+  "clip_prompt": "Plantae Tracheophyta Magnoliopsida Myrtales Lythraceae Lagerstroemia indica (common crape myrtle)",
+  "visual_prompt": "Lagerstroemia indica, small-leaved flowering tree, green foliage, mottled bark, pink to white flower clusters, smooth mottled bark, small oval leaves, crinkled pink purple or white petals, branched flower clusters",
+  "_metadata": {
+    "#vietnamese_name": "Tử vi",
+    "taxonomic_rank": "species",
+    "identification_status": "vernacular_match",
+    "gbif_taxon_key": 3188725
+  }
+}

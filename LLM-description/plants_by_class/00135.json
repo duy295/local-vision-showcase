@@ -1,0 +1,40 @@
+{
+  "class_id": "00135",
+  "class_name": "Plantae Tracheophyta Magnoliopsida Ericales Sapotaceae Madhuca pasquieri",
+  "scientific_name": "Madhuca pasquieri",
+  "taxonomy": {
+    "kingdom": "Plantae",
+    "phylum": "Tracheophyta",
+    "class": "Magnoliopsida",
+    "order": "Ericales",
+    "family": "Sapotaceae",
+    "genus": "Madhuca",
+    "species": "pasquieri"
+  },
+  "family": "Sapotaceae",
+  "global_description": "The plant has the silhouette of an elongated-leaved fruit tree. The visible palette features green leathery foliage and pale flowers. Close views show its leathery elongated leaf blades, crowded terminal foliage, small pale axillary flower clusters, and smooth ovoid fruits. The elongated leaves are crowded near the ends of young branches.",
+  "discriminative_attributes": [
+    "elongated-leaved fruit tree",
+    "leathery elongated leaf blades",
+    "crowded terminal foliage",
+    "small pale axillary flower clusters",
+    "smooth ovoid fruits"
+  ],
+  "part_details": {
+    "leaves": "leathery elongated leaf blades",
+    "shoot tips": "crowded terminal foliage",
+    "flowers": "small pale axillary flower clusters",
+    "fruits": "smooth ovoid fruits"
+  },
+  "spatial_relations": [
+    "The elongated leaves are crowded near the ends of young branches."
+  ],
+  "clip_prompt": "Plantae Tracheophyta Magnoliopsida Ericales Sapotaceae Madhuca pasquieri",
+  "visual_prompt": "Madhuca pasquieri, elongated-leaved fruit tree, green leathery foliage and pale flowers, leathery elongated leaf blades, crowded terminal foliage, small pale axillary flower clusters, smooth ovoid fruits",
+  "_metadata": {
+    "#vietnamese_name": "Sến mật",
+    "taxonomic_rank": "species",
+    "identification_status": "vernacular_match",
+    "gbif_taxon_key": 2883272
+  }
+}

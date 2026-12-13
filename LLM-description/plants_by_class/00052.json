@@ -1,0 +1,41 @@
+{
+  "class_id": "00052",
+  "class_name": "Plantae Tracheophyta Magnoliopsida Malvales Dipterocarpaceae Dipterocarpus retusus (hollong)",
+  "scientific_name": "Dipterocarpus retusus",
+  "taxonomy": {
+    "kingdom": "Plantae",
+    "phylum": "Tracheophyta",
+    "class": "Magnoliopsida",
+    "order": "Malvales",
+    "family": "Dipterocarpaceae",
+    "genus": "Dipterocarpus",
+    "species": "retusus"
+  },
+  "english_common_name": "hollong",
+  "family": "Dipterocarpaceae",
+  "global_description": "The plant has the silhouette of a broad-leaved canopy tree. The visible palette features green leathery foliage and brown robust cupules. Close views show its broad leathery leaves, strong raised lateral veins, robust woody fruit cup, and paired elongated calyx wings. The two elongated wings extend above the robust fruit cup.",
+  "discriminative_attributes": [
+    "broad-leaved canopy tree",
+    "broad leathery leaves",
+    "strong raised lateral veins",
+    "robust woody fruit cup",
+    "paired elongated calyx wings"
+  ],
+  "part_details": {
+    "leaves": "broad leathery leaves",
+    "leaf veins": "strong raised lateral veins",
+    "fruit cup": "robust woody fruit cup",
+    "fruit wings": "paired elongated calyx wings"
+  },
+  "spatial_relations": [
+    "The two elongated wings extend above the robust fruit cup."
+  ],
+  "clip_prompt": "Plantae Tracheophyta Magnoliopsida Malvales Dipterocarpaceae Dipterocarpus retusus (hollong)",
+  "visual_prompt": "Dipterocarpus retusus, broad-leaved canopy tree, green leathery foliage and brown robust cupules, broad leathery leaves, strong raised lateral veins, robust woody fruit cup, paired elongated calyx wings",
+  "_metadata": {
+    "#vietnamese_name": "Chò nâu",
+    "taxonomic_rank": "species",
+    "identification_status": "vernacular_match",
+    "gbif_taxon_key": 7299010
+  }
+}

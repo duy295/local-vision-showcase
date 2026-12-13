@@ -1,0 +1,40 @@
+{
+  "class_id": "00101",
+  "class_name": "Plantae Tracheophyta Magnoliopsida Sapindales Meliaceae Chisocheton cumingianus",
+  "scientific_name": "Chisocheton cumingianus subsp. balansae",
+  "taxonomy": {
+    "kingdom": "Plantae",
+    "phylum": "Tracheophyta",
+    "class": "Magnoliopsida",
+    "order": "Sapindales",
+    "family": "Meliaceae",
+    "genus": "Chisocheton",
+    "species": "cumingianus"
+  },
+  "family": "Meliaceae",
+  "global_description": "The plant has the silhouette of a large pinnate-leaved tree. The visible palette features glossy green foliage and pale flowers. Close views show its pinnate compound leaves, large glossy leaflets, narrow clusters of small pale flowers, and rounded splitting fruits. The small flowers are closely spaced along slender stalks.",
+  "discriminative_attributes": [
+    "large pinnate-leaved tree",
+    "pinnate compound leaves",
+    "large glossy leaflets",
+    "narrow clusters of small pale flowers",
+    "rounded splitting fruits"
+  ],
+  "part_details": {
+    "leaves": "pinnate compound leaves",
+    "leaflets": "large glossy leaflets",
+    "flowers": "narrow clusters of small pale flowers",
+    "fruits": "rounded splitting fruits"
+  },
+  "spatial_relations": [
+    "The small flowers are closely spaced along slender stalks."
+  ],
+  "clip_prompt": "Plantae Tracheophyta Magnoliopsida Sapindales Meliaceae Chisocheton cumingianus",
+  "visual_prompt": "Chisocheton cumingianus subsp. balansae, large pinnate-leaved tree, glossy green foliage and pale flowers, pinnate compound leaves, large glossy leaflets, narrow clusters of small pale flowers, rounded splitting fruits",
+  "_metadata": {
+    "#vietnamese_name": "Quyếch",
+    "taxonomic_rank": "subspecies",
+    "identification_status": "vernacular_match",
+    "gbif_taxon_key": 3849572
+  }
+}

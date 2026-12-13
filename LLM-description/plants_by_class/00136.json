@@ -1,0 +1,41 @@
+{
+  "class_id": "00136",
+  "class_name": "Plantae Tracheophyta Magnoliopsida Ericales Sapotaceae Mimusops elengi (Spanish cherry)",
+  "scientific_name": "Mimusops elengi",
+  "taxonomy": {
+    "kingdom": "Plantae",
+    "phylum": "Tracheophyta",
+    "class": "Magnoliopsida",
+    "order": "Ericales",
+    "family": "Sapotaceae",
+    "genus": "Mimusops",
+    "species": "elengi"
+  },
+  "english_common_name": "Spanish cherry",
+  "family": "Sapotaceae",
+  "global_description": "The plant has the silhouette of a glossy broad-leaved flowering tree. The visible palette features green foliage, cream flowers, and orange-red fruits. Close views show its glossy leaves with wavy edges, cream star-shaped flowers, slender radiating flower lobes, and smooth orange-red oval fruits. The narrow flower lobes radiate around the pale flower center.",
+  "discriminative_attributes": [
+    "glossy broad-leaved flowering tree",
+    "glossy leaves with wavy edges",
+    "cream star-shaped flowers",
+    "slender radiating flower lobes",
+    "smooth orange-red oval fruits"
+  ],
+  "part_details": {
+    "leaves": "glossy leaves with wavy edges",
+    "flowers": "cream star-shaped flowers",
+    "corolla": "slender radiating flower lobes",
+    "fruits": "smooth orange-red oval fruits"
+  },
+  "spatial_relations": [
+    "The narrow flower lobes radiate around the pale flower center."
+  ],
+  "clip_prompt": "Plantae Tracheophyta Magnoliopsida Ericales Sapotaceae Mimusops elengi (Spanish cherry)",
+  "visual_prompt": "Mimusops elengi, glossy broad-leaved flowering tree, green foliage, cream flowers, orange-red fruits, glossy leaves with wavy edges, cream star-shaped flowers, slender radiating flower lobes, smooth orange-red oval fruits",
+  "_metadata": {
+    "#vietnamese_name": "Sến xanh",
+    "taxonomic_rank": "species",
+    "identification_status": "vernacular_match",
+    "gbif_taxon_key": 2883768
+  }
+}

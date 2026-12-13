@@ -1,0 +1,41 @@
+{
+  "class_id": "00137",
+  "class_name": "Plantae Tracheophyta Magnoliopsida Sapindales Simaroubaceae Ailanthus triphysa (ferntop ash)",
+  "scientific_name": "Ailanthus triphysa",
+  "taxonomy": {
+    "kingdom": "Plantae",
+    "phylum": "Tracheophyta",
+    "class": "Magnoliopsida",
+    "order": "Sapindales",
+    "family": "Simaroubaceae",
+    "genus": "Ailanthus",
+    "species": "triphysa"
+  },
+  "english_common_name": "ferntop ash",
+  "family": "Simaroubaceae",
+  "global_description": "The plant has the silhouette of a large pinnate-leaved canopy tree. The visible palette features green foliage, pale flowers, and dry winged fruits. Close views show its large pinnate compound leaves, numerous elongated leaflets, branched clusters of pale flowers, and flat winged samaras. The elongated leaflets line a single extended central leaf axis.",
+  "discriminative_attributes": [
+    "large pinnate-leaved canopy tree",
+    "large pinnate compound leaves",
+    "numerous elongated leaflets",
+    "branched clusters of pale flowers",
+    "flat winged samaras"
+  ],
+  "part_details": {
+    "leaves": "large pinnate compound leaves",
+    "leaflets": "numerous elongated leaflets",
+    "flowers": "branched clusters of pale flowers",
+    "fruits": "flat winged samaras"
+  },
+  "spatial_relations": [
+    "The elongated leaflets line a single extended central leaf axis."
+  ],
+  "clip_prompt": "Plantae Tracheophyta Magnoliopsida Sapindales Simaroubaceae Ailanthus triphysa (ferntop ash)",
+  "visual_prompt": "Ailanthus triphysa, large pinnate-leaved canopy tree, green foliage, pale flowers, dry winged fruits, large pinnate compound leaves, numerous elongated leaflets, branched clusters of pale flowers, flat winged samaras",
+  "_metadata": {
+    "#vietnamese_name": "Thanh thất",
+    "taxonomic_rank": "species",
+    "identification_status": "vernacular_match",
+    "gbif_taxon_key": 3708775
+  }
+}

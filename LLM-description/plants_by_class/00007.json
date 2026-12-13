@@ -1,0 +1,40 @@
+{
+  "class_id": "00007",
+  "class_name": "Plantae Tracheophyta Pinopsida Pinales Podocarpaceae Nageia fleuryi",
+  "scientific_name": "Nageia fleuryi",
+  "taxonomy": {
+    "kingdom": "Plantae",
+    "phylum": "Tracheophyta",
+    "class": "Pinopsida",
+    "order": "Pinales",
+    "family": "Podocarpaceae",
+    "genus": "Nageia",
+    "species": "fleuryi"
+  },
+  "family": "Podocarpaceae",
+  "global_description": "The plant has the silhouette of a broad-leaved evergreen conifer. The visible palette features green leathery foliage and fleshy seed bases. Close views show its broad firm pointed leaves, many parallel longitudinal veins, fleshy seed receptacle, and single round seed. The parallel veins run lengthwise along each broad leaf.",
+  "discriminative_attributes": [
+    "broad-leaved evergreen conifer",
+    "broad firm pointed leaves",
+    "many parallel longitudinal veins",
+    "fleshy seed receptacle",
+    "single round seed"
+  ],
+  "part_details": {
+    "leaves": "broad firm pointed leaves",
+    "leaf veins": "many parallel longitudinal veins",
+    "seed base": "fleshy seed receptacle",
+    "seed": "single round seed"
+  },
+  "spatial_relations": [
+    "The parallel veins run lengthwise along each broad leaf."
+  ],
+  "clip_prompt": "Plantae Tracheophyta Pinopsida Pinales Podocarpaceae Nageia fleuryi",
+  "visual_prompt": "Nageia fleuryi, broad-leaved evergreen conifer, green leathery foliage and fleshy seed bases, broad firm pointed leaves, many parallel longitudinal veins, fleshy seed receptacle, single round seed",
+  "_metadata": {
+    "#vietnamese_name": "Kim giao",
+    "taxonomic_rank": "species",
+    "identification_status": "vernacular_match",
+    "gbif_taxon_key": 2687767
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "class_id": "00040",
+  "class_name": "Plantae Tracheophyta Magnoliopsida Fabales Fabaceae Erythrophleum fordii",
+  "scientific_name": "Erythrophleum fordii",
+  "taxonomy": {
+    "kingdom": "Plantae",
+    "phylum": "Tracheophyta",
+    "class": "Magnoliopsida",
+    "order": "Fabales",
+    "family": "Fabaceae",
+    "genus": "Erythrophleum",
+    "species": "fordii"
+  },
+  "family": "Fabaceae",
+  "global_description": "The plant has the silhouette of a bipinnate-leaved tree. The visible palette features green foliage and brown woody seed pods. Close views show its bipinnate compound leaves, relatively few broad pointed leaflets, slender flower spikes, and oblong flattened woody pods. The broad leaflets line the side axes of a bipinnate leaf.",
+  "discriminative_attributes": [
+    "bipinnate-leaved tree",
+    "bipinnate compound leaves",
+    "relatively few broad pointed leaflets",
+    "slender flower spikes",
+    "oblong flattened woody pods"
+  ],
+  "part_details": {
+    "leaves": "bipinnate compound leaves",
+    "leaflets": "relatively few broad pointed leaflets",
+    "flowers": "slender flower spikes",
+    "pods": "oblong flattened woody pods"
+  },
+  "spatial_relations": [
+    "The broad leaflets line the side axes of a bipinnate leaf."
+  ],
+  "clip_prompt": "Plantae Tracheophyta Magnoliopsida Fabales Fabaceae Erythrophleum fordii",
+  "visual_prompt": "Erythrophleum fordii, bipinnate-leaved tree, green foliage and brown woody seed pods, bipinnate compound leaves, relatively few broad pointed leaflets, slender flower spikes, oblong flattened woody pods",
+  "_metadata": {
+    "#vietnamese_name": "Lim xanh",
+    "taxonomic_rank": "species",
+    "identification_status": "vernacular_match",
+    "gbif_taxon_key": 2971186
+  }
+}

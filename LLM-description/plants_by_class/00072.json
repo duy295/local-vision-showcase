@@ -1,0 +1,41 @@
+{
+  "class_id": "00072",
+  "class_name": "Plantae Tracheophyta Magnoliopsida Fagales Fagaceae Castanopsis indica (oak-chestnut)",
+  "scientific_name": "Castanopsis indica",
+  "taxonomy": {
+    "kingdom": "Plantae",
+    "phylum": "Tracheophyta",
+    "class": "Magnoliopsida",
+    "order": "Fagales",
+    "family": "Fagaceae",
+    "genus": "Castanopsis",
+    "species": "indica"
+  },
+  "english_common_name": "oak-chestnut",
+  "family": "Fagaceae",
+  "global_description": "The plant has the silhouette of a pointed-leaved evergreen tree. The visible palette features green leathery leaves and brown spiny burrs. Close views show its thick pointed leaves, coarse teeth near the leaf tips, round densely spiny burrs, and chestnutlike nuts. The spiny burr encloses the nut.",
+  "discriminative_attributes": [
+    "pointed-leaved evergreen tree",
+    "thick pointed leaves",
+    "coarse teeth near the leaf tips",
+    "round densely spiny burrs",
+    "chestnutlike nuts"
+  ],
+  "part_details": {
+    "leaves": "thick pointed leaves",
+    "leaf teeth": "coarse teeth near the leaf tips",
+    "cupules": "round densely spiny burrs",
+    "nuts": "chestnutlike nuts"
+  },
+  "spatial_relations": [
+    "The spiny burr encloses the nut."
+  ],
+  "clip_prompt": "Plantae Tracheophyta Magnoliopsida Fagales Fagaceae Castanopsis indica (oak-chestnut)",
+  "visual_prompt": "Castanopsis indica, pointed-leaved evergreen tree, green leathery leaves and brown spiny burrs, thick pointed leaves, coarse teeth near the leaf tips, round densely spiny burrs, chestnutlike nuts",
+  "_metadata": {
+    "#vietnamese_name": "Cà ổi ấn độ",
+    "taxonomic_rank": "species",
+    "identification_status": "vernacular_match",
+    "gbif_taxon_key": 5332911
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "class_id": "00116",
+  "class_name": "Plantae Tracheophyta Magnoliopsida Rosales Moraceae Ficus microcarpa (Chinese banyan)",
+  "scientific_name": "Ficus microcarpa",
+  "taxonomy": {
+    "kingdom": "Plantae",
+    "phylum": "Tracheophyta",
+    "class": "Magnoliopsida",
+    "order": "Rosales",
+    "family": "Moraceae",
+    "genus": "Ficus",
+    "species": "microcarpa"
+  },
+  "english_common_name": "Chinese banyan",
+  "family": "Moraceae",
+  "global_description": "The plant has the silhouette of a densely foliated evergreen fig tree. The visible palette features glossy green leaves and gray-brown aerial roots. Close views show its dense glossy oval leaves, blunt pointed tips, fine hanging roots, and paired small figs. The small figs occur in pairs along slender twigs.",
+  "discriminative_attributes": [
+    "densely foliated evergreen fig tree",
+    "dense glossy oval leaves",
+    "blunt pointed tips",
+    "fine hanging roots",
+    "paired small figs"
+  ],
+  "part_details": {
+    "leaves": "dense glossy oval leaves",
+    "leaf tips": "blunt pointed tips",
+    "aerial roots": "fine hanging roots",
+    "figs": "paired small figs"
+  },
+  "spatial_relations": [
+    "The small figs occur in pairs along slender twigs."
+  ],
+  "clip_prompt": "Plantae Tracheophyta Magnoliopsida Rosales Moraceae Ficus microcarpa (Chinese banyan)",
+  "visual_prompt": "Ficus microcarpa, densely foliated evergreen fig tree, glossy green leaves and gray-brown aerial roots, dense glossy oval leaves, blunt pointed tips, fine hanging roots, paired small figs",
+  "_metadata": {
+    "#vietnamese_name": "Sanh",
+    "taxonomic_rank": "species",
+    "identification_status": "vernacular_match",
+    "gbif_taxon_key": 7467639
+  }
+}

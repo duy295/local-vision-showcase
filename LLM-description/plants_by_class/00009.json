@@ -1,0 +1,41 @@
+{
+  "class_id": "00009",
+  "class_name": "Plantae Tracheophyta Pinopsida Pinales Podocarpaceae Podocarpus neriifolius (brown pine)",
+  "scientific_name": "Podocarpus neriifolius",
+  "taxonomy": {
+    "kingdom": "Plantae",
+    "phylum": "Tracheophyta",
+    "class": "Pinopsida",
+    "order": "Pinales",
+    "family": "Podocarpaceae",
+    "genus": "Podocarpus",
+    "species": "neriifolius"
+  },
+  "english_common_name": "brown pine",
+  "family": "Podocarpaceae",
+  "global_description": "The plant has the silhouette of a long-leaved evergreen conifer. The visible palette features green leathery leaf blades with clear midribs. Close views show its long narrow strap-shaped leaves, finely pointed leaf tips, distinct central midribs, and single seeds and fleshy receptacles. The midrib runs to the pointed end of each strap-shaped leaf.",
+  "discriminative_attributes": [
+    "long-leaved evergreen conifer",
+    "long narrow strap-shaped leaves",
+    "finely pointed leaf tips",
+    "distinct central midribs",
+    "single seeds and fleshy receptacles"
+  ],
+  "part_details": {
+    "leaf blades": "long narrow strap-shaped leaves",
+    "leaf tips": "finely pointed leaf tips",
+    "leaf midribs": "distinct central midribs",
+    "seed structures": "single seeds and fleshy receptacles"
+  },
+  "spatial_relations": [
+    "The midrib runs to the pointed end of each strap-shaped leaf."
+  ],
+  "clip_prompt": "Plantae Tracheophyta Pinopsida Pinales Podocarpaceae Podocarpus neriifolius (brown pine)",
+  "visual_prompt": "Podocarpus neriifolius, long-leaved evergreen conifer, green leathery leaf blades with clear midribs, long narrow strap-shaped leaves, finely pointed leaf tips, distinct central midribs, single seeds and fleshy receptacles",
+  "_metadata": {
+    "#vietnamese_name": "Thông tre",
+    "taxonomic_rank": "species",
+    "identification_status": "vernacular_match",
+    "gbif_taxon_key": 5286088
+  }
+}

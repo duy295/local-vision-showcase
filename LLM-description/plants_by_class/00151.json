@@ -1,0 +1,43 @@
+{
+  "class_id": "00151",
+  "class_name": "Plantae Tracheophyta Magnoliopsida Lamiales Lamiaceae Callicarpa macrophylla (urn-fruit beauty-berry)",
+  "scientific_name": "Callicarpa macrophylla",
+  "taxonomy": {
+    "kingdom": "Plantae",
+    "phylum": "Tracheophyta",
+    "class": "Magnoliopsida",
+    "order": "Lamiales",
+    "family": "Lamiaceae",
+    "genus": "Callicarpa",
+    "species": "macrophylla"
+  },
+  "english_common_name": "urn-fruit beauty-berry",
+  "family": "Lamiaceae",
+  "global_description": "The plant has the silhouette of a large-leaved flowering shrub. The visible palette features green leaves, pale felted undersides, and lilac flowers. Close views show its large opposite oval leaves, toothed margins, felted lower surfaces, tight axillary clusters of pale lilac flowers, and small round berries. Dense flower clusters encircle the stem at leaf nodes.",
+  "discriminative_attributes": [
+    "large-leaved flowering shrub",
+    "large opposite oval leaves",
+    "toothed margins",
+    "felted lower surfaces",
+    "tight axillary clusters of pale lilac flowers",
+    "small round berries"
+  ],
+  "part_details": {
+    "leaves": "large opposite oval leaves",
+    "leaf edges": "toothed margins",
+    "leaf undersides": "felted lower surfaces",
+    "flowers": "tight axillary clusters of pale lilac flowers",
+    "fruits": "small round berries"
+  },
+  "spatial_relations": [
+    "Dense flower clusters encircle the stem at leaf nodes."
+  ],
+  "clip_prompt": "Plantae Tracheophyta Magnoliopsida Lamiales Lamiaceae Callicarpa macrophylla (urn-fruit beauty-berry)",
+  "visual_prompt": "Callicarpa macrophylla, large-leaved flowering shrub, green leaves, pale felted undersides, lilac flowers, large opposite oval leaves, toothed margins, felted lower surfaces, tight axillary clusters of pale lilac flowers, small round berries",
+  "_metadata": {
+    "#vietnamese_name": "Tử châu lá lớn",
+    "taxonomic_rank": "species",
+    "identification_status": "vernacular_match",
+    "gbif_taxon_key": 5609508
+  }
+}

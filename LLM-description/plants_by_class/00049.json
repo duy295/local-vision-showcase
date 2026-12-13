@@ -1,0 +1,41 @@
+{
+  "class_id": "00049",
+  "class_name": "Plantae Tracheophyta Magnoliopsida Myrtales Combretaceae Terminalia myriocarpa (East Indian almond)",
+  "scientific_name": "Terminalia myriocarpa",
+  "taxonomy": {
+    "kingdom": "Plantae",
+    "phylum": "Tracheophyta",
+    "class": "Magnoliopsida",
+    "order": "Myrtales",
+    "family": "Combretaceae",
+    "genus": "Terminalia",
+    "species": "myriocarpa"
+  },
+  "english_common_name": "East Indian almond",
+  "family": "Combretaceae",
+  "global_description": "The plant has the silhouette of a large-leaved canopy tree. The visible palette features green foliage and pale dry winged fruits. Close views show its large elongated leaf blades, clusters of leaves at branch ends, tall branching inflorescences, and many small dry winged fruits. The elongated leaves are concentrated near the outer ends of branches.",
+  "discriminative_attributes": [
+    "large-leaved canopy tree",
+    "large elongated leaf blades",
+    "clusters of leaves at branch ends",
+    "tall branching inflorescences",
+    "many small dry winged fruits"
+  ],
+  "part_details": {
+    "leaves": "large elongated leaf blades",
+    "shoot tips": "clusters of leaves at branch ends",
+    "flower clusters": "tall branching inflorescences",
+    "fruits": "many small dry winged fruits"
+  },
+  "spatial_relations": [
+    "The elongated leaves are concentrated near the outer ends of branches."
+  ],
+  "clip_prompt": "Plantae Tracheophyta Magnoliopsida Myrtales Combretaceae Terminalia myriocarpa (East Indian almond)",
+  "visual_prompt": "Terminalia myriocarpa, large-leaved canopy tree, green foliage and pale dry winged fruits, large elongated leaf blades, clusters of leaves at branch ends, tall branching inflorescences, many small dry winged fruits",
+  "_metadata": {
+    "#vietnamese_name": "Chò xanh",
+    "taxonomic_rank": "species",
+    "identification_status": "vernacular_match",
+    "gbif_taxon_key": 3189391
+  }
+}

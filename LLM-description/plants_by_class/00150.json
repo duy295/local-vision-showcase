@@ -1,0 +1,41 @@
+{
+  "class_id": "00150",
+  "class_name": "Plantae Tracheophyta Magnoliopsida Rosales Cannabaceae Trema orientale (oriental trema)",
+  "scientific_name": "Trema orientale",
+  "taxonomy": {
+    "kingdom": "Plantae",
+    "phylum": "Tracheophyta",
+    "class": "Magnoliopsida",
+    "order": "Rosales",
+    "family": "Cannabaceae",
+    "genus": "Trema",
+    "species": "orientale"
+  },
+  "english_common_name": "oriental trema",
+  "family": "Cannabaceae",
+  "global_description": "The plant has the silhouette of a fine-branched leafy tree. The visible palette features green foliage and small black ripe fruits. Close views show its rough pointed leaves, finely toothed margins, three strong basal veins, and clusters of tiny black fruits. The three strongest veins diverge close to the leaf base.",
+  "discriminative_attributes": [
+    "fine-branched leafy tree",
+    "rough pointed leaves",
+    "finely toothed margins",
+    "three strong basal veins",
+    "clusters of tiny black fruits"
+  ],
+  "part_details": {
+    "leaves": "rough pointed leaves",
+    "leaf edges": "finely toothed margins",
+    "leaf veins": "three strong basal veins",
+    "fruits": "clusters of tiny black fruits"
+  },
+  "spatial_relations": [
+    "The three strongest veins diverge close to the leaf base."
+  ],
+  "clip_prompt": "Plantae Tracheophyta Magnoliopsida Rosales Cannabaceae Trema orientale (oriental trema)",
+  "visual_prompt": "Trema orientale, fine-branched leafy tree, green foliage and small black ripe fruits, rough pointed leaves, finely toothed margins, three strong basal veins, clusters of tiny black fruits",
+  "_metadata": {
+    "#vietnamese_name": "Hu đay",
+    "taxonomic_rank": "species",
+    "identification_status": "vernacular_match",
+    "gbif_taxon_key": 2984508
+  }
+}

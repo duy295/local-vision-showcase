@@ -1,0 +1,43 @@
+{
+  "class_id": "00023",
+  "class_name": "Plantae Tracheophyta Magnoliopsida Lamiales Bignoniaceae Markhamia stipulata",
+  "scientific_name": "Markhamia stipulata",
+  "taxonomy": {
+    "kingdom": "Plantae",
+    "phylum": "Tracheophyta",
+    "class": "Magnoliopsida",
+    "order": "Lamiales",
+    "family": "Bignoniaceae",
+    "genus": "Markhamia",
+    "species": "stipulata"
+  },
+  "family": "Bignoniaceae",
+  "global_description": "The plant has the silhouette of a pinnate-leaved flowering tree. The visible palette features green foliage and showy trumpet flowers. Close views show its opposite pinnate leaves, pointed leaflets with visible veins, flared tubular trumpet flowers, and long slender hanging capsules. The elongated capsules hang below the supporting branches.",
+  "discriminative_attributes": [
+    "pinnate-leaved flowering tree",
+    "opposite pinnate leaves",
+    "pointed leaflets with visible veins",
+    "flared tubular trumpet flowers",
+    "long slender hanging capsules"
+  ],
+  "part_details": {
+    "leaves": "opposite pinnate leaves",
+    "leaflets": "pointed leaflets with visible veins",
+    "flowers": "flared tubular trumpet flowers",
+    "capsules": "long slender hanging capsules"
+  },
+  "spatial_relations": [
+    "The elongated capsules hang below the supporting branches."
+  ],
+  "clip_prompt": "Plantae Tracheophyta Magnoliopsida Lamiales Bignoniaceae Markhamia stipulata",
+  "visual_prompt": "Markhamia stipulata, pinnate-leaved flowering tree, green foliage and showy trumpet flowers, opposite pinnate leaves, pointed leaflets with visible veins, flared tubular trumpet flowers, long slender hanging capsules",
+  "_metadata": {
+    "#vietnamese_name": "Kè đuôi dông",
+    "taxonomic_rank": "species",
+    "identification_status": "vernacular_match",
+    "same_taxon_class_ids": [
+      "00027"
+    ],
+    "gbif_taxon_key": 7298701
+  }
+}

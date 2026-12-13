@@ -1,0 +1,40 @@
+{
+  "class_id": "00055",
+  "class_name": "Plantae Tracheophyta Magnoliopsida Malvales Dipterocarpaceae Vatica tonkinensis",
+  "scientific_name": "Vatica tonkinensis",
+  "taxonomy": {
+    "kingdom": "Plantae",
+    "phylum": "Tracheophyta",
+    "class": "Magnoliopsida",
+    "order": "Malvales",
+    "family": "Dipterocarpaceae",
+    "genus": "Vatica",
+    "species": "tonkinensis"
+  },
+  "family": "Dipterocarpaceae",
+  "global_description": "The plant has the silhouette of a leathery-leaved canopy tree. The visible palette features green foliage and dry brown fruits. Close views show its leathery oblong leaf blades, strong straight lateral veins, small rounded dry nuts, and persistent five-lobed calyx. The lobed calyx surrounds the base of the rounded nut.",
+  "discriminative_attributes": [
+    "leathery-leaved canopy tree",
+    "leathery oblong leaf blades",
+    "strong straight lateral veins",
+    "small rounded dry nuts",
+    "persistent five-lobed calyx"
+  ],
+  "part_details": {
+    "leaves": "leathery oblong leaf blades",
+    "leaf veins": "strong straight lateral veins",
+    "nuts": "small rounded dry nuts",
+    "calyx": "persistent five-lobed calyx"
+  },
+  "spatial_relations": [
+    "The lobed calyx surrounds the base of the rounded nut."
+  ],
+  "clip_prompt": "Plantae Tracheophyta Magnoliopsida Malvales Dipterocarpaceae Vatica tonkinensis",
+  "visual_prompt": "Vatica tonkinensis, leathery-leaved canopy tree, green foliage and dry brown fruits, leathery oblong leaf blades, strong straight lateral veins, small rounded dry nuts, persistent five-lobed calyx",
+  "_metadata": {
+    "#vietnamese_name": "Táu mật",
+    "taxonomic_rank": "species",
+    "identification_status": "vernacular_match",
+    "gbif_taxon_key": 5668992
+  }
+}

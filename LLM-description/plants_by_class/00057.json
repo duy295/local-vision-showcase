@@ -1,0 +1,40 @@
+{
+  "class_id": "00057",
+  "class_name": "Plantae Tracheophyta Magnoliopsida Oxalidales Elaeocarpaceae Elaeocarpus griffithii",
+  "scientific_name": "Elaeocarpus griffithii",
+  "taxonomy": {
+    "kingdom": "Plantae",
+    "phylum": "Tracheophyta",
+    "class": "Magnoliopsida",
+    "order": "Oxalidales",
+    "family": "Elaeocarpaceae",
+    "genus": "Elaeocarpus",
+    "species": "griffithii"
+  },
+  "family": "Elaeocarpaceae",
+  "global_description": "The plant has the silhouette of a tiered branching tree. The visible palette features green foliage and pale fringed flowers. Close views show its tiered spreading branches, simple finely toothed leaves, drooping clusters of fringed flowers, and oval drupes. The pale flowers hang from stalks beneath the leafy branches.",
+  "discriminative_attributes": [
+    "tiered branching tree",
+    "tiered spreading branches",
+    "simple finely toothed leaves",
+    "drooping clusters of fringed flowers",
+    "oval drupes"
+  ],
+  "part_details": {
+    "branches": "tiered spreading branches",
+    "leaves": "simple finely toothed leaves",
+    "flowers": "drooping clusters of fringed flowers",
+    "fruits": "oval drupes"
+  },
+  "spatial_relations": [
+    "The pale flowers hang from stalks beneath the leafy branches."
+  ],
+  "clip_prompt": "Plantae Tracheophyta Magnoliopsida Oxalidales Elaeocarpaceae Elaeocarpus griffithii",
+  "visual_prompt": "Elaeocarpus griffithii, tiered branching tree, green foliage and pale fringed flowers, tiered spreading branches, simple finely toothed leaves, drooping clusters of fringed flowers, oval drupes",
+  "_metadata": {
+    "#vietnamese_name": "Côm tầng",
+    "taxonomic_rank": "species",
+    "identification_status": "vernacular_match",
+    "gbif_taxon_key": 4030960
+  }
+}

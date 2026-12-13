@@ -1,0 +1,41 @@
+{
+  "class_id": "00051",
+  "class_name": "Plantae Tracheophyta Magnoliopsida Malvales Dipterocarpaceae Dipterocarpus alatus (hairy-leaf apitong)",
+  "scientific_name": "Dipterocarpus alatus",
+  "taxonomy": {
+    "kingdom": "Plantae",
+    "phylum": "Tracheophyta",
+    "class": "Magnoliopsida",
+    "order": "Malvales",
+    "family": "Dipterocarpaceae",
+    "genus": "Dipterocarpus",
+    "species": "alatus"
+  },
+  "english_common_name": "hairy-leaf apitong",
+  "family": "Dipterocarpaceae",
+  "global_description": "The plant has the silhouette of a large-leaved canopy tree. The visible palette features green leathery leaves and tan winged fruits. Close views show its large pointed leaf blades, many straight lateral veins, bulbous dry fruit base, and two long narrow wings. Two long wings rise above the swollen fruit base.",
+  "discriminative_attributes": [
+    "large-leaved canopy tree",
+    "large pointed leaf blades",
+    "many straight lateral veins",
+    "bulbous dry fruit base",
+    "two long narrow wings"
+  ],
+  "part_details": {
+    "leaves": "large pointed leaf blades",
+    "leaf veins": "many straight lateral veins",
+    "fruit base": "bulbous dry fruit base",
+    "fruit wings": "two long narrow wings"
+  },
+  "spatial_relations": [
+    "Two long wings rise above the swollen fruit base."
+  ],
+  "clip_prompt": "Plantae Tracheophyta Magnoliopsida Malvales Dipterocarpaceae Dipterocarpus alatus (hairy-leaf apitong)",
+  "visual_prompt": "Dipterocarpus alatus, large-leaved canopy tree, green leathery leaves and tan winged fruits, large pointed leaf blades, many straight lateral veins, bulbous dry fruit base, two long narrow wings",
+  "_metadata": {
+    "#vietnamese_name": "Dầu rái",
+    "taxonomic_rank": "species",
+    "identification_status": "vernacular_match",
+    "gbif_taxon_key": 4096596
+  }
+}

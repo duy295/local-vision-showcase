@@ -1,0 +1,39 @@
+{
+  "class_id": "00109",
+  "class_name": "Plantae Tracheophyta Magnoliopsida Fabales Fabaceae Archidendron",
+  "scientific_name": "Archidendron",
+  "taxonomy": {
+    "kingdom": "Plantae",
+    "phylum": "Tracheophyta",
+    "class": "Magnoliopsida",
+    "order": "Fabales",
+    "family": "Fabaceae",
+    "genus": "Archidendron"
+  },
+  "family": "Fabaceae",
+  "global_description": "The plant has the silhouette of a bipinnate-leaved woody plant. The visible palette features green foliage, pale flowers, and dark seeds. Close views show its bipinnate compound leaves, broad leaflets, compact flower heads, and flat splitting pods with dark seeds. The dark seeds sit along an open flattened pod.",
+  "discriminative_attributes": [
+    "bipinnate-leaved woody plant",
+    "bipinnate compound leaves",
+    "broad leaflets",
+    "compact flower heads",
+    "flat splitting pods with dark seeds"
+  ],
+  "part_details": {
+    "leaves": "bipinnate compound leaves",
+    "leaflets": "broad leaflets",
+    "flowers": "compact flower heads",
+    "pods": "flat splitting pods with dark seeds"
+  },
+  "spatial_relations": [
+    "The dark seeds sit along an open flattened pod."
+  ],
+  "clip_prompt": "Plantae Tracheophyta Magnoliopsida Fabales Fabaceae Archidendron",
+  "visual_prompt": "Archidendron, bipinnate-leaved woody plant, green foliage, pale flowers, dark seeds, bipinnate compound leaves, broad leaflets, compact flower heads, flat splitting pods with dark seeds",
+  "_metadata": {
+    "#vietnamese_name": "Phân mã",
+    "taxonomic_rank": "genus",
+    "identification_status": "unresolved_species",
+    "gbif_taxon_key": 2941201
+  }
+}

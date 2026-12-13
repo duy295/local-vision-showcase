@@ -1,0 +1,41 @@
+{
+  "class_id": "00071",
+  "class_name": "Plantae Tracheophyta Magnoliopsida Fabales Fabaceae Pterocarpus macrocarpus (Burma padauk)",
+  "scientific_name": "Pterocarpus macrocarpus",
+  "taxonomy": {
+    "kingdom": "Plantae",
+    "phylum": "Tracheophyta",
+    "class": "Magnoliopsida",
+    "order": "Fabales",
+    "family": "Fabaceae",
+    "genus": "Pterocarpus",
+    "species": "macrocarpus"
+  },
+  "english_common_name": "Burma padauk",
+  "family": "Fabaceae",
+  "global_description": "The plant has the silhouette of a pinnate-leaved flowering tree. The visible palette features green foliage, yellow petals, and papery tan pods. Close views show its pinnate compound leaves, oval leaflets, yellow pea-flower clusters, and round flat broadly winged pods. A broad papery wing surrounds the central seed chamber.",
+  "discriminative_attributes": [
+    "pinnate-leaved flowering tree",
+    "pinnate compound leaves",
+    "oval leaflets",
+    "yellow pea-flower clusters",
+    "round flat broadly winged pods"
+  ],
+  "part_details": {
+    "leaves": "pinnate compound leaves",
+    "leaflets": "oval leaflets",
+    "flowers": "yellow pea-flower clusters",
+    "pods": "round flat broadly winged pods"
+  },
+  "spatial_relations": [
+    "A broad papery wing surrounds the central seed chamber."
+  ],
+  "clip_prompt": "Plantae Tracheophyta Magnoliopsida Fabales Fabaceae Pterocarpus macrocarpus (Burma padauk)",
+  "visual_prompt": "Pterocarpus macrocarpus, pinnate-leaved flowering tree, green foliage, yellow petals, papery tan pods, pinnate compound leaves, oval leaflets, yellow pea-flower clusters, round flat broadly winged pods",
+  "_metadata": {
+    "#vietnamese_name": "Giáng hương",
+    "taxonomic_rank": "species",
+    "identification_status": "vernacular_match",
+    "gbif_taxon_key": 5349297
+  }
+}

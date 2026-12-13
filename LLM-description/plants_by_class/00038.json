@@ -1,0 +1,41 @@
+{
+  "class_id": "00038",
+  "class_name": "Plantae Tracheophyta Magnoliopsida Fabales Fabaceae Senna surattensis (glossy shower)",
+  "scientific_name": "Senna surattensis",
+  "taxonomy": {
+    "kingdom": "Plantae",
+    "phylum": "Tracheophyta",
+    "class": "Magnoliopsida",
+    "order": "Fabales",
+    "family": "Fabaceae",
+    "genus": "Senna",
+    "species": "surattensis"
+  },
+  "english_common_name": "glossy shower",
+  "family": "Fabaceae",
+  "global_description": "The plant has the silhouette of a yellow-flowering pinnate-leaved plant. The visible palette features green leaflets and bright yellow petals. Close views show its even-pinnate compound leaves, several pairs of oval leaflets, bright five-petalled yellow flowers, and elongated flattened seed pods. Several pairs of oval leaflets sit along each compound leaf axis.",
+  "discriminative_attributes": [
+    "yellow-flowering pinnate-leaved plant",
+    "even-pinnate compound leaves",
+    "several pairs of oval leaflets",
+    "bright five-petalled yellow flowers",
+    "elongated flattened seed pods"
+  ],
+  "part_details": {
+    "leaves": "even-pinnate compound leaves",
+    "leaflets": "several pairs of oval leaflets",
+    "flowers": "bright five-petalled yellow flowers",
+    "pods": "elongated flattened seed pods"
+  },
+  "spatial_relations": [
+    "Several pairs of oval leaflets sit along each compound leaf axis."
+  ],
+  "clip_prompt": "Plantae Tracheophyta Magnoliopsida Fabales Fabaceae Senna surattensis (glossy shower)",
+  "visual_prompt": "Senna surattensis, yellow-flowering pinnate-leaved plant, green leaflets and bright yellow petals, even-pinnate compound leaves, several pairs of oval leaflets, bright five-petalled yellow flowers, elongated flattened seed pods",
+  "_metadata": {
+    "#vietnamese_name": "Muồng hoa vàng",
+    "taxonomic_rank": "species",
+    "identification_status": "vernacular_match",
+    "gbif_taxon_key": 2958052
+  }
+}

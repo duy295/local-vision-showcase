@@ -1,0 +1,41 @@
+{
+  "class_id": "00028",
+  "class_name": "Plantae Tracheophyta Magnoliopsida Malvales Malvaceae Bombax ceiba (red silk cottontree)",
+  "scientific_name": "Bombax ceiba",
+  "taxonomy": {
+    "kingdom": "Plantae",
+    "phylum": "Tracheophyta",
+    "class": "Magnoliopsida",
+    "order": "Malvales",
+    "family": "Malvaceae",
+    "genus": "Bombax",
+    "species": "ceiba"
+  },
+  "english_common_name": "red silk cottontree",
+  "family": "Malvaceae",
+  "global_description": "The plant has the silhouette of a large deciduous flowering tree. The visible palette features green foliage, red flowers, and pale silky fibers. Close views show its palmate compound leaves, large red flowers, bare woody flowering branches, and capsules with pale silky floss. Several smooth leaflets radiate from the end of the leaf stalk.",
+  "discriminative_attributes": [
+    "large deciduous flowering tree",
+    "palmate compound leaves",
+    "large red flowers",
+    "bare woody flowering branches",
+    "capsules with pale silky floss"
+  ],
+  "part_details": {
+    "leaves": "palmate compound leaves",
+    "flowers": "large red flowers",
+    "branches": "bare woody flowering branches",
+    "capsules": "capsules with pale silky floss"
+  },
+  "spatial_relations": [
+    "Several smooth leaflets radiate from the end of the leaf stalk."
+  ],
+  "clip_prompt": "Plantae Tracheophyta Magnoliopsida Malvales Malvaceae Bombax ceiba (red silk cottontree)",
+  "visual_prompt": "Bombax ceiba, large deciduous flowering tree, green foliage, red flowers, pale silky fibers, palmate compound leaves, large red flowers, bare woody flowering branches, capsules with pale silky floss",
+  "_metadata": {
+    "#vietnamese_name": "Gạo",
+    "taxonomic_rank": "species",
+    "identification_status": "vernacular_match",
+    "gbif_taxon_key": 3152226
+  }
+}

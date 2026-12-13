@@ -1,0 +1,41 @@
+{
+  "class_id": "00090",
+  "class_name": "Plantae Tracheophyta Magnoliopsida Ericales Lecythidaceae Barringtonia acutangula (freshwater mangrove)",
+  "scientific_name": "Barringtonia acutangula",
+  "taxonomy": {
+    "kingdom": "Plantae",
+    "phylum": "Tracheophyta",
+    "class": "Magnoliopsida",
+    "order": "Ericales",
+    "family": "Lecythidaceae",
+    "genus": "Barringtonia",
+    "species": "acutangula"
+  },
+  "english_common_name": "freshwater mangrove",
+  "family": "Lecythidaceae",
+  "global_description": "The plant has the silhouette of a drooping-flowered broad-leaved tree. The visible palette features green foliage and red brushlike flowers. Close views show its toothed lance-shaped leaves, long hanging flower racemes, red brushlike blooms, and elongated angular fruits. The brushlike flowers are spaced along a drooping raceme.",
+  "discriminative_attributes": [
+    "drooping-flowered broad-leaved tree",
+    "toothed lance-shaped leaves",
+    "long hanging flower racemes",
+    "red brushlike blooms",
+    "elongated angular fruits"
+  ],
+  "part_details": {
+    "leaves": "toothed lance-shaped leaves",
+    "racemes": "long hanging flower racemes",
+    "flowers": "red brushlike blooms",
+    "fruits": "elongated angular fruits"
+  },
+  "spatial_relations": [
+    "The brushlike flowers are spaced along a drooping raceme."
+  ],
+  "clip_prompt": "Plantae Tracheophyta Magnoliopsida Ericales Lecythidaceae Barringtonia acutangula (freshwater mangrove)",
+  "visual_prompt": "Barringtonia acutangula, drooping-flowered broad-leaved tree, green foliage and red brushlike flowers, toothed lance-shaped leaves, long hanging flower racemes, red brushlike blooms, elongated angular fruits",
+  "_metadata": {
+    "#vietnamese_name": "Lộc vừng",
+    "taxonomic_rank": "species",
+    "identification_status": "vernacular_match",
+    "gbif_taxon_key": 3082835
+  }
+}

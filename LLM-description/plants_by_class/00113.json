@@ -1,0 +1,41 @@
+{
+  "class_id": "00113",
+  "class_name": "Plantae Tracheophyta Magnoliopsida Rosales Moraceae Broussonetia papyrifera (paper mulberry)",
+  "scientific_name": "Broussonetia papyrifera",
+  "taxonomy": {
+    "kingdom": "Plantae",
+    "phylum": "Tracheophyta",
+    "class": "Magnoliopsida",
+    "order": "Rosales",
+    "family": "Moraceae",
+    "genus": "Broussonetia",
+    "species": "papyrifera"
+  },
+  "english_common_name": "paper mulberry",
+  "family": "Moraceae",
+  "global_description": "The plant has the silhouette of a rough-leaved lobed tree. The visible palette features green foliage and orange-red fruits. Close views show its rough toothed leaf blades, deep uneven leaf lobes, round orange-red multiple fruits, and protruding fleshy segments. The fleshy segments project from the surface of the rounded fruit head.",
+  "discriminative_attributes": [
+    "rough-leaved lobed tree",
+    "rough toothed leaf blades",
+    "deep uneven leaf lobes",
+    "round orange-red multiple fruits",
+    "protruding fleshy segments"
+  ],
+  "part_details": {
+    "leaves": "rough toothed leaf blades",
+    "leaf lobes": "deep uneven leaf lobes",
+    "fruit heads": "round orange-red multiple fruits",
+    "fruit segments": "protruding fleshy segments"
+  },
+  "spatial_relations": [
+    "The fleshy segments project from the surface of the rounded fruit head."
+  ],
+  "clip_prompt": "Plantae Tracheophyta Magnoliopsida Rosales Moraceae Broussonetia papyrifera (paper mulberry)",
+  "visual_prompt": "Broussonetia papyrifera, rough-leaved lobed tree, green foliage and orange-red fruits, rough toothed leaf blades, deep uneven leaf lobes, round orange-red multiple fruits, protruding fleshy segments",
+  "_metadata": {
+    "#vietnamese_name": "Dướng",
+    "taxonomic_rank": "species",
+    "identification_status": "vernacular_match",
+    "gbif_taxon_key": 5361944
+  }
+}

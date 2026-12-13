@@ -1,0 +1,40 @@
+{
+  "class_id": "00112",
+  "class_name": "Plantae Tracheophyta Magnoliopsida Rosales Moraceae Artocarpus tonkinensis",
+  "scientific_name": "Artocarpus tonkinensis",
+  "taxonomy": {
+    "kingdom": "Plantae",
+    "phylum": "Tracheophyta",
+    "class": "Magnoliopsida",
+    "order": "Rosales",
+    "family": "Moraceae",
+    "genus": "Artocarpus",
+    "species": "tonkinensis"
+  },
+  "family": "Moraceae",
+  "global_description": "The plant has the silhouette of a rounded-fruited evergreen tree. The visible palette features green leathery leaves and pale young twigs. Close views show its alternate leathery leaves, pale young twigs, rounded green multiple fruits, and coarse textured fruit rind. The multiple fruit surface consists of many small closely packed bumps.",
+  "discriminative_attributes": [
+    "rounded-fruited evergreen tree",
+    "alternate leathery leaves",
+    "pale young twigs",
+    "rounded green multiple fruits",
+    "coarse textured fruit rind"
+  ],
+  "part_details": {
+    "leaves": "alternate leathery leaves",
+    "young twigs": "pale young twigs",
+    "fruit shape": "rounded green multiple fruits",
+    "fruit rind": "coarse textured fruit rind"
+  },
+  "spatial_relations": [
+    "The multiple fruit surface consists of many small closely packed bumps."
+  ],
+  "clip_prompt": "Plantae Tracheophyta Magnoliopsida Rosales Moraceae Artocarpus tonkinensis",
+  "visual_prompt": "Artocarpus tonkinensis, rounded-fruited evergreen tree, green leathery leaves and pale young twigs, alternate leathery leaves, pale young twigs, rounded green multiple fruits, coarse textured fruit rind",
+  "_metadata": {
+    "#vietnamese_name": "Chay",
+    "taxonomic_rank": "species",
+    "identification_status": "vernacular_match",
+    "gbif_taxon_key": 3764001
+  }
+}

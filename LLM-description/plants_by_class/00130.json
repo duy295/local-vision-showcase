@@ -1,0 +1,40 @@
+{
+  "class_id": "00130",
+  "class_name": "Plantae Tracheophyta Magnoliopsida Sapindales Rutaceae Clausena dunniana",
+  "scientific_name": "Clausena dunniana",
+  "taxonomy": {
+    "kingdom": "Plantae",
+    "phylum": "Tracheophyta",
+    "class": "Magnoliopsida",
+    "order": "Sapindales",
+    "family": "Rutaceae",
+    "genus": "Clausena",
+    "species": "dunniana"
+  },
+  "family": "Rutaceae",
+  "global_description": "The plant has the silhouette of a pinnate-leaved fruiting woody plant. The visible palette features green leaflets, pale flowers, and smooth round fruits. Close views show its pinnate compound leaves, unequal-sided leaflets, loose clusters of tiny pale flowers, and grouped round fruits. The unequal-sided leaflets occupy the sides of the compound leaf axis.",
+  "discriminative_attributes": [
+    "pinnate-leaved fruiting woody plant",
+    "pinnate compound leaves",
+    "unequal-sided leaflets",
+    "loose clusters of tiny pale flowers",
+    "grouped round fruits"
+  ],
+  "part_details": {
+    "leaves": "pinnate compound leaves",
+    "leaflets": "unequal-sided leaflets",
+    "flowers": "loose clusters of tiny pale flowers",
+    "fruits": "grouped round fruits"
+  },
+  "spatial_relations": [
+    "The unequal-sided leaflets occupy the sides of the compound leaf axis."
+  ],
+  "clip_prompt": "Plantae Tracheophyta Magnoliopsida Sapindales Rutaceae Clausena dunniana",
+  "visual_prompt": "Clausena dunniana, pinnate-leaved fruiting woody plant, green leaflets, pale flowers, smooth round fruits, pinnate compound leaves, unequal-sided leaflets, loose clusters of tiny pale flowers, grouped round fruits",
+  "_metadata": {
+    "#vietnamese_name": "Hồng bì rừng",
+    "taxonomic_rank": "species",
+    "identification_status": "provisional_species",
+    "gbif_taxon_key": 7269472
+  }
+}

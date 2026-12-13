@@ -1,0 +1,41 @@
+{
+  "class_id": "00126",
+  "class_name": "Plantae Tracheophyta Magnoliopsida Gentianales Rubiaceae Neolamarckia cadamba (burflower tree)",
+  "scientific_name": "Neolamarckia cadamba",
+  "taxonomy": {
+    "kingdom": "Plantae",
+    "phylum": "Tracheophyta",
+    "class": "Magnoliopsida",
+    "order": "Gentianales",
+    "family": "Rubiaceae",
+    "genus": "Neolamarckia",
+    "species": "cadamba"
+  },
+  "english_common_name": "burflower tree",
+  "family": "Rubiaceae",
+  "global_description": "The plant has the silhouette of a large opposite-leaved flowering tree. The visible palette features green leaves and orange spherical flowers. Close views show its large opposite ovate leaves, strong lateral veins, spherical orange flower heads, and many close-packed small florets. Closely packed florets radiate around each spherical flower head.",
+  "discriminative_attributes": [
+    "large opposite-leaved flowering tree",
+    "large opposite ovate leaves",
+    "strong lateral veins",
+    "spherical orange flower heads",
+    "many close-packed small florets"
+  ],
+  "part_details": {
+    "leaves": "large opposite ovate leaves",
+    "leaf veins": "strong lateral veins",
+    "flower heads": "spherical orange flower heads",
+    "flower tubes": "many close-packed small florets"
+  },
+  "spatial_relations": [
+    "Closely packed florets radiate around each spherical flower head."
+  ],
+  "clip_prompt": "Plantae Tracheophyta Magnoliopsida Gentianales Rubiaceae Neolamarckia cadamba (burflower tree)",
+  "visual_prompt": "Neolamarckia cadamba, large opposite-leaved flowering tree, green leaves and orange spherical flowers, large opposite ovate leaves, strong lateral veins, spherical orange flower heads, many close-packed small florets",
+  "_metadata": {
+    "#vietnamese_name": "Gáo",
+    "taxonomic_rank": "species",
+    "identification_status": "vernacular_match",
+    "gbif_taxon_key": 2896888
+  }
+}

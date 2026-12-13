@@ -1,0 +1,40 @@
+{
+  "class_id": "00054",
+  "class_name": "Plantae Tracheophyta Magnoliopsida Malvales Dipterocarpaceae Parashorea chinensis",
+  "scientific_name": "Parashorea chinensis",
+  "taxonomy": {
+    "kingdom": "Plantae",
+    "phylum": "Tracheophyta",
+    "class": "Magnoliopsida",
+    "order": "Malvales",
+    "family": "Dipterocarpaceae",
+    "genus": "Parashorea",
+    "species": "chinensis"
+  },
+  "family": "Dipterocarpaceae",
+  "global_description": "The plant has the silhouette of a tall straight-trunked tree. The visible palette features green foliage and brown winged fruits. Close views show its straight buttressed trunk, large oblong leaves, evenly spaced lateral veins, and five elongated fruit wings. The elongated calyx wings surround the small dry fruit.",
+  "discriminative_attributes": [
+    "tall straight-trunked tree",
+    "straight buttressed trunk",
+    "large oblong leaves",
+    "evenly spaced lateral veins",
+    "five elongated fruit wings"
+  ],
+  "part_details": {
+    "trunk": "straight buttressed trunk",
+    "leaves": "large oblong leaves",
+    "leaf veins": "evenly spaced lateral veins",
+    "fruits": "five elongated fruit wings"
+  },
+  "spatial_relations": [
+    "The elongated calyx wings surround the small dry fruit."
+  ],
+  "clip_prompt": "Plantae Tracheophyta Magnoliopsida Malvales Dipterocarpaceae Parashorea chinensis",
+  "visual_prompt": "Parashorea chinensis, tall straight-trunked tree, green foliage and brown winged fruits, straight buttressed trunk, large oblong leaves, evenly spaced lateral veins, five elongated fruit wings",
+  "_metadata": {
+    "#vietnamese_name": "Chò chỉ",
+    "taxonomic_rank": "species",
+    "identification_status": "vernacular_match",
+    "gbif_taxon_key": 7299088
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "class_id": "00019",
+  "class_name": "Plantae Tracheophyta Magnoliopsida Gentianales Apocynaceae Alstonia scholaris (blackboard tree)",
+  "scientific_name": "Alstonia scholaris",
+  "taxonomy": {
+    "kingdom": "Plantae",
+    "phylum": "Tracheophyta",
+    "class": "Magnoliopsida",
+    "order": "Gentianales",
+    "family": "Apocynaceae",
+    "genus": "Alstonia",
+    "species": "scholaris"
+  },
+  "english_common_name": "blackboard tree",
+  "family": "Apocynaceae",
+  "global_description": "The plant has the silhouette of a whorled-leaved tree. The visible palette features glossy green foliage and slender pods. Close views show its glossy elongated leaf blades, compact leaf whorls, many fine lateral veins, and paired long slender follicles. Several leaves meet the branch at the same node in a radial whorl.",
+  "discriminative_attributes": [
+    "whorled-leaved tree",
+    "glossy elongated leaf blades",
+    "compact leaf whorls",
+    "many fine lateral veins",
+    "paired long slender follicles"
+  ],
+  "part_details": {
+    "leaf blades": "glossy elongated leaf blades",
+    "leaf arrangement": "compact leaf whorls",
+    "leaf veins": "many fine lateral veins",
+    "follicles": "paired long slender follicles"
+  },
+  "spatial_relations": [
+    "Several leaves meet the branch at the same node in a radial whorl."
+  ],
+  "clip_prompt": "Plantae Tracheophyta Magnoliopsida Gentianales Apocynaceae Alstonia scholaris (blackboard tree)",
+  "visual_prompt": "Alstonia scholaris, whorled-leaved tree, glossy green foliage and slender pods, glossy elongated leaf blades, compact leaf whorls, many fine lateral veins, paired long slender follicles",
+  "_metadata": {
+    "#vietnamese_name": "Sữa",
+    "taxonomic_rank": "species",
+    "identification_status": "vernacular_match",
+    "gbif_taxon_key": 5414410
+  }
+}

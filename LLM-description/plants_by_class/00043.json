@@ -1,0 +1,41 @@
+{
+  "class_id": "00043",
+  "class_name": "Plantae Tracheophyta Magnoliopsida Fabales Fabaceae Peltophorum pterocarpum (copperpod)",
+  "scientific_name": "Peltophorum pterocarpum",
+  "taxonomy": {
+    "kingdom": "Plantae",
+    "phylum": "Tracheophyta",
+    "class": "Magnoliopsida",
+    "order": "Fabales",
+    "family": "Fabaceae",
+    "genus": "Peltophorum",
+    "species": "pterocarpum"
+  },
+  "english_common_name": "copperpod",
+  "family": "Fabaceae",
+  "global_description": "The plant has the silhouette of a finely divided flowering tree. The visible palette features green foliage, yellow flowers, and reddish-brown pods. Close views show its finely bipinnate foliage, crinkled yellow petals, upright panicles, and thin reddish-brown flat pods. The crinkled flowers spread along upright branched panicles.",
+  "discriminative_attributes": [
+    "finely divided flowering tree",
+    "finely bipinnate foliage",
+    "crinkled yellow petals",
+    "upright panicles",
+    "thin reddish-brown flat pods"
+  ],
+  "part_details": {
+    "leaves": "finely bipinnate foliage",
+    "flowers": "crinkled yellow petals",
+    "flower clusters": "upright panicles",
+    "pods": "thin reddish-brown flat pods"
+  },
+  "spatial_relations": [
+    "The crinkled flowers spread along upright branched panicles."
+  ],
+  "clip_prompt": "Plantae Tracheophyta Magnoliopsida Fabales Fabaceae Peltophorum pterocarpum (copperpod)",
+  "visual_prompt": "Peltophorum pterocarpum, finely divided flowering tree, green foliage, yellow flowers, reddish-brown pods, finely bipinnate foliage, crinkled yellow petals, upright panicles, thin reddish-brown flat pods",
+  "_metadata": {
+    "#vietnamese_name": "Lim xẹt",
+    "taxonomic_rank": "species",
+    "identification_status": "vernacular_match",
+    "gbif_taxon_key": 2952775
+  }
+}

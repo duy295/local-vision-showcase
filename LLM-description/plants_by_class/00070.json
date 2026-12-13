@@ -1,0 +1,40 @@
+{
+  "class_id": "00070",
+  "class_name": "Plantae Tracheophyta Magnoliopsida Fabales Fabaceae Ormosia pinnata",
+  "scientific_name": "Ormosia pinnata",
+  "taxonomy": {
+    "kingdom": "Plantae",
+    "phylum": "Tracheophyta",
+    "class": "Magnoliopsida",
+    "order": "Fabales",
+    "family": "Fabaceae",
+    "genus": "Ormosia",
+    "species": "pinnata"
+  },
+  "family": "Fabaceae",
+  "global_description": "The plant has the silhouette of a glossy pinnate-leaved tree. The visible palette features green leaflets, brown pods, and red seeds. Close views show its pinnate compound leaves, glossy smooth leaflets, short woody seed pods, and hard red seeds. The red seeds sit inside short pods with widely separated valves.",
+  "discriminative_attributes": [
+    "glossy pinnate-leaved tree",
+    "pinnate compound leaves",
+    "glossy smooth leaflets",
+    "short woody seed pods",
+    "hard red seeds"
+  ],
+  "part_details": {
+    "leaves": "pinnate compound leaves",
+    "leaflets": "glossy smooth leaflets",
+    "pods": "short woody seed pods",
+    "seeds": "hard red seeds"
+  },
+  "spatial_relations": [
+    "The red seeds sit inside short pods with widely separated valves."
+  ],
+  "clip_prompt": "Plantae Tracheophyta Magnoliopsida Fabales Fabaceae Ormosia pinnata",
+  "visual_prompt": "Ormosia pinnata, glossy pinnate-leaved tree, green leaflets, brown pods, red seeds, pinnate compound leaves, glossy smooth leaflets, short woody seed pods, hard red seeds",
+  "_metadata": {
+    "#vietnamese_name": "Ràng ràng xanh",
+    "taxonomic_rank": "species",
+    "identification_status": "vernacular_match",
+    "gbif_taxon_key": 5355433
+  }
+}

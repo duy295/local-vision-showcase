@@ -1,0 +1,41 @@
+{
+  "class_id": "00036",
+  "class_name": "Plantae Tracheophyta Magnoliopsida Fabales Fabaceae Cassia javanica (pink shower)",
+  "scientific_name": "Cassia javanica",
+  "taxonomy": {
+    "kingdom": "Plantae",
+    "phylum": "Tracheophyta",
+    "class": "Magnoliopsida",
+    "order": "Fabales",
+    "family": "Fabaceae",
+    "genus": "Cassia",
+    "species": "javanica"
+  },
+  "english_common_name": "pink shower",
+  "family": "Fabaceae",
+  "global_description": "The plant has the silhouette of a pink-flowering broad-crowned tree. The visible palette features green leaflets, pink flowers, and brown pods. Close views show its pinnate compound leaves, many rounded leaflets, clusters of pale to pink flowers, and long cylindrical pods. The rounded leaflets form two rows along the main leaf stalk.",
+  "discriminative_attributes": [
+    "pink-flowering broad-crowned tree",
+    "pinnate compound leaves",
+    "many rounded leaflets",
+    "clusters of pale to pink flowers",
+    "long cylindrical pods"
+  ],
+  "part_details": {
+    "leaves": "pinnate compound leaves",
+    "leaflets": "many rounded leaflets",
+    "flowers": "clusters of pale to pink flowers",
+    "pods": "long cylindrical pods"
+  },
+  "spatial_relations": [
+    "The rounded leaflets form two rows along the main leaf stalk."
+  ],
+  "clip_prompt": "Plantae Tracheophyta Magnoliopsida Fabales Fabaceae Cassia javanica (pink shower)",
+  "visual_prompt": "Cassia javanica, pink-flowering broad-crowned tree, green leaflets, pink flowers, brown pods, pinnate compound leaves, many rounded leaflets, clusters of pale to pink flowers, long cylindrical pods",
+  "_metadata": {
+    "#vietnamese_name": "Muồng hoa đào",
+    "taxonomic_rank": "species",
+    "identification_status": "vernacular_match",
+    "gbif_taxon_key": 5357125
+  }
+}

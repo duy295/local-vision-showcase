@@ -1,0 +1,40 @@
+{
+  "class_id": "00076",
+  "class_name": "Plantae Tracheophyta Magnoliopsida Fagales Fagaceae Quercus platycalyx",
+  "scientific_name": "Quercus platycalyx",
+  "taxonomy": {
+    "kingdom": "Plantae",
+    "phylum": "Tracheophyta",
+    "class": "Magnoliopsida",
+    "order": "Fagales",
+    "family": "Fagaceae",
+    "genus": "Quercus",
+    "species": "platycalyx"
+  },
+  "family": "Fagaceae",
+  "global_description": "The plant has the silhouette of an elongated-leaved evergreen tree. The visible palette features green foliage and brown shallow cups. Close views show its firm elongated leaves, prominent side veins, shallow saucer-shaped cups, and rounded acorns. The acorn sits in a low saucerlike cup.",
+  "discriminative_attributes": [
+    "elongated-leaved evergreen tree",
+    "firm elongated leaves",
+    "prominent side veins",
+    "shallow saucer-shaped cups",
+    "rounded acorns"
+  ],
+  "part_details": {
+    "leaves": "firm elongated leaves",
+    "leaf veins": "prominent side veins",
+    "cupules": "shallow saucer-shaped cups",
+    "acorns": "rounded acorns"
+  },
+  "spatial_relations": [
+    "The acorn sits in a low saucerlike cup."
+  ],
+  "clip_prompt": "Plantae Tracheophyta Magnoliopsida Fagales Fagaceae Quercus platycalyx",
+  "visual_prompt": "Quercus platycalyx, elongated-leaved evergreen tree, green foliage and brown shallow cups, firm elongated leaves, prominent side veins, shallow saucer-shaped cups, rounded acorns",
+  "_metadata": {
+    "#vietnamese_name": "Dẻ cau",
+    "taxonomic_rank": "species",
+    "identification_status": "vernacular_match",
+    "gbif_taxon_key": 2879629
+  }
+}

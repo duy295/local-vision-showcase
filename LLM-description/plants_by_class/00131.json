@@ -1,0 +1,41 @@
+{
+  "class_id": "00131",
+  "class_name": "Plantae Tracheophyta Magnoliopsida Sapindales Rutaceae Clausena lansium (wampee)",
+  "scientific_name": "Clausena lansium",
+  "taxonomy": {
+    "kingdom": "Plantae",
+    "phylum": "Tracheophyta",
+    "class": "Magnoliopsida",
+    "order": "Sapindales",
+    "family": "Rutaceae",
+    "genus": "Clausena",
+    "species": "lansium"
+  },
+  "english_common_name": "wampee",
+  "family": "Rutaceae",
+  "global_description": "The plant has the silhouette of a pinnate-leaved fruit tree. The visible palette features green leaflets and yellow-brown fruit skin. Close views show its pinnate compound leaves, oblique pointed leaflets, hanging fruit bunches, and small round yellow-brown fruits. The round fruits hang in clusters from branched stalks.",
+  "discriminative_attributes": [
+    "pinnate-leaved fruit tree",
+    "pinnate compound leaves",
+    "oblique pointed leaflets",
+    "hanging fruit bunches",
+    "small round yellow-brown fruits"
+  ],
+  "part_details": {
+    "leaves": "pinnate compound leaves",
+    "leaflets": "oblique pointed leaflets",
+    "fruit clusters": "hanging fruit bunches",
+    "fruits": "small round yellow-brown fruits"
+  },
+  "spatial_relations": [
+    "The round fruits hang in clusters from branched stalks."
+  ],
+  "clip_prompt": "Plantae Tracheophyta Magnoliopsida Sapindales Rutaceae Clausena lansium (wampee)",
+  "visual_prompt": "Clausena lansium, pinnate-leaved fruit tree, green leaflets and yellow-brown fruit skin, pinnate compound leaves, oblique pointed leaflets, hanging fruit bunches, small round yellow-brown fruits",
+  "_metadata": {
+    "#vietnamese_name": "Hồng bì",
+    "taxonomic_rank": "species",
+    "identification_status": "vernacular_match",
+    "gbif_taxon_key": 3190413
+  }
+}

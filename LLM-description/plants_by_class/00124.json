@@ -1,0 +1,44 @@
+{
+  "class_id": "00124",
+  "class_name": "Plantae Tracheophyta Magnoliopsida Malpighiales Rhizophoraceae Carallia brachiata (freshwater mangrove)",
+  "scientific_name": "Carallia brachiata",
+  "taxonomy": {
+    "kingdom": "Plantae",
+    "phylum": "Tracheophyta",
+    "class": "Magnoliopsida",
+    "order": "Malpighiales",
+    "family": "Rhizophoraceae",
+    "genus": "Carallia",
+    "species": "brachiata"
+  },
+  "english_common_name": "freshwater mangrove",
+  "family": "Rhizophoraceae",
+  "global_description": "The plant has the silhouette of a glossy opposite-leaved evergreen tree. The visible palette features green leathery leaves and muted fruit tones. Close views show its opposite shiny oval to lance-shaped leaves, pointed terminal stipules, small axillary flower clusters, and round fruits with a persistent calyx. The pointed stipules enclose the young shoot tip.",
+  "discriminative_attributes": [
+    "glossy opposite-leaved evergreen tree",
+    "opposite shiny oval to lance-shaped leaves",
+    "pointed terminal stipules",
+    "small axillary flower clusters",
+    "round fruits with a persistent calyx"
+  ],
+  "part_details": {
+    "leaves": "opposite shiny oval to lance-shaped leaves",
+    "stipules": "pointed terminal stipules",
+    "flowers": "small axillary flower clusters",
+    "fruits": "round fruits with a persistent calyx"
+  },
+  "spatial_relations": [
+    "The pointed stipules enclose the young shoot tip."
+  ],
+  "clip_prompt": "Plantae Tracheophyta Magnoliopsida Malpighiales Rhizophoraceae Carallia brachiata (freshwater mangrove)",
+  "visual_prompt": "Carallia brachiata, glossy opposite-leaved evergreen tree, green leathery leaves and muted fruit tones, opposite shiny oval to lance-shaped leaves, pointed terminal stipules, small axillary flower clusters, round fruits with a persistent calyx",
+  "_metadata": {
+    "#vietnamese_name": "Răng cá",
+    "taxonomic_rank": "species",
+    "identification_status": "vernacular_match",
+    "same_taxon_class_ids": [
+      "00123"
+    ],
+    "gbif_taxon_key": 3873929
+  }
+}

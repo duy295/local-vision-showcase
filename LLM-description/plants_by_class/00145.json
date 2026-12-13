@@ -1,0 +1,41 @@
+{
+  "class_id": "00145",
+  "class_name": "Plantae Tracheophyta Magnoliopsida Malvales Thymelaeaceae Aquilaria crassna (agarwood)",
+  "scientific_name": "Aquilaria crassna",
+  "taxonomy": {
+    "kingdom": "Plantae",
+    "phylum": "Tracheophyta",
+    "class": "Magnoliopsida",
+    "order": "Malvales",
+    "family": "Thymelaeaceae",
+    "genus": "Aquilaria",
+    "species": "crassna"
+  },
+  "english_common_name": "agarwood",
+  "family": "Thymelaeaceae",
+  "global_description": "The plant has the silhouette of a pointed-leaved evergreen tree. The visible palette features green foliage and pale small flowers. Close views show its alternate smooth-edged pointed leaves, short clusters of small pale flowers, splitting seed capsules, and exposed seeds in open capsules. Short flower clusters occur near the bases of the leaves.",
+  "discriminative_attributes": [
+    "pointed-leaved evergreen tree",
+    "alternate smooth-edged pointed leaves",
+    "short clusters of small pale flowers",
+    "splitting seed capsules",
+    "exposed seeds in open capsules"
+  ],
+  "part_details": {
+    "leaves": "alternate smooth-edged pointed leaves",
+    "flowers": "short clusters of small pale flowers",
+    "capsules": "splitting seed capsules",
+    "seed surfaces": "exposed seeds in open capsules"
+  },
+  "spatial_relations": [
+    "Short flower clusters occur near the bases of the leaves."
+  ],
+  "clip_prompt": "Plantae Tracheophyta Magnoliopsida Malvales Thymelaeaceae Aquilaria crassna (agarwood)",
+  "visual_prompt": "Aquilaria crassna, pointed-leaved evergreen tree, green foliage and pale small flowers, alternate smooth-edged pointed leaves, short clusters of small pale flowers, splitting seed capsules, exposed seeds in open capsules",
+  "_metadata": {
+    "#vietnamese_name": "Trầm hương",
+    "taxonomic_rank": "species",
+    "identification_status": "vernacular_match",
+    "gbif_taxon_key": 8162077
+  }
+}

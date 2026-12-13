@@ -1,0 +1,41 @@
+{
+  "class_id": "00106",
+  "class_name": "Plantae Tracheophyta Magnoliopsida Fabales Fabaceae Adenanthera microsperma (red sandalwood)",
+  "scientific_name": "Adenanthera microsperma",
+  "taxonomy": {
+    "kingdom": "Plantae",
+    "phylum": "Tracheophyta",
+    "class": "Magnoliopsida",
+    "order": "Fabales",
+    "family": "Fabaceae",
+    "genus": "Adenanthera",
+    "species": "microsperma"
+  },
+  "english_common_name": "red sandalwood",
+  "family": "Fabaceae",
+  "global_description": "The plant has the silhouette of a fine-leaved flowering tree. The visible palette features green foliage, cream flowers, and bright red seeds. Close views show its bipinnate compound leaves, slender racemes of pale flowers, curled open pods, and glossy red seeds. Red seeds are visible along the inner edges of curled pods.",
+  "discriminative_attributes": [
+    "fine-leaved flowering tree",
+    "bipinnate compound leaves",
+    "slender racemes of pale flowers",
+    "curled open pods",
+    "glossy red seeds"
+  ],
+  "part_details": {
+    "leaves": "bipinnate compound leaves",
+    "flowers": "slender racemes of pale flowers",
+    "pods": "curled open pods",
+    "seeds": "glossy red seeds"
+  },
+  "spatial_relations": [
+    "Red seeds are visible along the inner edges of curled pods."
+  ],
+  "clip_prompt": "Plantae Tracheophyta Magnoliopsida Fabales Fabaceae Adenanthera microsperma (red sandalwood)",
+  "visual_prompt": "Adenanthera microsperma, fine-leaved flowering tree, green foliage, cream flowers, bright red seeds, bipinnate compound leaves, slender racemes of pale flowers, curled open pods, glossy red seeds",
+  "_metadata": {
+    "#vietnamese_name": "Muồng ràng ràng",
+    "taxonomic_rank": "species",
+    "identification_status": "vernacular_match",
+    "gbif_taxon_key": 2951851
+  }
+}

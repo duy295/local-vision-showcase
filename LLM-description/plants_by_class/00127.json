@@ -1,0 +1,40 @@
+{
+  "class_id": "00127",
+  "class_name": "Plantae Tracheophyta Magnoliopsida Gentianales Rubiaceae Wendlandia paniculata",
+  "scientific_name": "Wendlandia paniculata",
+  "taxonomy": {
+    "kingdom": "Plantae",
+    "phylum": "Tracheophyta",
+    "class": "Magnoliopsida",
+    "order": "Gentianales",
+    "family": "Rubiaceae",
+    "genus": "Wendlandia",
+    "species": "paniculata"
+  },
+  "family": "Rubiaceae",
+  "global_description": "The plant has the silhouette of a lance-leaved flowering tree. The visible palette features green foliage and pale branching flower clusters. Close views show its opposite lance-shaped leaves, prominent lateral veins, terminal panicles of tiny pale flowers, and small dry capsules. The branching clusters of pale flowers occur at the ends of shoots.",
+  "discriminative_attributes": [
+    "lance-leaved flowering tree",
+    "opposite lance-shaped leaves",
+    "prominent lateral veins",
+    "terminal panicles of tiny pale flowers",
+    "small dry capsules"
+  ],
+  "part_details": {
+    "leaves": "opposite lance-shaped leaves",
+    "leaf veins": "prominent lateral veins",
+    "flowers": "terminal panicles of tiny pale flowers",
+    "capsules": "small dry capsules"
+  },
+  "spatial_relations": [
+    "The branching clusters of pale flowers occur at the ends of shoots."
+  ],
+  "clip_prompt": "Plantae Tracheophyta Magnoliopsida Gentianales Rubiaceae Wendlandia paniculata",
+  "visual_prompt": "Wendlandia paniculata, lance-leaved flowering tree, green foliage and pale branching flower clusters, opposite lance-shaped leaves, prominent lateral veins, terminal panicles of tiny pale flowers, small dry capsules",
+  "_metadata": {
+    "#vietnamese_name": "Hoắc quang tía",
+    "taxonomic_rank": "species",
+    "identification_status": "vernacular_match",
+    "gbif_taxon_key": 5338674
+  }
+}

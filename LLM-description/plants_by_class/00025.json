@@ -1,0 +1,40 @@
+{
+  "class_id": "00025",
+  "class_name": "Plantae Tracheophyta Magnoliopsida Lamiales Bignoniaceae Mayodendron igneum",
+  "scientific_name": "Mayodendron igneum",
+  "taxonomy": {
+    "kingdom": "Plantae",
+    "phylum": "Tracheophyta",
+    "class": "Magnoliopsida",
+    "order": "Lamiales",
+    "family": "Bignoniaceae",
+    "genus": "Mayodendron",
+    "species": "igneum"
+  },
+  "family": "Bignoniaceae",
+  "global_description": "The plant has the silhouette of a flowering pinnate-leaved tree. The visible palette features green leaflets and golden-orange flowers. Close views show its pinnate compound leaves, oval smooth leaflets, golden-orange tubular flowers, and elongated narrow seed capsules. Clusters of tubular flowers occur on older branches.",
+  "discriminative_attributes": [
+    "flowering pinnate-leaved tree",
+    "pinnate compound leaves",
+    "oval smooth leaflets",
+    "golden-orange tubular flowers",
+    "elongated narrow seed capsules"
+  ],
+  "part_details": {
+    "leaves": "pinnate compound leaves",
+    "leaflets": "oval smooth leaflets",
+    "flowers": "golden-orange tubular flowers",
+    "capsules": "elongated narrow seed capsules"
+  },
+  "spatial_relations": [
+    "Clusters of tubular flowers occur on older branches."
+  ],
+  "clip_prompt": "Plantae Tracheophyta Magnoliopsida Lamiales Bignoniaceae Mayodendron igneum",
+  "visual_prompt": "Mayodendron igneum, flowering pinnate-leaved tree, green leaflets and golden-orange flowers, pinnate compound leaves, oval smooth leaflets, golden-orange tubular flowers, elongated narrow seed capsules",
+  "_metadata": {
+    "#vietnamese_name": "Rà đẹt đền hùng",
+    "taxonomic_rank": "species",
+    "identification_status": "vernacular_match",
+    "gbif_taxon_key": 4093794
+  }
+}

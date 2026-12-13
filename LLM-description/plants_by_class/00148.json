@@ -1,0 +1,41 @@
+{
+  "class_id": "00148",
+  "class_name": "Plantae Tracheophyta Magnoliopsida Rosales Cannabaceae Celtis sinensis (Chinese hackberry)",
+  "scientific_name": "Celtis sinensis",
+  "taxonomy": {
+    "kingdom": "Plantae",
+    "phylum": "Tracheophyta",
+    "class": "Magnoliopsida",
+    "order": "Rosales",
+    "family": "Cannabaceae",
+    "genus": "Celtis",
+    "species": "sinensis"
+  },
+  "english_common_name": "Chinese hackberry",
+  "family": "Cannabaceae",
+  "global_description": "The plant has the silhouette of a broad-leaved fruiting tree. The visible palette features green foliage and orange-brown drupes. Close views show its asymmetrical oval leaf blades, three prominent basal veins, teeth concentrated near the tips, and small orange-brown round drupes. The leaf margins are more strongly toothed toward the tip.",
+  "discriminative_attributes": [
+    "broad-leaved fruiting tree",
+    "asymmetrical oval leaf blades",
+    "three prominent basal veins",
+    "teeth concentrated near the tips",
+    "small orange-brown round drupes"
+  ],
+  "part_details": {
+    "leaves": "asymmetrical oval leaf blades",
+    "leaf veins": "three prominent basal veins",
+    "leaf teeth": "teeth concentrated near the tips",
+    "fruits": "small orange-brown round drupes"
+  },
+  "spatial_relations": [
+    "The leaf margins are more strongly toothed toward the tip."
+  ],
+  "clip_prompt": "Plantae Tracheophyta Magnoliopsida Rosales Cannabaceae Celtis sinensis (Chinese hackberry)",
+  "visual_prompt": "Celtis sinensis, broad-leaved fruiting tree, green foliage and orange-brown drupes, asymmetrical oval leaf blades, three prominent basal veins, teeth concentrated near the tips, small orange-brown round drupes",
+  "_metadata": {
+    "#vietnamese_name": "Cơm nguội vàng",
+    "taxonomic_rank": "species",
+    "identification_status": "vernacular_match",
+    "gbif_taxon_key": 4159594
+  }
+}

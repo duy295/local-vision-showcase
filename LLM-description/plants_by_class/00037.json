@@ -1,0 +1,41 @@
+{
+  "class_id": "00037",
+  "class_name": "Plantae Tracheophyta Magnoliopsida Fabales Fabaceae Senna siamea (Siamese cassia)",
+  "scientific_name": "Senna siamea",
+  "taxonomy": {
+    "kingdom": "Plantae",
+    "phylum": "Tracheophyta",
+    "class": "Magnoliopsida",
+    "order": "Fabales",
+    "family": "Fabaceae",
+    "genus": "Senna",
+    "species": "siamea"
+  },
+  "english_common_name": "Siamese cassia",
+  "family": "Fabaceae",
+  "global_description": "The plant has the silhouette of a yellow-flowering pinnate-leaved tree. The visible palette features green leaflets, yellow blossoms, and brown pods. Close views show its even-pinnate leaves, rounded oblong leaflet pairs, upright branched yellow flower clusters, and long flat brown pods. The yellow flower clusters stand above the surrounding leaves.",
+  "discriminative_attributes": [
+    "yellow-flowering pinnate-leaved tree",
+    "even-pinnate leaves",
+    "rounded oblong leaflet pairs",
+    "upright branched yellow flower clusters",
+    "long flat brown pods"
+  ],
+  "part_details": {
+    "leaves": "even-pinnate leaves",
+    "leaflets": "rounded oblong leaflet pairs",
+    "flowers": "upright branched yellow flower clusters",
+    "pods": "long flat brown pods"
+  },
+  "spatial_relations": [
+    "The yellow flower clusters stand above the surrounding leaves."
+  ],
+  "clip_prompt": "Plantae Tracheophyta Magnoliopsida Fabales Fabaceae Senna siamea (Siamese cassia)",
+  "visual_prompt": "Senna siamea, yellow-flowering pinnate-leaved tree, green leaflets, yellow blossoms, brown pods, even-pinnate leaves, rounded oblong leaflet pairs, upright branched yellow flower clusters, long flat brown pods",
+  "_metadata": {
+    "#vietnamese_name": "Muồng đen",
+    "taxonomic_rank": "species",
+    "identification_status": "vernacular_match",
+    "gbif_taxon_key": 2956905
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "class_id": "00149",
+  "class_name": "Plantae Tracheophyta Magnoliopsida Rosales Cannabaceae Gironniera nervosa",
+  "scientific_name": "Gironniera nervosa",
+  "taxonomy": {
+    "kingdom": "Plantae",
+    "phylum": "Tracheophyta",
+    "class": "Magnoliopsida",
+    "order": "Rosales",
+    "family": "Cannabaceae",
+    "genus": "Gironniera",
+    "species": "nervosa"
+  },
+  "family": "Cannabaceae",
+  "global_description": "The plant has the silhouette of an elongated-leaved hairy tree. The visible palette features green foliage and dull textured leaf surfaces. Close views show its alternate elongated leaf blades, strong ladderlike lateral veins, fine surface hairs, and small drupes along twigs. Lateral veins run in regular rows on either side of the midrib.",
+  "discriminative_attributes": [
+    "elongated-leaved hairy tree",
+    "alternate elongated leaf blades",
+    "strong ladderlike lateral veins",
+    "fine surface hairs",
+    "small drupes along twigs"
+  ],
+  "part_details": {
+    "leaves": "alternate elongated leaf blades",
+    "leaf veins": "strong ladderlike lateral veins",
+    "leaf surfaces": "fine surface hairs",
+    "fruits": "small drupes along twigs"
+  },
+  "spatial_relations": [
+    "Lateral veins run in regular rows on either side of the midrib."
+  ],
+  "clip_prompt": "Plantae Tracheophyta Magnoliopsida Rosales Cannabaceae Gironniera nervosa",
+  "visual_prompt": "Gironniera nervosa, elongated-leaved hairy tree, green foliage and dull textured leaf surfaces, alternate elongated leaf blades, strong ladderlike lateral veins, fine surface hairs, small drupes along twigs",
+  "_metadata": {
+    "#vietnamese_name": "Ngát lông",
+    "taxonomic_rank": "species",
+    "identification_status": "vernacular_match",
+    "gbif_taxon_key": 4159442
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "class_id": "00141",
+  "class_name": "Plantae Tracheophyta Magnoliopsida Ericales Symplocaceae Symplocos cochinchinensis (buff hazelwood)",
+  "scientific_name": "Symplocos cochinchinensis",
+  "taxonomy": {
+    "kingdom": "Plantae",
+    "phylum": "Tracheophyta",
+    "class": "Magnoliopsida",
+    "order": "Ericales",
+    "family": "Symplocaceae",
+    "genus": "Symplocos",
+    "species": "cochinchinensis"
+  },
+  "english_common_name": "buff hazelwood",
+  "family": "Symplocaceae",
+  "global_description": "The plant has the silhouette of an elliptic-leaved flowering tree. The visible palette features green leathery leaves and cream flowers. Close views show its elliptic leathery leaves, fine serrated leaf margins, small cream axillary clusters, and small ovoid drupes. The cream flower clusters sit close to the bases of leaves.",
+  "discriminative_attributes": [
+    "elliptic-leaved flowering tree",
+    "elliptic leathery leaves",
+    "fine serrated leaf margins",
+    "small cream axillary clusters",
+    "small ovoid drupes"
+  ],
+  "part_details": {
+    "leaves": "elliptic leathery leaves",
+    "leaf edges": "fine serrated leaf margins",
+    "flowers": "small cream axillary clusters",
+    "fruits": "small ovoid drupes"
+  },
+  "spatial_relations": [
+    "The cream flower clusters sit close to the bases of leaves."
+  ],
+  "clip_prompt": "Plantae Tracheophyta Magnoliopsida Ericales Symplocaceae Symplocos cochinchinensis (buff hazelwood)",
+  "visual_prompt": "Symplocos cochinchinensis, elliptic-leaved flowering tree, green leathery leaves and cream flowers, elliptic leathery leaves, fine serrated leaf margins, small cream axillary clusters, small ovoid drupes",
+  "_metadata": {
+    "#vietnamese_name": "Dung nam",
+    "taxonomic_rank": "species",
+    "identification_status": "vernacular_match",
+    "gbif_taxon_key": 7318817
+  }
+}

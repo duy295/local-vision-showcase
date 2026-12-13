@@ -1,0 +1,40 @@
+{
+  "class_id": "00012",
+  "class_name": "Plantae Tracheophyta Magnoliopsida Sapindales Anacardiaceae Allospondias lakonensis",
+  "scientific_name": "Allospondias lakonensis",
+  "taxonomy": {
+    "kingdom": "Plantae",
+    "phylum": "Tracheophyta",
+    "class": "Magnoliopsida",
+    "order": "Sapindales",
+    "family": "Anacardiaceae",
+    "genus": "Allospondias",
+    "species": "lakonensis"
+  },
+  "family": "Anacardiaceae",
+  "global_description": "The plant has the silhouette of a pinnate-leaved tree. The visible palette features green foliage and smooth-skinned drupes. Close views show its pinnate compound leaves, broad pointed leaflets, small branched flower clusters, and rounded fleshy drupes. The broad leaflets line both sides of the central leaf axis.",
+  "discriminative_attributes": [
+    "pinnate-leaved tree",
+    "pinnate compound leaves",
+    "broad pointed leaflets",
+    "small branched flower clusters",
+    "rounded fleshy drupes"
+  ],
+  "part_details": {
+    "leaf form": "pinnate compound leaves",
+    "leaflets": "broad pointed leaflets",
+    "flowers": "small branched flower clusters",
+    "fruits": "rounded fleshy drupes"
+  },
+  "spatial_relations": [
+    "The broad leaflets line both sides of the central leaf axis."
+  ],
+  "clip_prompt": "Plantae Tracheophyta Magnoliopsida Sapindales Anacardiaceae Allospondias lakonensis",
+  "visual_prompt": "Allospondias lakonensis, pinnate-leaved tree, green foliage and smooth-skinned drupes, pinnate compound leaves, broad pointed leaflets, small branched flower clusters, rounded fleshy drupes",
+  "_metadata": {
+    "#vietnamese_name": "Dâu da xoan",
+    "taxonomic_rank": "species",
+    "identification_status": "vernacular_match",
+    "gbif_taxon_key": 3661652
+  }
+}

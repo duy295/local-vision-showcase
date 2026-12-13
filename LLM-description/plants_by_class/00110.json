@@ -1,0 +1,41 @@
+{
+  "class_id": "00110",
+  "class_name": "Plantae Tracheophyta Magnoliopsida Rosales Moraceae Antiaris toxicaria (upas tree)",
+  "scientific_name": "Antiaris toxicaria",
+  "taxonomy": {
+    "kingdom": "Plantae",
+    "phylum": "Tracheophyta",
+    "class": "Magnoliopsida",
+    "order": "Rosales",
+    "family": "Moraceae",
+    "genus": "Antiaris",
+    "species": "toxicaria"
+  },
+  "english_common_name": "upas tree",
+  "family": "Moraceae",
+  "global_description": "The plant has the silhouette of a broad-leaved tree. The visible palette features green leaves and red to purple fruits. Close views show its alternate slightly rough leaf blades, small close-set flower heads, soft ovoid fruits, and red to purple ripe fruits. The simple leaves alternate along the supporting twig.",
+  "discriminative_attributes": [
+    "broad-leaved tree",
+    "alternate slightly rough leaf blades",
+    "small close-set flower heads",
+    "soft ovoid fruits",
+    "red to purple ripe fruits"
+  ],
+  "part_details": {
+    "leaves": "alternate slightly rough leaf blades",
+    "flower heads": "small close-set flower heads",
+    "fruit shape": "soft ovoid fruits",
+    "fruit color": "red to purple ripe fruits"
+  },
+  "spatial_relations": [
+    "The simple leaves alternate along the supporting twig."
+  ],
+  "clip_prompt": "Plantae Tracheophyta Magnoliopsida Rosales Moraceae Antiaris toxicaria (upas tree)",
+  "visual_prompt": "Antiaris toxicaria, broad-leaved tree, green leaves and red to purple fruits, alternate slightly rough leaf blades, small close-set flower heads, soft ovoid fruits, red to purple ripe fruits",
+  "_metadata": {
+    "#vietnamese_name": "Sui",
+    "taxonomic_rank": "species",
+    "identification_status": "vernacular_match",
+    "gbif_taxon_key": 7262663
+  }
+}

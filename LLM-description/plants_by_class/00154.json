@@ -1,0 +1,41 @@
+{
+  "class_id": "00154",
+  "class_name": "Plantae Tracheophyta Magnoliopsida Lamiales Lamiaceae Vitex trifolia (simpleleaf chastetree)",
+  "scientific_name": "Vitex trifolia",
+  "taxonomy": {
+    "kingdom": "Plantae",
+    "phylum": "Tracheophyta",
+    "class": "Magnoliopsida",
+    "order": "Lamiales",
+    "family": "Lamiaceae",
+    "genus": "Vitex",
+    "species": "trifolia"
+  },
+  "english_common_name": "simpleleaf chastetree",
+  "family": "Lamiaceae",
+  "global_description": "The plant has the silhouette of a three-leafleted flowering shrub. The visible palette features green foliage, gray leaf undersides, and purple-blue flowers. Close views show its three rounded leaflets, pale gray lower surfaces, purple-blue flower spikes, and small round dark fruits. The three rounded leaflets meet at the end of a shared stalk.",
+  "discriminative_attributes": [
+    "three-leafleted flowering shrub",
+    "three rounded leaflets",
+    "pale gray lower surfaces",
+    "purple-blue flower spikes",
+    "small round dark fruits"
+  ],
+  "part_details": {
+    "leaves": "three rounded leaflets",
+    "leaf undersides": "pale gray lower surfaces",
+    "flowers": "purple-blue flower spikes",
+    "fruits": "small round dark fruits"
+  },
+  "spatial_relations": [
+    "The three rounded leaflets meet at the end of a shared stalk."
+  ],
+  "clip_prompt": "Plantae Tracheophyta Magnoliopsida Lamiales Lamiaceae Vitex trifolia (simpleleaf chastetree)",
+  "visual_prompt": "Vitex trifolia, three-leafleted flowering shrub, green foliage, gray leaf undersides, purple-blue flowers, three rounded leaflets, pale gray lower surfaces, purple-blue flower spikes, small round dark fruits",
+  "_metadata": {
+    "#vietnamese_name": "Đẻn ba lá",
+    "taxonomic_rank": "species",
+    "identification_status": "vernacular_match",
+    "gbif_taxon_key": 2925561
+  }
+}

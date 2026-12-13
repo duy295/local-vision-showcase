@@ -1,0 +1,41 @@
+{
+  "class_id": "00155",
+  "class_name": "Plantae Tracheophyta Magnoliopsida Lamiales Lamiaceae Gmelina arborea (gumhar)",
+  "scientific_name": "Gmelina arborea",
+  "taxonomy": {
+    "kingdom": "Plantae",
+    "phylum": "Tracheophyta",
+    "class": "Magnoliopsida",
+    "order": "Lamiales",
+    "family": "Lamiaceae",
+    "genus": "Gmelina",
+    "species": "arborea"
+  },
+  "english_common_name": "gumhar",
+  "family": "Lamiaceae",
+  "global_description": "The plant has the silhouette of a large heart-leaved flowering tree. The visible palette features green leaves, yellow-brown flowers, and yellow drupes. Close views show its broad opposite heart-shaped leaves, yellow-brown tubular flowers, flared flower lobes, and smooth yellow oval drupes. The flared lobes surround the mouth of the tubular flower.",
+  "discriminative_attributes": [
+    "large heart-leaved flowering tree",
+    "broad opposite heart-shaped leaves",
+    "yellow-brown tubular flowers",
+    "flared flower lobes",
+    "smooth yellow oval drupes"
+  ],
+  "part_details": {
+    "leaves": "broad opposite heart-shaped leaves",
+    "flowers": "yellow-brown tubular flowers",
+    "flower lobes": "flared flower lobes",
+    "fruits": "smooth yellow oval drupes"
+  },
+  "spatial_relations": [
+    "The flared lobes surround the mouth of the tubular flower."
+  ],
+  "clip_prompt": "Plantae Tracheophyta Magnoliopsida Lamiales Lamiaceae Gmelina arborea (gumhar)",
+  "visual_prompt": "Gmelina arborea, large heart-leaved flowering tree, green leaves, yellow-brown flowers, yellow drupes, broad opposite heart-shaped leaves, yellow-brown tubular flowers, flared flower lobes, smooth yellow oval drupes",
+  "_metadata": {
+    "#vietnamese_name": "Lõi thọ",
+    "taxonomic_rank": "species",
+    "identification_status": "vernacular_match",
+    "gbif_taxon_key": 8247889
+  }
+}

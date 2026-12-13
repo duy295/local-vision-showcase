@@ -1,0 +1,41 @@
+{
+  "class_id": "00108",
+  "class_name": "Plantae Tracheophyta Magnoliopsida Fabales Fabaceae Archidendron clypearia (monkey-pod)",
+  "scientific_name": "Archidendron clypearia",
+  "taxonomy": {
+    "kingdom": "Plantae",
+    "phylum": "Tracheophyta",
+    "class": "Magnoliopsida",
+    "order": "Fabales",
+    "family": "Fabaceae",
+    "genus": "Archidendron",
+    "species": "clypearia"
+  },
+  "english_common_name": "monkey-pod",
+  "family": "Fabaceae",
+  "global_description": "The plant has the silhouette of a large-leafleted bipinnate tree. The visible palette features green leaflets and dark seeds. Close views show its bipinnate compound leaves, few broad leaflets, twisted splitting pods, and dark exposed seeds. The dark seeds are visible against the inner surface of twisted pods.",
+  "discriminative_attributes": [
+    "large-leafleted bipinnate tree",
+    "bipinnate compound leaves",
+    "few broad leaflets",
+    "twisted splitting pods",
+    "dark exposed seeds"
+  ],
+  "part_details": {
+    "leaves": "bipinnate compound leaves",
+    "leaflets": "few broad leaflets",
+    "pods": "twisted splitting pods",
+    "seeds": "dark exposed seeds"
+  },
+  "spatial_relations": [
+    "The dark seeds are visible against the inner surface of twisted pods."
+  ],
+  "clip_prompt": "Plantae Tracheophyta Magnoliopsida Fabales Fabaceae Archidendron clypearia (monkey-pod)",
+  "visual_prompt": "Archidendron clypearia, large-leafleted bipinnate tree, green leaflets and dark seeds, bipinnate compound leaves, few broad leaflets, twisted splitting pods, dark exposed seeds",
+  "_metadata": {
+    "#vietnamese_name": "Mán đỉa",
+    "taxonomic_rank": "species",
+    "identification_status": "vernacular_match",
+    "gbif_taxon_key": 2941309
+  }
+}

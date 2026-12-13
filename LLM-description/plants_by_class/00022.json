@@ -1,0 +1,41 @@
+{
+  "class_id": "00022",
+  "class_name": "Plantae Tracheophyta Magnoliopsida Apiales Araliaceae Heptapleurum heptaphyllum (ivy tree)",
+  "scientific_name": "Heptapleurum heptaphyllum",
+  "taxonomy": {
+    "kingdom": "Plantae",
+    "phylum": "Tracheophyta",
+    "class": "Magnoliopsida",
+    "order": "Apiales",
+    "family": "Araliaceae",
+    "genus": "Heptapleurum",
+    "species": "heptaphyllum"
+  },
+  "english_common_name": "ivy tree",
+  "family": "Araliaceae",
+  "global_description": "The plant has the silhouette of a radiating-leaved tree. The visible palette features green foliage and compact fruit clusters. Close views show its palmate compound leaves, several elongated leaflets, branched fruit stalks, and small round berries. The elongated leaflets radiate from one point at the end of the leaf stalk.",
+  "discriminative_attributes": [
+    "radiating-leaved tree",
+    "palmate compound leaves",
+    "several elongated leaflets",
+    "branched fruit stalks",
+    "small round berries"
+  ],
+  "part_details": {
+    "leaves": "palmate compound leaves",
+    "leaflets": "several elongated leaflets",
+    "fruit stems": "branched fruit stalks",
+    "fruits": "small round berries"
+  },
+  "spatial_relations": [
+    "The elongated leaflets radiate from one point at the end of the leaf stalk."
+  ],
+  "clip_prompt": "Plantae Tracheophyta Magnoliopsida Apiales Araliaceae Heptapleurum heptaphyllum (ivy tree)",
+  "visual_prompt": "Heptapleurum heptaphyllum, radiating-leaved tree, green foliage and compact fruit clusters, palmate compound leaves, several elongated leaflets, branched fruit stalks, small round berries",
+  "_metadata": {
+    "#vietnamese_name": "Chân chim lá tám",
+    "taxonomic_rank": "species",
+    "identification_status": "vernacular_match",
+    "gbif_taxon_key": 11047823
+  }
+}

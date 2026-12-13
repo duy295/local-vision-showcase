@@ -1,0 +1,40 @@
+{
+  "class_id": "00088",
+  "class_name": "Plantae Tracheophyta Magnoliopsida Laurales Lauraceae Caryodaphnopsis tonkinensis",
+  "scientific_name": "Caryodaphnopsis tonkinensis",
+  "taxonomy": {
+    "kingdom": "Plantae",
+    "phylum": "Tracheophyta",
+    "class": "Magnoliopsida",
+    "order": "Laurales",
+    "family": "Lauraceae",
+    "genus": "Caryodaphnopsis",
+    "species": "tonkinensis"
+  },
+  "family": "Lauraceae",
+  "global_description": "The plant has the silhouette of an elongated-leaved evergreen tree. The visible palette features green foliage with prominent basal veins. Close views show its opposite elongated leaves, strong veins near the leaf bases, persistent flower parts, and smooth fruits on firm bases. The elongated leaf blades emerge in opposing pairs on the twig.",
+  "discriminative_attributes": [
+    "elongated-leaved evergreen tree",
+    "opposite elongated leaves",
+    "strong veins near the leaf bases",
+    "persistent flower parts",
+    "smooth fruits on firm bases"
+  ],
+  "part_details": {
+    "leaves": "opposite elongated leaves",
+    "leaf veins": "strong veins near the leaf bases",
+    "fruit bases": "persistent flower parts",
+    "fruits": "smooth fruits on firm bases"
+  },
+  "spatial_relations": [
+    "The elongated leaf blades emerge in opposing pairs on the twig."
+  ],
+  "clip_prompt": "Plantae Tracheophyta Magnoliopsida Laurales Lauraceae Caryodaphnopsis tonkinensis",
+  "visual_prompt": "Caryodaphnopsis tonkinensis, elongated-leaved evergreen tree, green foliage with prominent basal veins, opposite elongated leaves, strong veins near the leaf bases, persistent flower parts, smooth fruits on firm bases",
+  "_metadata": {
+    "#vietnamese_name": "Cà lồ",
+    "taxonomic_rank": "species",
+    "identification_status": "vernacular_match",
+    "gbif_taxon_key": 4180033
+  }
+}

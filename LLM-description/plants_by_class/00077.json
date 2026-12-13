@@ -1,0 +1,40 @@
+{
+  "class_id": "00077",
+  "class_name": "Plantae Tracheophyta Magnoliopsida Fagales Juglandaceae Engelhardia spicata",
+  "scientific_name": "Engelhardia spicata",
+  "taxonomy": {
+    "kingdom": "Plantae",
+    "phylum": "Tracheophyta",
+    "class": "Magnoliopsida",
+    "order": "Fagales",
+    "family": "Juglandaceae",
+    "genus": "Engelhardia",
+    "species": "spicata"
+  },
+  "family": "Juglandaceae",
+  "global_description": "The plant has the silhouette of a pinnate-leaved tree. The visible palette features green foliage and dry pale bracts. Close views show its pinnate compound leaves, pointed leaflets, pendent strands of small nuts, and three-lobed dry bracts. A three-lobed bract lies beside each small nut on the strand.",
+  "discriminative_attributes": [
+    "pinnate-leaved tree",
+    "pinnate compound leaves",
+    "pointed leaflets",
+    "pendent strands of small nuts",
+    "three-lobed dry bracts"
+  ],
+  "part_details": {
+    "leaves": "pinnate compound leaves",
+    "leaflets": "pointed leaflets",
+    "fruit stalks": "pendent strands of small nuts",
+    "fruit bracts": "three-lobed dry bracts"
+  },
+  "spatial_relations": [
+    "A three-lobed bract lies beside each small nut on the strand."
+  ],
+  "clip_prompt": "Plantae Tracheophyta Magnoliopsida Fagales Juglandaceae Engelhardia spicata",
+  "visual_prompt": "Engelhardia spicata, pinnate-leaved tree, green foliage and dry pale bracts, pinnate compound leaves, pointed leaflets, pendent strands of small nuts, three-lobed dry bracts",
+  "_metadata": {
+    "#vietnamese_name": "Chẹo",
+    "taxonomic_rank": "species",
+    "identification_status": "vernacular_match",
+    "gbif_taxon_key": 7310512
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "class_id": "00083",
+  "class_name": "Plantae Tracheophyta Magnoliopsida Laurales Lauraceae Camphora officinarum (camphor laurel)",
+  "scientific_name": "Camphora officinarum",
+  "taxonomy": {
+    "kingdom": "Plantae",
+    "phylum": "Tracheophyta",
+    "class": "Magnoliopsida",
+    "order": "Laurales",
+    "family": "Lauraceae",
+    "genus": "Camphora",
+    "species": "officinarum"
+  },
+  "english_common_name": "camphor laurel",
+  "family": "Lauraceae",
+  "global_description": "The plant has the silhouette of a glossy broad-leaved evergreen tree. The visible palette features green foliage, pale flowers, and black fruits. Close views show its shiny oval leaf blades, three prominent basal veins, pale branched flower panicles, and round black fruits in small cups. Three strong veins diverge near the base of each leaf blade.",
+  "discriminative_attributes": [
+    "glossy broad-leaved evergreen tree",
+    "shiny oval leaf blades",
+    "three prominent basal veins",
+    "pale branched flower panicles",
+    "round black fruits in small cups"
+  ],
+  "part_details": {
+    "leaves": "shiny oval leaf blades",
+    "leaf veins": "three prominent basal veins",
+    "flowers": "pale branched flower panicles",
+    "fruits": "round black fruits in small cups"
+  },
+  "spatial_relations": [
+    "Three strong veins diverge near the base of each leaf blade."
+  ],
+  "clip_prompt": "Plantae Tracheophyta Magnoliopsida Laurales Lauraceae Camphora officinarum (camphor laurel)",
+  "visual_prompt": "Camphora officinarum, glossy broad-leaved evergreen tree, green foliage, pale flowers, black fruits, shiny oval leaf blades, three prominent basal veins, pale branched flower panicles, round black fruits in small cups",
+  "_metadata": {
+    "#vietnamese_name": "Long não",
+    "taxonomic_rank": "species",
+    "identification_status": "vernacular_match",
+    "gbif_taxon_key": 7357147
+  }
+}

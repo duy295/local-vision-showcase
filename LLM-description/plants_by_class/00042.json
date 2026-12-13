@@ -1,0 +1,40 @@
+{
+  "class_id": "00042",
+  "class_name": "Plantae Tracheophyta Magnoliopsida Fabales Fabaceae Lysidice rhodostegia",
+  "scientific_name": "Lysidice rhodostegia",
+  "taxonomy": {
+    "kingdom": "Plantae",
+    "phylum": "Tracheophyta",
+    "class": "Magnoliopsida",
+    "order": "Fabales",
+    "family": "Fabaceae",
+    "genus": "Lysidice",
+    "species": "rhodostegia"
+  },
+  "family": "Fabaceae",
+  "global_description": "The plant has the silhouette of a pinnate-leaved flowering tree. The visible palette features green foliage, red bracts, and flattened pods. Close views show its pinnate compound leaves, broad smooth-edged leaflet pairs, reddish bracts, and flat elongated pods. The reddish bracts surround the clustered flowers.",
+  "discriminative_attributes": [
+    "pinnate-leaved flowering tree",
+    "pinnate compound leaves",
+    "broad smooth-edged leaflet pairs",
+    "reddish bracts",
+    "flat elongated pods"
+  ],
+  "part_details": {
+    "leaves": "pinnate compound leaves",
+    "leaflets": "broad smooth-edged leaflet pairs",
+    "bracts": "reddish bracts",
+    "pods": "flat elongated pods"
+  },
+  "spatial_relations": [
+    "The reddish bracts surround the clustered flowers."
+  ],
+  "clip_prompt": "Plantae Tracheophyta Magnoliopsida Fabales Fabaceae Lysidice rhodostegia",
+  "visual_prompt": "Lysidice rhodostegia, pinnate-leaved flowering tree, green foliage, red bracts, flattened pods, pinnate compound leaves, broad smooth-edged leaflet pairs, reddish bracts, flat elongated pods",
+  "_metadata": {
+    "#vietnamese_name": "Mí",
+    "taxonomic_rank": "species",
+    "identification_status": "vernacular_match",
+    "gbif_taxon_key": 5354459
+  }
+}

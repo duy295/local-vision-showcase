@@ -1,0 +1,41 @@
+{
+  "class_id": "00143",
+  "class_name": "Plantae Tracheophyta Magnoliopsida Ericales Theaceae Schima wallichii (needlewood)",
+  "scientific_name": "Schima wallichii",
+  "taxonomy": {
+    "kingdom": "Plantae",
+    "phylum": "Tracheophyta",
+    "class": "Magnoliopsida",
+    "order": "Ericales",
+    "family": "Theaceae",
+    "genus": "Schima",
+    "species": "wallichii"
+  },
+  "english_common_name": "needlewood",
+  "family": "Theaceae",
+  "global_description": "The plant has the silhouette of an elongated-leaved evergreen tree. The visible palette features glossy green leaves, white petals, and gold stamens. Close views show its alternate elongated glossy leaves, five-petalled white flowers, golden stamens, and round woody capsules. Golden stamens form a central cluster inside five broad white petals.",
+  "discriminative_attributes": [
+    "elongated-leaved evergreen tree",
+    "alternate elongated glossy leaves",
+    "five-petalled white flowers",
+    "golden stamens",
+    "round woody capsules"
+  ],
+  "part_details": {
+    "leaves": "alternate elongated glossy leaves",
+    "flowers": "five-petalled white flowers",
+    "stamens": "golden stamens",
+    "capsules": "round woody capsules"
+  },
+  "spatial_relations": [
+    "Golden stamens form a central cluster inside five broad white petals."
+  ],
+  "clip_prompt": "Plantae Tracheophyta Magnoliopsida Ericales Theaceae Schima wallichii (needlewood)",
+  "visual_prompt": "Schima wallichii, elongated-leaved evergreen tree, glossy green leaves, white petals, gold stamens, alternate elongated glossy leaves, five-petalled white flowers, golden stamens, round woody capsules",
+  "_metadata": {
+    "#vietnamese_name": "Vối thuốc",
+    "taxonomic_rank": "species",
+    "identification_status": "vernacular_match",
+    "gbif_taxon_key": 7493943
+  }
+}

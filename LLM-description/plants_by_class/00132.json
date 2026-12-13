@@ -1,0 +1,38 @@
+{
+  "class_id": "00132",
+  "class_name": "Plantae Tracheophyta Magnoliopsida Sapindales Rutaceae",
+  "scientific_name": "Rutaceae",
+  "taxonomy": {
+    "kingdom": "Plantae",
+    "phylum": "Tracheophyta",
+    "class": "Magnoliopsida",
+    "order": "Sapindales",
+    "family": "Rutaceae"
+  },
+  "family": "Rutaceae",
+  "global_description": "The plant has the silhouette of a glossy-leaved woody citrus relative. The visible palette features green foliage and pale flowers. Close views show its glossy leaf blades, smooth foliage surfaces, small pale petals, and branched flower clusters. The small flowers cluster along the flowering branches.",
+  "discriminative_attributes": [
+    "glossy-leaved woody citrus relative",
+    "glossy leaf blades",
+    "smooth foliage surfaces",
+    "small pale petals",
+    "branched flower clusters"
+  ],
+  "part_details": {
+    "leaves": "glossy leaf blades",
+    "leaf surfaces": "smooth foliage surfaces",
+    "flowers": "small pale petals",
+    "flower clusters": "branched flower clusters"
+  },
+  "spatial_relations": [
+    "The small flowers cluster along the flowering branches."
+  ],
+  "clip_prompt": "Plantae Tracheophyta Magnoliopsida Sapindales Rutaceae",
+  "visual_prompt": "Rutaceae, glossy-leaved woody citrus relative, green foliage and pale flowers, glossy leaf blades, smooth foliage surfaces, small pale petals, branched flower clusters",
+  "_metadata": {
+    "#vietnamese_name": "Thôi chanh",
+    "taxonomic_rank": "family",
+    "identification_status": "unresolved_species",
+    "gbif_taxon_key": 2396
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "class_id": "00034",
+  "class_name": "Plantae Tracheophyta Magnoliopsida Fabales Fabaceae Bauhinia purpurea (butterfly orchid tree)",
+  "scientific_name": "Bauhinia purpurea",
+  "taxonomy": {
+    "kingdom": "Plantae",
+    "phylum": "Tracheophyta",
+    "class": "Magnoliopsida",
+    "order": "Fabales",
+    "family": "Fabaceae",
+    "genus": "Bauhinia",
+    "species": "purpurea"
+  },
+  "english_common_name": "butterfly orchid tree",
+  "family": "Fabaceae",
+  "global_description": "The plant has the silhouette of a two-lobed-leaved flowering tree. The visible palette features green foliage and purple-magenta flowers. Close views show its deeply notched two-lobed leaves, purple to magenta orchidlike blossoms, narrow tapered petals, and long flattened pods. A deep notch separates the two halves of each leaf blade.",
+  "discriminative_attributes": [
+    "two-lobed-leaved flowering tree",
+    "deeply notched two-lobed leaves",
+    "purple to magenta orchidlike blossoms",
+    "narrow tapered petals",
+    "long flattened pods"
+  ],
+  "part_details": {
+    "leaves": "deeply notched two-lobed leaves",
+    "flowers": "purple to magenta orchidlike blossoms",
+    "petals": "narrow tapered petals",
+    "pods": "long flattened pods"
+  },
+  "spatial_relations": [
+    "A deep notch separates the two halves of each leaf blade."
+  ],
+  "clip_prompt": "Plantae Tracheophyta Magnoliopsida Fabales Fabaceae Bauhinia purpurea (butterfly orchid tree)",
+  "visual_prompt": "Bauhinia purpurea, two-lobed-leaved flowering tree, green foliage and purple-magenta flowers, deeply notched two-lobed leaves, purple to magenta orchidlike blossoms, narrow tapered petals, long flattened pods",
+  "_metadata": {
+    "#vietnamese_name": "Móng bò đỏ (ban đỏ)",
+    "taxonomic_rank": "species",
+    "identification_status": "vernacular_match",
+    "gbif_taxon_key": 2953871
+  }
+}

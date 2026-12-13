@@ -1,0 +1,41 @@
+{
+  "class_id": "00121",
+  "class_name": "Plantae Tracheophyta Magnoliopsida Myrtales Myrtaceae Syzygium nervosum (Daly River satin-ash)",
+  "scientific_name": "Syzygium nervosum",
+  "taxonomy": {
+    "kingdom": "Plantae",
+    "phylum": "Tracheophyta",
+    "class": "Magnoliopsida",
+    "order": "Myrtales",
+    "family": "Myrtaceae",
+    "genus": "Syzygium",
+    "species": "nervosum"
+  },
+  "english_common_name": "Daly River satin-ash",
+  "family": "Myrtaceae",
+  "global_description": "The plant has the silhouette of a glossy-leaved flowering tree. The visible palette features green foliage, pale flowers, and dark berries. Close views show its opposite glossy pointed leaves, branched clusters of pale flowers, numerous fine pale stamens, and small dark rounded berries. Many fine stamens cluster at the center of each pale flower.",
+  "discriminative_attributes": [
+    "glossy-leaved flowering tree",
+    "opposite glossy pointed leaves",
+    "branched clusters of pale flowers",
+    "numerous fine pale stamens",
+    "small dark rounded berries"
+  ],
+  "part_details": {
+    "leaves": "opposite glossy pointed leaves",
+    "flowers": "branched clusters of pale flowers",
+    "stamens": "numerous fine pale stamens",
+    "fruits": "small dark rounded berries"
+  },
+  "spatial_relations": [
+    "Many fine stamens cluster at the center of each pale flower."
+  ],
+  "clip_prompt": "Plantae Tracheophyta Magnoliopsida Myrtales Myrtaceae Syzygium nervosum (Daly River satin-ash)",
+  "visual_prompt": "Syzygium nervosum, glossy-leaved flowering tree, green foliage, pale flowers, dark berries, opposite glossy pointed leaves, branched clusters of pale flowers, numerous fine pale stamens, small dark rounded berries",
+  "_metadata": {
+    "#vietnamese_name": "Vối",
+    "taxonomic_rank": "species",
+    "identification_status": "vernacular_match",
+    "gbif_taxon_key": 3184115
+  }
+}

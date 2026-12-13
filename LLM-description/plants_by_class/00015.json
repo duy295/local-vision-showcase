@@ -1,0 +1,41 @@
+{
+  "class_id": "00015",
+  "class_name": "Plantae Tracheophyta Magnoliopsida Sapindales Anacardiaceae Choerospondias axillaris (Nepali hog-plum)",
+  "scientific_name": "Choerospondias axillaris",
+  "taxonomy": {
+    "kingdom": "Plantae",
+    "phylum": "Tracheophyta",
+    "class": "Magnoliopsida",
+    "order": "Sapindales",
+    "family": "Anacardiaceae",
+    "genus": "Choerospondias",
+    "species": "axillaris"
+  },
+  "english_common_name": "Nepali hog-plum",
+  "family": "Anacardiaceae",
+  "global_description": "The plant has the silhouette of a pinnate-leaved tree. The visible palette features green foliage and yellow fruit skin. Close views show its pointed pinnate leaflets, small oval yellow drupes, smooth outer fruit surface, and hard pitted stones. The pitted stone lies inside the oval fruit.",
+  "discriminative_attributes": [
+    "pinnate-leaved tree",
+    "pointed pinnate leaflets",
+    "small oval yellow drupes",
+    "smooth outer fruit surface",
+    "hard pitted stones"
+  ],
+  "part_details": {
+    "leaflets": "pointed pinnate leaflets",
+    "fruits": "small oval yellow drupes",
+    "fruit skin": "smooth outer fruit surface",
+    "fruit stones": "hard pitted stones"
+  },
+  "spatial_relations": [
+    "The pitted stone lies inside the oval fruit."
+  ],
+  "clip_prompt": "Plantae Tracheophyta Magnoliopsida Sapindales Anacardiaceae Choerospondias axillaris (Nepali hog-plum)",
+  "visual_prompt": "Choerospondias axillaris, pinnate-leaved tree, green foliage and yellow fruit skin, pointed pinnate leaflets, small oval yellow drupes, smooth outer fruit surface, hard pitted stones",
+  "_metadata": {
+    "#vietnamese_name": "Xoan nhừ",
+    "taxonomic_rank": "species",
+    "identification_status": "vernacular_match",
+    "gbif_taxon_key": 3661517
+  }
+}

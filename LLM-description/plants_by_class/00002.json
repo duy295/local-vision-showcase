@@ -1,0 +1,39 @@
+{
+  "class_id": "00002",
+  "class_name": "Plantae Tracheophyta Pinopsida Pinales Cupressaceae Cupressus",
+  "scientific_name": "Cupressus",
+  "taxonomy": {
+    "kingdom": "Plantae",
+    "phylum": "Tracheophyta",
+    "class": "Pinopsida",
+    "order": "Pinales",
+    "family": "Cupressaceae",
+    "genus": "Cupressus"
+  },
+  "family": "Cupressaceae",
+  "global_description": "The plant has the silhouette of a finely branched evergreen conifer. The visible palette features green shoots and brown cones. Close views show its fine feathery sprays, tight overlapping scale leaves, small globe-shaped cones, and hard shield-shaped cone scales. The small scales lie close against the slender shoots.",
+  "discriminative_attributes": [
+    "finely branched evergreen conifer",
+    "fine feathery sprays",
+    "tight overlapping scale leaves",
+    "small globe-shaped cones",
+    "hard shield-shaped cone scales"
+  ],
+  "part_details": {
+    "sprays": "fine feathery sprays",
+    "leaves": "tight overlapping scale leaves",
+    "cones": "small globe-shaped cones",
+    "cone scales": "hard shield-shaped cone scales"
+  },
+  "spatial_relations": [
+    "The small scales lie close against the slender shoots."
+  ],
+  "clip_prompt": "Plantae Tracheophyta Pinopsida Pinales Cupressaceae Cupressus",
+  "visual_prompt": "Cupressus, finely branched evergreen conifer, green shoots and brown cones, fine feathery sprays, tight overlapping scale leaves, small globe-shaped cones, hard shield-shaped cone scales",
+  "_metadata": {
+    "#vietnamese_name": "Hoàng đàn",
+    "taxonomic_rank": "genus",
+    "identification_status": "unresolved_species",
+    "gbif_taxon_key": 10225588
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "class_id": "00120",
+  "class_name": "Plantae Tracheophyta Magnoliopsida Magnoliales Myristicaceae Knema globularia",
+  "scientific_name": "Knema globularia",
+  "taxonomy": {
+    "kingdom": "Plantae",
+    "phylum": "Tracheophyta",
+    "class": "Magnoliopsida",
+    "order": "Magnoliales",
+    "family": "Myristicaceae",
+    "genus": "Knema",
+    "species": "globularia"
+  },
+  "family": "Myristicaceae",
+  "global_description": "The plant has the silhouette of a narrow-leaved evergreen tree. The visible palette features green leaves, pale undersides, and red seed arils. Close views show its narrow leaves with smooth edges, pale lower surfaces, small twig-side flower clusters, and round split fruits with red arils. The red aril is exposed between the two sides of a split fruit.",
+  "discriminative_attributes": [
+    "narrow-leaved evergreen tree",
+    "narrow leaves with smooth edges",
+    "pale lower surfaces",
+    "small twig-side flower clusters",
+    "round split fruits with red arils"
+  ],
+  "part_details": {
+    "leaves": "narrow leaves with smooth edges",
+    "leaf undersides": "pale lower surfaces",
+    "flowers": "small twig-side flower clusters",
+    "fruits": "round split fruits with red arils"
+  },
+  "spatial_relations": [
+    "The red aril is exposed between the two sides of a split fruit."
+  ],
+  "clip_prompt": "Plantae Tracheophyta Magnoliopsida Magnoliales Myristicaceae Knema globularia",
+  "visual_prompt": "Knema globularia, narrow-leaved evergreen tree, green leaves, pale undersides, red seed arils, narrow leaves with smooth edges, pale lower surfaces, small twig-side flower clusters, round split fruits with red arils",
+  "_metadata": {
+    "#vietnamese_name": "Máu chó lá bé",
+    "taxonomic_rank": "species",
+    "identification_status": "vernacular_match",
+    "gbif_taxon_key": 3743505
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "class_id": "00041",
+  "class_name": "Plantae Tracheophyta Magnoliopsida Fabales Fabaceae Gleditsia australis",
+  "scientific_name": "Gleditsia australis",
+  "taxonomy": {
+    "kingdom": "Plantae",
+    "phylum": "Tracheophyta",
+    "class": "Magnoliopsida",
+    "order": "Fabales",
+    "family": "Fabaceae",
+    "genus": "Gleditsia",
+    "species": "australis"
+  },
+  "family": "Fabaceae",
+  "global_description": "The plant has the silhouette of a thorny pinnate-leaved tree. The visible palette features green leaflets, and dark pods and rough brown bark. Close views show its large branched thorns, small oblong leaflets, pinnate compound leaves, and long dark flattened pods. The woody thorns project outward from the trunk.",
+  "discriminative_attributes": [
+    "thorny pinnate-leaved tree",
+    "large branched thorns",
+    "small oblong leaflets",
+    "pinnate compound leaves",
+    "long dark flattened pods"
+  ],
+  "part_details": {
+    "trunk thorns": "large branched thorns",
+    "leaflets": "small oblong leaflets",
+    "leaves": "pinnate compound leaves",
+    "pods": "long dark flattened pods"
+  },
+  "spatial_relations": [
+    "The woody thorns project outward from the trunk."
+  ],
+  "clip_prompt": "Plantae Tracheophyta Magnoliopsida Fabales Fabaceae Gleditsia australis",
+  "visual_prompt": "Gleditsia australis, thorny pinnate-leaved tree, green leaflets, dark pods and rough brown bark, large branched thorns, small oblong leaflets, pinnate compound leaves, long dark flattened pods",
+  "_metadata": {
+    "#vietnamese_name": "Bồ kết",
+    "taxonomic_rank": "species",
+    "identification_status": "vernacular_match",
+    "gbif_taxon_key": 2959479
+  }
+}

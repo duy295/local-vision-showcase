@@ -1,0 +1,41 @@
+{
+  "class_id": "00065",
+  "class_name": "Plantae Tracheophyta Magnoliopsida Malpighiales Euphorbiaceae Triadica cochinchinensis (mountain tallow)",
+  "scientific_name": "Triadica cochinchinensis",
+  "taxonomy": {
+    "kingdom": "Plantae",
+    "phylum": "Tracheophyta",
+    "class": "Magnoliopsida",
+    "order": "Malpighiales",
+    "family": "Euphorbiaceae",
+    "genus": "Triadica",
+    "species": "cochinchinensis"
+  },
+  "english_common_name": "mountain tallow",
+  "family": "Euphorbiaceae",
+  "global_description": "The plant has the silhouette of an elliptic-leaved tree. The visible palette features green foliage and pale exposed seeds. Close views show its alternate elliptic leaf blades, fine leaf stalks, slender upright flower spikes, and lobed capsules with pale seeds. Pale seeds are visible between the opened lobes of the capsule.",
+  "discriminative_attributes": [
+    "elliptic-leaved tree",
+    "alternate elliptic leaf blades",
+    "fine leaf stalks",
+    "slender upright flower spikes",
+    "lobed capsules with pale seeds"
+  ],
+  "part_details": {
+    "leaves": "alternate elliptic leaf blades",
+    "leaf stalks": "fine leaf stalks",
+    "flower spikes": "slender upright flower spikes",
+    "fruits": "lobed capsules with pale seeds"
+  },
+  "spatial_relations": [
+    "Pale seeds are visible between the opened lobes of the capsule."
+  ],
+  "clip_prompt": "Plantae Tracheophyta Magnoliopsida Malpighiales Euphorbiaceae Triadica cochinchinensis (mountain tallow)",
+  "visual_prompt": "Triadica cochinchinensis, elliptic-leaved tree, green foliage and pale exposed seeds, alternate elliptic leaf blades, fine leaf stalks, slender upright flower spikes, lobed capsules with pale seeds",
+  "_metadata": {
+    "#vietnamese_name": "Sòi tía",
+    "taxonomic_rank": "species",
+    "identification_status": "vernacular_match",
+    "gbif_taxon_key": 3054385
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "class_id": "00058",
+  "class_name": "Plantae Tracheophyta Magnoliopsida Malpighiales Phyllanthaceae Antidesma montanum",
+  "scientific_name": "Antidesma montanum",
+  "taxonomy": {
+    "kingdom": "Plantae",
+    "phylum": "Tracheophyta",
+    "class": "Magnoliopsida",
+    "order": "Malpighiales",
+    "family": "Phyllanthaceae",
+    "genus": "Antidesma",
+    "species": "montanum"
+  },
+  "family": "Phyllanthaceae",
+  "global_description": "The plant has the silhouette of an elliptic-leaved woody plant. The visible palette features green leaves and red to purple-black berries. Close views show its alternate elliptic leaves, smooth entire leaf edges, slender hanging fruit racemes, and small red to dark purple fruits. The small fruits line the hanging raceme.",
+  "discriminative_attributes": [
+    "elliptic-leaved woody plant",
+    "alternate elliptic leaves",
+    "smooth entire leaf edges",
+    "slender hanging fruit racemes",
+    "small red to dark purple fruits"
+  ],
+  "part_details": {
+    "leaves": "alternate elliptic leaves",
+    "leaf margins": "smooth entire leaf edges",
+    "fruit stalks": "slender hanging fruit racemes",
+    "fruits": "small red to dark purple fruits"
+  },
+  "spatial_relations": [
+    "The small fruits line the hanging raceme."
+  ],
+  "clip_prompt": "Plantae Tracheophyta Magnoliopsida Malpighiales Phyllanthaceae Antidesma montanum",
+  "visual_prompt": "Antidesma montanum, elliptic-leaved woody plant, green leaves and red to purple-black berries, alternate elliptic leaves, smooth entire leaf edges, slender hanging fruit racemes, small red to dark purple fruits",
+  "_metadata": {
+    "#vietnamese_name": "Chòi mòi núi",
+    "taxonomic_rank": "species",
+    "identification_status": "vernacular_match",
+    "gbif_taxon_key": 3076595
+  }
+}

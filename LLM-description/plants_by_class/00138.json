@@ -1,0 +1,41 @@
+{
+  "class_id": "00138",
+  "class_name": "Plantae Tracheophyta Magnoliopsida Malvales Malvaceae Sterculia lanceolata (lance-leaved sterculia)",
+  "scientific_name": "Sterculia lanceolata",
+  "taxonomy": {
+    "kingdom": "Plantae",
+    "phylum": "Tracheophyta",
+    "class": "Magnoliopsida",
+    "order": "Malvales",
+    "family": "Malvaceae",
+    "genus": "Sterculia",
+    "species": "lanceolata"
+  },
+  "english_common_name": "lance-leaved sterculia",
+  "family": "Malvaceae",
+  "global_description": "The plant has the silhouette of an elongated-leaved fruiting tree. The visible palette features green foliage, red follicles, and dark seeds. Close views show its elongated simple leaves, boat-shaped red follicles, open red fruit valves, and dark contrasting seeds. The dark seeds sit inside the open red boat-shaped follicles.",
+  "discriminative_attributes": [
+    "elongated-leaved fruiting tree",
+    "elongated simple leaves",
+    "boat-shaped red follicles",
+    "open red fruit valves",
+    "dark contrasting seeds"
+  ],
+  "part_details": {
+    "leaves": "elongated simple leaves",
+    "follicles": "boat-shaped red follicles",
+    "pod interiors": "open red fruit valves",
+    "seeds": "dark contrasting seeds"
+  },
+  "spatial_relations": [
+    "The dark seeds sit inside the open red boat-shaped follicles."
+  ],
+  "clip_prompt": "Plantae Tracheophyta Magnoliopsida Malvales Malvaceae Sterculia lanceolata (lance-leaved sterculia)",
+  "visual_prompt": "Sterculia lanceolata, elongated-leaved fruiting tree, green foliage, red follicles, dark seeds, elongated simple leaves, boat-shaped red follicles, open red fruit valves, dark contrasting seeds",
+  "_metadata": {
+    "#vietnamese_name": "Sảng nhung",
+    "taxonomic_rank": "species",
+    "identification_status": "vernacular_match",
+    "gbif_taxon_key": 6029583
+  }
+}

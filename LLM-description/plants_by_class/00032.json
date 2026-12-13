@@ -1,0 +1,41 @@
+{
+  "class_id": "00032",
+  "class_name": "Plantae Tracheophyta Magnoliopsida Sapindales Burseraceae Canarium pimela (Chinese black olive)",
+  "scientific_name": "Canarium pimela",
+  "taxonomy": {
+    "kingdom": "Plantae",
+    "phylum": "Tracheophyta",
+    "class": "Magnoliopsida",
+    "order": "Sapindales",
+    "family": "Burseraceae",
+    "genus": "Canarium",
+    "species": "pimela"
+  },
+  "english_common_name": "Chinese black olive",
+  "family": "Burseraceae",
+  "global_description": "The plant has the silhouette of a pinnate-leaved tree. The visible palette features glossy green leaves and purple-black ripe fruit. Close views show its shiny compound leaves, pointed leaflets, green oblong drupes, and dark purple to black drupes. The oblong drupes are grouped on branched fruit stalks.",
+  "discriminative_attributes": [
+    "pinnate-leaved tree",
+    "shiny compound leaves",
+    "pointed leaflets",
+    "green oblong drupes",
+    "dark purple to black drupes"
+  ],
+  "part_details": {
+    "leaves": "shiny compound leaves",
+    "leaflets": "pointed leaflets",
+    "young fruits": "green oblong drupes",
+    "ripe fruits": "dark purple to black drupes"
+  },
+  "spatial_relations": [
+    "The oblong drupes are grouped on branched fruit stalks."
+  ],
+  "clip_prompt": "Plantae Tracheophyta Magnoliopsida Sapindales Burseraceae Canarium pimela (Chinese black olive)",
+  "visual_prompt": "Canarium pimela, pinnate-leaved tree, glossy green leaves and purple-black ripe fruit, shiny compound leaves, pointed leaflets, green oblong drupes, dark purple to black drupes",
+  "_metadata": {
+    "#vietnamese_name": "Trám đen",
+    "taxonomic_rank": "species",
+    "identification_status": "vernacular_match",
+    "gbif_taxon_key": 5421347
+  }
+}

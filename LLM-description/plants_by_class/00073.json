@@ -1,0 +1,40 @@
+{
+  "class_id": "00073",
+  "class_name": "Plantae Tracheophyta Magnoliopsida Fagales Fagaceae Castanopsis boisii",
+  "scientific_name": "Castanopsis boisii",
+  "taxonomy": {
+    "kingdom": "Plantae",
+    "phylum": "Tracheophyta",
+    "class": "Magnoliopsida",
+    "order": "Fagales",
+    "family": "Fagaceae",
+    "genus": "Castanopsis",
+    "species": "boisii"
+  },
+  "family": "Fagaceae",
+  "global_description": "The plant has the silhouette of a simple-leaved nut-bearing tree. The visible palette features green foliage and brown spiny cupules. Close views show its simple pointed leaves, tapered leaf tips, spiny nut cupules, and smooth chestnutlike nuts. The smooth nut lies partly enclosed by the prickly cupule.",
+  "discriminative_attributes": [
+    "simple-leaved nut-bearing tree",
+    "simple pointed leaves",
+    "tapered leaf tips",
+    "spiny nut cupules",
+    "smooth chestnutlike nuts"
+  ],
+  "part_details": {
+    "leaves": "simple pointed leaves",
+    "leaf tips": "tapered leaf tips",
+    "cupules": "spiny nut cupules",
+    "nuts": "smooth chestnutlike nuts"
+  },
+  "spatial_relations": [
+    "The smooth nut lies partly enclosed by the prickly cupule."
+  ],
+  "clip_prompt": "Plantae Tracheophyta Magnoliopsida Fagales Fagaceae Castanopsis boisii",
+  "visual_prompt": "Castanopsis boisii, simple-leaved nut-bearing tree, green foliage and brown spiny cupules, simple pointed leaves, tapered leaf tips, spiny nut cupules, smooth chestnutlike nuts",
+  "_metadata": {
+    "#vietnamese_name": "Dẻ ăn hạt",
+    "taxonomic_rank": "species",
+    "identification_status": "provisional_species",
+    "gbif_taxon_key": 5333073
+  }
+}

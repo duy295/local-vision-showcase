@@ -1,0 +1,41 @@
+{
+  "class_id": "00078",
+  "class_name": "Plantae Tracheophyta Magnoliopsida Fagales Juglandaceae Engelhardia roxburghiana (golden Malay beam)",
+  "scientific_name": "Engelhardia roxburghiana",
+  "taxonomy": {
+    "kingdom": "Plantae",
+    "phylum": "Tracheophyta",
+    "class": "Magnoliopsida",
+    "order": "Fagales",
+    "family": "Juglandaceae",
+    "genus": "Engelhardia",
+    "species": "roxburghiana"
+  },
+  "english_common_name": "golden Malay beam",
+  "family": "Juglandaceae",
+  "global_description": "The plant has the silhouette of a pinnate-leaved canopy tree. The visible palette features green narrow leaflets and brown papery fruit wings. Close views show its pinnate compound leaves, narrow smooth-edged leaflets, long hanging nut clusters, and broad three-lobed wings. The winged nuts are arranged along a drooping stalk.",
+  "discriminative_attributes": [
+    "pinnate-leaved canopy tree",
+    "pinnate compound leaves",
+    "narrow smooth-edged leaflets",
+    "long hanging nut clusters",
+    "broad three-lobed wings"
+  ],
+  "part_details": {
+    "leaves": "pinnate compound leaves",
+    "leaflets": "narrow smooth-edged leaflets",
+    "fruit clusters": "long hanging nut clusters",
+    "fruit wings": "broad three-lobed wings"
+  },
+  "spatial_relations": [
+    "The winged nuts are arranged along a drooping stalk."
+  ],
+  "clip_prompt": "Plantae Tracheophyta Magnoliopsida Fagales Juglandaceae Engelhardia roxburghiana (golden Malay beam)",
+  "visual_prompt": "Engelhardia roxburghiana, pinnate-leaved canopy tree, green narrow leaflets and brown papery fruit wings, pinnate compound leaves, narrow smooth-edged leaflets, long hanging nut clusters, broad three-lobed wings",
+  "_metadata": {
+    "#vietnamese_name": "Cơi",
+    "taxonomic_rank": "species",
+    "identification_status": "vernacular_match",
+    "gbif_taxon_key": 8413198
+  }
+}

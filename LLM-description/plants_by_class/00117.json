@@ -1,0 +1,41 @@
+{
+  "class_id": "00117",
+  "class_name": "Plantae Tracheophyta Magnoliopsida Rosales Moraceae Ficus elastica (Indian rubber tree)",
+  "scientific_name": "Ficus elastica",
+  "taxonomy": {
+    "kingdom": "Plantae",
+    "phylum": "Tracheophyta",
+    "class": "Magnoliopsida",
+    "order": "Rosales",
+    "family": "Moraceae",
+    "genus": "Ficus",
+    "species": "elastica"
+  },
+  "english_common_name": "Indian rubber tree",
+  "family": "Moraceae",
+  "global_description": "The plant has the silhouette of a large glossy-leaved fig tree. The visible palette features dark green leaves, red sheaths, and gray-brown roots. Close views show its very large thick glossy leaves, red pointed leaf sheaths, spreading woody branch structure, and descending aerial roots. A pointed red sheath encloses each emerging leaf.",
+  "discriminative_attributes": [
+    "large glossy-leaved fig tree",
+    "very large thick glossy leaves",
+    "red pointed leaf sheaths",
+    "spreading woody branch structure",
+    "descending aerial roots"
+  ],
+  "part_details": {
+    "leaves": "very large thick glossy leaves",
+    "new shoots": "red pointed leaf sheaths",
+    "trunk": "spreading woody branch structure",
+    "aerial roots": "descending aerial roots"
+  },
+  "spatial_relations": [
+    "A pointed red sheath encloses each emerging leaf."
+  ],
+  "clip_prompt": "Plantae Tracheophyta Magnoliopsida Rosales Moraceae Ficus elastica (Indian rubber tree)",
+  "visual_prompt": "Ficus elastica, large glossy-leaved fig tree, dark green leaves, red sheaths, gray-brown roots, very large thick glossy leaves, red pointed leaf sheaths, spreading woody branch structure, descending aerial roots",
+  "_metadata": {
+    "#vietnamese_name": "Đa búp đỏ",
+    "taxonomic_rank": "species",
+    "identification_status": "vernacular_match",
+    "gbif_taxon_key": 7835333
+  }
+}

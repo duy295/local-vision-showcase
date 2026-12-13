@@ -1,0 +1,40 @@
+{
+  "class_id": "00140",
+  "class_name": "Plantae Tracheophyta Magnoliopsida Malvales Malvaceae Pterospermum truncatolobatum",
+  "scientific_name": "Pterospermum truncatolobatum",
+  "taxonomy": {
+    "kingdom": "Plantae",
+    "phylum": "Tracheophyta",
+    "class": "Magnoliopsida",
+    "order": "Malvales",
+    "family": "Malvaceae",
+    "genus": "Pterospermum",
+    "species": "truncatolobatum"
+  },
+  "family": "Malvaceae",
+  "global_description": "The plant has the silhouette of a broad truncate-leaved tree. The visible palette features green upper leaves, pale felted undersides, and woody fruits. Close views show its broad squared-off or shallow-lobed leaves, truncate leaf outlines, pale felted undersides, and hard splitting capsules. The pale felted surface is visible on the underside of the broad blade.",
+  "discriminative_attributes": [
+    "broad truncate-leaved tree",
+    "broad squared-off or shallow-lobed leaves",
+    "truncate leaf outlines",
+    "pale felted undersides",
+    "hard splitting capsules"
+  ],
+  "part_details": {
+    "leaves": "broad squared-off or shallow-lobed leaves",
+    "leaf tips": "truncate leaf outlines",
+    "leaf undersides": "pale felted undersides",
+    "capsules": "hard splitting capsules"
+  },
+  "spatial_relations": [
+    "The pale felted surface is visible on the underside of the broad blade."
+  ],
+  "clip_prompt": "Plantae Tracheophyta Magnoliopsida Malvales Malvaceae Pterospermum truncatolobatum",
+  "visual_prompt": "Pterospermum truncatolobatum, broad truncate-leaved tree, green upper leaves, pale felted undersides, woody fruits, broad squared-off or shallow-lobed leaves, truncate leaf outlines, pale felted undersides, hard splitting capsules",
+  "_metadata": {
+    "#vietnamese_name": "Lòng mang cụt",
+    "taxonomic_rank": "species",
+    "identification_status": "vernacular_match",
+    "gbif_taxon_key": 8186593
+  }
+}

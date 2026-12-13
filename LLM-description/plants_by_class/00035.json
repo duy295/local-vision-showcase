@@ -1,0 +1,41 @@
+{
+  "class_id": "00035",
+  "class_name": "Plantae Tracheophyta Magnoliopsida Fabales Fabaceae Cassia fistula (golden shower tree)",
+  "scientific_name": "Cassia fistula",
+  "taxonomy": {
+    "kingdom": "Plantae",
+    "phylum": "Tracheophyta",
+    "class": "Magnoliopsida",
+    "order": "Fabales",
+    "family": "Fabaceae",
+    "genus": "Cassia",
+    "species": "fistula"
+  },
+  "english_common_name": "golden shower tree",
+  "family": "Fabaceae",
+  "global_description": "The plant has the silhouette of a flowering pinnate-leaved tree. The visible palette features green foliage, bright yellow flowers, and dark pods. Close views show its pinnate compound leaves, bright yellow five-petalled flowers, long drooping flower clusters, and long cylindrical dark pods. The yellow flowers hang in long racemes among the pinnate leaves.",
+  "discriminative_attributes": [
+    "flowering pinnate-leaved tree",
+    "pinnate compound leaves",
+    "bright yellow five-petalled flowers",
+    "long drooping flower clusters",
+    "long cylindrical dark pods"
+  ],
+  "part_details": {
+    "leaves": "pinnate compound leaves",
+    "flowers": "bright yellow five-petalled flowers",
+    "racemes": "long drooping flower clusters",
+    "pods": "long cylindrical dark pods"
+  },
+  "spatial_relations": [
+    "The yellow flowers hang in long racemes among the pinnate leaves."
+  ],
+  "clip_prompt": "Plantae Tracheophyta Magnoliopsida Fabales Fabaceae Cassia fistula (golden shower tree)",
+  "visual_prompt": "Cassia fistula, flowering pinnate-leaved tree, green foliage, bright yellow flowers, dark pods, pinnate compound leaves, bright yellow five-petalled flowers, long drooping flower clusters, long cylindrical dark pods",
+  "_metadata": {
+    "#vietnamese_name": "Muồng hoàng yến",
+    "taxonomic_rank": "species",
+    "identification_status": "vernacular_match",
+    "gbif_taxon_key": 5357108
+  }
+}

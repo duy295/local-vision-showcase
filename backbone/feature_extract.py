@@ -4,11 +4,12 @@ import torch.nn as nn
 import torchvision.models as models
 
 class HybridResNetBackbone(nn.Module):
-    def __init__(self, output_dim=512):
+    def __init__(self, output_dim=512, pretrained=True):
         super(HybridResNetBackbone, self).__init__()
         
         # Load ResNet50
-        resnet = models.resnet50(pretrained=True)
+        resnet = models.resnet50(
+            weights=models.ResNet50_Weights.IMAGENET1K_V1 if pretrained else None)
         # Bỏ lớp FC cuối, giữ lại đến Average Pool -> ra vector 2048
         self.backbone = nn.Sequential(*list(resnet.children())[:-1])
          # ❄️ FREEZE toàn bộ ResNet

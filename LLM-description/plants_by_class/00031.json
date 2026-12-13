@@ -1,0 +1,40 @@
+{
+  "class_id": "00031",
+  "class_name": "Plantae Tracheophyta Magnoliopsida Sapindales Burseraceae Canarium parvum",
+  "scientific_name": "Canarium parvum",
+  "taxonomy": {
+    "kingdom": "Plantae",
+    "phylum": "Tracheophyta",
+    "class": "Magnoliopsida",
+    "order": "Sapindales",
+    "family": "Burseraceae",
+    "genus": "Canarium",
+    "species": "parvum"
+  },
+  "family": "Burseraceae",
+  "global_description": "The plant has the silhouette of a pinnate-leaved tree. The visible palette features green leathery foliage and smooth fruit skins. Close views show its pinnate compound leaves, paired pointed leathery leaflets, small elongated drupes, and clusters of smooth drupes. The leaflets are paired along the axis of each compound leaf.",
+  "discriminative_attributes": [
+    "pinnate-leaved tree",
+    "pinnate compound leaves",
+    "paired pointed leathery leaflets",
+    "small elongated drupes",
+    "clusters of smooth drupes"
+  ],
+  "part_details": {
+    "leaf form": "pinnate compound leaves",
+    "leaflets": "paired pointed leathery leaflets",
+    "fruit shape": "small elongated drupes",
+    "fruit clusters": "clusters of smooth drupes"
+  },
+  "spatial_relations": [
+    "The leaflets are paired along the axis of each compound leaf."
+  ],
+  "clip_prompt": "Plantae Tracheophyta Magnoliopsida Sapindales Burseraceae Canarium parvum",
+  "visual_prompt": "Canarium parvum, pinnate-leaved tree, green leathery foliage and smooth fruit skins, pinnate compound leaves, paired pointed leathery leaflets, small elongated drupes, clusters of smooth drupes",
+  "_metadata": {
+    "#vietnamese_name": "Trám chim",
+    "taxonomic_rank": "species",
+    "identification_status": "vernacular_match",
+    "gbif_taxon_key": 5636073
+  }
+}

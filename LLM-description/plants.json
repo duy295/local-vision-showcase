@@ -1,0 +1,4320 @@
+{
+  "00001": {
+    "vietnamese_name": "Pơ mu",
+    "english_name": "Vietnamese golden cypress",
+    "scientific_name": "Fokienia hodginsii",
+    "taxonomic_rank": "species",
+    "genus": "Fokienia",
+    "family": "Cupressaceae",
+    "family_english_name": "cypress family",
+    "identification_status": "vernacular_match",
+    "description": "Flattened sprays of overlapping scale leaves have pale markings beneath; small rounded woody cones.",
+    "prompts": [
+      "A photograph of Fokienia hodginsii, Vietnamese golden cypress, in the family Cupressaceae.",
+      "A botanical photograph of Fokienia hodginsii. Flattened sprays of overlapping scale leaves have pale markings beneath; small rounded woody cones."
+    ],
+    "scientific_synonyms": [
+      "Chamaecyparis hodginsii"
+    ],
+    "taxonomy": {
+      "kingdom": "Plantae",
+      "phylum": "Tracheophyta",
+      "class": "Pinopsida",
+      "order": "Pinales",
+      "family": "Cupressaceae",
+      "genus": "Fokienia",
+      "species": "hodginsii"
+    },
+    "english_common_name": "Fujian cypress",
+    "bioclip_name": "Plantae Tracheophyta Pinopsida Pinales Cupressaceae Fokienia hodginsii (Fujian cypress)",
+    "gbif_taxon_key": 2684887
+  },
+  "00002": {
+    "vietnamese_name": "Hoàng đàn",
+    "english_name": "Cypress",
+    "scientific_name": "Cupressus",
+    "taxonomic_rank": "genus",
+    "genus": "Cupressus",
+    "family": "Cupressaceae",
+    "family_english_name": "cypress family",
+    "identification_status": "unresolved_species",
+    "description": "Fine branching sprays of overlapping scale leaves and small globose woody cones with shield-shaped scales.",
+    "prompts": [
+      "A photograph of Cupressus, Cypress, in the family Cupressaceae.",
+      "A botanical photograph of Cupressus. Fine branching sprays of overlapping scale leaves and small globose woody cones with shield-shaped scales."
+    ],
+    "other_taxa_reported_for_label": [
+      "Cupressus tonkinensis",
+      "Cupressus torulosa",
+      "Cupressus funebris"
+    ],
+    "taxonomy": {
+      "kingdom": "Plantae",
+      "phylum": "Tracheophyta",
+      "class": "Pinopsida",
+      "order": "Pinales",
+      "family": "Cupressaceae",
+      "genus": "Cupressus"
+    },
+    "bioclip_name": "Plantae Tracheophyta Pinopsida Pinales Cupressaceae Cupressus",
+    "gbif_taxon_key": 10225588
+  },
+  "00003": {
+    "vietnamese_name": "Thông đuôi ngựa",
+    "english_name": "Masson pine",
+    "scientific_name": "Pinus massoniana",
+    "taxonomic_rank": "species",
+    "genus": "Pinus",
+    "family": "Pinaceae",
+    "family_english_name": "pine family",
+    "identification_status": "vernacular_match",
+    "description": "Long, slender needles in pairs, rough fissured bark and short ovoid cones with small pointed scale tips.",
+    "prompts": [
+      "A photograph of Pinus massoniana, Masson pine, in the family Pinaceae.",
+      "A botanical photograph of Pinus massoniana. Long, slender needles in pairs, rough fissured bark and short ovoid cones with small pointed scale tips."
+    ],
+    "taxonomy": {
+      "kingdom": "Plantae",
+      "phylum": "Tracheophyta",
+      "class": "Pinopsida",
+      "order": "Pinales",
+      "family": "Pinaceae",
+      "genus": "Pinus",
+      "species": "massoniana"
+    },
+    "english_common_name": "Masson pine",
+    "bioclip_name": "Plantae Tracheophyta Pinopsida Pinales Pinaceae Pinus massoniana (Masson pine)",
+    "gbif_taxon_key": 5285215
+  },
+  "00004": {
+    "vietnamese_name": "Thông nhựa",
+    "english_name": "Tenasserim pine",
+    "scientific_name": "Pinus latteri",
+    "taxonomic_rank": "species",
+    "genus": "Pinus",
+    "family": "Pinaceae",
+    "family_english_name": "pine family",
+    "identification_status": "provisional_species",
+    "description": "Long, stiff needles in pairs, deeply fissured bark and elongated woody cones.",
+    "prompts": [
+      "A photograph of Pinus latteri, Tenasserim pine, in the family Pinaceae.",
+      "A botanical photograph of Pinus latteri. Long, stiff needles in pairs, deeply fissured bark and elongated woody cones."
+    ],
+    "other_taxa_reported_for_label": [
+      "Pinus merkusii"
+    ],
+    "taxonomy": {
+      "kingdom": "Plantae",
+      "phylum": "Tracheophyta",
+      "class": "Pinopsida",
+      "order": "Pinales",
+      "family": "Pinaceae",
+      "genus": "Pinus",
+      "species": "latteri"
+    },
+    "english_common_name": "Tenasserim pine",
+    "bioclip_name": "Plantae Tracheophyta Pinopsida Pinales Pinaceae Pinus latteri (Tenasserim pine)",
+    "gbif_taxon_key": 5285128
+  },
+  "00005": {
+    "vietnamese_name": "Thông caribeae",
+    "english_name": "Caribbean pine",
+    "scientific_name": "Pinus caribaea",
+    "taxonomic_rank": "species",
+    "genus": "Pinus",
+    "family": "Pinaceae",
+    "family_english_name": "pine family",
+    "identification_status": "vernacular_match",
+    "description": "Long stiff needles usually in bundles of three and narrow ovoid brown cones with pointed scales.",
+    "prompts": [
+      "A photograph of Pinus caribaea, Caribbean pine, in the family Pinaceae.",
+      "A botanical photograph of Pinus caribaea. Long stiff needles usually in bundles of three and narrow ovoid brown cones with pointed scales."
+    ],
+    "taxonomy": {
+      "kingdom": "Plantae",
+      "phylum": "Tracheophyta",
+      "class": "Pinopsida",
+      "order": "Pinales",
+      "family": "Pinaceae",
+      "genus": "Pinus",
+      "species": "caribaea"
+    },
+    "english_common_name": "Caribbean pine",
+    "bioclip_name": "Plantae Tracheophyta Pinopsida Pinales Pinaceae Pinus caribaea (Caribbean pine)",
+    "gbif_taxon_key": 5285740
+  },
+  "00006": {
+    "vietnamese_name": "Thông nàng",
+    "english_name": "Malayan yellowwood",
+    "scientific_name": "Dacrycarpus imbricatus",
+    "taxonomic_rank": "species",
+    "genus": "Dacrycarpus",
+    "family": "Podocarpaceae",
+    "family_english_name": "podocarp family",
+    "identification_status": "vernacular_match",
+    "description": "Juvenile branchlets carry fine two-ranked feathery leaves; adult leaves are small and overlapping, with seeds borne on fleshy receptacles.",
+    "prompts": [
+      "A photograph of Dacrycarpus imbricatus, Malayan yellowwood, in the family Podocarpaceae.",
+      "A botanical photograph of Dacrycarpus imbricatus. Juvenile branchlets carry fine two-ranked feathery leaves; adult leaves are small and overlapping, with seeds borne on fleshy receptacles."
+    ],
+    "scientific_synonyms": [
+      "Podocarpus imbricatus"
+    ],
+    "taxonomy": {
+      "kingdom": "Plantae",
+      "phylum": "Tracheophyta",
+      "class": "Pinopsida",
+      "order": "Pinales",
+      "family": "Podocarpaceae",
+      "genus": "Dacrycarpus",
+      "species": "imbricatus"
+    },
+    "english_common_name": "Java dacryberry",
+    "bioclip_name": "Plantae Tracheophyta Pinopsida Pinales Podocarpaceae Dacrycarpus imbricatus (Java dacryberry)",
+    "gbif_taxon_key": 2687843
+  },
+  "00007": {
+    "vietnamese_name": "Kim giao",
+    "english_name": "Fleury's podocarp",
+    "scientific_name": "Nageia fleuryi",
+    "taxonomic_rank": "species",
+    "genus": "Nageia",
+    "family": "Podocarpaceae",
+    "family_english_name": "podocarp family",
+    "identification_status": "vernacular_match",
+    "description": "Broad leathery leaves with many parallel veins and a pointed tip; a single globose seed on a fleshy base.",
+    "prompts": [
+      "A photograph of Nageia fleuryi, Fleury's podocarp, in the family Podocarpaceae.",
+      "A botanical photograph of Nageia fleuryi. Broad leathery leaves with many parallel veins and a pointed tip; a single globose seed on a fleshy base."
+    ],
+    "scientific_synonyms": [
+      "Podocarpus fleuryi"
+    ],
+    "taxonomy": {
+      "kingdom": "Plantae",
+      "phylum": "Tracheophyta",
+      "class": "Pinopsida",
+      "order": "Pinales",
+      "family": "Podocarpaceae",
+      "genus": "Nageia",
+      "species": "fleuryi"
+    },
+    "bioclip_name": "Plantae Tracheophyta Pinopsida Pinales Podocarpaceae Nageia fleuryi",
+    "gbif_taxon_key": 2687767
+  },
+  "00008": {
+    "vietnamese_name": "Thông tre lá ngắn",
+    "english_name": "Pilger's podocarp",
+    "scientific_name": "Podocarpus pilgeri",
+    "taxonomic_rank": "species",
+    "genus": "Podocarpus",
+    "family": "Podocarpaceae",
+    "family_english_name": "podocarp family",
+    "identification_status": "vernacular_match",
+    "description": "Short leathery strap-shaped leaves with a prominent midrib and rounded or bluntly pointed tips; solitary seeds on fleshy receptacles.",
+    "prompts": [
+      "A photograph of Podocarpus pilgeri, Pilger's podocarp, in the family Podocarpaceae.",
+      "A botanical photograph of Podocarpus pilgeri. Short leathery strap-shaped leaves with a prominent midrib and rounded or bluntly pointed tips; solitary seeds on fleshy receptacles."
+    ],
+    "taxonomy": {
+      "kingdom": "Plantae",
+      "phylum": "Tracheophyta",
+      "class": "Pinopsida",
+      "order": "Pinales",
+      "family": "Podocarpaceae",
+      "genus": "Podocarpus",
+      "species": "pilgeri"
+    },
+    "bioclip_name": "Plantae Tracheophyta Pinopsida Pinales Podocarpaceae Podocarpus pilgeri",
+    "gbif_taxon_key": 5286119
+  },
+  "00009": {
+    "vietnamese_name": "Thông tre",
+    "english_name": "Long-leaved podocarp",
+    "scientific_name": "Podocarpus neriifolius",
+    "taxonomic_rank": "species",
+    "genus": "Podocarpus",
+    "family": "Podocarpaceae",
+    "family_english_name": "podocarp family",
+    "identification_status": "vernacular_match",
+    "description": "Long, narrow, leathery leaves with a conspicuous midrib and pointed ends; one seed above a fleshy receptacle.",
+    "prompts": [
+      "A photograph of Podocarpus neriifolius, Long-leaved podocarp, in the family Podocarpaceae.",
+      "A botanical photograph of Podocarpus neriifolius. Long, narrow, leathery leaves with a conspicuous midrib and pointed ends; one seed above a fleshy receptacle."
+    ],
+    "taxonomy": {
+      "kingdom": "Plantae",
+      "phylum": "Tracheophyta",
+      "class": "Pinopsida",
+      "order": "Pinales",
+      "family": "Podocarpaceae",
+      "genus": "Podocarpus",
+      "species": "neriifolius"
+    },
+    "english_common_name": "brown pine",
+    "bioclip_name": "Plantae Tracheophyta Pinopsida Pinales Podocarpaceae Podocarpus neriifolius (brown pine)",
+    "gbif_taxon_key": 5286088
+  },
+  "00010": {
+    "vietnamese_name": "Thôi ba",
+    "english_name": "Alangium",
+    "scientific_name": "Alangium",
+    "taxonomic_rank": "genus",
+    "genus": "Alangium",
+    "family": "Cornaceae",
+    "family_english_name": "dogwood family",
+    "identification_status": "unresolved_species",
+    "description": "Alternate, simple leaves with strongly marked veins near the base; slender pale flowers and small fleshy drupes.",
+    "prompts": [
+      "A photograph of Alangium, Alangium, in the family Cornaceae.",
+      "A botanical photograph of Alangium. Alternate, simple leaves with strongly marked veins near the base; slender pale flowers and small fleshy drupes."
+    ],
+    "other_taxa_reported_for_label": [
+      "Alangium kurzii",
+      "Alangium chinense"
+    ],
+    "taxonomy": {
+      "kingdom": "Plantae",
+      "phylum": "Tracheophyta",
+      "class": "Magnoliopsida",
+      "order": "Cornales",
+      "family": "Cornaceae",
+      "genus": "Alangium"
+    },
+    "bioclip_name": "Plantae Tracheophyta Magnoliopsida Cornales Cornaceae Alangium",
+    "gbif_taxon_key": 7326259
+  },
+  "00011": {
+    "vietnamese_name": "Sau sau",
+    "english_name": "Chinese sweetgum",
+    "scientific_name": "Liquidambar formosana",
+    "taxonomic_rank": "species",
+    "genus": "Liquidambar",
+    "family": "Altingiaceae",
+    "family_english_name": "sweetgum family",
+    "identification_status": "vernacular_match",
+    "description": "Leaves typically have three pointed lobes and finely toothed edges; round spiny fruit heads hang from stalks.",
+    "prompts": [
+      "A photograph of Liquidambar formosana, Chinese sweetgum, in the family Altingiaceae.",
+      "A botanical photograph of Liquidambar formosana. Leaves typically have three pointed lobes and finely toothed edges; round spiny fruit heads hang from stalks."
+    ],
+    "taxonomy": {
+      "kingdom": "Plantae",
+      "phylum": "Tracheophyta",
+      "class": "Magnoliopsida",
+      "order": "Saxifragales",
+      "family": "Altingiaceae",
+      "genus": "Liquidambar",
+      "species": "formosana"
+    },
+    "english_common_name": "Chinese sweet gum",
+    "bioclip_name": "Plantae Tracheophyta Magnoliopsida Saxifragales Altingiaceae Liquidambar formosana (Chinese sweet gum)",
+    "gbif_taxon_key": 3702542
+  },
+  "00012": {
+    "vietnamese_name": "Dâu da xoan",
+    "english_name": "Lakon allospondias",
+    "scientific_name": "Allospondias lakonensis",
+    "taxonomic_rank": "species",
+    "genus": "Allospondias",
+    "family": "Anacardiaceae",
+    "family_english_name": "cashew family",
+    "identification_status": "vernacular_match",
+    "description": "Pinnate leaves with broad pointed leaflets, branched clusters of small flowers and rounded fleshy drupes.",
+    "prompts": [
+      "A photograph of Allospondias lakonensis, Lakon allospondias, in the family Anacardiaceae.",
+      "A botanical photograph of Allospondias lakonensis. Pinnate leaves with broad pointed leaflets, branched clusters of small flowers and rounded fleshy drupes."
+    ],
+    "taxonomy": {
+      "kingdom": "Plantae",
+      "phylum": "Tracheophyta",
+      "class": "Magnoliopsida",
+      "order": "Sapindales",
+      "family": "Anacardiaceae",
+      "genus": "Allospondias",
+      "species": "lakonensis"
+    },
+    "bioclip_name": "Plantae Tracheophyta Magnoliopsida Sapindales Anacardiaceae Allospondias lakonensis",
+    "gbif_taxon_key": 3661652
+  },
+  "00013": {
+    "vietnamese_name": "Sấu",
+    "english_name": "Indochinese dragonplum",
+    "scientific_name": "Dracontomelon duperreanum",
+    "taxonomic_rank": "species",
+    "genus": "Dracontomelon",
+    "family": "Anacardiaceae",
+    "family_english_name": "cashew family",
+    "identification_status": "vernacular_match",
+    "description": "Pinnate leaves with pointed entire leaflets and rounded yellowish drupes borne in loose clusters.",
+    "prompts": [
+      "A photograph of Dracontomelon duperreanum, Indochinese dragonplum, in the family Anacardiaceae.",
+      "A botanical photograph of Dracontomelon duperreanum. Pinnate leaves with pointed entire leaflets and rounded yellowish drupes borne in loose clusters."
+    ],
+    "taxonomy": {
+      "kingdom": "Plantae",
+      "phylum": "Tracheophyta",
+      "class": "Magnoliopsida",
+      "order": "Sapindales",
+      "family": "Anacardiaceae",
+      "genus": "Dracontomelon",
+      "species": "duperreanum"
+    },
+    "bioclip_name": "Plantae Tracheophyta Magnoliopsida Sapindales Anacardiaceae Dracontomelon duperreanum",
+    "gbif_taxon_key": 3660297
+  },
+  "00014": {
+    "vietnamese_name": "Xoài",
+    "english_name": "Mango",
+    "scientific_name": "Mangifera indica",
+    "taxonomic_rank": "species",
+    "genus": "Mangifera",
+    "family": "Anacardiaceae",
+    "family_english_name": "cashew family",
+    "identification_status": "vernacular_match",
+    "description": "Long glossy lance-shaped leaves, often coppery when young, with branched flower clusters and large fleshy drupes.",
+    "prompts": [
+      "A photograph of Mangifera indica, Mango, in the family Anacardiaceae.",
+      "A botanical photograph of Mangifera indica. Long glossy lance-shaped leaves, often coppery when young, with branched flower clusters and large fleshy drupes."
+    ],
+    "taxonomy": {
+      "kingdom": "Plantae",
+      "phylum": "Tracheophyta",
+      "class": "Magnoliopsida",
+      "order": "Sapindales",
+      "family": "Anacardiaceae",
+      "genus": "Mangifera",
+      "species": "indica"
+    },
+    "english_common_name": "mango",
+    "bioclip_name": "Plantae Tracheophyta Magnoliopsida Sapindales Anacardiaceae Mangifera indica (mango)",
+    "gbif_taxon_key": 3190638
+  },
+  "00015": {
+    "vietnamese_name": "Xoan nhừ",
+    "english_name": "Nepalese hog plum",
+    "scientific_name": "Choerospondias axillaris",
+    "taxonomic_rank": "species",
+    "genus": "Choerospondias",
+    "family": "Anacardiaceae",
+    "family_english_name": "cashew family",
+    "identification_status": "vernacular_match",
+    "description": "Pinnate leaves with pointed leaflets and small oval yellow fruits enclosing a hard, pitted stone.",
+    "prompts": [
+      "A photograph of Choerospondias axillaris, Nepalese hog plum, in the family Anacardiaceae.",
+      "A botanical photograph of Choerospondias axillaris. Pinnate leaves with pointed leaflets and small oval yellow fruits enclosing a hard, pitted stone."
+    ],
+    "taxonomy": {
+      "kingdom": "Plantae",
+      "phylum": "Tracheophyta",
+      "class": "Magnoliopsida",
+      "order": "Sapindales",
+      "family": "Anacardiaceae",
+      "genus": "Choerospondias",
+      "species": "axillaris"
+    },
+    "english_common_name": "Nepali hog-plum",
+    "bioclip_name": "Plantae Tracheophyta Magnoliopsida Sapindales Anacardiaceae Choerospondias axillaris (Nepali hog-plum)",
+    "gbif_taxon_key": 3661517
+  },
+  "00016": {
+    "vietnamese_name": "Sơn ta",
+    "english_name": "Lacquer tree",
+    "scientific_name": "Toxicodendron succedaneum",
+    "taxonomic_rank": "species",
+    "genus": "Toxicodendron",
+    "family": "Anacardiaceae",
+    "family_english_name": "cashew family",
+    "identification_status": "vernacular_match",
+    "description": "Pinnate leaves with several narrow, smooth-edged leaflets and clusters of small flattened pale drupes.",
+    "prompts": [
+      "A photograph of Toxicodendron succedaneum, Lacquer tree, in the family Anacardiaceae.",
+      "A botanical photograph of Toxicodendron succedaneum. Pinnate leaves with several narrow, smooth-edged leaflets and clusters of small flattened pale drupes."
+    ],
+    "scientific_synonyms": [
+      "Rhus succedanea"
+    ],
+    "taxonomy": {
+      "kingdom": "Plantae",
+      "phylum": "Tracheophyta",
+      "class": "Magnoliopsida",
+      "order": "Sapindales",
+      "family": "Anacardiaceae",
+      "genus": "Toxicodendron",
+      "species": "succedaneum"
+    },
+    "english_common_name": "wax tree",
+    "bioclip_name": "Plantae Tracheophyta Magnoliopsida Sapindales Anacardiaceae Toxicodendron succedaneum (wax tree)",
+    "gbif_taxon_key": 3190624
+  },
+  "00017": {
+    "vietnamese_name": "Màu cau",
+    "english_name": "Miliusa",
+    "scientific_name": "Miliusa",
+    "taxonomic_rank": "genus",
+    "genus": "Miliusa",
+    "family": "Annonaceae",
+    "family_english_name": "custard apple family",
+    "identification_status": "unresolved_species",
+    "description": "Alternate, unlobed leaves and small axillary flowers; fruits develop as clusters of separate small monocarps.",
+    "prompts": [
+      "A photograph of Miliusa, Miliusa, in the family Annonaceae.",
+      "A botanical photograph of Miliusa. Alternate, unlobed leaves and small axillary flowers; fruits develop as clusters of separate small monocarps."
+    ],
+    "other_taxa_reported_for_label": [
+      "Miliusa balansae",
+      "Miliusa chunii"
+    ],
+    "taxonomy": {
+      "kingdom": "Plantae",
+      "phylum": "Tracheophyta",
+      "class": "Magnoliopsida",
+      "order": "Magnoliales",
+      "family": "Annonaceae",
+      "genus": "Miliusa"
+    },
+    "bioclip_name": "Plantae Tracheophyta Magnoliopsida Magnoliales Annonaceae Miliusa",
+    "gbif_taxon_key": 3156567
+  },
+  "00018": {
+    "vietnamese_name": "Hoàng Lan",
+    "english_name": "Ylang-ylang",
+    "scientific_name": "Cananga odorata",
+    "taxonomic_rank": "species",
+    "genus": "Cananga",
+    "family": "Annonaceae",
+    "family_english_name": "custard apple family",
+    "identification_status": "vernacular_match",
+    "description": "Drooping yellow-green flowers with six long, twisted petals and glossy oblong leaves with wavy edges.",
+    "prompts": [
+      "A photograph of Cananga odorata, Ylang-ylang, in the family Annonaceae.",
+      "A botanical photograph of Cananga odorata. Drooping yellow-green flowers with six long, twisted petals and glossy oblong leaves with wavy edges."
+    ],
+    "taxonomy": {
+      "kingdom": "Plantae",
+      "phylum": "Tracheophyta",
+      "class": "Magnoliopsida",
+      "order": "Magnoliales",
+      "family": "Annonaceae",
+      "genus": "Cananga",
+      "species": "odorata"
+    },
+    "english_common_name": "ylang-ylang",
+    "bioclip_name": "Plantae Tracheophyta Magnoliopsida Magnoliales Annonaceae Cananga odorata (ylang-ylang)",
+    "gbif_taxon_key": 5407583
+  },
+  "00019": {
+    "vietnamese_name": "Sữa",
+    "english_name": "Blackboard tree",
+    "scientific_name": "Alstonia scholaris",
+    "taxonomic_rank": "species",
+    "genus": "Alstonia",
+    "family": "Apocynaceae",
+    "family_english_name": "dogbane family",
+    "identification_status": "vernacular_match",
+    "description": "Glossy leaves arranged in whorls, many fine lateral veins, and pairs of very long, slender follicles.",
+    "prompts": [
+      "A photograph of Alstonia scholaris, Blackboard tree, in the family Apocynaceae.",
+      "A botanical photograph of Alstonia scholaris. Glossy leaves arranged in whorls, many fine lateral veins, and pairs of very long, slender follicles."
+    ],
+    "taxonomy": {
+      "kingdom": "Plantae",
+      "phylum": "Tracheophyta",
+      "class": "Magnoliopsida",
+      "order": "Gentianales",
+      "family": "Apocynaceae",
+      "genus": "Alstonia",
+      "species": "scholaris"
+    },
+    "english_common_name": "blackboard tree",
+    "bioclip_name": "Plantae Tracheophyta Magnoliopsida Gentianales Apocynaceae Alstonia scholaris (blackboard tree)",
+    "gbif_taxon_key": 5414410
+  },
+  "00020": {
+    "vietnamese_name": "Thừng mực mỡ",
+    "english_name": "Pink mempat",
+    "scientific_name": "Cratoxylum formosum",
+    "taxonomic_rank": "species",
+    "genus": "Cratoxylum",
+    "family": "Hypericaceae",
+    "family_english_name": "St. John's wort family",
+    "identification_status": "vernacular_match",
+    "description": "Opposite, thin oval leaves, often reddish when young; clusters of pink flowers with conspicuous stamens.",
+    "prompts": [
+      "A photograph of Cratoxylum formosum, Pink mempat, in the family Hypericaceae.",
+      "A botanical photograph of Cratoxylum formosum. Opposite, thin oval leaves, often reddish when young; clusters of pink flowers with conspicuous stamens."
+    ],
+    "taxonomy": {
+      "kingdom": "Plantae",
+      "phylum": "Tracheophyta",
+      "class": "Magnoliopsida",
+      "order": "Malpighiales",
+      "family": "Hypericaceae",
+      "genus": "Cratoxylum",
+      "species": "formosum"
+    },
+    "english_common_name": "pink mempat",
+    "bioclip_name": "Plantae Tracheophyta Magnoliopsida Malpighiales Hypericaceae Cratoxylum formosum (pink mempat)",
+    "gbif_taxon_key": 7330024
+  },
+  "00021": {
+    "vietnamese_name": "Thừng mực lông",
+    "english_name": "Yellow cow wood",
+    "scientific_name": "Cratoxylum cochinchinense",
+    "taxonomic_rank": "species",
+    "genus": "Cratoxylum",
+    "family": "Hypericaceae",
+    "family_english_name": "St. John's wort family",
+    "identification_status": "vernacular_match",
+    "description": "Opposite pointed leaves, clusters of pink to reddish flowers and pointed brown capsules that split into valves.",
+    "prompts": [
+      "A photograph of Cratoxylum cochinchinense, Yellow cow wood, in the family Hypericaceae.",
+      "A botanical photograph of Cratoxylum cochinchinense. Opposite pointed leaves, clusters of pink to reddish flowers and pointed brown capsules that split into valves."
+    ],
+    "taxonomy": {
+      "kingdom": "Plantae",
+      "phylum": "Tracheophyta",
+      "class": "Magnoliopsida",
+      "order": "Malpighiales",
+      "family": "Hypericaceae",
+      "genus": "Cratoxylum",
+      "species": "cochinchinense"
+    },
+    "english_common_name": "yellow cow wood",
+    "bioclip_name": "Plantae Tracheophyta Magnoliopsida Malpighiales Hypericaceae Cratoxylum cochinchinense (yellow cow wood)",
+    "gbif_taxon_key": 3712064
+  },
+  "00022": {
+    "vietnamese_name": "Chân chim lá tám",
+    "english_name": "Ivy tree",
+    "scientific_name": "Heptapleurum heptaphyllum",
+    "taxonomic_rank": "species",
+    "genus": "Heptapleurum",
+    "family": "Araliaceae",
+    "family_english_name": "ginseng family",
+    "identification_status": "vernacular_match",
+    "description": "Palmate leaves with several elongated leaflets radiating from one point and branched clusters of small round berries.",
+    "prompts": [
+      "A photograph of Heptapleurum heptaphyllum, Ivy tree, in the family Araliaceae.",
+      "A botanical photograph of Heptapleurum heptaphyllum. Palmate leaves with several elongated leaflets radiating from one point and branched clusters of small round berries."
+    ],
+    "scientific_synonyms": [
+      "Schefflera octophylla",
+      "Schefflera heptaphylla"
+    ],
+    "taxonomy": {
+      "kingdom": "Plantae",
+      "phylum": "Tracheophyta",
+      "class": "Magnoliopsida",
+      "order": "Apiales",
+      "family": "Araliaceae",
+      "genus": "Heptapleurum",
+      "species": "heptaphyllum"
+    },
+    "english_common_name": "ivy tree",
+    "bioclip_name": "Plantae Tracheophyta Magnoliopsida Apiales Araliaceae Heptapleurum heptaphyllum (ivy tree)",
+    "gbif_taxon_key": 11047823
+  },
+  "00023": {
+    "vietnamese_name": "Kè đuôi dông",
+    "english_name": "Cat-tail markhamia",
+    "scientific_name": "Markhamia stipulata",
+    "taxonomic_rank": "species",
+    "genus": "Markhamia",
+    "family": "Bignoniaceae",
+    "family_english_name": "trumpet vine family",
+    "identification_status": "vernacular_match",
+    "description": "Opposite pinnate leaves, showy trumpet-shaped flowers and elongated, slender capsules that hang from branches.",
+    "prompts": [
+      "A photograph of Markhamia stipulata, Cat-tail markhamia, in the family Bignoniaceae.",
+      "A botanical photograph of Markhamia stipulata. Opposite pinnate leaves, showy trumpet-shaped flowers and elongated, slender capsules that hang from branches."
+    ],
+    "scientific_synonyms": [
+      "Markhamia cauda-felina",
+      "Markhamia stipulata var. cauda-felina"
+    ],
+    "same_taxon_class_ids": [
+      "00027"
+    ],
+    "taxonomy": {
+      "kingdom": "Plantae",
+      "phylum": "Tracheophyta",
+      "class": "Magnoliopsida",
+      "order": "Lamiales",
+      "family": "Bignoniaceae",
+      "genus": "Markhamia",
+      "species": "stipulata"
+    },
+    "bioclip_name": "Plantae Tracheophyta Magnoliopsida Lamiales Bignoniaceae Markhamia stipulata",
+    "gbif_taxon_key": 7298701
+  },
+  "00024": {
+    "vietnamese_name": "Núc nác",
+    "english_name": "Indian trumpet tree",
+    "scientific_name": "Oroxylum indicum",
+    "taxonomic_rank": "species",
+    "genus": "Oroxylum",
+    "family": "Bignoniaceae",
+    "family_english_name": "trumpet vine family",
+    "identification_status": "vernacular_match",
+    "description": "Very large divided leaves, upright clusters of dark purplish trumpet flowers and long, broad sword-shaped pods.",
+    "prompts": [
+      "A photograph of Oroxylum indicum, Indian trumpet tree, in the family Bignoniaceae.",
+      "A botanical photograph of Oroxylum indicum. Very large divided leaves, upright clusters of dark purplish trumpet flowers and long, broad sword-shaped pods."
+    ],
+    "taxonomy": {
+      "kingdom": "Plantae",
+      "phylum": "Tracheophyta",
+      "class": "Magnoliopsida",
+      "order": "Lamiales",
+      "family": "Bignoniaceae",
+      "genus": "Oroxylum",
+      "species": "indicum"
+    },
+    "english_common_name": "Indian trumpet tree",
+    "bioclip_name": "Plantae Tracheophyta Magnoliopsida Lamiales Bignoniaceae Oroxylum indicum (Indian trumpet tree)",
+    "gbif_taxon_key": 7414934
+  },
+  "00025": {
+    "vietnamese_name": "Rà đẹt đền hùng",
+    "english_name": "Tree jasmine",
+    "scientific_name": "Mayodendron igneum",
+    "taxonomic_rank": "species",
+    "genus": "Mayodendron",
+    "family": "Bignoniaceae",
+    "family_english_name": "trumpet vine family",
+    "identification_status": "vernacular_match",
+    "description": "Pinnate leaves with oval leaflets and clusters of golden-orange tubular flowers on older branches, followed by long narrow capsules.",
+    "prompts": [
+      "A photograph of Mayodendron igneum, Tree jasmine, in the family Bignoniaceae.",
+      "A botanical photograph of Mayodendron igneum. Pinnate leaves with oval leaflets and clusters of golden-orange tubular flowers on older branches, followed by long narrow capsules."
+    ],
+    "scientific_synonyms": [
+      "Radermachera ignea"
+    ],
+    "taxonomy": {
+      "kingdom": "Plantae",
+      "phylum": "Tracheophyta",
+      "class": "Magnoliopsida",
+      "order": "Lamiales",
+      "family": "Bignoniaceae",
+      "genus": "Mayodendron",
+      "species": "igneum"
+    },
+    "bioclip_name": "Plantae Tracheophyta Magnoliopsida Lamiales Bignoniaceae Mayodendron igneum",
+    "gbif_taxon_key": 4093794
+  },
+  "00026": {
+    "vietnamese_name": "Quao xanh",
+    "english_name": "Vietnamese trumpet tree",
+    "scientific_name": "Stereospermum annamense",
+    "taxonomic_rank": "species",
+    "genus": "Stereospermum",
+    "family": "Bignoniaceae",
+    "family_english_name": "trumpet vine family",
+    "identification_status": "vernacular_match",
+    "description": "Pinnate leaves with pointed leaflets, clusters of tubular flowers and long narrow seed capsules.",
+    "prompts": [
+      "A photograph of Stereospermum annamense, Vietnamese trumpet tree, in the family Bignoniaceae.",
+      "A botanical photograph of Stereospermum annamense. Pinnate leaves with pointed leaflets, clusters of tubular flowers and long narrow seed capsules."
+    ],
+    "taxonomy": {
+      "kingdom": "Plantae",
+      "phylum": "Tracheophyta",
+      "class": "Magnoliopsida",
+      "order": "Lamiales",
+      "family": "Bignoniaceae",
+      "genus": "Stereospermum",
+      "species": "annamense"
+    },
+    "bioclip_name": "Plantae Tracheophyta Magnoliopsida Lamiales Bignoniaceae Stereospermum annamense",
+    "gbif_taxon_key": 4092445
+  },
+  "00027": {
+    "vietnamese_name": "Đinh",
+    "english_name": "Pale-leaved markhamia",
+    "scientific_name": "Markhamia stipulata",
+    "taxonomic_rank": "species",
+    "genus": "Markhamia",
+    "family": "Bignoniaceae",
+    "family_english_name": "trumpet vine family",
+    "identification_status": "vernacular_match",
+    "description": "Opposite pinnate leaves with prominent leaflet veins, large yellowish trumpet flowers and long hanging capsules.",
+    "prompts": [
+      "A photograph of Markhamia stipulata, Cat-tail markhamia, in the family Bignoniaceae.",
+      "A botanical photograph of Markhamia stipulata. Opposite pinnate leaves, showy trumpet-shaped flowers and elongated, slender capsules that hang from branches."
+    ],
+    "same_taxon_class_ids": [
+      "00023"
+    ],
+    "taxonomy": {
+      "kingdom": "Plantae",
+      "phylum": "Tracheophyta",
+      "class": "Magnoliopsida",
+      "order": "Lamiales",
+      "family": "Bignoniaceae",
+      "genus": "Markhamia",
+      "species": "stipulata"
+    },
+    "bioclip_name": "Plantae Tracheophyta Magnoliopsida Lamiales Bignoniaceae Markhamia stipulata",
+    "gbif_taxon_key": 7298701
+  },
+  "00028": {
+    "vietnamese_name": "Gạo",
+    "english_name": "Red silk-cotton tree",
+    "scientific_name": "Bombax ceiba",
+    "taxonomic_rank": "species",
+    "genus": "Bombax",
+    "family": "Malvaceae",
+    "family_english_name": "mallow family",
+    "identification_status": "vernacular_match",
+    "description": "Palmate leaflets, large red flowers on bare branches, and capsules filled with pale silky fibres.",
+    "prompts": [
+      "A photograph of Bombax ceiba, Red silk-cotton tree, in the family Malvaceae.",
+      "A botanical photograph of Bombax ceiba. Palmate leaflets, large red flowers on bare branches, and capsules filled with pale silky fibres."
+    ],
+    "taxonomy": {
+      "kingdom": "Plantae",
+      "phylum": "Tracheophyta",
+      "class": "Magnoliopsida",
+      "order": "Malvales",
+      "family": "Malvaceae",
+      "genus": "Bombax",
+      "species": "ceiba"
+    },
+    "english_common_name": "red silk cottontree",
+    "bioclip_name": "Plantae Tracheophyta Magnoliopsida Malvales Malvaceae Bombax ceiba (red silk cottontree)",
+    "gbif_taxon_key": 3152226
+  },
+  "00029": {
+    "vietnamese_name": "Bông Gòn",
+    "english_name": "Kapok tree",
+    "scientific_name": "Ceiba pentandra",
+    "taxonomic_rank": "species",
+    "genus": "Ceiba",
+    "family": "Malvaceae",
+    "family_english_name": "mallow family",
+    "identification_status": "vernacular_match",
+    "description": "Palmate leaves with narrow leaflets, a broad buttressed trunk, and dangling pods packed with white floss.",
+    "prompts": [
+      "A photograph of Ceiba pentandra, Kapok tree, in the family Malvaceae.",
+      "A botanical photograph of Ceiba pentandra. Palmate leaves with narrow leaflets, a broad buttressed trunk, and dangling pods packed with white floss."
+    ],
+    "taxonomy": {
+      "kingdom": "Plantae",
+      "phylum": "Tracheophyta",
+      "class": "Magnoliopsida",
+      "order": "Malvales",
+      "family": "Malvaceae",
+      "genus": "Ceiba",
+      "species": "pentandra"
+    },
+    "english_common_name": "kapok tree",
+    "bioclip_name": "Plantae Tracheophyta Magnoliopsida Malvales Malvaceae Ceiba pentandra (kapok tree)",
+    "gbif_taxon_key": 5406697
+  },
+  "00030": {
+    "vietnamese_name": "Trám trắng",
+    "english_name": "Chinese olive",
+    "scientific_name": "Canarium album",
+    "taxonomic_rank": "species",
+    "genus": "Canarium",
+    "family": "Burseraceae",
+    "family_english_name": "frankincense family",
+    "identification_status": "vernacular_match",
+    "description": "Pinnate leaves with pointed, glossy leaflets and smooth, elongated green drupes borne in branched clusters.",
+    "prompts": [
+      "A photograph of Canarium album, Chinese olive, in the family Burseraceae.",
+      "A botanical photograph of Canarium album. Pinnate leaves with pointed, glossy leaflets and smooth, elongated green drupes borne in branched clusters."
+    ],
+    "taxonomy": {
+      "kingdom": "Plantae",
+      "phylum": "Tracheophyta",
+      "class": "Magnoliopsida",
+      "order": "Sapindales",
+      "family": "Burseraceae",
+      "genus": "Canarium",
+      "species": "album"
+    },
+    "english_common_name": "Chinese white olive",
+    "bioclip_name": "Plantae Tracheophyta Magnoliopsida Sapindales Burseraceae Canarium album (Chinese white olive)",
+    "gbif_taxon_key": 8269930
+  },
+  "00031": {
+    "vietnamese_name": "Trám chim",
+    "english_name": "Small-fruited canarium",
+    "scientific_name": "Canarium parvum",
+    "taxonomic_rank": "species",
+    "genus": "Canarium",
+    "family": "Burseraceae",
+    "family_english_name": "frankincense family",
+    "identification_status": "vernacular_match",
+    "description": "Pinnate leaves with paired leathery leaflets, and clusters of small elongated drupes.",
+    "prompts": [
+      "A photograph of Canarium parvum, Small-fruited canarium, in the family Burseraceae.",
+      "A botanical photograph of Canarium parvum. Pinnate leaves with paired leathery leaflets, and clusters of small elongated drupes."
+    ],
+    "taxonomy": {
+      "kingdom": "Plantae",
+      "phylum": "Tracheophyta",
+      "class": "Magnoliopsida",
+      "order": "Sapindales",
+      "family": "Burseraceae",
+      "genus": "Canarium",
+      "species": "parvum"
+    },
+    "bioclip_name": "Plantae Tracheophyta Magnoliopsida Sapindales Burseraceae Canarium parvum",
+    "gbif_taxon_key": 5636073
+  },
+  "00032": {
+    "vietnamese_name": "Trám đen",
+    "english_name": "Black olive canarium",
+    "scientific_name": "Canarium pimela",
+    "taxonomic_rank": "species",
+    "genus": "Canarium",
+    "family": "Burseraceae",
+    "family_english_name": "frankincense family",
+    "identification_status": "vernacular_match",
+    "description": "Glossy compound leaves with pointed leaflets and oblong drupes ripening from green to dark purple or black.",
+    "prompts": [
+      "A photograph of Canarium pimela, Black olive canarium, in the family Burseraceae.",
+      "A botanical photograph of Canarium pimela. Glossy compound leaves with pointed leaflets and oblong drupes ripening from green to dark purple or black."
+    ],
+    "scientific_synonyms": [
+      "Canarium tramdenum"
+    ],
+    "taxonomy": {
+      "kingdom": "Plantae",
+      "phylum": "Tracheophyta",
+      "class": "Magnoliopsida",
+      "order": "Sapindales",
+      "family": "Burseraceae",
+      "genus": "Canarium",
+      "species": "pimela"
+    },
+    "english_common_name": "Chinese black olive",
+    "bioclip_name": "Plantae Tracheophyta Magnoliopsida Sapindales Burseraceae Canarium pimela (Chinese black olive)",
+    "gbif_taxon_key": 5421347
+  },
+  "00033": {
+    "vietnamese_name": "Ban trắng",
+    "english_name": "White orchid tree",
+    "scientific_name": "Bauhinia variegata",
+    "taxonomic_rank": "species",
+    "genus": "Bauhinia",
+    "family": "Fabaceae",
+    "family_english_name": "legume family",
+    "identification_status": "vernacular_match",
+    "description": "Broad two-lobed leaves and large, white five-petalled orchid-like flowers; long flat pods.",
+    "prompts": [
+      "A photograph of Bauhinia variegata, White orchid tree, in the family Fabaceae.",
+      "A botanical photograph of Bauhinia variegata. Broad two-lobed leaves and large, white five-petalled orchid-like flowers; long flat pods."
+    ],
+    "taxonomy": {
+      "kingdom": "Plantae",
+      "phylum": "Tracheophyta",
+      "class": "Magnoliopsida",
+      "order": "Fabales",
+      "family": "Fabaceae",
+      "genus": "Bauhinia",
+      "species": "variegata"
+    },
+    "english_common_name": "mountain ebony",
+    "bioclip_name": "Plantae Tracheophyta Magnoliopsida Fabales Fabaceae Bauhinia variegata (mountain ebony)",
+    "gbif_taxon_key": 2953251
+  },
+  "00034": {
+    "vietnamese_name": "Móng bò đỏ (ban đỏ)",
+    "english_name": "Purple orchid tree",
+    "scientific_name": "Bauhinia purpurea",
+    "taxonomic_rank": "species",
+    "genus": "Bauhinia",
+    "family": "Fabaceae",
+    "family_english_name": "legume family",
+    "identification_status": "vernacular_match",
+    "description": "Deeply divided two-lobed leaves, narrow purple to magenta petals and long, flattened pods.",
+    "prompts": [
+      "A photograph of Bauhinia purpurea, Purple orchid tree, in the family Fabaceae.",
+      "A botanical photograph of Bauhinia purpurea. Deeply divided two-lobed leaves, narrow purple to magenta petals and long, flattened pods."
+    ],
+    "taxonomy": {
+      "kingdom": "Plantae",
+      "phylum": "Tracheophyta",
+      "class": "Magnoliopsida",
+      "order": "Fabales",
+      "family": "Fabaceae",
+      "genus": "Bauhinia",
+      "species": "purpurea"
+    },
+    "english_common_name": "butterfly orchid tree",
+    "bioclip_name": "Plantae Tracheophyta Magnoliopsida Fabales Fabaceae Bauhinia purpurea (butterfly orchid tree)",
+    "gbif_taxon_key": 2953871
+  },
+  "00035": {
+    "vietnamese_name": "Muồng hoàng yến",
+    "english_name": "Golden shower tree",
+    "scientific_name": "Cassia fistula",
+    "taxonomic_rank": "species",
+    "genus": "Cassia",
+    "family": "Fabaceae",
+    "family_english_name": "legume family",
+    "identification_status": "vernacular_match",
+    "description": "Long pendulous racemes of bright yellow flowers and long, cylindrical dark pods suspended below pinnate leaves.",
+    "prompts": [
+      "A photograph of Cassia fistula, Golden shower tree, in the family Fabaceae.",
+      "A botanical photograph of Cassia fistula. Long pendulous racemes of bright yellow flowers and long, cylindrical dark pods suspended below pinnate leaves."
+    ],
+    "taxonomy": {
+      "kingdom": "Plantae",
+      "phylum": "Tracheophyta",
+      "class": "Magnoliopsida",
+      "order": "Fabales",
+      "family": "Fabaceae",
+      "genus": "Cassia",
+      "species": "fistula"
+    },
+    "english_common_name": "golden shower tree",
+    "bioclip_name": "Plantae Tracheophyta Magnoliopsida Fabales Fabaceae Cassia fistula (golden shower tree)",
+    "gbif_taxon_key": 5357108
+  },
+  "00036": {
+    "vietnamese_name": "Muồng hoa đào",
+    "english_name": "Pink shower tree",
+    "scientific_name": "Cassia javanica",
+    "taxonomic_rank": "species",
+    "genus": "Cassia",
+    "family": "Fabaceae",
+    "family_english_name": "legume family",
+    "identification_status": "vernacular_match",
+    "description": "Showy clusters of pale to rich pink flowers, pinnate leaves with many rounded leaflets, and long cylindrical pods.",
+    "prompts": [
+      "A photograph of Cassia javanica, Pink shower tree, in the family Fabaceae.",
+      "A botanical photograph of Cassia javanica. Showy clusters of pale to rich pink flowers, pinnate leaves with many rounded leaflets, and long cylindrical pods."
+    ],
+    "taxonomy": {
+      "kingdom": "Plantae",
+      "phylum": "Tracheophyta",
+      "class": "Magnoliopsida",
+      "order": "Fabales",
+      "family": "Fabaceae",
+      "genus": "Cassia",
+      "species": "javanica"
+    },
+    "english_common_name": "pink shower",
+    "bioclip_name": "Plantae Tracheophyta Magnoliopsida Fabales Fabaceae Cassia javanica (pink shower)",
+    "gbif_taxon_key": 5357125
+  },
+  "00037": {
+    "vietnamese_name": "Muồng đen",
+    "english_name": "Siamese cassia",
+    "scientific_name": "Senna siamea",
+    "taxonomic_rank": "species",
+    "genus": "Senna",
+    "family": "Fabaceae",
+    "family_english_name": "legume family",
+    "identification_status": "vernacular_match",
+    "description": "Even-pinnate leaves with rounded, oblong leaflets, upright branching clusters of yellow flowers and long flat brown pods.",
+    "prompts": [
+      "A photograph of Senna siamea, Siamese cassia, in the family Fabaceae.",
+      "A botanical photograph of Senna siamea. Even-pinnate leaves with rounded, oblong leaflets, upright branching clusters of yellow flowers and long flat brown pods."
+    ],
+    "taxonomy": {
+      "kingdom": "Plantae",
+      "phylum": "Tracheophyta",
+      "class": "Magnoliopsida",
+      "order": "Fabales",
+      "family": "Fabaceae",
+      "genus": "Senna",
+      "species": "siamea"
+    },
+    "english_common_name": "Siamese cassia",
+    "bioclip_name": "Plantae Tracheophyta Magnoliopsida Fabales Fabaceae Senna siamea (Siamese cassia)",
+    "gbif_taxon_key": 2956905
+  },
+  "00038": {
+    "vietnamese_name": "Muồng hoa vàng",
+    "english_name": "Glossy shower tree",
+    "scientific_name": "Senna surattensis",
+    "taxonomic_rank": "species",
+    "genus": "Senna",
+    "family": "Fabaceae",
+    "family_english_name": "legume family",
+    "identification_status": "vernacular_match",
+    "description": "Even-pinnate leaves with several pairs of oval leaflets, bright yellow five-petalled flowers and long flattened pods.",
+    "prompts": [
+      "A photograph of Senna surattensis, Glossy shower tree, in the family Fabaceae.",
+      "A botanical photograph of Senna surattensis. Even-pinnate leaves with several pairs of oval leaflets, bright yellow five-petalled flowers and long flattened pods."
+    ],
+    "taxonomy": {
+      "kingdom": "Plantae",
+      "phylum": "Tracheophyta",
+      "class": "Magnoliopsida",
+      "order": "Fabales",
+      "family": "Fabaceae",
+      "genus": "Senna",
+      "species": "surattensis"
+    },
+    "english_common_name": "glossy shower",
+    "bioclip_name": "Plantae Tracheophyta Magnoliopsida Fabales Fabaceae Senna surattensis (glossy shower)",
+    "gbif_taxon_key": 2958052
+  },
+  "00039": {
+    "vietnamese_name": "Phượng vĩ",
+    "english_name": "Royal poinciana",
+    "scientific_name": "Delonix regia",
+    "taxonomic_rank": "species",
+    "genus": "Delonix",
+    "family": "Fabaceae",
+    "family_english_name": "legume family",
+    "identification_status": "vernacular_match",
+    "description": "Fern-like bipinnate leaves, large scarlet flowers with a contrasting upper petal, and broad woody pods.",
+    "prompts": [
+      "A photograph of Delonix regia, Royal poinciana, in the family Fabaceae.",
+      "A botanical photograph of Delonix regia. Fern-like bipinnate leaves, large scarlet flowers with a contrasting upper petal, and broad woody pods."
+    ],
+    "taxonomy": {
+      "kingdom": "Plantae",
+      "phylum": "Tracheophyta",
+      "class": "Magnoliopsida",
+      "order": "Fabales",
+      "family": "Fabaceae",
+      "genus": "Delonix",
+      "species": "regia"
+    },
+    "english_common_name": "royal poinciana",
+    "bioclip_name": "Plantae Tracheophyta Magnoliopsida Fabales Fabaceae Delonix regia (royal poinciana)",
+    "gbif_taxon_key": 2956176
+  },
+  "00040": {
+    "vietnamese_name": "Lim xanh",
+    "english_name": "Ironwood of Vietnam",
+    "scientific_name": "Erythrophleum fordii",
+    "taxonomic_rank": "species",
+    "genus": "Erythrophleum",
+    "family": "Fabaceae",
+    "family_english_name": "legume family",
+    "identification_status": "vernacular_match",
+    "description": "Bipinnate leaves with relatively few broad, pointed leaflets; slender flower spikes and oblong flattened woody pods.",
+    "prompts": [
+      "A photograph of Erythrophleum fordii, Ironwood of Vietnam, in the family Fabaceae.",
+      "A botanical photograph of Erythrophleum fordii. Bipinnate leaves with relatively few broad, pointed leaflets; slender flower spikes and oblong flattened woody pods."
+    ],
+    "taxonomy": {
+      "kingdom": "Plantae",
+      "phylum": "Tracheophyta",
+      "class": "Magnoliopsida",
+      "order": "Fabales",
+      "family": "Fabaceae",
+      "genus": "Erythrophleum",
+      "species": "fordii"
+    },
+    "bioclip_name": "Plantae Tracheophyta Magnoliopsida Fabales Fabaceae Erythrophleum fordii",
+    "gbif_taxon_key": 2971186
+  },
+  "00041": {
+    "vietnamese_name": "Bồ kết",
+    "english_name": "Chinese honeylocust",
+    "scientific_name": "Gleditsia australis",
+    "taxonomic_rank": "species",
+    "genus": "Gleditsia",
+    "family": "Fabaceae",
+    "family_english_name": "legume family",
+    "identification_status": "vernacular_match",
+    "description": "Branched trunk thorns, pinnate leaves with small oblong leaflets and long flattened dark pods.",
+    "prompts": [
+      "A photograph of Gleditsia australis, Chinese honeylocust, in the family Fabaceae.",
+      "A botanical photograph of Gleditsia australis. Branched trunk thorns, pinnate leaves with small oblong leaflets and long flattened dark pods."
+    ],
+    "taxonomy": {
+      "kingdom": "Plantae",
+      "phylum": "Tracheophyta",
+      "class": "Magnoliopsida",
+      "order": "Fabales",
+      "family": "Fabaceae",
+      "genus": "Gleditsia",
+      "species": "australis"
+    },
+    "bioclip_name": "Plantae Tracheophyta Magnoliopsida Fabales Fabaceae Gleditsia australis",
+    "gbif_taxon_key": 2959479
+  },
+  "00042": {
+    "vietnamese_name": "Mí",
+    "english_name": "Red-bracted lysidice",
+    "scientific_name": "Lysidice rhodostegia",
+    "taxonomic_rank": "species",
+    "genus": "Lysidice",
+    "family": "Fabaceae",
+    "family_english_name": "legume family",
+    "identification_status": "vernacular_match",
+    "description": "Pinnate foliage with large entire paired leaflets, conspicuous reddish bracts around flower clusters and flattened pods.",
+    "prompts": [
+      "A photograph of Lysidice rhodostegia, Red-bracted lysidice, in the family Fabaceae.",
+      "A botanical photograph of Lysidice rhodostegia. Pinnate foliage with large entire paired leaflets, conspicuous reddish bracts around flower clusters and flattened pods."
+    ],
+    "taxonomy": {
+      "kingdom": "Plantae",
+      "phylum": "Tracheophyta",
+      "class": "Magnoliopsida",
+      "order": "Fabales",
+      "family": "Fabaceae",
+      "genus": "Lysidice",
+      "species": "rhodostegia"
+    },
+    "bioclip_name": "Plantae Tracheophyta Magnoliopsida Fabales Fabaceae Lysidice rhodostegia",
+    "gbif_taxon_key": 5354459
+  },
+  "00043": {
+    "vietnamese_name": "Lim xẹt",
+    "english_name": "Yellow flame tree",
+    "scientific_name": "Peltophorum pterocarpum",
+    "taxonomic_rank": "species",
+    "genus": "Peltophorum",
+    "family": "Fabaceae",
+    "family_english_name": "legume family",
+    "identification_status": "vernacular_match",
+    "description": "Fine bipinnate foliage, upright clusters of crinkled yellow flowers and thin reddish-brown flattened pods.",
+    "prompts": [
+      "A photograph of Peltophorum pterocarpum, Yellow flame tree, in the family Fabaceae.",
+      "A botanical photograph of Peltophorum pterocarpum. Fine bipinnate foliage, upright clusters of crinkled yellow flowers and thin reddish-brown flattened pods."
+    ],
+    "taxonomy": {
+      "kingdom": "Plantae",
+      "phylum": "Tracheophyta",
+      "class": "Magnoliopsida",
+      "order": "Fabales",
+      "family": "Fabaceae",
+      "genus": "Peltophorum",
+      "species": "pterocarpum"
+    },
+    "english_common_name": "copperpod",
+    "bioclip_name": "Plantae Tracheophyta Magnoliopsida Fabales Fabaceae Peltophorum pterocarpum (copperpod)",
+    "gbif_taxon_key": 2952775
+  },
+  "00044": {
+    "vietnamese_name": "Vàng anh",
+    "english_name": "Vietnamese saraca",
+    "scientific_name": "Saraca dives",
+    "taxonomic_rank": "species",
+    "genus": "Saraca",
+    "family": "Fabaceae",
+    "family_english_name": "legume family",
+    "identification_status": "vernacular_match",
+    "description": "Pinnate leaves with broad drooping new leaflets and dense yellow-orange to red flower clusters on branches.",
+    "prompts": [
+      "A photograph of Saraca dives, Vietnamese saraca, in the family Fabaceae.",
+      "A botanical photograph of Saraca dives. Pinnate leaves with broad drooping new leaflets and dense yellow-orange to red flower clusters on branches."
+    ],
+    "taxonomy": {
+      "kingdom": "Plantae",
+      "phylum": "Tracheophyta",
+      "class": "Magnoliopsida",
+      "order": "Fabales",
+      "family": "Fabaceae",
+      "genus": "Saraca",
+      "species": "dives"
+    },
+    "english_common_name": "common saraca",
+    "bioclip_name": "Plantae Tracheophyta Magnoliopsida Fabales Fabaceae Saraca dives (common saraca)",
+    "gbif_taxon_key": 9671576
+  },
+  "00045": {
+    "vietnamese_name": "Gụ lau",
+    "english_name": "Tonkin sindora",
+    "scientific_name": "Sindora tonkinensis",
+    "taxonomic_rank": "species",
+    "genus": "Sindora",
+    "family": "Fabaceae",
+    "family_english_name": "legume family",
+    "identification_status": "vernacular_match",
+    "description": "Pinnate leaves with broad leathery paired leaflets and flattened woody pods, often bearing scattered spines.",
+    "prompts": [
+      "A photograph of Sindora tonkinensis, Tonkin sindora, in the family Fabaceae.",
+      "A botanical photograph of Sindora tonkinensis. Pinnate leaves with broad leathery paired leaflets and flattened woody pods, often bearing scattered spines."
+    ],
+    "taxonomy": {
+      "kingdom": "Plantae",
+      "phylum": "Tracheophyta",
+      "class": "Magnoliopsida",
+      "order": "Fabales",
+      "family": "Fabaceae",
+      "genus": "Sindora",
+      "species": "tonkinensis"
+    },
+    "bioclip_name": "Plantae Tracheophyta Magnoliopsida Fabales Fabaceae Sindora tonkinensis",
+    "gbif_taxon_key": 2943394
+  },
+  "00046": {
+    "vietnamese_name": "Bứa",
+    "english_name": "Forest garcinia",
+    "scientific_name": "Garcinia",
+    "taxonomic_rank": "genus",
+    "genus": "Garcinia",
+    "family": "Clusiaceae",
+    "family_english_name": "mangosteen family",
+    "identification_status": "unresolved_species",
+    "description": "Opposite, glossy leathery leaves with smooth edges and small fleshy fruits retaining the calyx.",
+    "prompts": [
+      "A photograph of Garcinia, Forest garcinia, in the family Clusiaceae.",
+      "A botanical photograph of Garcinia. Opposite, glossy leathery leaves with smooth edges and small fleshy fruits retaining the calyx."
+    ],
+    "other_taxa_reported_for_label": [
+      "Garcinia oblongifolia",
+      "Garcinia multiflora"
+    ],
+    "taxonomy": {
+      "kingdom": "Plantae",
+      "phylum": "Tracheophyta",
+      "class": "Magnoliopsida",
+      "order": "Malpighiales",
+      "family": "Clusiaceae",
+      "genus": "Garcinia"
+    },
+    "bioclip_name": "Plantae Tracheophyta Magnoliopsida Malpighiales Clusiaceae Garcinia",
+    "gbif_taxon_key": 3189556
+  },
+  "00047": {
+    "vietnamese_name": "Vắp",
+    "english_name": "Ceylon ironwood",
+    "scientific_name": "Mesua ferrea",
+    "taxonomic_rank": "species",
+    "genus": "Mesua",
+    "family": "Calophyllaceae",
+    "family_english_name": "calophyllum family",
+    "identification_status": "vernacular_match",
+    "description": "Opposite narrow dark leaves with pale undersides, copper-red new growth, and white flowers with dense golden stamens.",
+    "prompts": [
+      "A photograph of Mesua ferrea, Ceylon ironwood, in the family Calophyllaceae.",
+      "A botanical photograph of Mesua ferrea. Opposite narrow dark leaves with pale undersides, copper-red new growth, and white flowers with dense golden stamens."
+    ],
+    "taxonomy": {
+      "kingdom": "Plantae",
+      "phylum": "Tracheophyta",
+      "class": "Magnoliopsida",
+      "order": "Malpighiales",
+      "family": "Calophyllaceae",
+      "genus": "Mesua",
+      "species": "ferrea"
+    },
+    "english_common_name": "Ceylon ironwood",
+    "bioclip_name": "Plantae Tracheophyta Magnoliopsida Malpighiales Calophyllaceae Mesua ferrea (Ceylon ironwood)",
+    "gbif_taxon_key": 7330039
+  },
+  "00048": {
+    "vietnamese_name": "Chò nhai",
+    "english_name": "Axlewood",
+    "scientific_name": "Terminalia phillyreifolia",
+    "taxonomic_rank": "species",
+    "genus": "Terminalia",
+    "family": "Combretaceae",
+    "family_english_name": "tropical almond family",
+    "identification_status": "vernacular_match",
+    "description": "Small oval leaves and dense round flower heads; the clustered small winged fruits give a button-like appearance.",
+    "prompts": [
+      "A photograph of Terminalia phillyreifolia, Axlewood, in the family Combretaceae.",
+      "A botanical photograph of Terminalia phillyreifolia. Small oval leaves and dense round flower heads; the clustered small winged fruits give a button-like appearance."
+    ],
+    "scientific_synonyms": [
+      "Anogeissus acuminata"
+    ],
+    "taxonomy": {
+      "kingdom": "Plantae",
+      "phylum": "Tracheophyta",
+      "class": "Magnoliopsida",
+      "order": "Myrtales",
+      "family": "Combretaceae",
+      "genus": "Terminalia",
+      "species": "phillyreifolia"
+    },
+    "english_common_name": "axlewood",
+    "bioclip_name": "Plantae Tracheophyta Magnoliopsida Myrtales Combretaceae Terminalia phillyreifolia (axlewood)",
+    "gbif_taxon_key": 9357375
+  },
+  "00049": {
+    "vietnamese_name": "Chò xanh",
+    "english_name": "East Indian almond",
+    "scientific_name": "Terminalia myriocarpa",
+    "taxonomic_rank": "species",
+    "genus": "Terminalia",
+    "family": "Combretaceae",
+    "family_english_name": "tropical almond family",
+    "identification_status": "vernacular_match",
+    "description": "Large elongated leaves gathered toward branch ends, tall branching inflorescences and masses of small winged dry fruits.",
+    "prompts": [
+      "A photograph of Terminalia myriocarpa, East Indian almond, in the family Combretaceae.",
+      "A botanical photograph of Terminalia myriocarpa. Large elongated leaves gathered toward branch ends, tall branching inflorescences and masses of small winged dry fruits."
+    ],
+    "taxonomy": {
+      "kingdom": "Plantae",
+      "phylum": "Tracheophyta",
+      "class": "Magnoliopsida",
+      "order": "Myrtales",
+      "family": "Combretaceae",
+      "genus": "Terminalia",
+      "species": "myriocarpa"
+    },
+    "english_common_name": "East Indian almond",
+    "bioclip_name": "Plantae Tracheophyta Magnoliopsida Myrtales Combretaceae Terminalia myriocarpa (East Indian almond)",
+    "gbif_taxon_key": 3189391
+  },
+  "00050": {
+    "vietnamese_name": "Bàng",
+    "english_name": "Tropical almond",
+    "scientific_name": "Terminalia catappa",
+    "taxonomic_rank": "species",
+    "genus": "Terminalia",
+    "family": "Combretaceae",
+    "family_english_name": "tropical almond family",
+    "identification_status": "vernacular_match",
+    "description": "Tiered horizontal branches, large spoon-shaped leaves that turn red, and flattened oval almond-like drupes.",
+    "prompts": [
+      "A photograph of Terminalia catappa, Tropical almond, in the family Combretaceae.",
+      "A botanical photograph of Terminalia catappa. Tiered horizontal branches, large spoon-shaped leaves that turn red, and flattened oval almond-like drupes."
+    ],
+    "taxonomy": {
+      "kingdom": "Plantae",
+      "phylum": "Tracheophyta",
+      "class": "Magnoliopsida",
+      "order": "Myrtales",
+      "family": "Combretaceae",
+      "genus": "Terminalia",
+      "species": "catappa"
+    },
+    "english_common_name": "tropical almond",
+    "bioclip_name": "Plantae Tracheophyta Magnoliopsida Myrtales Combretaceae Terminalia catappa (tropical almond)",
+    "gbif_taxon_key": 3189394
+  },
+  "00051": {
+    "vietnamese_name": "Dầu rái",
+    "english_name": "Keruing oil tree",
+    "scientific_name": "Dipterocarpus alatus",
+    "taxonomic_rank": "species",
+    "genus": "Dipterocarpus",
+    "family": "Dipterocarpaceae",
+    "family_english_name": "dipterocarp family",
+    "identification_status": "vernacular_match",
+    "description": "Large pointed leaves with many straight lateral veins and fruits with two long narrow wings above a bulbous base.",
+    "prompts": [
+      "A photograph of Dipterocarpus alatus, Keruing oil tree, in the family Dipterocarpaceae.",
+      "A botanical photograph of Dipterocarpus alatus. Large pointed leaves with many straight lateral veins and fruits with two long narrow wings above a bulbous base."
+    ],
+    "taxonomy": {
+      "kingdom": "Plantae",
+      "phylum": "Tracheophyta",
+      "class": "Magnoliopsida",
+      "order": "Malvales",
+      "family": "Dipterocarpaceae",
+      "genus": "Dipterocarpus",
+      "species": "alatus"
+    },
+    "english_common_name": "hairy-leaf apitong",
+    "bioclip_name": "Plantae Tracheophyta Magnoliopsida Malvales Dipterocarpaceae Dipterocarpus alatus (hairy-leaf apitong)",
+    "gbif_taxon_key": 4096596
+  },
+  "00052": {
+    "vietnamese_name": "Chò nâu",
+    "english_name": "Tonkin keruing",
+    "scientific_name": "Dipterocarpus retusus",
+    "taxonomic_rank": "species",
+    "genus": "Dipterocarpus",
+    "family": "Dipterocarpaceae",
+    "family_english_name": "dipterocarp family",
+    "identification_status": "vernacular_match",
+    "description": "Broad leathery leaves with strongly raised lateral veins and a robust fruit cup with two long calyx wings.",
+    "prompts": [
+      "A photograph of Dipterocarpus retusus, Tonkin keruing, in the family Dipterocarpaceae.",
+      "A botanical photograph of Dipterocarpus retusus. Broad leathery leaves with strongly raised lateral veins and a robust fruit cup with two long calyx wings."
+    ],
+    "scientific_synonyms": [
+      "Dipterocarpus tonkinensis"
+    ],
+    "taxonomy": {
+      "kingdom": "Plantae",
+      "phylum": "Tracheophyta",
+      "class": "Magnoliopsida",
+      "order": "Malvales",
+      "family": "Dipterocarpaceae",
+      "genus": "Dipterocarpus",
+      "species": "retusus"
+    },
+    "english_common_name": "hollong",
+    "bioclip_name": "Plantae Tracheophyta Magnoliopsida Malvales Dipterocarpaceae Dipterocarpus retusus (hollong)",
+    "gbif_taxon_key": 7299010
+  },
+  "00053": {
+    "vietnamese_name": "Sao đen",
+    "english_name": "White meranti",
+    "scientific_name": "Hopea odorata",
+    "taxonomic_rank": "species",
+    "genus": "Hopea",
+    "family": "Dipterocarpaceae",
+    "family_english_name": "dipterocarp family",
+    "identification_status": "vernacular_match",
+    "description": "Glossy lance-shaped leaves with a long tapering tip, tall buttressed trunk and small fruit with two long narrow wings.",
+    "prompts": [
+      "A photograph of Hopea odorata, White meranti, in the family Dipterocarpaceae.",
+      "A botanical photograph of Hopea odorata. Glossy lance-shaped leaves with a long tapering tip, tall buttressed trunk and small fruit with two long narrow wings."
+    ],
+    "taxonomy": {
+      "kingdom": "Plantae",
+      "phylum": "Tracheophyta",
+      "class": "Magnoliopsida",
+      "order": "Malvales",
+      "family": "Dipterocarpaceae",
+      "genus": "Hopea",
+      "species": "odorata"
+    },
+    "english_common_name": "ironwood",
+    "bioclip_name": "Plantae Tracheophyta Magnoliopsida Malvales Dipterocarpaceae Hopea odorata (ironwood)",
+    "gbif_taxon_key": 5669231
+  },
+  "00054": {
+    "vietnamese_name": "Chò chỉ",
+    "english_name": "Chinese white meranti",
+    "scientific_name": "Parashorea chinensis",
+    "taxonomic_rank": "species",
+    "genus": "Parashorea",
+    "family": "Dipterocarpaceae",
+    "family_english_name": "dipterocarp family",
+    "identification_status": "vernacular_match",
+    "description": "Large oblong leaves with evenly spaced lateral veins, a straight buttressed trunk and fruits with five elongated calyx wings.",
+    "prompts": [
+      "A photograph of Parashorea chinensis, Chinese white meranti, in the family Dipterocarpaceae.",
+      "A botanical photograph of Parashorea chinensis. Large oblong leaves with evenly spaced lateral veins, a straight buttressed trunk and fruits with five elongated calyx wings."
+    ],
+    "taxonomy": {
+      "kingdom": "Plantae",
+      "phylum": "Tracheophyta",
+      "class": "Magnoliopsida",
+      "order": "Malvales",
+      "family": "Dipterocarpaceae",
+      "genus": "Parashorea",
+      "species": "chinensis"
+    },
+    "bioclip_name": "Plantae Tracheophyta Magnoliopsida Malvales Dipterocarpaceae Parashorea chinensis",
+    "gbif_taxon_key": 7299088
+  },
+  "00055": {
+    "vietnamese_name": "Táu mật",
+    "english_name": "Tonkin vatica",
+    "scientific_name": "Vatica tonkinensis",
+    "taxonomic_rank": "species",
+    "genus": "Vatica",
+    "family": "Dipterocarpaceae",
+    "family_english_name": "dipterocarp family",
+    "identification_status": "vernacular_match",
+    "description": "Leathery oblong leaves with strong straight veins; small nuts surrounded by a persistent five-lobed calyx.",
+    "prompts": [
+      "A photograph of Vatica tonkinensis, Tonkin vatica, in the family Dipterocarpaceae.",
+      "A botanical photograph of Vatica tonkinensis. Leathery oblong leaves with strong straight veins; small nuts surrounded by a persistent five-lobed calyx."
+    ],
+    "taxonomy": {
+      "kingdom": "Plantae",
+      "phylum": "Tracheophyta",
+      "class": "Magnoliopsida",
+      "order": "Malvales",
+      "family": "Dipterocarpaceae",
+      "genus": "Vatica",
+      "species": "tonkinensis"
+    },
+    "bioclip_name": "Plantae Tracheophyta Magnoliopsida Malvales Dipterocarpaceae Vatica tonkinensis",
+    "gbif_taxon_key": 5668992
+  },
+  "00056": {
+    "vietnamese_name": "Mun",
+    "english_name": "Vietnamese ebony",
+    "scientific_name": "Diospyros mun",
+    "taxonomic_rank": "species",
+    "genus": "Diospyros",
+    "family": "Ebenaceae",
+    "family_english_name": "ebony family",
+    "identification_status": "vernacular_match",
+    "description": "Alternate, thick glossy leaves with entire margins, small pale flowers and an enlarged calyx beneath the fruit.",
+    "prompts": [
+      "A photograph of Diospyros mun, Vietnamese ebony, in the family Ebenaceae.",
+      "A botanical photograph of Diospyros mun. Alternate, thick glossy leaves with entire margins, small pale flowers and an enlarged calyx beneath the fruit."
+    ],
+    "taxonomy": {
+      "kingdom": "Plantae",
+      "phylum": "Tracheophyta",
+      "class": "Magnoliopsida",
+      "order": "Ericales",
+      "family": "Ebenaceae",
+      "genus": "Diospyros",
+      "species": "mun"
+    },
+    "english_common_name": "Vietnamese ebony",
+    "bioclip_name": "Plantae Tracheophyta Magnoliopsida Ericales Ebenaceae Diospyros mun (Vietnamese ebony)",
+    "gbif_taxon_key": 7848330
+  },
+  "00057": {
+    "vietnamese_name": "Côm tầng",
+    "english_name": "Griffith's elaeocarpus",
+    "scientific_name": "Elaeocarpus griffithii",
+    "taxonomic_rank": "species",
+    "genus": "Elaeocarpus",
+    "family": "Elaeocarpaceae",
+    "family_english_name": "elaeocarpus family",
+    "identification_status": "vernacular_match",
+    "description": "Tiered branches, simple finely toothed leaves, drooping clusters of fringed pale flowers and oval drupes.",
+    "prompts": [
+      "A photograph of Elaeocarpus griffithii, Griffith's elaeocarpus, in the family Elaeocarpaceae.",
+      "A botanical photograph of Elaeocarpus griffithii. Tiered branches, simple finely toothed leaves, drooping clusters of fringed pale flowers and oval drupes."
+    ],
+    "taxonomy": {
+      "kingdom": "Plantae",
+      "phylum": "Tracheophyta",
+      "class": "Magnoliopsida",
+      "order": "Oxalidales",
+      "family": "Elaeocarpaceae",
+      "genus": "Elaeocarpus",
+      "species": "griffithii"
+    },
+    "bioclip_name": "Plantae Tracheophyta Magnoliopsida Oxalidales Elaeocarpaceae Elaeocarpus griffithii",
+    "gbif_taxon_key": 4030960
+  },
+  "00058": {
+    "vietnamese_name": "Chòi mòi núi",
+    "english_name": "Mountain antidesma",
+    "scientific_name": "Antidesma montanum",
+    "taxonomic_rank": "species",
+    "genus": "Antidesma",
+    "family": "Phyllanthaceae",
+    "family_english_name": "leaf-flower family",
+    "identification_status": "vernacular_match",
+    "description": "Alternate elliptic leaves with smooth margins and slender hanging clusters of small fruits ripening from red to dark purple.",
+    "prompts": [
+      "A photograph of Antidesma montanum, Mountain antidesma, in the family Phyllanthaceae.",
+      "A botanical photograph of Antidesma montanum. Alternate elliptic leaves with smooth margins and slender hanging clusters of small fruits ripening from red to dark purple."
+    ],
+    "taxonomy": {
+      "kingdom": "Plantae",
+      "phylum": "Tracheophyta",
+      "class": "Magnoliopsida",
+      "order": "Malpighiales",
+      "family": "Phyllanthaceae",
+      "genus": "Antidesma",
+      "species": "montanum"
+    },
+    "bioclip_name": "Plantae Tracheophyta Magnoliopsida Malpighiales Phyllanthaceae Antidesma montanum",
+    "gbif_taxon_key": 3076595
+  },
+  "00059": {
+    "vietnamese_name": "Thẩu tấu",
+    "english_name": "Dioecious aporosa",
+    "scientific_name": "Aporosa dioica",
+    "taxonomic_rank": "species",
+    "genus": "Aporosa",
+    "family": "Phyllanthaceae",
+    "family_english_name": "leaf-flower family",
+    "identification_status": "vernacular_match",
+    "description": "Alternate leathery elliptic leaves, small axillary flower spikes, and small rounded fruits on short stalks.",
+    "prompts": [
+      "A photograph of Aporosa dioica, Dioecious aporosa, in the family Phyllanthaceae.",
+      "A botanical photograph of Aporosa dioica. Alternate leathery elliptic leaves, small axillary flower spikes, and small rounded fruits on short stalks."
+    ],
+    "taxonomy": {
+      "kingdom": "Plantae",
+      "phylum": "Tracheophyta",
+      "class": "Magnoliopsida",
+      "order": "Malpighiales",
+      "family": "Phyllanthaceae",
+      "genus": "Aporosa",
+      "species": "dioica"
+    },
+    "english_common_name": "common aporosa",
+    "bioclip_name": "Plantae Tracheophyta Magnoliopsida Malpighiales Phyllanthaceae Aporosa dioica (common aporosa)",
+    "gbif_taxon_key": 5383383
+  },
+  "00060": {
+    "vietnamese_name": "Dâu da đất",
+    "english_name": "Burmese grape",
+    "scientific_name": "Baccaurea ramiflora",
+    "taxonomic_rank": "species",
+    "genus": "Baccaurea",
+    "family": "Phyllanthaceae",
+    "family_english_name": "leaf-flower family",
+    "identification_status": "vernacular_match",
+    "description": "Glossy oblong leaves and hanging strands of rounded yellow to pinkish fruits growing directly from trunks or older branches.",
+    "prompts": [
+      "A photograph of Baccaurea ramiflora, Burmese grape, in the family Phyllanthaceae.",
+      "A botanical photograph of Baccaurea ramiflora. Glossy oblong leaves and hanging strands of rounded yellow to pinkish fruits growing directly from trunks or older branches."
+    ],
+    "taxonomy": {
+      "kingdom": "Plantae",
+      "phylum": "Tracheophyta",
+      "class": "Magnoliopsida",
+      "order": "Malpighiales",
+      "family": "Phyllanthaceae",
+      "genus": "Baccaurea",
+      "species": "ramiflora"
+    },
+    "english_common_name": "Burmese grape",
+    "bioclip_name": "Plantae Tracheophyta Magnoliopsida Malpighiales Phyllanthaceae Baccaurea ramiflora (Burmese grape)",
+    "gbif_taxon_key": 3082142
+  },
+  "00061": {
+    "vietnamese_name": "Nhội",
+    "english_name": "Autumn maple",
+    "scientific_name": "Bischofia javanica",
+    "taxonomic_rank": "species",
+    "genus": "Bischofia",
+    "family": "Phyllanthaceae",
+    "family_english_name": "leaf-flower family",
+    "identification_status": "vernacular_match",
+    "description": "Shiny three-part leaves with toothed leaflets and small round fruits in branching clusters.",
+    "prompts": [
+      "A photograph of Bischofia javanica, Autumn maple, in the family Phyllanthaceae.",
+      "A botanical photograph of Bischofia javanica. Shiny three-part leaves with toothed leaflets and small round fruits in branching clusters."
+    ],
+    "taxonomy": {
+      "kingdom": "Plantae",
+      "phylum": "Tracheophyta",
+      "class": "Magnoliopsida",
+      "order": "Malpighiales",
+      "family": "Phyllanthaceae",
+      "genus": "Bischofia",
+      "species": "javanica"
+    },
+    "english_common_name": "bishopwood",
+    "bioclip_name": "Plantae Tracheophyta Magnoliopsida Malpighiales Phyllanthaceae Bischofia javanica (bishopwood)",
+    "gbif_taxon_key": 5383085
+  },
+  "00062": {
+    "vietnamese_name": "Vạng trứng",
+    "english_name": "Chinese endospermum",
+    "scientific_name": "Endospermum chinense",
+    "taxonomic_rank": "species",
+    "genus": "Endospermum",
+    "family": "Euphorbiaceae",
+    "family_english_name": "spurge family",
+    "identification_status": "vernacular_match",
+    "description": "Broad simple leaves on long petioles, conspicuous basal veins and small rounded fruits in elongated clusters.",
+    "prompts": [
+      "A photograph of Endospermum chinense, Chinese endospermum, in the family Euphorbiaceae.",
+      "A botanical photograph of Endospermum chinense. Broad simple leaves on long petioles, conspicuous basal veins and small rounded fruits in elongated clusters."
+    ],
+    "taxonomy": {
+      "kingdom": "Plantae",
+      "phylum": "Tracheophyta",
+      "class": "Magnoliopsida",
+      "order": "Malpighiales",
+      "family": "Euphorbiaceae",
+      "genus": "Endospermum",
+      "species": "chinense"
+    },
+    "bioclip_name": "Plantae Tracheophyta Magnoliopsida Malpighiales Euphorbiaceae Endospermum chinense",
+    "gbif_taxon_key": 3063650
+  },
+  "00063": {
+    "vietnamese_name": "Cánh kiến",
+    "english_name": "Kamala tree",
+    "scientific_name": "Mallotus philippensis",
+    "taxonomic_rank": "species",
+    "genus": "Mallotus",
+    "family": "Euphorbiaceae",
+    "family_english_name": "spurge family",
+    "identification_status": "vernacular_match",
+    "description": "Oval pointed leaves with three conspicuous basal veins and small round capsules coated in an orange-red powder.",
+    "prompts": [
+      "A photograph of Mallotus philippensis, Kamala tree, in the family Euphorbiaceae.",
+      "A botanical photograph of Mallotus philippensis. Oval pointed leaves with three conspicuous basal veins and small round capsules coated in an orange-red powder."
+    ],
+    "taxonomy": {
+      "kingdom": "Plantae",
+      "phylum": "Tracheophyta",
+      "class": "Magnoliopsida",
+      "order": "Malpighiales",
+      "family": "Euphorbiaceae",
+      "genus": "Mallotus",
+      "species": "philippensis"
+    },
+    "english_common_name": "kamala tree",
+    "bioclip_name": "Plantae Tracheophyta Magnoliopsida Malpighiales Euphorbiaceae Mallotus philippensis (kamala tree)",
+    "gbif_taxon_key": 5378605
+  },
+  "00064": {
+    "vietnamese_name": "Me rừng",
+    "english_name": "Indian gooseberry",
+    "scientific_name": "Phyllanthus emblica",
+    "taxonomic_rank": "species",
+    "genus": "Phyllanthus",
+    "family": "Phyllanthaceae",
+    "family_english_name": "leaf-flower family",
+    "identification_status": "vernacular_match",
+    "description": "Slender branchlets lined with many small narrow leaves; translucent pale green globose fruits with shallow vertical grooves.",
+    "prompts": [
+      "A photograph of Phyllanthus emblica, Indian gooseberry, in the family Phyllanthaceae.",
+      "A botanical photograph of Phyllanthus emblica. Slender branchlets lined with many small narrow leaves; translucent pale green globose fruits with shallow vertical grooves."
+    ],
+    "taxonomy": {
+      "kingdom": "Plantae",
+      "phylum": "Tracheophyta",
+      "class": "Magnoliopsida",
+      "order": "Malpighiales",
+      "family": "Phyllanthaceae",
+      "genus": "Phyllanthus",
+      "species": "emblica"
+    },
+    "english_common_name": "Indian gooseberry",
+    "bioclip_name": "Plantae Tracheophyta Magnoliopsida Malpighiales Phyllanthaceae Phyllanthus emblica (Indian gooseberry)",
+    "gbif_taxon_key": 5381660
+  },
+  "00065": {
+    "vietnamese_name": "Sòi tía",
+    "english_name": "Mountain tallow tree",
+    "scientific_name": "Triadica cochinchinensis",
+    "taxonomic_rank": "species",
+    "genus": "Triadica",
+    "family": "Euphorbiaceae",
+    "family_english_name": "spurge family",
+    "identification_status": "vernacular_match",
+    "description": "Alternate elliptic leaves on fine stalks, slender upright flower spikes, and lobed capsules that open to reveal pale seeds.",
+    "prompts": [
+      "A photograph of Triadica cochinchinensis, Mountain tallow tree, in the family Euphorbiaceae.",
+      "A botanical photograph of Triadica cochinchinensis. Alternate elliptic leaves on fine stalks, slender upright flower spikes, and lobed capsules that open to reveal pale seeds."
+    ],
+    "scientific_synonyms": [
+      "Sapium cochinchinense"
+    ],
+    "taxonomy": {
+      "kingdom": "Plantae",
+      "phylum": "Tracheophyta",
+      "class": "Magnoliopsida",
+      "order": "Malpighiales",
+      "family": "Euphorbiaceae",
+      "genus": "Triadica",
+      "species": "cochinchinensis"
+    },
+    "english_common_name": "mountain tallow",
+    "bioclip_name": "Plantae Tracheophyta Magnoliopsida Malpighiales Euphorbiaceae Triadica cochinchinensis (mountain tallow)",
+    "gbif_taxon_key": 3054385
+  },
+  "00066": {
+    "vietnamese_name": "Trẩu",
+    "english_name": "Mountain tung tree",
+    "scientific_name": "Vernicia montana",
+    "taxonomic_rank": "species",
+    "genus": "Vernicia",
+    "family": "Euphorbiaceae",
+    "family_english_name": "spurge family",
+    "identification_status": "vernacular_match",
+    "description": "Broad heart-shaped leaves, sometimes lobed, showy pale five-petalled flowers and rounded hard-shelled fruits.",
+    "prompts": [
+      "A photograph of Vernicia montana, Mountain tung tree, in the family Euphorbiaceae.",
+      "A botanical photograph of Vernicia montana. Broad heart-shaped leaves, sometimes lobed, showy pale five-petalled flowers and rounded hard-shelled fruits."
+    ],
+    "scientific_synonyms": [
+      "Aleurites montana"
+    ],
+    "taxonomy": {
+      "kingdom": "Plantae",
+      "phylum": "Tracheophyta",
+      "class": "Magnoliopsida",
+      "order": "Malpighiales",
+      "family": "Euphorbiaceae",
+      "genus": "Vernicia",
+      "species": "montana"
+    },
+    "english_common_name": "mu oil tree",
+    "bioclip_name": "Plantae Tracheophyta Magnoliopsida Malpighiales Euphorbiaceae Vernicia montana (mu oil tree)",
+    "gbif_taxon_key": 3074918
+  },
+  "00067": {
+    "vietnamese_name": "Sưa",
+    "english_name": "Vietnamese rosewood",
+    "scientific_name": "Dalbergia tonkinensis",
+    "taxonomic_rank": "species",
+    "genus": "Dalbergia",
+    "family": "Fabaceae",
+    "family_english_name": "legume family",
+    "identification_status": "vernacular_match",
+    "description": "Pinnate leaves with alternate, rounded to pointed leaflets, small pale flowers in panicles and thin flattened pods.",
+    "prompts": [
+      "A photograph of Dalbergia tonkinensis, Vietnamese rosewood, in the family Fabaceae.",
+      "A botanical photograph of Dalbergia tonkinensis. Pinnate leaves with alternate, rounded to pointed leaflets, small pale flowers in panicles and thin flattened pods."
+    ],
+    "taxonomy": {
+      "kingdom": "Plantae",
+      "phylum": "Tracheophyta",
+      "class": "Magnoliopsida",
+      "order": "Fabales",
+      "family": "Fabaceae",
+      "genus": "Dalbergia",
+      "species": "tonkinensis"
+    },
+    "bioclip_name": "Plantae Tracheophyta Magnoliopsida Fabales Fabaceae Dalbergia tonkinensis",
+    "gbif_taxon_key": 2968740
+  },
+  "00068": {
+    "vietnamese_name": "Thàn mát",
+    "english_name": "Fish-poison millettia",
+    "scientific_name": "Millettia ichthyochtona",
+    "taxonomic_rank": "species",
+    "genus": "Millettia",
+    "family": "Fabaceae",
+    "family_english_name": "legume family",
+    "identification_status": "vernacular_match",
+    "description": "Pinnate leaves with paired leaflets, elongated clusters of papilionaceous flowers and flattened woody pods.",
+    "prompts": [
+      "A photograph of Millettia ichthyochtona, Fish-poison millettia, in the family Fabaceae.",
+      "A botanical photograph of Millettia ichthyochtona. Pinnate leaves with paired leaflets, elongated clusters of papilionaceous flowers and flattened woody pods."
+    ],
+    "taxonomy": {
+      "kingdom": "Plantae",
+      "phylum": "Tracheophyta",
+      "class": "Magnoliopsida",
+      "order": "Fabales",
+      "family": "Fabaceae",
+      "genus": "Millettia",
+      "species": "ichthyochtona"
+    },
+    "bioclip_name": "Plantae Tracheophyta Magnoliopsida Fabales Fabaceae Millettia ichthyochtona",
+    "gbif_taxon_key": 5355812
+  },
+  "00069": {
+    "vietnamese_name": "Ràng ràng mít",
+    "english_name": "Balansa's ormosia",
+    "scientific_name": "Ormosia balansae",
+    "taxonomic_rank": "species",
+    "genus": "Ormosia",
+    "family": "Fabaceae",
+    "family_english_name": "legume family",
+    "identification_status": "vernacular_match",
+    "description": "Pinnate leaves with broad leathery leaflets and thick woody pods that open to reveal hard, brightly coloured seeds.",
+    "prompts": [
+      "A photograph of Ormosia balansae, Balansa's ormosia, in the family Fabaceae.",
+      "A botanical photograph of Ormosia balansae. Pinnate leaves with broad leathery leaflets and thick woody pods that open to reveal hard, brightly coloured seeds."
+    ],
+    "taxonomy": {
+      "kingdom": "Plantae",
+      "phylum": "Tracheophyta",
+      "class": "Magnoliopsida",
+      "order": "Fabales",
+      "family": "Fabaceae",
+      "genus": "Ormosia",
+      "species": "balansae"
+    },
+    "bioclip_name": "Plantae Tracheophyta Magnoliopsida Fabales Fabaceae Ormosia balansae",
+    "gbif_taxon_key": 5355550
+  },
+  "00070": {
+    "vietnamese_name": "Ràng ràng xanh",
+    "english_name": "Pinnate ormosia",
+    "scientific_name": "Ormosia pinnata",
+    "taxonomic_rank": "species",
+    "genus": "Ormosia",
+    "family": "Fabaceae",
+    "family_english_name": "legume family",
+    "identification_status": "vernacular_match",
+    "description": "Glossy even-textured leaflets on pinnate leaves and short woody pods opening to expose hard red seeds.",
+    "prompts": [
+      "A photograph of Ormosia pinnata, Pinnate ormosia, in the family Fabaceae.",
+      "A botanical photograph of Ormosia pinnata. Glossy even-textured leaflets on pinnate leaves and short woody pods opening to expose hard red seeds."
+    ],
+    "taxonomy": {
+      "kingdom": "Plantae",
+      "phylum": "Tracheophyta",
+      "class": "Magnoliopsida",
+      "order": "Fabales",
+      "family": "Fabaceae",
+      "genus": "Ormosia",
+      "species": "pinnata"
+    },
+    "bioclip_name": "Plantae Tracheophyta Magnoliopsida Fabales Fabaceae Ormosia pinnata",
+    "gbif_taxon_key": 5355433
+  },
+  "00071": {
+    "vietnamese_name": "Giáng hương",
+    "english_name": "Burma padauk",
+    "scientific_name": "Pterocarpus macrocarpus",
+    "taxonomic_rank": "species",
+    "genus": "Pterocarpus",
+    "family": "Fabaceae",
+    "family_english_name": "legume family",
+    "identification_status": "vernacular_match",
+    "description": "Pinnate leaves with oval leaflets, clusters of yellow pea flowers and round flat pods with a broad papery wing.",
+    "prompts": [
+      "A photograph of Pterocarpus macrocarpus, Burma padauk, in the family Fabaceae.",
+      "A botanical photograph of Pterocarpus macrocarpus. Pinnate leaves with oval leaflets, clusters of yellow pea flowers and round flat pods with a broad papery wing."
+    ],
+    "taxonomy": {
+      "kingdom": "Plantae",
+      "phylum": "Tracheophyta",
+      "class": "Magnoliopsida",
+      "order": "Fabales",
+      "family": "Fabaceae",
+      "genus": "Pterocarpus",
+      "species": "macrocarpus"
+    },
+    "english_common_name": "Burma padauk",
+    "bioclip_name": "Plantae Tracheophyta Magnoliopsida Fabales Fabaceae Pterocarpus macrocarpus (Burma padauk)",
+    "gbif_taxon_key": 5349297
+  },
+  "00072": {
+    "vietnamese_name": "Cà ổi ấn độ",
+    "english_name": "Indian chestnut oak",
+    "scientific_name": "Castanopsis indica",
+    "taxonomic_rank": "species",
+    "genus": "Castanopsis",
+    "family": "Fagaceae",
+    "family_english_name": "beech family",
+    "identification_status": "vernacular_match",
+    "description": "Thick pointed leaves with coarse teeth toward the tip and nuts enclosed in round densely spiny burrs.",
+    "prompts": [
+      "A photograph of Castanopsis indica, Indian chestnut oak, in the family Fagaceae.",
+      "A botanical photograph of Castanopsis indica. Thick pointed leaves with coarse teeth toward the tip and nuts enclosed in round densely spiny burrs."
+    ],
+    "taxonomy": {
+      "kingdom": "Plantae",
+      "phylum": "Tracheophyta",
+      "class": "Magnoliopsida",
+      "order": "Fagales",
+      "family": "Fagaceae",
+      "genus": "Castanopsis",
+      "species": "indica"
+    },
+    "english_common_name": "oak-chestnut",
+    "bioclip_name": "Plantae Tracheophyta Magnoliopsida Fagales Fagaceae Castanopsis indica (oak-chestnut)",
+    "gbif_taxon_key": 5332911
+  },
+  "00073": {
+    "vietnamese_name": "Dẻ ăn hạt",
+    "english_name": "Bois's chinquapin",
+    "scientific_name": "Castanopsis boisii",
+    "taxonomic_rank": "species",
+    "genus": "Castanopsis",
+    "family": "Fagaceae",
+    "family_english_name": "beech family",
+    "identification_status": "provisional_species",
+    "description": "Simple pointed leaves and edible chestnut-like nuts enclosed by spiny cupules.",
+    "prompts": [
+      "A photograph of Castanopsis boisii, Bois's chinquapin, in the family Fagaceae.",
+      "A botanical photograph of Castanopsis boisii. Simple pointed leaves and edible chestnut-like nuts enclosed by spiny cupules."
+    ],
+    "other_taxa_reported_for_label": [
+      "Castanea mollissima"
+    ],
+    "taxonomy": {
+      "kingdom": "Plantae",
+      "phylum": "Tracheophyta",
+      "class": "Magnoliopsida",
+      "order": "Fagales",
+      "family": "Fagaceae",
+      "genus": "Castanopsis",
+      "species": "boisii"
+    },
+    "bioclip_name": "Plantae Tracheophyta Magnoliopsida Fagales Fagaceae Castanopsis boisii",
+    "gbif_taxon_key": 5333073
+  },
+  "00074": {
+    "vietnamese_name": "Sồi phảng",
+    "english_name": "Fissured chinquapin",
+    "scientific_name": "Castanopsis fissa",
+    "taxonomic_rank": "species",
+    "genus": "Castanopsis",
+    "family": "Fagaceae",
+    "family_english_name": "beech family",
+    "identification_status": "provisional_species",
+    "description": "Thick leathery elongated leaves with strong lateral veins and rounded nuts in woody cupules.",
+    "prompts": [
+      "A photograph of Castanopsis fissa, Fissured chinquapin, in the family Fagaceae.",
+      "A botanical photograph of Castanopsis fissa. Thick leathery elongated leaves with strong lateral veins and rounded nuts in woody cupules."
+    ],
+    "scientific_synonyms": [
+      "Lithocarpus fissus"
+    ],
+    "other_taxa_reported_for_label": [
+      "Castanopsis cerebrina"
+    ],
+    "taxonomy": {
+      "kingdom": "Plantae",
+      "phylum": "Tracheophyta",
+      "class": "Magnoliopsida",
+      "order": "Fagales",
+      "family": "Fagaceae",
+      "genus": "Castanopsis",
+      "species": "fissa"
+    },
+    "bioclip_name": "Plantae Tracheophyta Magnoliopsida Fagales Fagaceae Castanopsis fissa",
+    "gbif_taxon_key": 5332934
+  },
+  "00075": {
+    "vietnamese_name": "Sồi xanh",
+    "english_name": "Sunda stone oak",
+    "scientific_name": "Lithocarpus pseudosundaicus",
+    "taxonomic_rank": "species",
+    "genus": "Lithocarpus",
+    "family": "Fagaceae",
+    "family_english_name": "beech family",
+    "identification_status": "vernacular_match",
+    "description": "Evergreen foliage, simple leathery leaves and acorn-like nuts seated in woody cups.",
+    "prompts": [
+      "A photograph of Lithocarpus pseudosundaicus, Sunda stone oak, in the family Fagaceae.",
+      "A botanical photograph of Lithocarpus pseudosundaicus. Evergreen foliage, simple leathery leaves and acorn-like nuts seated in woody cups."
+    ],
+    "taxonomy": {
+      "kingdom": "Plantae",
+      "phylum": "Tracheophyta",
+      "class": "Magnoliopsida",
+      "order": "Fagales",
+      "family": "Fagaceae",
+      "genus": "Lithocarpus",
+      "species": "pseudosundaicus"
+    },
+    "bioclip_name": "Plantae Tracheophyta Magnoliopsida Fagales Fagaceae Lithocarpus pseudosundaicus",
+    "gbif_taxon_key": 5332528
+  },
+  "00076": {
+    "vietnamese_name": "Dẻ cau",
+    "english_name": "Flat-cupped oak",
+    "scientific_name": "Quercus platycalyx",
+    "taxonomic_rank": "species",
+    "genus": "Quercus",
+    "family": "Fagaceae",
+    "family_english_name": "beech family",
+    "identification_status": "vernacular_match",
+    "description": "Firm elongated leaves with prominent veins and acorns in shallow, saucer-like cups.",
+    "prompts": [
+      "A photograph of Quercus platycalyx, Flat-cupped oak, in the family Fagaceae.",
+      "A botanical photograph of Quercus platycalyx. Firm elongated leaves with prominent veins and acorns in shallow, saucer-like cups."
+    ],
+    "taxonomy": {
+      "kingdom": "Plantae",
+      "phylum": "Tracheophyta",
+      "class": "Magnoliopsida",
+      "order": "Fagales",
+      "family": "Fagaceae",
+      "genus": "Quercus",
+      "species": "platycalyx"
+    },
+    "bioclip_name": "Plantae Tracheophyta Magnoliopsida Fagales Fagaceae Quercus platycalyx",
+    "gbif_taxon_key": 2879629
+  },
+  "00077": {
+    "vietnamese_name": "Chẹo",
+    "english_name": "Wingnut walnut",
+    "scientific_name": "Engelhardia spicata",
+    "taxonomic_rank": "species",
+    "genus": "Engelhardia",
+    "family": "Juglandaceae",
+    "family_english_name": "walnut family",
+    "identification_status": "vernacular_match",
+    "description": "Pinnate leaves with pointed leaflets and pendent strands of nuts, each with a conspicuous three-lobed bract.",
+    "prompts": [
+      "A photograph of Engelhardia spicata, Wingnut walnut, in the family Juglandaceae.",
+      "A botanical photograph of Engelhardia spicata. Pinnate leaves with pointed leaflets and pendent strands of nuts, each with a conspicuous three-lobed bract."
+    ],
+    "taxonomy": {
+      "kingdom": "Plantae",
+      "phylum": "Tracheophyta",
+      "class": "Magnoliopsida",
+      "order": "Fagales",
+      "family": "Juglandaceae",
+      "genus": "Engelhardia",
+      "species": "spicata"
+    },
+    "bioclip_name": "Plantae Tracheophyta Magnoliopsida Fagales Juglandaceae Engelhardia spicata",
+    "gbif_taxon_key": 7310512
+  },
+  "00078": {
+    "vietnamese_name": "Cơi",
+    "english_name": "Roxburgh's wingnut walnut",
+    "scientific_name": "Engelhardia roxburghiana",
+    "taxonomic_rank": "species",
+    "genus": "Engelhardia",
+    "family": "Juglandaceae",
+    "family_english_name": "walnut family",
+    "identification_status": "vernacular_match",
+    "description": "Pinnate leaves with narrow, mostly smooth-edged leaflets and long clusters of small nuts with broad three-lobed wings.",
+    "prompts": [
+      "A photograph of Engelhardia roxburghiana, Roxburgh's wingnut walnut, in the family Juglandaceae.",
+      "A botanical photograph of Engelhardia roxburghiana. Pinnate leaves with narrow, mostly smooth-edged leaflets and long clusters of small nuts with broad three-lobed wings."
+    ],
+    "taxonomy": {
+      "kingdom": "Plantae",
+      "phylum": "Tracheophyta",
+      "class": "Magnoliopsida",
+      "order": "Fagales",
+      "family": "Juglandaceae",
+      "genus": "Engelhardia",
+      "species": "roxburghiana"
+    },
+    "english_common_name": "golden Malay beam",
+    "bioclip_name": "Plantae Tracheophyta Magnoliopsida Fagales Juglandaceae Engelhardia roxburghiana (golden Malay beam)",
+    "gbif_taxon_key": 8413198
+  },
+  "00079": {
+    "vietnamese_name": "Chò đãi",
+    "english_name": "Beaked hickory",
+    "scientific_name": "Carya sinensis",
+    "taxonomic_rank": "species",
+    "genus": "Carya",
+    "family": "Juglandaceae",
+    "family_english_name": "walnut family",
+    "identification_status": "vernacular_match",
+    "description": "Large pinnate leaves with many elongated leaflets and rounded, beaked nuts enclosed in a thick woody husk.",
+    "prompts": [
+      "A photograph of Carya sinensis, Beaked hickory, in the family Juglandaceae.",
+      "A botanical photograph of Carya sinensis. Large pinnate leaves with many elongated leaflets and rounded, beaked nuts enclosed in a thick woody husk."
+    ],
+    "scientific_synonyms": [
+      "Annamocarya sinensis"
+    ],
+    "taxonomy": {
+      "kingdom": "Plantae",
+      "phylum": "Tracheophyta",
+      "class": "Magnoliopsida",
+      "order": "Fagales",
+      "family": "Juglandaceae",
+      "genus": "Carya",
+      "species": "sinensis"
+    },
+    "english_common_name": "beaked hickory",
+    "bioclip_name": "Plantae Tracheophyta Magnoliopsida Fagales Juglandaceae Carya sinensis (beaked hickory)",
+    "gbif_taxon_key": 4205598
+  },
+  "00080": {
+    "vietnamese_name": "Xá xị",
+    "english_name": "Sassafras camphor tree",
+    "scientific_name": "Camphora parthenoxylon",
+    "taxonomic_rank": "species",
+    "genus": "Camphora",
+    "family": "Lauraceae",
+    "family_english_name": "laurel family",
+    "identification_status": "vernacular_match",
+    "description": "Glossy alternate leaves with pointed tips and small dark drupes seated on shallow green or red-tinted cups.",
+    "prompts": [
+      "A photograph of Camphora parthenoxylon, Sassafras camphor tree, in the family Lauraceae.",
+      "A botanical photograph of Camphora parthenoxylon. Glossy alternate leaves with pointed tips and small dark drupes seated on shallow green or red-tinted cups."
+    ],
+    "scientific_synonyms": [
+      "Cinnamomum parthenoxylon"
+    ],
+    "same_taxon_class_ids": [
+      "00081",
+      "00082"
+    ],
+    "taxonomy": {
+      "kingdom": "Plantae",
+      "phylum": "Tracheophyta",
+      "class": "Magnoliopsida",
+      "order": "Laurales",
+      "family": "Lauraceae",
+      "genus": "Camphora",
+      "species": "parthenoxylon"
+    },
+    "english_common_name": "Martaban camphor wood",
+    "bioclip_name": "Plantae Tracheophyta Magnoliopsida Laurales Lauraceae Camphora parthenoxylon (Martaban camphor wood)",
+    "gbif_taxon_key": 4180736
+  },
+  "00081": {
+    "vietnamese_name": "Vù hương",
+    "english_name": "Sassafras camphor tree",
+    "scientific_name": "Camphora parthenoxylon",
+    "taxonomic_rank": "species",
+    "genus": "Camphora",
+    "family": "Lauraceae",
+    "family_english_name": "laurel family",
+    "identification_status": "vernacular_match",
+    "description": "Alternate entire elliptic leaves, pale branched flower clusters, and small round dark fruits on persistent cups.",
+    "prompts": [
+      "A photograph of Camphora parthenoxylon, Sassafras camphor tree, in the family Lauraceae.",
+      "A botanical photograph of Camphora parthenoxylon. Glossy alternate leaves with pointed tips and small dark drupes seated on shallow green or red-tinted cups."
+    ],
+    "scientific_synonyms": [
+      "Cinnamomum parthenoxylon"
+    ],
+    "same_taxon_class_ids": [
+      "00080",
+      "00082"
+    ],
+    "taxonomy": {
+      "kingdom": "Plantae",
+      "phylum": "Tracheophyta",
+      "class": "Magnoliopsida",
+      "order": "Laurales",
+      "family": "Lauraceae",
+      "genus": "Camphora",
+      "species": "parthenoxylon"
+    },
+    "english_common_name": "Martaban camphor wood",
+    "bioclip_name": "Plantae Tracheophyta Magnoliopsida Laurales Lauraceae Camphora parthenoxylon (Martaban camphor wood)",
+    "gbif_taxon_key": 4180736
+  },
+  "00082": {
+    "vietnamese_name": "Re hương",
+    "english_name": "Sassafras camphor tree",
+    "scientific_name": "Camphora parthenoxylon",
+    "taxonomic_rank": "species",
+    "genus": "Camphora",
+    "family": "Lauraceae",
+    "family_english_name": "laurel family",
+    "identification_status": "vernacular_match",
+    "description": "Smooth elongated leaf blades with tapering tips, conspicuous midribs and small dark globose fruits in shallow cups.",
+    "prompts": [
+      "A photograph of Camphora parthenoxylon, Sassafras camphor tree, in the family Lauraceae.",
+      "A botanical photograph of Camphora parthenoxylon. Glossy alternate leaves with pointed tips and small dark drupes seated on shallow green or red-tinted cups."
+    ],
+    "scientific_synonyms": [
+      "Cinnamomum parthenoxylon"
+    ],
+    "same_taxon_class_ids": [
+      "00080",
+      "00081"
+    ],
+    "taxonomy": {
+      "kingdom": "Plantae",
+      "phylum": "Tracheophyta",
+      "class": "Magnoliopsida",
+      "order": "Laurales",
+      "family": "Lauraceae",
+      "genus": "Camphora",
+      "species": "parthenoxylon"
+    },
+    "english_common_name": "Martaban camphor wood",
+    "bioclip_name": "Plantae Tracheophyta Magnoliopsida Laurales Lauraceae Camphora parthenoxylon (Martaban camphor wood)",
+    "gbif_taxon_key": 4180736
+  },
+  "00083": {
+    "vietnamese_name": "Long não",
+    "english_name": "Camphor tree",
+    "scientific_name": "Camphora officinarum",
+    "taxonomic_rank": "species",
+    "genus": "Camphora",
+    "family": "Lauraceae",
+    "family_english_name": "laurel family",
+    "identification_status": "vernacular_match",
+    "description": "Shiny oval leaves with three prominent basal veins, pale branching flower panicles and globose black fruits on small cups.",
+    "prompts": [
+      "A photograph of Camphora officinarum, Camphor tree, in the family Lauraceae.",
+      "A botanical photograph of Camphora officinarum. Shiny oval leaves with three prominent basal veins, pale branching flower panicles and globose black fruits on small cups."
+    ],
+    "scientific_synonyms": [
+      "Cinnamomum camphora"
+    ],
+    "taxonomy": {
+      "kingdom": "Plantae",
+      "phylum": "Tracheophyta",
+      "class": "Magnoliopsida",
+      "order": "Laurales",
+      "family": "Lauraceae",
+      "genus": "Camphora",
+      "species": "officinarum"
+    },
+    "english_common_name": "camphor laurel",
+    "bioclip_name": "Plantae Tracheophyta Magnoliopsida Laurales Lauraceae Camphora officinarum (camphor laurel)",
+    "gbif_taxon_key": 7357147
+  },
+  "00084": {
+    "vietnamese_name": "Nanh chuột",
+    "english_name": "Small-leaved cryptocarya",
+    "scientific_name": "Cryptocarya concinna",
+    "taxonomic_rank": "species",
+    "genus": "Cryptocarya",
+    "family": "Lauraceae",
+    "family_english_name": "laurel family",
+    "identification_status": "provisional_species",
+    "description": "Entire leathery leaves with pointed tips and faint secondary veins; smooth oval drupes borne near the leaves.",
+    "prompts": [
+      "A photograph of Cryptocarya concinna, Small-leaved cryptocarya, in the family Lauraceae.",
+      "A botanical photograph of Cryptocarya concinna. Entire leathery leaves with pointed tips and faint secondary veins; smooth oval drupes borne near the leaves."
+    ],
+    "other_taxa_reported_for_label": [
+      "Cryptocarya lenticellata"
+    ],
+    "taxonomy": {
+      "kingdom": "Plantae",
+      "phylum": "Tracheophyta",
+      "class": "Magnoliopsida",
+      "order": "Laurales",
+      "family": "Lauraceae",
+      "genus": "Cryptocarya",
+      "species": "concinna"
+    },
+    "bioclip_name": "Plantae Tracheophyta Magnoliopsida Laurales Lauraceae Cryptocarya concinna",
+    "gbif_taxon_key": 4177718
+  },
+  "00085": {
+    "vietnamese_name": "Màng tang",
+    "english_name": "Mountain pepper",
+    "scientific_name": "Litsea cubeba",
+    "taxonomic_rank": "species",
+    "genus": "Litsea",
+    "family": "Lauraceae",
+    "family_english_name": "laurel family",
+    "identification_status": "vernacular_match",
+    "description": "Slender pointed leaves, small clusters of yellowish flowers and round green to black fruits resembling peppercorns.",
+    "prompts": [
+      "A photograph of Litsea cubeba, Mountain pepper, in the family Lauraceae.",
+      "A botanical photograph of Litsea cubeba. Slender pointed leaves, small clusters of yellowish flowers and round green to black fruits resembling peppercorns."
+    ],
+    "taxonomy": {
+      "kingdom": "Plantae",
+      "phylum": "Tracheophyta",
+      "class": "Magnoliopsida",
+      "order": "Laurales",
+      "family": "Lauraceae",
+      "genus": "Litsea",
+      "species": "cubeba"
+    },
+    "english_common_name": "mountain pepper",
+    "bioclip_name": "Plantae Tracheophyta Magnoliopsida Laurales Lauraceae Litsea cubeba (mountain pepper)",
+    "gbif_taxon_key": 3033977
+  },
+  "00086": {
+    "vietnamese_name": "Bời lời nhớt",
+    "english_name": "Sticky litsea",
+    "scientific_name": "Litsea glutinosa",
+    "taxonomic_rank": "species",
+    "genus": "Litsea",
+    "family": "Lauraceae",
+    "family_english_name": "laurel family",
+    "identification_status": "vernacular_match",
+    "description": "Broad oval leaves with soft hairs on young shoots, small clustered flowers, and rounded purple-black fruits on shallow cups.",
+    "prompts": [
+      "A photograph of Litsea glutinosa, Sticky litsea, in the family Lauraceae.",
+      "A botanical photograph of Litsea glutinosa. Broad oval leaves with soft hairs on young shoots, small clustered flowers, and rounded purple-black fruits on shallow cups."
+    ],
+    "taxonomy": {
+      "kingdom": "Plantae",
+      "phylum": "Tracheophyta",
+      "class": "Magnoliopsida",
+      "order": "Laurales",
+      "family": "Lauraceae",
+      "genus": "Litsea",
+      "species": "glutinosa"
+    },
+    "english_common_name": "bolly beech",
+    "bioclip_name": "Plantae Tracheophyta Magnoliopsida Laurales Lauraceae Litsea glutinosa (bolly beech)",
+    "gbif_taxon_key": 7304140
+  },
+  "00087": {
+    "vietnamese_name": "Kháo vàng",
+    "english_name": "Bon's machilus",
+    "scientific_name": "Machilus bonii",
+    "taxonomic_rank": "species",
+    "genus": "Machilus",
+    "family": "Lauraceae",
+    "family_english_name": "laurel family",
+    "identification_status": "vernacular_match",
+    "description": "Leathery entire leaves with pointed tips and pale lower surfaces, and small round drupes on branched stalks.",
+    "prompts": [
+      "A photograph of Machilus bonii, Bon's machilus, in the family Lauraceae.",
+      "A botanical photograph of Machilus bonii. Leathery entire leaves with pointed tips and pale lower surfaces, and small round drupes on branched stalks."
+    ],
+    "taxonomy": {
+      "kingdom": "Plantae",
+      "phylum": "Tracheophyta",
+      "class": "Magnoliopsida",
+      "order": "Laurales",
+      "family": "Lauraceae",
+      "genus": "Machilus",
+      "species": "bonii"
+    },
+    "bioclip_name": "Plantae Tracheophyta Magnoliopsida Laurales Lauraceae Machilus bonii",
+    "gbif_taxon_key": 4179394
+  },
+  "00088": {
+    "vietnamese_name": "Cà lồ",
+    "english_name": "Tonkin caryodaphnopsis",
+    "scientific_name": "Caryodaphnopsis tonkinensis",
+    "taxonomic_rank": "species",
+    "genus": "Caryodaphnopsis",
+    "family": "Lauraceae",
+    "family_english_name": "laurel family",
+    "identification_status": "vernacular_match",
+    "description": "Opposite elongated leaves with strong basal veins and fruit seated above persistent flower parts.",
+    "prompts": [
+      "A photograph of Caryodaphnopsis tonkinensis, Tonkin caryodaphnopsis, in the family Lauraceae.",
+      "A botanical photograph of Caryodaphnopsis tonkinensis. Opposite elongated leaves with strong basal veins and fruit seated above persistent flower parts."
+    ],
+    "taxonomy": {
+      "kingdom": "Plantae",
+      "phylum": "Tracheophyta",
+      "class": "Magnoliopsida",
+      "order": "Laurales",
+      "family": "Lauraceae",
+      "genus": "Caryodaphnopsis",
+      "species": "tonkinensis"
+    },
+    "bioclip_name": "Plantae Tracheophyta Magnoliopsida Laurales Lauraceae Caryodaphnopsis tonkinensis",
+    "gbif_taxon_key": 4180033
+  },
+  "00089": {
+    "vietnamese_name": "Kháo nước",
+    "english_name": "Pale phoebe",
+    "scientific_name": "Phoebe pallida",
+    "taxonomic_rank": "species",
+    "genus": "Phoebe",
+    "family": "Lauraceae",
+    "family_english_name": "laurel family",
+    "identification_status": "vernacular_match",
+    "description": "Simple entire leaves with pale lower surfaces and small dark fruits seated above persistent perianth lobes.",
+    "prompts": [
+      "A photograph of Phoebe pallida, Pale phoebe, in the family Lauraceae.",
+      "A botanical photograph of Phoebe pallida. Simple entire leaves with pale lower surfaces and small dark fruits seated above persistent perianth lobes."
+    ],
+    "taxonomy": {
+      "kingdom": "Plantae",
+      "phylum": "Tracheophyta",
+      "class": "Magnoliopsida",
+      "order": "Laurales",
+      "family": "Lauraceae",
+      "genus": "Phoebe",
+      "species": "pallida"
+    },
+    "bioclip_name": "Plantae Tracheophyta Magnoliopsida Laurales Lauraceae Phoebe pallida",
+    "gbif_taxon_key": 5686156
+  },
+  "00090": {
+    "vietnamese_name": "Lộc vừng",
+    "english_name": "Freshwater mangrove",
+    "scientific_name": "Barringtonia acutangula",
+    "taxonomic_rank": "species",
+    "genus": "Barringtonia",
+    "family": "Lecythidaceae",
+    "family_english_name": "Brazil nut family",
+    "identification_status": "vernacular_match",
+    "description": "Long hanging racemes of red brush-like flowers, toothed lance-shaped leaves and elongated angular fruits.",
+    "prompts": [
+      "A photograph of Barringtonia acutangula, Freshwater mangrove, in the family Lecythidaceae.",
+      "A botanical photograph of Barringtonia acutangula. Long hanging racemes of red brush-like flowers, toothed lance-shaped leaves and elongated angular fruits."
+    ],
+    "taxonomy": {
+      "kingdom": "Plantae",
+      "phylum": "Tracheophyta",
+      "class": "Magnoliopsida",
+      "order": "Ericales",
+      "family": "Lecythidaceae",
+      "genus": "Barringtonia",
+      "species": "acutangula"
+    },
+    "english_common_name": "freshwater mangrove",
+    "bioclip_name": "Plantae Tracheophyta Magnoliopsida Ericales Lecythidaceae Barringtonia acutangula (freshwater mangrove)",
+    "gbif_taxon_key": 3082835
+  },
+  "00091": {
+    "vietnamese_name": "Tử vi",
+    "english_name": "Crape myrtle",
+    "scientific_name": "Lagerstroemia indica",
+    "taxonomic_rank": "species",
+    "genus": "Lagerstroemia",
+    "family": "Lythraceae",
+    "family_english_name": "loosestrife family",
+    "identification_status": "vernacular_match",
+    "description": "Smooth mottled bark, small oval leaves and pink, purple or white flowers with crinkled petals in branched clusters.",
+    "prompts": [
+      "A photograph of Lagerstroemia indica, Crape myrtle, in the family Lythraceae.",
+      "A botanical photograph of Lagerstroemia indica. Smooth mottled bark, small oval leaves and pink, purple or white flowers with crinkled petals in branched clusters."
+    ],
+    "taxonomy": {
+      "kingdom": "Plantae",
+      "phylum": "Tracheophyta",
+      "class": "Magnoliopsida",
+      "order": "Myrtales",
+      "family": "Lythraceae",
+      "genus": "Lagerstroemia",
+      "species": "indica"
+    },
+    "english_common_name": "common crape myrtle",
+    "bioclip_name": "Plantae Tracheophyta Magnoliopsida Myrtales Lythraceae Lagerstroemia indica (common crape myrtle)",
+    "gbif_taxon_key": 3188725
+  },
+  "00092": {
+    "vietnamese_name": "Bằng lăng nước",
+    "english_name": "Queen's crape myrtle",
+    "scientific_name": "Lagerstroemia speciosa",
+    "taxonomic_rank": "species",
+    "genus": "Lagerstroemia",
+    "family": "Lythraceae",
+    "family_english_name": "loosestrife family",
+    "identification_status": "vernacular_match",
+    "description": "Large opposite leaves, purple-pink flowers with wrinkled petals in upright panicles, and round woody capsules.",
+    "prompts": [
+      "A photograph of Lagerstroemia speciosa, Queen's crape myrtle, in the family Lythraceae.",
+      "A botanical photograph of Lagerstroemia speciosa. Large opposite leaves, purple-pink flowers with wrinkled petals in upright panicles, and round woody capsules."
+    ],
+    "taxonomy": {
+      "kingdom": "Plantae",
+      "phylum": "Tracheophyta",
+      "class": "Magnoliopsida",
+      "order": "Myrtales",
+      "family": "Lythraceae",
+      "genus": "Lagerstroemia",
+      "species": "speciosa"
+    },
+    "english_common_name": "pride of India",
+    "bioclip_name": "Plantae Tracheophyta Magnoliopsida Myrtales Lythraceae Lagerstroemia speciosa (pride of India)",
+    "gbif_taxon_key": 3188724
+  },
+  "00093": {
+    "vietnamese_name": "Mỡ",
+    "english_name": "Tonkin magnolia",
+    "scientific_name": "Magnolia conifera",
+    "taxonomic_rank": "species",
+    "genus": "Magnolia",
+    "family": "Magnoliaceae",
+    "family_english_name": "magnolia family",
+    "identification_status": "vernacular_match",
+    "description": "Leathery elongated leaves clustered near shoot tips, pale magnolia flowers and cone-like aggregate fruits.",
+    "prompts": [
+      "A photograph of Magnolia conifera, Tonkin magnolia, in the family Magnoliaceae.",
+      "A botanical photograph of Magnolia conifera. Leathery elongated leaves clustered near shoot tips, pale magnolia flowers and cone-like aggregate fruits."
+    ],
+    "scientific_synonyms": [
+      "Manglietia conifera"
+    ],
+    "taxonomy": {
+      "kingdom": "Plantae",
+      "phylum": "Tracheophyta",
+      "class": "Magnoliopsida",
+      "order": "Magnoliales",
+      "family": "Magnoliaceae",
+      "genus": "Magnolia",
+      "species": "conifera"
+    },
+    "bioclip_name": "Plantae Tracheophyta Magnoliopsida Magnoliales Magnoliaceae Magnolia conifera",
+    "gbif_taxon_key": 3153368
+  },
+  "00094": {
+    "vietnamese_name": "Ngọc lan trắng",
+    "english_name": "White champaca",
+    "scientific_name": "Magnolia × alba",
+    "taxonomic_rank": "hybrid",
+    "genus": "Magnolia",
+    "family": "Magnoliaceae",
+    "family_english_name": "magnolia family",
+    "identification_status": "vernacular_match",
+    "description": "Long glossy pointed leaves and strongly fragrant white flowers with numerous narrow, elongated tepals.",
+    "prompts": [
+      "A photograph of Magnolia × alba, White champaca, in the family Magnoliaceae.",
+      "A botanical photograph of Magnolia × alba. Long glossy pointed leaves and strongly fragrant white flowers with numerous narrow, elongated tepals."
+    ],
+    "scientific_synonyms": [
+      "Michelia × alba"
+    ],
+    "taxonomy": {
+      "kingdom": "Plantae",
+      "phylum": "Tracheophyta",
+      "class": "Magnoliopsida",
+      "order": "Magnoliales",
+      "family": "Magnoliaceae",
+      "genus": "Magnolia",
+      "species": "alba"
+    },
+    "english_common_name": "white champaca",
+    "bioclip_name": "Plantae Tracheophyta Magnoliopsida Magnoliales Magnoliaceae Magnolia × alba (white champaca)",
+    "gbif_taxon_key": 3987892
+  },
+  "00095": {
+    "vietnamese_name": "Giổi bà",
+    "english_name": "Balansa's champaca",
+    "scientific_name": "Magnolia balansae",
+    "taxonomic_rank": "species",
+    "genus": "Magnolia",
+    "family": "Magnoliaceae",
+    "family_english_name": "magnolia family",
+    "identification_status": "vernacular_match",
+    "description": "Elongated smooth-edged leaves and pale flowers with strap-shaped tepals; fruits form an aggregate of follicles.",
+    "prompts": [
+      "A photograph of Magnolia balansae, Balansa's champaca, in the family Magnoliaceae.",
+      "A botanical photograph of Magnolia balansae. Elongated smooth-edged leaves and pale flowers with strap-shaped tepals; fruits form an aggregate of follicles."
+    ],
+    "scientific_synonyms": [
+      "Michelia balansae"
+    ],
+    "taxonomy": {
+      "kingdom": "Plantae",
+      "phylum": "Tracheophyta",
+      "class": "Magnoliopsida",
+      "order": "Magnoliales",
+      "family": "Magnoliaceae",
+      "genus": "Magnolia",
+      "species": "balansae"
+    },
+    "bioclip_name": "Plantae Tracheophyta Magnoliopsida Magnoliales Magnoliaceae Magnolia balansae",
+    "gbif_taxon_key": 7631076
+  },
+  "00096": {
+    "vietnamese_name": "Ngọc lan vàng",
+    "english_name": "Champak",
+    "scientific_name": "Magnolia champaca",
+    "taxonomic_rank": "species",
+    "genus": "Magnolia",
+    "family": "Magnoliaceae",
+    "family_english_name": "magnolia family",
+    "identification_status": "vernacular_match",
+    "description": "Oblong pointed leaves and fragrant flowers with many slender yellow to orange tepals.",
+    "prompts": [
+      "A photograph of Magnolia champaca, Champak, in the family Magnoliaceae.",
+      "A botanical photograph of Magnolia champaca. Oblong pointed leaves and fragrant flowers with many slender yellow to orange tepals."
+    ],
+    "scientific_synonyms": [
+      "Michelia champaca"
+    ],
+    "taxonomy": {
+      "kingdom": "Plantae",
+      "phylum": "Tracheophyta",
+      "class": "Magnoliopsida",
+      "order": "Magnoliales",
+      "family": "Magnoliaceae",
+      "genus": "Magnolia",
+      "species": "champaca"
+    },
+    "english_common_name": "champak",
+    "bioclip_name": "Plantae Tracheophyta Magnoliopsida Magnoliales Magnoliaceae Magnolia champaca (champak)",
+    "gbif_taxon_key": 3153099
+  },
+  "00097": {
+    "vietnamese_name": "Giổi xanh",
+    "english_name": "Forest champaca",
+    "scientific_name": "Magnolia mediocris",
+    "taxonomic_rank": "species",
+    "genus": "Magnolia",
+    "family": "Magnoliaceae",
+    "family_english_name": "magnolia family",
+    "identification_status": "vernacular_match",
+    "description": "Shiny evergreen leaves, pale flowers and aggregates of follicles which open to expose brightly coloured seed coats.",
+    "prompts": [
+      "A photograph of Magnolia mediocris, Forest champaca, in the family Magnoliaceae.",
+      "A botanical photograph of Magnolia mediocris. Shiny evergreen leaves, pale flowers and aggregates of follicles which open to expose brightly coloured seed coats."
+    ],
+    "scientific_synonyms": [
+      "Michelia mediocris"
+    ],
+    "taxonomy": {
+      "kingdom": "Plantae",
+      "phylum": "Tracheophyta",
+      "class": "Magnoliopsida",
+      "order": "Magnoliales",
+      "family": "Magnoliaceae",
+      "genus": "Magnolia",
+      "species": "mediocris"
+    },
+    "bioclip_name": "Plantae Tracheophyta Magnoliopsida Magnoliales Magnoliaceae Magnolia mediocris",
+    "gbif_taxon_key": 3153460
+  },
+  "00098": {
+    "vietnamese_name": "Vàng tâm",
+    "english_name": "Dandy's magnolia",
+    "scientific_name": "Magnolia dandyi",
+    "taxonomic_rank": "species",
+    "genus": "Magnolia",
+    "family": "Magnoliaceae",
+    "family_english_name": "magnolia family",
+    "identification_status": "vernacular_match",
+    "description": "Glossy thick leaves with entire margins, pale flowers with large tepals, and woody aggregate fruits containing red seeds.",
+    "prompts": [
+      "A photograph of Magnolia dandyi, Dandy's magnolia, in the family Magnoliaceae.",
+      "A botanical photograph of Magnolia dandyi. Glossy thick leaves with entire margins, pale flowers with large tepals, and woody aggregate fruits containing red seeds."
+    ],
+    "scientific_synonyms": [
+      "Manglietia dandyi"
+    ],
+    "taxonomy": {
+      "kingdom": "Plantae",
+      "phylum": "Tracheophyta",
+      "class": "Magnoliopsida",
+      "order": "Magnoliales",
+      "family": "Magnoliaceae",
+      "genus": "Magnolia",
+      "species": "dandyi"
+    },
+    "bioclip_name": "Plantae Tracheophyta Magnoliopsida Magnoliales Magnoliaceae Magnolia dandyi",
+    "gbif_taxon_key": 3153791
+  },
+  "00099": {
+    "vietnamese_name": "Gội nếp",
+    "english_name": "Spectacular aglaia",
+    "scientific_name": "Aglaia spectabilis",
+    "taxonomic_rank": "species",
+    "genus": "Aglaia",
+    "family": "Meliaceae",
+    "family_english_name": "mahogany family",
+    "identification_status": "vernacular_match",
+    "description": "Large pinnate leaves with several elongated leaflets, minute flowers in branched clusters and rounded fruits.",
+    "prompts": [
+      "A photograph of Aglaia spectabilis, Spectacular aglaia, in the family Meliaceae.",
+      "A botanical photograph of Aglaia spectabilis. Large pinnate leaves with several elongated leaflets, minute flowers in branched clusters and rounded fruits."
+    ],
+    "scientific_synonyms": [
+      "Aglaia gigantea"
+    ],
+    "taxonomy": {
+      "kingdom": "Plantae",
+      "phylum": "Tracheophyta",
+      "class": "Magnoliopsida",
+      "order": "Sapindales",
+      "family": "Meliaceae",
+      "genus": "Aglaia",
+      "species": "spectabilis"
+    },
+    "bioclip_name": "Plantae Tracheophyta Magnoliopsida Sapindales Meliaceae Aglaia spectabilis",
+    "gbif_taxon_key": 5597936
+  },
+  "00100": {
+    "vietnamese_name": "Gội gác",
+    "english_name": "Rohituka tree",
+    "scientific_name": "Aphanamixis polystachya",
+    "taxonomic_rank": "species",
+    "genus": "Aphanamixis",
+    "family": "Meliaceae",
+    "family_english_name": "mahogany family",
+    "identification_status": "vernacular_match",
+    "description": "Large pinnate foliage with smooth-edged leaflets, branched flower clusters and round capsules revealing bright arils when split.",
+    "prompts": [
+      "A photograph of Aphanamixis polystachya, Rohituka tree, in the family Meliaceae.",
+      "A botanical photograph of Aphanamixis polystachya. Large pinnate foliage with smooth-edged leaflets, branched flower clusters and round capsules revealing bright arils when split."
+    ],
+    "scientific_synonyms": [
+      "Aphanamixis grandifolia"
+    ],
+    "taxonomy": {
+      "kingdom": "Plantae",
+      "phylum": "Tracheophyta",
+      "class": "Magnoliopsida",
+      "order": "Sapindales",
+      "family": "Meliaceae",
+      "genus": "Aphanamixis",
+      "species": "polystachya"
+    },
+    "english_common_name": "rohituka tree",
+    "bioclip_name": "Plantae Tracheophyta Magnoliopsida Sapindales Meliaceae Aphanamixis polystachya (rohituka tree)",
+    "gbif_taxon_key": 5597304
+  },
+  "00101": {
+    "vietnamese_name": "Quyếch",
+    "english_name": "Balansa's chisocheton",
+    "scientific_name": "Chisocheton cumingianus subsp. balansae",
+    "taxonomic_rank": "subspecies",
+    "genus": "Chisocheton",
+    "family": "Meliaceae",
+    "family_english_name": "mahogany family",
+    "identification_status": "vernacular_match",
+    "description": "Pinnate leaves with large glossy leaflets, narrow clusters of small pale flowers, and rounded splitting fruits.",
+    "prompts": [
+      "A photograph of Chisocheton cumingianus subsp. balansae, Balansa's chisocheton, in the family Meliaceae.",
+      "A botanical photograph of Chisocheton cumingianus subsp. balansae. Pinnate leaves with large glossy leaflets, narrow clusters of small pale flowers, and rounded splitting fruits."
+    ],
+    "taxonomy": {
+      "kingdom": "Plantae",
+      "phylum": "Tracheophyta",
+      "class": "Magnoliopsida",
+      "order": "Sapindales",
+      "family": "Meliaceae",
+      "genus": "Chisocheton",
+      "species": "cumingianus"
+    },
+    "bioclip_name": "Plantae Tracheophyta Magnoliopsida Sapindales Meliaceae Chisocheton cumingianus",
+    "gbif_taxon_key": 3849572
+  },
+  "00102": {
+    "vietnamese_name": "Lát hoa",
+    "english_name": "Indian mahogany",
+    "scientific_name": "Chukrasia tabularis",
+    "taxonomic_rank": "species",
+    "genus": "Chukrasia",
+    "family": "Meliaceae",
+    "family_english_name": "mahogany family",
+    "identification_status": "vernacular_match",
+    "description": "Large pinnate leaves of pointed leaflets, panicles of small pale flowers, and hard egg-shaped capsules containing winged seeds.",
+    "prompts": [
+      "A photograph of Chukrasia tabularis, Indian mahogany, in the family Meliaceae.",
+      "A botanical photograph of Chukrasia tabularis. Large pinnate leaves of pointed leaflets, panicles of small pale flowers, and hard egg-shaped capsules containing winged seeds."
+    ],
+    "taxonomy": {
+      "kingdom": "Plantae",
+      "phylum": "Tracheophyta",
+      "class": "Magnoliopsida",
+      "order": "Sapindales",
+      "family": "Meliaceae",
+      "genus": "Chukrasia",
+      "species": "tabularis"
+    },
+    "english_common_name": "Chittagong wood",
+    "bioclip_name": "Plantae Tracheophyta Magnoliopsida Sapindales Meliaceae Chukrasia tabularis (Chittagong wood)",
+    "gbif_taxon_key": 4934732
+  },
+  "00103": {
+    "vietnamese_name": "Xà cừ",
+    "english_name": "African mahogany",
+    "scientific_name": "Khaya senegalensis",
+    "taxonomic_rank": "species",
+    "genus": "Khaya",
+    "family": "Meliaceae",
+    "family_english_name": "mahogany family",
+    "identification_status": "vernacular_match",
+    "description": "Glossy pinnate leaves with opposite or nearly opposite leaflets and spherical woody capsules splitting into thick valves.",
+    "prompts": [
+      "A photograph of Khaya senegalensis, African mahogany, in the family Meliaceae.",
+      "A botanical photograph of Khaya senegalensis. Glossy pinnate leaves with opposite or nearly opposite leaflets and spherical woody capsules splitting into thick valves."
+    ],
+    "taxonomy": {
+      "kingdom": "Plantae",
+      "phylum": "Tracheophyta",
+      "class": "Magnoliopsida",
+      "order": "Sapindales",
+      "family": "Meliaceae",
+      "genus": "Khaya",
+      "species": "senegalensis"
+    },
+    "english_common_name": "Senegal mahogany",
+    "bioclip_name": "Plantae Tracheophyta Magnoliopsida Sapindales Meliaceae Khaya senegalensis (Senegal mahogany)",
+    "gbif_taxon_key": 3190508
+  },
+  "00104": {
+    "vietnamese_name": "Xoan",
+    "english_name": "Chinaberry",
+    "scientific_name": "Melia azedarach",
+    "taxonomic_rank": "species",
+    "genus": "Melia",
+    "family": "Meliaceae",
+    "family_english_name": "mahogany family",
+    "identification_status": "vernacular_match",
+    "description": "Twice-pinnate leaves with toothed leaflets, clusters of pale lilac star-shaped flowers and round yellow fruits.",
+    "prompts": [
+      "A photograph of Melia azedarach, Chinaberry, in the family Meliaceae.",
+      "A botanical photograph of Melia azedarach. Twice-pinnate leaves with toothed leaflets, clusters of pale lilac star-shaped flowers and round yellow fruits."
+    ],
+    "taxonomy": {
+      "kingdom": "Plantae",
+      "phylum": "Tracheophyta",
+      "class": "Magnoliopsida",
+      "order": "Sapindales",
+      "family": "Meliaceae",
+      "genus": "Melia",
+      "species": "azedarach"
+    },
+    "english_common_name": "chinaberry",
+    "bioclip_name": "Plantae Tracheophyta Magnoliopsida Sapindales Meliaceae Melia azedarach (chinaberry)",
+    "gbif_taxon_key": 5914287
+  },
+  "00105": {
+    "vietnamese_name": "Trương vân",
+    "english_name": "Red cedar",
+    "scientific_name": "Toona sureni",
+    "taxonomic_rank": "species",
+    "genus": "Toona",
+    "family": "Meliaceae",
+    "family_english_name": "mahogany family",
+    "identification_status": "vernacular_match",
+    "description": "Large pinnate leaves with pointed leaflets, panicles of small cream flowers and dry capsules that release winged seeds.",
+    "prompts": [
+      "A photograph of Toona sureni, Red cedar, in the family Meliaceae.",
+      "A botanical photograph of Toona sureni. Large pinnate leaves with pointed leaflets, panicles of small cream flowers and dry capsules that release winged seeds."
+    ],
+    "taxonomy": {
+      "kingdom": "Plantae",
+      "phylum": "Tracheophyta",
+      "class": "Magnoliopsida",
+      "order": "Sapindales",
+      "family": "Meliaceae",
+      "genus": "Toona",
+      "species": "sureni"
+    },
+    "english_common_name": "red cedar",
+    "bioclip_name": "Plantae Tracheophyta Magnoliopsida Sapindales Meliaceae Toona sureni (red cedar)",
+    "gbif_taxon_key": 7271494
+  },
+  "00106": {
+    "vietnamese_name": "Muồng ràng ràng",
+    "english_name": "Small-seeded coralwood",
+    "scientific_name": "Adenanthera microsperma",
+    "taxonomic_rank": "species",
+    "genus": "Adenanthera",
+    "family": "Fabaceae",
+    "family_english_name": "legume family",
+    "identification_status": "vernacular_match",
+    "description": "Bipinnate leaves, slender racemes of small cream to yellow flowers and pods that curl open to expose bright red seeds.",
+    "prompts": [
+      "A photograph of Adenanthera microsperma, Small-seeded coralwood, in the family Fabaceae.",
+      "A botanical photograph of Adenanthera microsperma. Bipinnate leaves, slender racemes of small cream to yellow flowers and pods that curl open to expose bright red seeds."
+    ],
+    "taxonomy": {
+      "kingdom": "Plantae",
+      "phylum": "Tracheophyta",
+      "class": "Magnoliopsida",
+      "order": "Fabales",
+      "family": "Fabaceae",
+      "genus": "Adenanthera",
+      "species": "microsperma"
+    },
+    "english_common_name": "red sandalwood",
+    "bioclip_name": "Plantae Tracheophyta Magnoliopsida Fabales Fabaceae Adenanthera microsperma (red sandalwood)",
+    "gbif_taxon_key": 2951851
+  },
+  "00107": {
+    "vietnamese_name": "Bản xe",
+    "english_name": "Shiny-leaved albizia",
+    "scientific_name": "Albizia lucidior",
+    "taxonomic_rank": "species",
+    "genus": "Albizia",
+    "family": "Fabaceae",
+    "family_english_name": "legume family",
+    "identification_status": "vernacular_match",
+    "description": "Feathery bipinnate leaves, globose flower heads with conspicuous long stamens, and thin flat strap-shaped pods.",
+    "prompts": [
+      "A photograph of Albizia lucidior, Shiny-leaved albizia, in the family Fabaceae.",
+      "A botanical photograph of Albizia lucidior. Feathery bipinnate leaves, globose flower heads with conspicuous long stamens, and thin flat strap-shaped pods."
+    ],
+    "taxonomy": {
+      "kingdom": "Plantae",
+      "phylum": "Tracheophyta",
+      "class": "Magnoliopsida",
+      "order": "Fabales",
+      "family": "Fabaceae",
+      "genus": "Albizia",
+      "species": "lucidior"
+    },
+    "bioclip_name": "Plantae Tracheophyta Magnoliopsida Fabales Fabaceae Albizia lucidior",
+    "gbif_taxon_key": 7985477
+  },
+  "00108": {
+    "vietnamese_name": "Mán đỉa",
+    "english_name": "Shield-pod archidendron",
+    "scientific_name": "Archidendron clypearia",
+    "taxonomic_rank": "species",
+    "genus": "Archidendron",
+    "family": "Fabaceae",
+    "family_english_name": "legume family",
+    "identification_status": "vernacular_match",
+    "description": "Bipinnate leaves with few large leaflets and twisted pods that open to expose dark seeds.",
+    "prompts": [
+      "A photograph of Archidendron clypearia, Shield-pod archidendron, in the family Fabaceae.",
+      "A botanical photograph of Archidendron clypearia. Bipinnate leaves with few large leaflets and twisted pods that open to expose dark seeds."
+    ],
+    "taxonomy": {
+      "kingdom": "Plantae",
+      "phylum": "Tracheophyta",
+      "class": "Magnoliopsida",
+      "order": "Fabales",
+      "family": "Fabaceae",
+      "genus": "Archidendron",
+      "species": "clypearia"
+    },
+    "english_common_name": "monkey-pod",
+    "bioclip_name": "Plantae Tracheophyta Magnoliopsida Fabales Fabaceae Archidendron clypearia (monkey-pod)",
+    "gbif_taxon_key": 2941309
+  },
+  "00109": {
+    "vietnamese_name": "Phân mã",
+    "english_name": "Archidendron",
+    "scientific_name": "Archidendron",
+    "taxonomic_rank": "genus",
+    "genus": "Archidendron",
+    "family": "Fabaceae",
+    "family_english_name": "legume family",
+    "identification_status": "unresolved_species",
+    "description": "Bipinnate foliage with broad leaflets, compact flower heads and flattened pods that split to reveal dark seeds.",
+    "prompts": [
+      "A photograph of Archidendron, Archidendron, in the family Fabaceae.",
+      "A botanical photograph of Archidendron. Bipinnate foliage with broad leaflets, compact flower heads and flattened pods that split to reveal dark seeds."
+    ],
+    "other_taxa_reported_for_label": [
+      "Archidendron chevalieri",
+      "Archidendron balansae"
+    ],
+    "taxonomy": {
+      "kingdom": "Plantae",
+      "phylum": "Tracheophyta",
+      "class": "Magnoliopsida",
+      "order": "Fabales",
+      "family": "Fabaceae",
+      "genus": "Archidendron"
+    },
+    "bioclip_name": "Plantae Tracheophyta Magnoliopsida Fabales Fabaceae Archidendron",
+    "gbif_taxon_key": 2941201
+  },
+  "00110": {
+    "vietnamese_name": "Sui",
+    "english_name": "Upas tree",
+    "scientific_name": "Antiaris toxicaria",
+    "taxonomic_rank": "species",
+    "genus": "Antiaris",
+    "family": "Moraceae",
+    "family_english_name": "mulberry family",
+    "identification_status": "vernacular_match",
+    "description": "Alternate slightly rough simple leaves, inconspicuous flower heads and soft ovoid fruits turning red or purple.",
+    "prompts": [
+      "A photograph of Antiaris toxicaria, Upas tree, in the family Moraceae.",
+      "A botanical photograph of Antiaris toxicaria. Alternate slightly rough simple leaves, inconspicuous flower heads and soft ovoid fruits turning red or purple."
+    ],
+    "taxonomy": {
+      "kingdom": "Plantae",
+      "phylum": "Tracheophyta",
+      "class": "Magnoliopsida",
+      "order": "Rosales",
+      "family": "Moraceae",
+      "genus": "Antiaris",
+      "species": "toxicaria"
+    },
+    "english_common_name": "upas tree",
+    "bioclip_name": "Plantae Tracheophyta Magnoliopsida Rosales Moraceae Antiaris toxicaria (upas tree)",
+    "gbif_taxon_key": 7262663
+  },
+  "00111": {
+    "vietnamese_name": "Mít",
+    "english_name": "Jackfruit",
+    "scientific_name": "Artocarpus heterophyllus",
+    "taxonomic_rank": "species",
+    "genus": "Artocarpus",
+    "family": "Moraceae",
+    "family_english_name": "mulberry family",
+    "identification_status": "vernacular_match",
+    "description": "Thick glossy oval leaves and enormous oblong green fruits with bumpy surfaces borne on the trunk or major branches.",
+    "prompts": [
+      "A photograph of Artocarpus heterophyllus, Jackfruit, in the family Moraceae.",
+      "A botanical photograph of Artocarpus heterophyllus. Thick glossy oval leaves and enormous oblong green fruits with bumpy surfaces borne on the trunk or major branches."
+    ],
+    "taxonomy": {
+      "kingdom": "Plantae",
+      "phylum": "Tracheophyta",
+      "class": "Magnoliopsida",
+      "order": "Rosales",
+      "family": "Moraceae",
+      "genus": "Artocarpus",
+      "species": "heterophyllus"
+    },
+    "english_common_name": "jackfruit",
+    "bioclip_name": "Plantae Tracheophyta Magnoliopsida Rosales Moraceae Artocarpus heterophyllus (jackfruit)",
+    "gbif_taxon_key": 2984565
+  },
+  "00112": {
+    "vietnamese_name": "Chay",
+    "english_name": "Tonkin breadfruit",
+    "scientific_name": "Artocarpus tonkinensis",
+    "taxonomic_rank": "species",
+    "genus": "Artocarpus",
+    "family": "Moraceae",
+    "family_english_name": "mulberry family",
+    "identification_status": "vernacular_match",
+    "description": "Alternate leathery leaves, pale young twigs and rounded green multiple fruits with a coarse, textured surface.",
+    "prompts": [
+      "A photograph of Artocarpus tonkinensis, Tonkin breadfruit, in the family Moraceae.",
+      "A botanical photograph of Artocarpus tonkinensis. Alternate leathery leaves, pale young twigs and rounded green multiple fruits with a coarse, textured surface."
+    ],
+    "taxonomy": {
+      "kingdom": "Plantae",
+      "phylum": "Tracheophyta",
+      "class": "Magnoliopsida",
+      "order": "Rosales",
+      "family": "Moraceae",
+      "genus": "Artocarpus",
+      "species": "tonkinensis"
+    },
+    "bioclip_name": "Plantae Tracheophyta Magnoliopsida Rosales Moraceae Artocarpus tonkinensis",
+    "gbif_taxon_key": 3764001
+  },
+  "00113": {
+    "vietnamese_name": "Dướng",
+    "english_name": "Paper mulberry",
+    "scientific_name": "Broussonetia papyrifera",
+    "taxonomic_rank": "species",
+    "genus": "Broussonetia",
+    "family": "Moraceae",
+    "family_english_name": "mulberry family",
+    "identification_status": "vernacular_match",
+    "description": "Rough toothed leaves, often deeply lobed, and round orange-red fruit clusters with projecting fleshy segments.",
+    "prompts": [
+      "A photograph of Broussonetia papyrifera, Paper mulberry, in the family Moraceae.",
+      "A botanical photograph of Broussonetia papyrifera. Rough toothed leaves, often deeply lobed, and round orange-red fruit clusters with projecting fleshy segments."
+    ],
+    "taxonomy": {
+      "kingdom": "Plantae",
+      "phylum": "Tracheophyta",
+      "class": "Magnoliopsida",
+      "order": "Rosales",
+      "family": "Moraceae",
+      "genus": "Broussonetia",
+      "species": "papyrifera"
+    },
+    "english_common_name": "paper mulberry",
+    "bioclip_name": "Plantae Tracheophyta Magnoliopsida Rosales Moraceae Broussonetia papyrifera (paper mulberry)",
+    "gbif_taxon_key": 5361944
+  },
+  "00114": {
+    "vietnamese_name": "Đa",
+    "english_name": "Banyan fig",
+    "scientific_name": "Ficus",
+    "taxonomic_rank": "genus",
+    "genus": "Ficus",
+    "family": "Moraceae",
+    "family_english_name": "mulberry family",
+    "identification_status": "unresolved_species",
+    "description": "A spreading trunk and descending aerial roots, entire oval leaves, and small rounded figs on twigs.",
+    "prompts": [
+      "A photograph of Ficus, Banyan fig, in the family Moraceae.",
+      "A botanical photograph of Ficus. A spreading trunk and descending aerial roots, entire oval leaves, and small rounded figs on twigs."
+    ],
+    "other_taxa_reported_for_label": [
+      "Ficus altissima",
+      "Ficus benghalensis"
+    ],
+    "taxonomy": {
+      "kingdom": "Plantae",
+      "phylum": "Tracheophyta",
+      "class": "Magnoliopsida",
+      "order": "Rosales",
+      "family": "Moraceae",
+      "genus": "Ficus"
+    },
+    "bioclip_name": "Plantae Tracheophyta Magnoliopsida Rosales Moraceae Ficus",
+    "gbif_taxon_key": 2984588
+  },
+  "00115": {
+    "vietnamese_name": "Vả",
+    "english_name": "Elephant ear fig",
+    "scientific_name": "Ficus auriculata",
+    "taxonomic_rank": "species",
+    "genus": "Ficus",
+    "family": "Moraceae",
+    "family_english_name": "mulberry family",
+    "identification_status": "vernacular_match",
+    "description": "Very large nearly round, heart-based leaves and flattened figs borne in clusters near ground level or on the trunk.",
+    "prompts": [
+      "A photograph of Ficus auriculata, Elephant ear fig, in the family Moraceae.",
+      "A botanical photograph of Ficus auriculata. Very large nearly round, heart-based leaves and flattened figs borne in clusters near ground level or on the trunk."
+    ],
+    "taxonomy": {
+      "kingdom": "Plantae",
+      "phylum": "Tracheophyta",
+      "class": "Magnoliopsida",
+      "order": "Rosales",
+      "family": "Moraceae",
+      "genus": "Ficus",
+      "species": "auriculata"
+    },
+    "english_common_name": "elephant ear fig",
+    "bioclip_name": "Plantae Tracheophyta Magnoliopsida Rosales Moraceae Ficus auriculata (elephant ear fig)",
+    "gbif_taxon_key": 5571773
+  },
+  "00116": {
+    "vietnamese_name": "Sanh",
+    "english_name": "Chinese banyan",
+    "scientific_name": "Ficus microcarpa",
+    "taxonomic_rank": "species",
+    "genus": "Ficus",
+    "family": "Moraceae",
+    "family_english_name": "mulberry family",
+    "identification_status": "vernacular_match",
+    "description": "Dense glossy oval leaves with bluntly pointed tips, fine hanging aerial roots and paired small figs on twigs.",
+    "prompts": [
+      "A photograph of Ficus microcarpa, Chinese banyan, in the family Moraceae.",
+      "A botanical photograph of Ficus microcarpa. Dense glossy oval leaves with bluntly pointed tips, fine hanging aerial roots and paired small figs on twigs."
+    ],
+    "taxonomy": {
+      "kingdom": "Plantae",
+      "phylum": "Tracheophyta",
+      "class": "Magnoliopsida",
+      "order": "Rosales",
+      "family": "Moraceae",
+      "genus": "Ficus",
+      "species": "microcarpa"
+    },
+    "english_common_name": "Chinese banyan",
+    "bioclip_name": "Plantae Tracheophyta Magnoliopsida Rosales Moraceae Ficus microcarpa (Chinese banyan)",
+    "gbif_taxon_key": 7467639
+  },
+  "00117": {
+    "vietnamese_name": "Đa búp đỏ",
+    "english_name": "Rubber fig",
+    "scientific_name": "Ficus elastica",
+    "taxonomic_rank": "species",
+    "genus": "Ficus",
+    "family": "Moraceae",
+    "family_english_name": "mulberry family",
+    "identification_status": "vernacular_match",
+    "description": "Very large thick glossy leaves, conspicuous reddish pointed sheaths on new shoots, and spreading aerial roots on older trees.",
+    "prompts": [
+      "A photograph of Ficus elastica, Rubber fig, in the family Moraceae.",
+      "A botanical photograph of Ficus elastica. Very large thick glossy leaves, conspicuous reddish pointed sheaths on new shoots, and spreading aerial roots on older trees."
+    ],
+    "taxonomy": {
+      "kingdom": "Plantae",
+      "phylum": "Tracheophyta",
+      "class": "Magnoliopsida",
+      "order": "Rosales",
+      "family": "Moraceae",
+      "genus": "Ficus",
+      "species": "elastica"
+    },
+    "english_common_name": "Indian rubber tree",
+    "bioclip_name": "Plantae Tracheophyta Magnoliopsida Rosales Moraceae Ficus elastica (Indian rubber tree)",
+    "gbif_taxon_key": 7835333
+  },
+  "00118": {
+    "vietnamese_name": "Đề",
+    "english_name": "Sacred fig",
+    "scientific_name": "Ficus religiosa",
+    "taxonomic_rank": "species",
+    "genus": "Ficus",
+    "family": "Moraceae",
+    "family_english_name": "mulberry family",
+    "identification_status": "vernacular_match",
+    "description": "Heart-shaped leaves narrowing into a very long pointed drip tip and small rounded figs arising in pairs.",
+    "prompts": [
+      "A photograph of Ficus religiosa, Sacred fig, in the family Moraceae.",
+      "A botanical photograph of Ficus religiosa. Heart-shaped leaves narrowing into a very long pointed drip tip and small rounded figs arising in pairs."
+    ],
+    "taxonomy": {
+      "kingdom": "Plantae",
+      "phylum": "Tracheophyta",
+      "class": "Magnoliopsida",
+      "order": "Rosales",
+      "family": "Moraceae",
+      "genus": "Ficus",
+      "species": "religiosa"
+    },
+    "english_common_name": "sacred fig",
+    "bioclip_name": "Plantae Tracheophyta Magnoliopsida Rosales Moraceae Ficus religiosa (sacred fig)",
+    "gbif_taxon_key": 5361935
+  },
+  "00119": {
+    "vietnamese_name": "Máu chó lá lớn",
+    "english_name": "Large-leaved knema",
+    "scientific_name": "Knema pierrei",
+    "taxonomic_rank": "species",
+    "genus": "Knema",
+    "family": "Myristicaceae",
+    "family_english_name": "nutmeg family",
+    "identification_status": "vernacular_match",
+    "description": "Broad alternate leaves with entire margins and a paler undersurface; fruit splits to reveal a seed with a bright aril.",
+    "prompts": [
+      "A photograph of Knema pierrei, Large-leaved knema, in the family Myristicaceae.",
+      "A botanical photograph of Knema pierrei. Broad alternate leaves with entire margins and a paler undersurface; fruit splits to reveal a seed with a bright aril."
+    ],
+    "taxonomy": {
+      "kingdom": "Plantae",
+      "phylum": "Tracheophyta",
+      "class": "Magnoliopsida",
+      "order": "Magnoliales",
+      "family": "Myristicaceae",
+      "genus": "Knema",
+      "species": "pierrei"
+    },
+    "bioclip_name": "Plantae Tracheophyta Magnoliopsida Magnoliales Myristicaceae Knema pierrei",
+    "gbif_taxon_key": 3742979
+  },
+  "00120": {
+    "vietnamese_name": "Máu chó lá bé",
+    "english_name": "Small-leaved knema",
+    "scientific_name": "Knema globularia",
+    "taxonomic_rank": "species",
+    "genus": "Knema",
+    "family": "Myristicaceae",
+    "family_english_name": "nutmeg family",
+    "identification_status": "vernacular_match",
+    "description": "Narrow entire leaves pale beneath, small flowers clustered along twigs and round fruits that split to show red arils.",
+    "prompts": [
+      "A photograph of Knema globularia, Small-leaved knema, in the family Myristicaceae.",
+      "A botanical photograph of Knema globularia. Narrow entire leaves pale beneath, small flowers clustered along twigs and round fruits that split to show red arils."
+    ],
+    "scientific_synonyms": [
+      "Knema corticosa",
+      "Myristica globularia"
+    ],
+    "taxonomy": {
+      "kingdom": "Plantae",
+      "phylum": "Tracheophyta",
+      "class": "Magnoliopsida",
+      "order": "Magnoliales",
+      "family": "Myristicaceae",
+      "genus": "Knema",
+      "species": "globularia"
+    },
+    "bioclip_name": "Plantae Tracheophyta Magnoliopsida Magnoliales Myristicaceae Knema globularia",
+    "gbif_taxon_key": 3743505
+  },
+  "00121": {
+    "vietnamese_name": "Vối",
+    "english_name": "Cleistocalyx",
+    "scientific_name": "Syzygium nervosum",
+    "taxonomic_rank": "species",
+    "genus": "Syzygium",
+    "family": "Myrtaceae",
+    "family_english_name": "myrtle family",
+    "identification_status": "vernacular_match",
+    "description": "Opposite glossy pointed leaves, branched clusters of pale flowers with many stamens, and dark rounded berries.",
+    "prompts": [
+      "A photograph of Syzygium nervosum, Cleistocalyx, in the family Myrtaceae.",
+      "A botanical photograph of Syzygium nervosum. Opposite glossy pointed leaves, branched clusters of pale flowers with many stamens, and dark rounded berries."
+    ],
+    "scientific_synonyms": [
+      "Cleistocalyx operculatus",
+      "Syzygium operculatum"
+    ],
+    "taxonomy": {
+      "kingdom": "Plantae",
+      "phylum": "Tracheophyta",
+      "class": "Magnoliopsida",
+      "order": "Myrtales",
+      "family": "Myrtaceae",
+      "genus": "Syzygium",
+      "species": "nervosum"
+    },
+    "english_common_name": "Daly River satin-ash",
+    "bioclip_name": "Plantae Tracheophyta Magnoliopsida Myrtales Myrtaceae Syzygium nervosum (Daly River satin-ash)",
+    "gbif_taxon_key": 3184115
+  },
+  "00122": {
+    "vietnamese_name": "Trâm trắng",
+    "english_name": "White syzygium",
+    "scientific_name": "Syzygium wightianum",
+    "taxonomic_rank": "species",
+    "genus": "Syzygium",
+    "family": "Myrtaceae",
+    "family_english_name": "myrtle family",
+    "identification_status": "vernacular_match",
+    "description": "Opposite elliptic leaves with an intramarginal vein, pale clustered flowers and small berry-like fruits.",
+    "prompts": [
+      "A photograph of Syzygium wightianum, White syzygium, in the family Myrtaceae.",
+      "A botanical photograph of Syzygium wightianum. Opposite elliptic leaves with an intramarginal vein, pale clustered flowers and small berry-like fruits."
+    ],
+    "taxonomy": {
+      "kingdom": "Plantae",
+      "phylum": "Tracheophyta",
+      "class": "Magnoliopsida",
+      "order": "Myrtales",
+      "family": "Myrtaceae",
+      "genus": "Syzygium",
+      "species": "wightianum"
+    },
+    "bioclip_name": "Plantae Tracheophyta Magnoliopsida Myrtales Myrtaceae Syzygium wightianum",
+    "gbif_taxon_key": 8305293
+  },
+  "00123": {
+    "vietnamese_name": "Trúc tiết",
+    "english_name": "Freshwater mangrove carallia",
+    "scientific_name": "Carallia brachiata",
+    "taxonomic_rank": "species",
+    "genus": "Carallia",
+    "family": "Rhizophoraceae",
+    "family_english_name": "red mangrove family",
+    "identification_status": "vernacular_match",
+    "description": "Opposite shiny oval leaves, conspicuous pointed stipules at shoot tips, small axillary flower clusters and rounded fruits.",
+    "prompts": [
+      "A photograph of Carallia brachiata, Freshwater mangrove carallia, in the family Rhizophoraceae.",
+      "A botanical photograph of Carallia brachiata. Opposite shiny oval leaves, conspicuous pointed stipules at shoot tips, small axillary flower clusters and rounded fruits."
+    ],
+    "same_taxon_class_ids": [
+      "00124"
+    ],
+    "taxonomy": {
+      "kingdom": "Plantae",
+      "phylum": "Tracheophyta",
+      "class": "Magnoliopsida",
+      "order": "Malpighiales",
+      "family": "Rhizophoraceae",
+      "genus": "Carallia",
+      "species": "brachiata"
+    },
+    "english_common_name": "freshwater mangrove",
+    "bioclip_name": "Plantae Tracheophyta Magnoliopsida Malpighiales Rhizophoraceae Carallia brachiata (freshwater mangrove)",
+    "gbif_taxon_key": 3873929
+  },
+  "00124": {
+    "vietnamese_name": "Răng cá",
+    "english_name": "Narrow-leaved carallia",
+    "scientific_name": "Carallia brachiata",
+    "taxonomic_rank": "species",
+    "genus": "Carallia",
+    "family": "Rhizophoraceae",
+    "family_english_name": "red mangrove family",
+    "identification_status": "vernacular_match",
+    "description": "Narrow lance-shaped glossy leaves and small rounded fruits with persistent calyx lobes.",
+    "prompts": [
+      "A photograph of Carallia brachiata, Freshwater mangrove carallia, in the family Rhizophoraceae.",
+      "A botanical photograph of Carallia brachiata. Opposite shiny oval leaves, conspicuous pointed stipules at shoot tips, small axillary flower clusters and rounded fruits."
+    ],
+    "scientific_synonyms": [
+      "Carallia lanceifolia"
+    ],
+    "same_taxon_class_ids": [
+      "00123"
+    ],
+    "taxonomy": {
+      "kingdom": "Plantae",
+      "phylum": "Tracheophyta",
+      "class": "Magnoliopsida",
+      "order": "Malpighiales",
+      "family": "Rhizophoraceae",
+      "genus": "Carallia",
+      "species": "brachiata"
+    },
+    "english_common_name": "freshwater mangrove",
+    "bioclip_name": "Plantae Tracheophyta Magnoliopsida Malpighiales Rhizophoraceae Carallia brachiata (freshwater mangrove)",
+    "gbif_taxon_key": 3873929
+  },
+  "00125": {
+    "vietnamese_name": "Xoan đào",
+    "english_name": "Vietnamese prunus",
+    "scientific_name": "Prunus arborea",
+    "taxonomic_rank": "species",
+    "genus": "Prunus",
+    "family": "Rosaceae",
+    "family_english_name": "rose family",
+    "identification_status": "vernacular_match",
+    "description": "Alternate leathery leaves with fine teeth or nearly smooth margins, slender racemes of pale flowers and small drupes.",
+    "prompts": [
+      "A photograph of Prunus arborea, Vietnamese prunus, in the family Rosaceae.",
+      "A botanical photograph of Prunus arborea. Alternate leathery leaves with fine teeth or nearly smooth margins, slender racemes of pale flowers and small drupes."
+    ],
+    "scientific_synonyms": [
+      "Pygeum arboreum"
+    ],
+    "taxonomy": {
+      "kingdom": "Plantae",
+      "phylum": "Tracheophyta",
+      "class": "Magnoliopsida",
+      "order": "Rosales",
+      "family": "Rosaceae",
+      "genus": "Prunus",
+      "species": "arborea"
+    },
+    "bioclip_name": "Plantae Tracheophyta Magnoliopsida Rosales Rosaceae Prunus arborea",
+    "gbif_taxon_key": 3021654
+  },
+  "00126": {
+    "vietnamese_name": "Gáo",
+    "english_name": "Kadamba tree",
+    "scientific_name": "Neolamarckia cadamba",
+    "taxonomic_rank": "species",
+    "genus": "Neolamarckia",
+    "family": "Rubiaceae",
+    "family_english_name": "coffee family",
+    "identification_status": "vernacular_match",
+    "description": "Large opposite ovate leaves with conspicuous lateral veins and spherical orange flower heads resembling pom-poms.",
+    "prompts": [
+      "A photograph of Neolamarckia cadamba, Kadamba tree, in the family Rubiaceae.",
+      "A botanical photograph of Neolamarckia cadamba. Large opposite ovate leaves with conspicuous lateral veins and spherical orange flower heads resembling pom-poms."
+    ],
+    "scientific_synonyms": [
+      "Anthocephalus cadamba"
+    ],
+    "taxonomy": {
+      "kingdom": "Plantae",
+      "phylum": "Tracheophyta",
+      "class": "Magnoliopsida",
+      "order": "Gentianales",
+      "family": "Rubiaceae",
+      "genus": "Neolamarckia",
+      "species": "cadamba"
+    },
+    "english_common_name": "burflower tree",
+    "bioclip_name": "Plantae Tracheophyta Magnoliopsida Gentianales Rubiaceae Neolamarckia cadamba (burflower tree)",
+    "gbif_taxon_key": 2896888
+  },
+  "00127": {
+    "vietnamese_name": "Hoắc quang tía",
+    "english_name": "Panicled wendlandia",
+    "scientific_name": "Wendlandia paniculata",
+    "taxonomic_rank": "species",
+    "genus": "Wendlandia",
+    "family": "Rubiaceae",
+    "family_english_name": "coffee family",
+    "identification_status": "vernacular_match",
+    "description": "Opposite lance-shaped leaves with prominent veins, branched terminal clusters of tiny pale flowers and small dry capsules.",
+    "prompts": [
+      "A photograph of Wendlandia paniculata, Panicled wendlandia, in the family Rubiaceae.",
+      "A botanical photograph of Wendlandia paniculata. Opposite lance-shaped leaves with prominent veins, branched terminal clusters of tiny pale flowers and small dry capsules."
+    ],
+    "taxonomy": {
+      "kingdom": "Plantae",
+      "phylum": "Tracheophyta",
+      "class": "Magnoliopsida",
+      "order": "Gentianales",
+      "family": "Rubiaceae",
+      "genus": "Wendlandia",
+      "species": "paniculata"
+    },
+    "bioclip_name": "Plantae Tracheophyta Magnoliopsida Gentianales Rubiaceae Wendlandia paniculata",
+    "gbif_taxon_key": 5338674
+  },
+  "00128": {
+    "vietnamese_name": "Bưởi bung",
+    "english_name": "Wild citrus relative",
+    "scientific_name": "Rutaceae",
+    "taxonomic_rank": "family",
+    "genus": null,
+    "family": "Rutaceae",
+    "family_english_name": "citrus family",
+    "identification_status": "unresolved_species",
+    "description": "Glossy citrus-like foliage, clusters of small white flowers and small rounded fruits.",
+    "prompts": [
+      "A photograph of a wild citrus relative in the family Rutaceae.",
+      "A botanical photograph of a member of the Rutaceae. Glossy citrus-like foliage, clusters of small white flowers and small rounded fruits."
+    ],
+    "other_taxa_reported_for_label": [
+      "Glycosmis parviflora",
+      "Glycosmis pentaphylla",
+      "Acronychia pedunculata"
+    ],
+    "taxonomy": {
+      "kingdom": "Plantae",
+      "phylum": "Tracheophyta",
+      "class": "Magnoliopsida",
+      "order": "Sapindales",
+      "family": "Rutaceae"
+    },
+    "bioclip_name": "Plantae Tracheophyta Magnoliopsida Sapindales Rutaceae",
+    "gbif_taxon_key": 2396
+  },
+  "00129": {
+    "vietnamese_name": "Bưởi",
+    "english_name": "Pomelo",
+    "scientific_name": "Citrus maxima",
+    "taxonomic_rank": "species",
+    "genus": "Citrus",
+    "family": "Rutaceae",
+    "family_english_name": "citrus family",
+    "identification_status": "vernacular_match",
+    "description": "Large glossy leaves with broad winged petioles, fragrant white flowers and very large round to pear-shaped citrus fruits.",
+    "prompts": [
+      "A photograph of Citrus maxima, Pomelo, in the family Rutaceae.",
+      "A botanical photograph of Citrus maxima. Large glossy leaves with broad winged petioles, fragrant white flowers and very large round to pear-shaped citrus fruits."
+    ],
+    "taxonomy": {
+      "kingdom": "Plantae",
+      "phylum": "Tracheophyta",
+      "class": "Magnoliopsida",
+      "order": "Sapindales",
+      "family": "Rutaceae",
+      "genus": "Citrus",
+      "species": "maxima"
+    },
+    "english_common_name": "pomelo",
+    "bioclip_name": "Plantae Tracheophyta Magnoliopsida Sapindales Rutaceae Citrus maxima (pomelo)",
+    "gbif_taxon_key": 3190160
+  },
+  "00130": {
+    "vietnamese_name": "Hồng bì rừng",
+    "english_name": "Dunn's clausena",
+    "scientific_name": "Clausena dunniana",
+    "taxonomic_rank": "species",
+    "genus": "Clausena",
+    "family": "Rutaceae",
+    "family_english_name": "citrus family",
+    "identification_status": "provisional_species",
+    "description": "Pinnate leaves with unequal-sided leaflets, diffuse clusters of small pale flowers and clusters of round fruits.",
+    "prompts": [
+      "A photograph of Clausena dunniana, Dunn's clausena, in the family Rutaceae.",
+      "A botanical photograph of Clausena dunniana. Pinnate leaves with unequal-sided leaflets, diffuse clusters of small pale flowers and clusters of round fruits."
+    ],
+    "other_taxa_reported_for_label": [
+      "Clausena anisata",
+      "Tetradium ruticarpum"
+    ],
+    "taxonomy": {
+      "kingdom": "Plantae",
+      "phylum": "Tracheophyta",
+      "class": "Magnoliopsida",
+      "order": "Sapindales",
+      "family": "Rutaceae",
+      "genus": "Clausena",
+      "species": "dunniana"
+    },
+    "bioclip_name": "Plantae Tracheophyta Magnoliopsida Sapindales Rutaceae Clausena dunniana",
+    "gbif_taxon_key": 7269472
+  },
+  "00131": {
+    "vietnamese_name": "Hồng bì",
+    "english_name": "Wampee",
+    "scientific_name": "Clausena lansium",
+    "taxonomic_rank": "species",
+    "genus": "Clausena",
+    "family": "Rutaceae",
+    "family_english_name": "citrus family",
+    "identification_status": "vernacular_match",
+    "description": "Pinnate leaves with oblique pointed leaflets and hanging clusters of small round yellow-brown fruits with thin skin.",
+    "prompts": [
+      "A photograph of Clausena lansium, Wampee, in the family Rutaceae.",
+      "A botanical photograph of Clausena lansium. Pinnate leaves with oblique pointed leaflets and hanging clusters of small round yellow-brown fruits with thin skin."
+    ],
+    "taxonomy": {
+      "kingdom": "Plantae",
+      "phylum": "Tracheophyta",
+      "class": "Magnoliopsida",
+      "order": "Sapindales",
+      "family": "Rutaceae",
+      "genus": "Clausena",
+      "species": "lansium"
+    },
+    "english_common_name": "wampee",
+    "bioclip_name": "Plantae Tracheophyta Magnoliopsida Sapindales Rutaceae Clausena lansium (wampee)",
+    "gbif_taxon_key": 3190413
+  },
+  "00132": {
+    "vietnamese_name": "Thôi chanh",
+    "english_name": "Forest citrus relative",
+    "scientific_name": "Rutaceae",
+    "taxonomic_rank": "family",
+    "genus": null,
+    "family": "Rutaceae",
+    "family_english_name": "citrus family",
+    "identification_status": "unresolved_species",
+    "description": "Glossy foliage and clusters of small pale flowers on a citrus-family tree or shrub.",
+    "prompts": [
+      "A photograph of a forest citrus relative in the family Rutaceae.",
+      "A botanical photograph of a member of the Rutaceae. Glossy foliage and clusters of small pale flowers on a citrus-family tree or shrub."
+    ],
+    "other_taxa_reported_for_label": [
+      "Tetradium glabrifolium",
+      "Clausena indica",
+      "Melicope pteleifolia"
+    ],
+    "taxonomy": {
+      "kingdom": "Plantae",
+      "phylum": "Tracheophyta",
+      "class": "Magnoliopsida",
+      "order": "Sapindales",
+      "family": "Rutaceae"
+    },
+    "bioclip_name": "Plantae Tracheophyta Magnoliopsida Sapindales Rutaceae",
+    "gbif_taxon_key": 2396
+  },
+  "00133": {
+    "vietnamese_name": "Trường mật",
+    "english_name": "Pacific lychee",
+    "scientific_name": "Pometia pinnata",
+    "taxonomic_rank": "species",
+    "genus": "Pometia",
+    "family": "Sapindaceae",
+    "family_english_name": "soapberry family",
+    "identification_status": "vernacular_match",
+    "description": "Large pinnate leaves with toothed leaflets and prominent veins; fruits in clusters with smooth, rounded outer skins.",
+    "prompts": [
+      "A photograph of Pometia pinnata, Pacific lychee, in the family Sapindaceae.",
+      "A botanical photograph of Pometia pinnata. Large pinnate leaves with toothed leaflets and prominent veins; fruits in clusters with smooth, rounded outer skins."
+    ],
+    "taxonomy": {
+      "kingdom": "Plantae",
+      "phylum": "Tracheophyta",
+      "class": "Magnoliopsida",
+      "order": "Sapindales",
+      "family": "Sapindaceae",
+      "genus": "Pometia",
+      "species": "pinnata"
+    },
+    "english_common_name": "Fijian longan",
+    "bioclip_name": "Plantae Tracheophyta Magnoliopsida Sapindales Sapindaceae Pometia pinnata (Fijian longan)",
+    "gbif_taxon_key": 5577338
+  },
+  "00134": {
+    "vietnamese_name": "Trường sâng",
+    "english_name": "Chinese amesiodendron",
+    "scientific_name": "Amesiodendron chinense",
+    "taxonomic_rank": "species",
+    "genus": "Amesiodendron",
+    "family": "Sapindaceae",
+    "family_english_name": "soapberry family",
+    "identification_status": "vernacular_match",
+    "description": "Pinnate leaves composed of toothed glossy leaflets; rounded lobed fruit capsules opening to reveal shiny seeds.",
+    "prompts": [
+      "A photograph of Amesiodendron chinense, Chinese amesiodendron, in the family Sapindaceae.",
+      "A botanical photograph of Amesiodendron chinense. Pinnate leaves composed of toothed glossy leaflets; rounded lobed fruit capsules opening to reveal shiny seeds."
+    ],
+    "taxonomy": {
+      "kingdom": "Plantae",
+      "phylum": "Tracheophyta",
+      "class": "Magnoliopsida",
+      "order": "Sapindales",
+      "family": "Sapindaceae",
+      "genus": "Amesiodendron",
+      "species": "chinense"
+    },
+    "bioclip_name": "Plantae Tracheophyta Magnoliopsida Sapindales Sapindaceae Amesiodendron chinense",
+    "gbif_taxon_key": 3784591
+  },
+  "00135": {
+    "vietnamese_name": "Sến mật",
+    "english_name": "Chinese mahua",
+    "scientific_name": "Madhuca pasquieri",
+    "taxonomic_rank": "species",
+    "genus": "Madhuca",
+    "family": "Sapotaceae",
+    "family_english_name": "sapodilla family",
+    "identification_status": "vernacular_match",
+    "description": "Leathery elongated leaves crowded near shoot tips, small pale flowers in axillary clusters, and smooth ovoid fruits.",
+    "prompts": [
+      "A photograph of Madhuca pasquieri, Chinese mahua, in the family Sapotaceae.",
+      "A botanical photograph of Madhuca pasquieri. Leathery elongated leaves crowded near shoot tips, small pale flowers in axillary clusters, and smooth ovoid fruits."
+    ],
+    "taxonomy": {
+      "kingdom": "Plantae",
+      "phylum": "Tracheophyta",
+      "class": "Magnoliopsida",
+      "order": "Ericales",
+      "family": "Sapotaceae",
+      "genus": "Madhuca",
+      "species": "pasquieri"
+    },
+    "bioclip_name": "Plantae Tracheophyta Magnoliopsida Ericales Sapotaceae Madhuca pasquieri",
+    "gbif_taxon_key": 2883272
+  },
+  "00136": {
+    "vietnamese_name": "Sến xanh",
+    "english_name": "Spanish cherry",
+    "scientific_name": "Mimusops elengi",
+    "taxonomic_rank": "species",
+    "genus": "Mimusops",
+    "family": "Sapotaceae",
+    "family_english_name": "sapodilla family",
+    "identification_status": "vernacular_match",
+    "description": "Glossy leaves with wavy margins, small cream star-shaped flowers with narrow lobes, and smooth orange-red oval fruits.",
+    "prompts": [
+      "A photograph of Mimusops elengi, Spanish cherry, in the family Sapotaceae.",
+      "A botanical photograph of Mimusops elengi. Glossy leaves with wavy margins, small cream star-shaped flowers with narrow lobes, and smooth orange-red oval fruits."
+    ],
+    "taxonomy": {
+      "kingdom": "Plantae",
+      "phylum": "Tracheophyta",
+      "class": "Magnoliopsida",
+      "order": "Ericales",
+      "family": "Sapotaceae",
+      "genus": "Mimusops",
+      "species": "elengi"
+    },
+    "english_common_name": "Spanish cherry",
+    "bioclip_name": "Plantae Tracheophyta Magnoliopsida Ericales Sapotaceae Mimusops elengi (Spanish cherry)",
+    "gbif_taxon_key": 2883768
+  },
+  "00137": {
+    "vietnamese_name": "Thanh thất",
+    "english_name": "White siris ailanthus",
+    "scientific_name": "Ailanthus triphysa",
+    "taxonomic_rank": "species",
+    "genus": "Ailanthus",
+    "family": "Simaroubaceae",
+    "family_english_name": "quassia family",
+    "identification_status": "vernacular_match",
+    "description": "Large pinnate leaves with numerous elongated leaflets, branched clusters of small pale flowers and flat winged samaras.",
+    "prompts": [
+      "A photograph of Ailanthus triphysa, White siris ailanthus, in the family Simaroubaceae.",
+      "A botanical photograph of Ailanthus triphysa. Large pinnate leaves with numerous elongated leaflets, branched clusters of small pale flowers and flat winged samaras."
+    ],
+    "taxonomy": {
+      "kingdom": "Plantae",
+      "phylum": "Tracheophyta",
+      "class": "Magnoliopsida",
+      "order": "Sapindales",
+      "family": "Simaroubaceae",
+      "genus": "Ailanthus",
+      "species": "triphysa"
+    },
+    "english_common_name": "ferntop ash",
+    "bioclip_name": "Plantae Tracheophyta Magnoliopsida Sapindales Simaroubaceae Ailanthus triphysa (ferntop ash)",
+    "gbif_taxon_key": 3708775
+  },
+  "00138": {
+    "vietnamese_name": "Sảng nhung",
+    "english_name": "Lance-leaved sterculia",
+    "scientific_name": "Sterculia lanceolata",
+    "taxonomic_rank": "species",
+    "genus": "Sterculia",
+    "family": "Malvaceae",
+    "family_english_name": "mallow family",
+    "identification_status": "vernacular_match",
+    "description": "Elongated simple leaves and red boat-shaped follicles that split open to expose contrasting dark seeds.",
+    "prompts": [
+      "A photograph of Sterculia lanceolata, Lance-leaved sterculia, in the family Malvaceae.",
+      "A botanical photograph of Sterculia lanceolata. Elongated simple leaves and red boat-shaped follicles that split open to expose contrasting dark seeds."
+    ],
+    "taxonomy": {
+      "kingdom": "Plantae",
+      "phylum": "Tracheophyta",
+      "class": "Magnoliopsida",
+      "order": "Malvales",
+      "family": "Malvaceae",
+      "genus": "Sterculia",
+      "species": "lanceolata"
+    },
+    "english_common_name": "lance-leaved sterculia",
+    "bioclip_name": "Plantae Tracheophyta Magnoliopsida Malvales Malvaceae Sterculia lanceolata (lance-leaved sterculia)",
+    "gbif_taxon_key": 6029583
+  },
+  "00139": {
+    "vietnamese_name": "Lòng mang thường",
+    "english_name": "Variable-leaved pterospermum",
+    "scientific_name": "Pterospermum heterophyllum",
+    "taxonomic_rank": "species",
+    "genus": "Pterospermum",
+    "family": "Malvaceae",
+    "family_english_name": "mallow family",
+    "identification_status": "vernacular_match",
+    "description": "Leaves vary in shape and may be lobed, with pale hairy undersides; pale flowers and woody longitudinally ridged capsules.",
+    "prompts": [
+      "A photograph of Pterospermum heterophyllum, Variable-leaved pterospermum, in the family Malvaceae.",
+      "A botanical photograph of Pterospermum heterophyllum. Leaves vary in shape and may be lobed, with pale hairy undersides; pale flowers and woody longitudinally ridged capsules."
+    ],
+    "taxonomy": {
+      "kingdom": "Plantae",
+      "phylum": "Tracheophyta",
+      "class": "Magnoliopsida",
+      "order": "Malvales",
+      "family": "Malvaceae",
+      "genus": "Pterospermum",
+      "species": "heterophyllum"
+    },
+    "bioclip_name": "Plantae Tracheophyta Magnoliopsida Malvales Malvaceae Pterospermum heterophyllum",
+    "gbif_taxon_key": 5835447
+  },
+  "00140": {
+    "vietnamese_name": "Lòng mang cụt",
+    "english_name": "Truncate-leaved pterospermum",
+    "scientific_name": "Pterospermum truncatolobatum",
+    "taxonomic_rank": "species",
+    "genus": "Pterospermum",
+    "family": "Malvaceae",
+    "family_english_name": "mallow family",
+    "identification_status": "vernacular_match",
+    "description": "Broad leaves with squared-off or shallow-lobed outlines, pale felted undersides, and hard splitting capsules.",
+    "prompts": [
+      "A photograph of Pterospermum truncatolobatum, Truncate-leaved pterospermum, in the family Malvaceae.",
+      "A botanical photograph of Pterospermum truncatolobatum. Broad leaves with squared-off or shallow-lobed outlines, pale felted undersides, and hard splitting capsules."
+    ],
+    "taxonomy": {
+      "kingdom": "Plantae",
+      "phylum": "Tracheophyta",
+      "class": "Magnoliopsida",
+      "order": "Malvales",
+      "family": "Malvaceae",
+      "genus": "Pterospermum",
+      "species": "truncatolobatum"
+    },
+    "bioclip_name": "Plantae Tracheophyta Magnoliopsida Malvales Malvaceae Pterospermum truncatolobatum",
+    "gbif_taxon_key": 8186593
+  },
+  "00141": {
+    "vietnamese_name": "Dung nam",
+    "english_name": "South China sweetleaf",
+    "scientific_name": "Symplocos cochinchinensis",
+    "taxonomic_rank": "species",
+    "genus": "Symplocos",
+    "family": "Symplocaceae",
+    "family_english_name": "sweetleaf family",
+    "identification_status": "vernacular_match",
+    "description": "Elliptic leathery leaves with fine teeth, small cream flowers in axillary clusters and small ovoid drupes.",
+    "prompts": [
+      "A photograph of Symplocos cochinchinensis, South China sweetleaf, in the family Symplocaceae.",
+      "A botanical photograph of Symplocos cochinchinensis. Elliptic leathery leaves with fine teeth, small cream flowers in axillary clusters and small ovoid drupes."
+    ],
+    "taxonomy": {
+      "kingdom": "Plantae",
+      "phylum": "Tracheophyta",
+      "class": "Magnoliopsida",
+      "order": "Ericales",
+      "family": "Symplocaceae",
+      "genus": "Symplocos",
+      "species": "cochinchinensis"
+    },
+    "english_common_name": "buff hazelwood",
+    "bioclip_name": "Plantae Tracheophyta Magnoliopsida Ericales Symplocaceae Symplocos cochinchinensis (buff hazelwood)",
+    "gbif_taxon_key": 7318817
+  },
+  "00142": {
+    "vietnamese_name": "Hải đường",
+    "english_name": "Vietnamese camellia",
+    "scientific_name": "Camellia amplexicaulis",
+    "taxonomic_rank": "species",
+    "genus": "Camellia",
+    "family": "Theaceae",
+    "family_english_name": "tea family",
+    "identification_status": "vernacular_match",
+    "description": "Large dark shiny leaves with fine serrations, thick pink-red petals surrounding golden stamens, and round grooved capsules.",
+    "prompts": [
+      "A photograph of Camellia amplexicaulis, Vietnamese camellia, in the family Theaceae.",
+      "A botanical photograph of Camellia amplexicaulis. Large dark shiny leaves with fine serrations, thick pink-red petals surrounding golden stamens, and round grooved capsules."
+    ],
+    "taxonomy": {
+      "kingdom": "Plantae",
+      "phylum": "Tracheophyta",
+      "class": "Magnoliopsida",
+      "order": "Ericales",
+      "family": "Theaceae",
+      "genus": "Camellia",
+      "species": "amplexicaulis"
+    },
+    "bioclip_name": "Plantae Tracheophyta Magnoliopsida Ericales Theaceae Camellia amplexicaulis",
+    "gbif_taxon_key": 3591183
+  },
+  "00143": {
+    "vietnamese_name": "Vối thuốc",
+    "english_name": "Needlewood",
+    "scientific_name": "Schima wallichii",
+    "taxonomic_rank": "species",
+    "genus": "Schima",
+    "family": "Theaceae",
+    "family_english_name": "tea family",
+    "identification_status": "vernacular_match",
+    "description": "Glossy alternate elongated leaves, white five-petalled flowers with golden stamens, and rounded woody capsules.",
+    "prompts": [
+      "A photograph of Schima wallichii, Needlewood, in the family Theaceae.",
+      "A botanical photograph of Schima wallichii. Glossy alternate elongated leaves, white five-petalled flowers with golden stamens, and rounded woody capsules."
+    ],
+    "taxonomy": {
+      "kingdom": "Plantae",
+      "phylum": "Tracheophyta",
+      "class": "Magnoliopsida",
+      "order": "Ericales",
+      "family": "Theaceae",
+      "genus": "Schima",
+      "species": "wallichii"
+    },
+    "english_common_name": "needlewood",
+    "bioclip_name": "Plantae Tracheophyta Magnoliopsida Ericales Theaceae Schima wallichii (needlewood)",
+    "gbif_taxon_key": 7493943
+  },
+  "00144": {
+    "vietnamese_name": "Vối thuốc răng cưa",
+    "english_name": "Superb schima",
+    "scientific_name": "Schima superba",
+    "taxonomic_rank": "species",
+    "genus": "Schima",
+    "family": "Theaceae",
+    "family_english_name": "tea family",
+    "identification_status": "vernacular_match",
+    "description": "Leathery elliptic leaves with distinct serrations, cup-shaped white flowers with yellow stamens and dry rounded capsules.",
+    "prompts": [
+      "A photograph of Schima superba, Superb schima, in the family Theaceae.",
+      "A botanical photograph of Schima superba. Leathery elliptic leaves with distinct serrations, cup-shaped white flowers with yellow stamens and dry rounded capsules."
+    ],
+    "taxonomy": {
+      "kingdom": "Plantae",
+      "phylum": "Tracheophyta",
+      "class": "Magnoliopsida",
+      "order": "Ericales",
+      "family": "Theaceae",
+      "genus": "Schima",
+      "species": "superba"
+    },
+    "english_common_name": "Chinese gugertree",
+    "bioclip_name": "Plantae Tracheophyta Magnoliopsida Ericales Theaceae Schima superba (Chinese gugertree)",
+    "gbif_taxon_key": 3591410
+  },
+  "00145": {
+    "vietnamese_name": "Trầm hương",
+    "english_name": "Agarwood tree",
+    "scientific_name": "Aquilaria crassna",
+    "taxonomic_rank": "species",
+    "genus": "Aquilaria",
+    "family": "Thymelaeaceae",
+    "family_english_name": "daphne family",
+    "identification_status": "vernacular_match",
+    "description": "Alternate smooth-edged pointed leaves, small pale flowers in short clusters, and splitting seed capsules.",
+    "prompts": [
+      "A photograph of Aquilaria crassna, Agarwood tree, in the family Thymelaeaceae.",
+      "A botanical photograph of Aquilaria crassna. Alternate smooth-edged pointed leaves, small pale flowers in short clusters, and splitting seed capsules."
+    ],
+    "taxonomy": {
+      "kingdom": "Plantae",
+      "phylum": "Tracheophyta",
+      "class": "Magnoliopsida",
+      "order": "Malvales",
+      "family": "Thymelaeaceae",
+      "genus": "Aquilaria",
+      "species": "crassna"
+    },
+    "english_common_name": "agarwood",
+    "bioclip_name": "Plantae Tracheophyta Magnoliopsida Malvales Thymelaeaceae Aquilaria crassna (agarwood)",
+    "gbif_taxon_key": 8162077
+  },
+  "00146": {
+    "vietnamese_name": "Nghiến",
+    "english_name": "Vietnamese ironwood",
+    "scientific_name": "Excentrodendron tonkinense",
+    "taxonomic_rank": "species",
+    "genus": "Excentrodendron",
+    "family": "Malvaceae",
+    "family_english_name": "mallow family",
+    "identification_status": "vernacular_match",
+    "description": "Alternate leathery leaves with strong veins arising near the base, small pale clustered flowers and dry angled fruits.",
+    "prompts": [
+      "A photograph of Excentrodendron tonkinense, Vietnamese ironwood, in the family Malvaceae.",
+      "A botanical photograph of Excentrodendron tonkinense. Alternate leathery leaves with strong veins arising near the base, small pale clustered flowers and dry angled fruits."
+    ],
+    "scientific_synonyms": [
+      "Burretiodendron hsienmu"
+    ],
+    "taxonomy": {
+      "kingdom": "Plantae",
+      "phylum": "Tracheophyta",
+      "class": "Magnoliopsida",
+      "order": "Malvales",
+      "family": "Malvaceae",
+      "genus": "Excentrodendron",
+      "species": "tonkinense"
+    },
+    "bioclip_name": "Plantae Tracheophyta Magnoliopsida Malvales Malvaceae Excentrodendron tonkinense",
+    "gbif_taxon_key": 4261570
+  },
+  "00147": {
+    "vietnamese_name": "Cò ke",
+    "english_name": "Woolly grewia",
+    "scientific_name": "Grewia tomentosa",
+    "taxonomic_rank": "species",
+    "genus": "Grewia",
+    "family": "Malvaceae",
+    "family_english_name": "mallow family",
+    "identification_status": "vernacular_match",
+    "description": "Rough toothed leaves with three basal veins and a hairy underside, five-petalled flowers and lobed fleshy fruits.",
+    "prompts": [
+      "A photograph of Grewia tomentosa, Woolly grewia, in the family Malvaceae.",
+      "A botanical photograph of Grewia tomentosa. Rough toothed leaves with three basal veins and a hairy underside, five-petalled flowers and lobed fleshy fruits."
+    ],
+    "taxonomy": {
+      "kingdom": "Plantae",
+      "phylum": "Tracheophyta",
+      "class": "Magnoliopsida",
+      "order": "Malvales",
+      "family": "Malvaceae",
+      "genus": "Grewia",
+      "species": "tomentosa"
+    },
+    "bioclip_name": "Plantae Tracheophyta Magnoliopsida Malvales Malvaceae Grewia tomentosa",
+    "gbif_taxon_key": 4259981
+  },
+  "00148": {
+    "vietnamese_name": "Cơm nguội vàng",
+    "english_name": "Chinese hackberry",
+    "scientific_name": "Celtis sinensis",
+    "taxonomic_rank": "species",
+    "genus": "Celtis",
+    "family": "Cannabaceae",
+    "family_english_name": "hemp family",
+    "identification_status": "vernacular_match",
+    "description": "Asymmetrical oval leaves with three main basal veins and teeth near the tip; small orange-brown round drupes.",
+    "prompts": [
+      "A photograph of Celtis sinensis, Chinese hackberry, in the family Cannabaceae.",
+      "A botanical photograph of Celtis sinensis. Asymmetrical oval leaves with three main basal veins and teeth near the tip; small orange-brown round drupes."
+    ],
+    "taxonomy": {
+      "kingdom": "Plantae",
+      "phylum": "Tracheophyta",
+      "class": "Magnoliopsida",
+      "order": "Rosales",
+      "family": "Cannabaceae",
+      "genus": "Celtis",
+      "species": "sinensis"
+    },
+    "english_common_name": "Chinese hackberry",
+    "bioclip_name": "Plantae Tracheophyta Magnoliopsida Rosales Cannabaceae Celtis sinensis (Chinese hackberry)",
+    "gbif_taxon_key": 4159594
+  },
+  "00149": {
+    "vietnamese_name": "Ngát lông",
+    "english_name": "Hairy gironniera",
+    "scientific_name": "Gironniera nervosa",
+    "taxonomic_rank": "species",
+    "genus": "Gironniera",
+    "family": "Cannabaceae",
+    "family_english_name": "hemp family",
+    "identification_status": "vernacular_match",
+    "description": "Alternate elongated leaves with strongly marked ladder-like side veins and hairy surfaces, bearing small drupes along the twigs.",
+    "prompts": [
+      "A photograph of Gironniera nervosa, Hairy gironniera, in the family Cannabaceae.",
+      "A botanical photograph of Gironniera nervosa. Alternate elongated leaves with strongly marked ladder-like side veins and hairy surfaces, bearing small drupes along the twigs."
+    ],
+    "taxonomy": {
+      "kingdom": "Plantae",
+      "phylum": "Tracheophyta",
+      "class": "Magnoliopsida",
+      "order": "Rosales",
+      "family": "Cannabaceae",
+      "genus": "Gironniera",
+      "species": "nervosa"
+    },
+    "bioclip_name": "Plantae Tracheophyta Magnoliopsida Rosales Cannabaceae Gironniera nervosa",
+    "gbif_taxon_key": 4159442
+  },
+  "00150": {
+    "vietnamese_name": "Hu đay",
+    "english_name": "Pigeonwood",
+    "scientific_name": "Trema orientale",
+    "taxonomic_rank": "species",
+    "genus": "Trema",
+    "family": "Cannabaceae",
+    "family_english_name": "hemp family",
+    "identification_status": "vernacular_match",
+    "description": "Rough pointed leaves with finely toothed edges and three basal veins, with clusters of tiny fruits turning black.",
+    "prompts": [
+      "A photograph of Trema orientale, Pigeonwood, in the family Cannabaceae.",
+      "A botanical photograph of Trema orientale. Rough pointed leaves with finely toothed edges and three basal veins, with clusters of tiny fruits turning black."
+    ],
+    "taxonomy": {
+      "kingdom": "Plantae",
+      "phylum": "Tracheophyta",
+      "class": "Magnoliopsida",
+      "order": "Rosales",
+      "family": "Cannabaceae",
+      "genus": "Trema",
+      "species": "orientale"
+    },
+    "english_common_name": "oriental trema",
+    "bioclip_name": "Plantae Tracheophyta Magnoliopsida Rosales Cannabaceae Trema orientale (oriental trema)",
+    "gbif_taxon_key": 2984508
+  },
+  "00151": {
+    "vietnamese_name": "Tử châu lá lớn",
+    "english_name": "Large-leaved beautyberry",
+    "scientific_name": "Callicarpa macrophylla",
+    "taxonomic_rank": "species",
+    "genus": "Callicarpa",
+    "family": "Lamiaceae",
+    "family_english_name": "mint family",
+    "identification_status": "vernacular_match",
+    "description": "Large opposite oval leaves with toothed margins and felted undersides; tight axillary clusters of pale lilac flowers and small berries.",
+    "prompts": [
+      "A photograph of Callicarpa macrophylla, Large-leaved beautyberry, in the family Lamiaceae.",
+      "A botanical photograph of Callicarpa macrophylla. Large opposite oval leaves with toothed margins and felted undersides; tight axillary clusters of pale lilac flowers and small berries."
+    ],
+    "taxonomy": {
+      "kingdom": "Plantae",
+      "phylum": "Tracheophyta",
+      "class": "Magnoliopsida",
+      "order": "Lamiales",
+      "family": "Lamiaceae",
+      "genus": "Callicarpa",
+      "species": "macrophylla"
+    },
+    "english_common_name": "urn-fruit beauty-berry",
+    "bioclip_name": "Plantae Tracheophyta Magnoliopsida Lamiales Lamiaceae Callicarpa macrophylla (urn-fruit beauty-berry)",
+    "gbif_taxon_key": 5609508
+  },
+  "00152": {
+    "vietnamese_name": "Tếch",
+    "english_name": "Teak",
+    "scientific_name": "Tectona grandis",
+    "taxonomic_rank": "species",
+    "genus": "Tectona",
+    "family": "Lamiaceae",
+    "family_english_name": "mint family",
+    "identification_status": "vernacular_match",
+    "description": "Very large rough opposite leaves, broad panicles of small white flowers and round fruits enclosed by an inflated papery calyx.",
+    "prompts": [
+      "A photograph of Tectona grandis, Teak, in the family Lamiaceae.",
+      "A botanical photograph of Tectona grandis. Very large rough opposite leaves, broad panicles of small white flowers and round fruits enclosed by an inflated papery calyx."
+    ],
+    "taxonomy": {
+      "kingdom": "Plantae",
+      "phylum": "Tracheophyta",
+      "class": "Magnoliopsida",
+      "order": "Lamiales",
+      "family": "Lamiaceae",
+      "genus": "Tectona",
+      "species": "grandis"
+    },
+    "english_common_name": "teak",
+    "bioclip_name": "Plantae Tracheophyta Magnoliopsida Lamiales Lamiaceae Tectona grandis (teak)",
+    "gbif_taxon_key": 2925649
+  },
+  "00153": {
+    "vietnamese_name": "Đẻn năm lá",
+    "english_name": "Five-leaved vitex",
+    "scientific_name": "Vitex quinata",
+    "taxonomic_rank": "species",
+    "genus": "Vitex",
+    "family": "Lamiaceae",
+    "family_english_name": "mint family",
+    "identification_status": "vernacular_match",
+    "description": "Palmate leaves usually with three to five pointed leaflets, terminal panicles of pale flowers, and small rounded dark fruits.",
+    "prompts": [
+      "A photograph of Vitex quinata, Five-leaved vitex, in the family Lamiaceae.",
+      "A botanical photograph of Vitex quinata. Palmate leaves usually with three to five pointed leaflets, terminal panicles of pale flowers, and small rounded dark fruits."
+    ],
+    "taxonomy": {
+      "kingdom": "Plantae",
+      "phylum": "Tracheophyta",
+      "class": "Magnoliopsida",
+      "order": "Lamiales",
+      "family": "Lamiaceae",
+      "genus": "Vitex",
+      "species": "quinata"
+    },
+    "bioclip_name": "Plantae Tracheophyta Magnoliopsida Lamiales Lamiaceae Vitex quinata",
+    "gbif_taxon_key": 8276186
+  },
+  "00154": {
+    "vietnamese_name": "Đẻn ba lá",
+    "english_name": "Three-leaved chaste tree",
+    "scientific_name": "Vitex trifolia",
+    "taxonomic_rank": "species",
+    "genus": "Vitex",
+    "family": "Lamiaceae",
+    "family_english_name": "mint family",
+    "identification_status": "vernacular_match",
+    "description": "Usually three rounded leaflets with pale grey undersides, purple-blue flower spikes and small round dark fruits.",
+    "prompts": [
+      "A photograph of Vitex trifolia, Three-leaved chaste tree, in the family Lamiaceae.",
+      "A botanical photograph of Vitex trifolia. Usually three rounded leaflets with pale grey undersides, purple-blue flower spikes and small round dark fruits."
+    ],
+    "taxonomy": {
+      "kingdom": "Plantae",
+      "phylum": "Tracheophyta",
+      "class": "Magnoliopsida",
+      "order": "Lamiales",
+      "family": "Lamiaceae",
+      "genus": "Vitex",
+      "species": "trifolia"
+    },
+    "english_common_name": "simpleleaf chastetree",
+    "bioclip_name": "Plantae Tracheophyta Magnoliopsida Lamiales Lamiaceae Vitex trifolia (simpleleaf chastetree)",
+    "gbif_taxon_key": 2925561
+  },
+  "00155": {
+    "vietnamese_name": "Lõi thọ",
+    "english_name": "White teak",
+    "scientific_name": "Gmelina arborea",
+    "taxonomic_rank": "species",
+    "genus": "Gmelina",
+    "family": "Lamiaceae",
+    "family_english_name": "mint family",
+    "identification_status": "vernacular_match",
+    "description": "Broad opposite heart-shaped leaves, yellow-brown flowers with flared lobes and smooth yellow oval drupes.",
+    "prompts": [
+      "A photograph of Gmelina arborea, White teak, in the family Lamiaceae.",
+      "A botanical photograph of Gmelina arborea. Broad opposite heart-shaped leaves, yellow-brown flowers with flared lobes and smooth yellow oval drupes."
+    ],
+    "taxonomy": {
+      "kingdom": "Plantae",
+      "phylum": "Tracheophyta",
+      "class": "Magnoliopsida",
+      "order": "Lamiales",
+      "family": "Lamiaceae",
+      "genus": "Gmelina",
+      "species": "arborea"
+    },
+    "english_common_name": "gumhar",
+    "bioclip_name": "Plantae Tracheophyta Magnoliopsida Lamiales Lamiaceae Gmelina arborea (gumhar)",
+    "gbif_taxon_key": 8247889
+  },
+  "00156": {
+    "vietnamese_name": "Bảy lá một hoa",
+    "english_name": "Many-leaved Paris",
+    "scientific_name": "Paris",
+    "taxonomic_rank": "genus",
+    "genus": "Paris",
+    "family": "Melanthiaceae",
+    "family_english_name": "bunchflower family",
+    "identification_status": "unresolved_species",
+    "description": "A single upright herbaceous shoot with a whorl of broad leaves beneath one green star-like flower with narrow inner tepals.",
+    "prompts": [
+      "A photograph of Paris, Many-leaved Paris, in the family Melanthiaceae.",
+      "A botanical photograph of Paris. A single upright herbaceous shoot with a whorl of broad leaves beneath one green star-like flower with narrow inner tepals."
+    ],
+    "other_taxa_reported_for_label": [
+      "Paris chinensis",
+      "Paris polyphylla",
+      "Paris yunnanensis"
+    ],
+    "taxonomy": {
+      "kingdom": "Plantae",
+      "phylum": "Tracheophyta",
+      "class": "Liliopsida",
+      "order": "Liliales",
+      "family": "Melanthiaceae",
+      "genus": "Paris"
+    },
+    "bioclip_name": "Plantae Tracheophyta Liliopsida Liliales Melanthiaceae Paris",
+    "gbif_taxon_key": 2741835
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "class_id": "00093",
+  "class_name": "Plantae Tracheophyta Magnoliopsida Magnoliales Magnoliaceae Magnolia conifera",
+  "scientific_name": "Magnolia conifera",
+  "taxonomy": {
+    "kingdom": "Plantae",
+    "phylum": "Tracheophyta",
+    "class": "Magnoliopsida",
+    "order": "Magnoliales",
+    "family": "Magnoliaceae",
+    "genus": "Magnolia",
+    "species": "conifera"
+  },
+  "family": "Magnoliaceae",
+  "global_description": "The plant has the silhouette of a large-leaved evergreen magnolia. The visible palette features green leathery foliage and pale flowers. Close views show its elongated leathery leaf blades, crowded terminal leaf clusters, pale magnolia blossoms, and conelike aggregate fruits. The elongated leaves are crowded near the ends of shoots.",
+  "discriminative_attributes": [
+    "large-leaved evergreen magnolia",
+    "elongated leathery leaf blades",
+    "crowded terminal leaf clusters",
+    "pale magnolia blossoms",
+    "conelike aggregate fruits"
+  ],
+  "part_details": {
+    "leaves": "elongated leathery leaf blades",
+    "shoot tips": "crowded terminal leaf clusters",
+    "flowers": "pale magnolia blossoms",
+    "fruits": "conelike aggregate fruits"
+  },
+  "spatial_relations": [
+    "The elongated leaves are crowded near the ends of shoots."
+  ],
+  "clip_prompt": "Plantae Tracheophyta Magnoliopsida Magnoliales Magnoliaceae Magnolia conifera",
+  "visual_prompt": "Magnolia conifera, large-leaved evergreen magnolia, green leathery foliage and pale flowers, elongated leathery leaf blades, crowded terminal leaf clusters, pale magnolia blossoms, conelike aggregate fruits",
+  "_metadata": {
+    "#vietnamese_name": "Mỡ",
+    "taxonomic_rank": "species",
+    "identification_status": "vernacular_match",
+    "gbif_taxon_key": 3153368
+  }
+}

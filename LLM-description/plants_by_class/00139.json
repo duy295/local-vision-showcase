@@ -1,0 +1,40 @@
+{
+  "class_id": "00139",
+  "class_name": "Plantae Tracheophyta Magnoliopsida Malvales Malvaceae Pterospermum heterophyllum",
+  "scientific_name": "Pterospermum heterophyllum",
+  "taxonomy": {
+    "kingdom": "Plantae",
+    "phylum": "Tracheophyta",
+    "class": "Magnoliopsida",
+    "order": "Malvales",
+    "family": "Malvaceae",
+    "genus": "Pterospermum",
+    "species": "heterophyllum"
+  },
+  "family": "Malvaceae",
+  "global_description": "The plant has the silhouette of a variably lobed broad-leaved tree. The visible palette features green upper leaves, pale hairy undersides, and pale flowers. Close views show its variably shaped often lobed leaves, pale felted lower surfaces, pale flowers, and woody capsules with lengthwise ridges. The capsule ridges run from the base toward its tip.",
+  "discriminative_attributes": [
+    "variably lobed broad-leaved tree",
+    "variably shaped often lobed leaves",
+    "pale felted lower surfaces",
+    "pale flowers",
+    "woody capsules with lengthwise ridges"
+  ],
+  "part_details": {
+    "leaves": "variably shaped often lobed leaves",
+    "leaf undersides": "pale felted lower surfaces",
+    "flowers": "pale flowers",
+    "capsules": "woody capsules with lengthwise ridges"
+  },
+  "spatial_relations": [
+    "The capsule ridges run from the base toward its tip."
+  ],
+  "clip_prompt": "Plantae Tracheophyta Magnoliopsida Malvales Malvaceae Pterospermum heterophyllum",
+  "visual_prompt": "Pterospermum heterophyllum, variably lobed broad-leaved tree, green upper leaves, pale hairy undersides, pale flowers, variably shaped often lobed leaves, pale felted lower surfaces, pale flowers, woody capsules with lengthwise ridges",
+  "_metadata": {
+    "#vietnamese_name": "Lòng mang thường",
+    "taxonomic_rank": "species",
+    "identification_status": "vernacular_match",
+    "gbif_taxon_key": 5835447
+  }
+}

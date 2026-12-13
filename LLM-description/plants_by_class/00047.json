@@ -1,0 +1,41 @@
+{
+  "class_id": "00047",
+  "class_name": "Plantae Tracheophyta Magnoliopsida Malpighiales Calophyllaceae Mesua ferrea (Ceylon ironwood)",
+  "scientific_name": "Mesua ferrea",
+  "taxonomy": {
+    "kingdom": "Plantae",
+    "phylum": "Tracheophyta",
+    "class": "Magnoliopsida",
+    "order": "Malpighiales",
+    "family": "Calophyllaceae",
+    "genus": "Mesua",
+    "species": "ferrea"
+  },
+  "english_common_name": "Ceylon ironwood",
+  "family": "Calophyllaceae",
+  "global_description": "The plant has the silhouette of a narrow-leaved flowering tree. The visible palette features dark green leaves, copper growth, white petals, and golden stamens. Close views show its narrow opposite glossy leaves, pale lower surfaces, copper-red new shoots, and white flowers with dense golden stamens. A dense tuft of golden stamens sits inside each ring of white petals.",
+  "discriminative_attributes": [
+    "narrow-leaved flowering tree",
+    "narrow opposite glossy leaves",
+    "pale lower surfaces",
+    "copper-red new shoots",
+    "white flowers with dense golden stamens"
+  ],
+  "part_details": {
+    "leaves": "narrow opposite glossy leaves",
+    "leaf undersides": "pale lower surfaces",
+    "new foliage": "copper-red new shoots",
+    "flowers": "white flowers with dense golden stamens"
+  },
+  "spatial_relations": [
+    "A dense tuft of golden stamens sits inside each ring of white petals."
+  ],
+  "clip_prompt": "Plantae Tracheophyta Magnoliopsida Malpighiales Calophyllaceae Mesua ferrea (Ceylon ironwood)",
+  "visual_prompt": "Mesua ferrea, narrow-leaved flowering tree, dark green leaves, copper growth, white petals, golden stamens, narrow opposite glossy leaves, pale lower surfaces, copper-red new shoots, white flowers with dense golden stamens",
+  "_metadata": {
+    "#vietnamese_name": "Vắp",
+    "taxonomic_rank": "species",
+    "identification_status": "vernacular_match",
+    "gbif_taxon_key": 7330039
+  }
+}

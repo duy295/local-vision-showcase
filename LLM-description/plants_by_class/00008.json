@@ -1,0 +1,40 @@
+{
+  "class_id": "00008",
+  "class_name": "Plantae Tracheophyta Pinopsida Pinales Podocarpaceae Podocarpus pilgeri",
+  "scientific_name": "Podocarpus pilgeri",
+  "taxonomy": {
+    "kingdom": "Plantae",
+    "phylum": "Tracheophyta",
+    "class": "Pinopsida",
+    "order": "Pinales",
+    "family": "Podocarpaceae",
+    "genus": "Podocarpus",
+    "species": "pilgeri"
+  },
+  "family": "Podocarpaceae",
+  "global_description": "The plant has the silhouette of a short-leaved evergreen conifer. The visible palette features green foliage with a firm leathery finish. Close views show its short strap-shaped leaves, rounded or bluntly pointed tips, raised central midribs, and solitary seeds and fleshy receptacles. A solitary seed sits above each fleshy receptacle.",
+  "discriminative_attributes": [
+    "short-leaved evergreen conifer",
+    "short strap-shaped leaves",
+    "rounded or bluntly pointed tips",
+    "raised central midribs",
+    "solitary seeds and fleshy receptacles"
+  ],
+  "part_details": {
+    "leaf blades": "short strap-shaped leaves",
+    "leaf tips": "rounded or bluntly pointed tips",
+    "leaf midribs": "raised central midribs",
+    "seed structures": "solitary seeds and fleshy receptacles"
+  },
+  "spatial_relations": [
+    "A solitary seed sits above each fleshy receptacle."
+  ],
+  "clip_prompt": "Plantae Tracheophyta Pinopsida Pinales Podocarpaceae Podocarpus pilgeri",
+  "visual_prompt": "Podocarpus pilgeri, short-leaved evergreen conifer, green foliage with a firm leathery finish, short strap-shaped leaves, rounded or bluntly pointed tips, raised central midribs, solitary seeds and fleshy receptacles",
+  "_metadata": {
+    "#vietnamese_name": "Thông tre lá ngắn",
+    "taxonomic_rank": "species",
+    "identification_status": "vernacular_match",
+    "gbif_taxon_key": 5286119
+  }
+}

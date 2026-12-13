@@ -1,0 +1,41 @@
+{
+  "class_id": "00104",
+  "class_name": "Plantae Tracheophyta Magnoliopsida Sapindales Meliaceae Melia azedarach (chinaberry)",
+  "scientific_name": "Melia azedarach",
+  "taxonomy": {
+    "kingdom": "Plantae",
+    "phylum": "Tracheophyta",
+    "class": "Magnoliopsida",
+    "order": "Sapindales",
+    "family": "Meliaceae",
+    "genus": "Melia",
+    "species": "azedarach"
+  },
+  "english_common_name": "chinaberry",
+  "family": "Meliaceae",
+  "global_description": "The plant has the silhouette of a twice-divided-leaved flowering tree. The visible palette features green foliage, pale lilac flowers, and yellow berries. Close views show its twice-pinnate compound leaves, toothed leaflets, pale lilac star-shaped flowers, and round yellow fruits. The leaflets sit on side branches of the main compound leaf axis.",
+  "discriminative_attributes": [
+    "twice-divided-leaved flowering tree",
+    "twice-pinnate compound leaves",
+    "toothed leaflets",
+    "pale lilac star-shaped flowers",
+    "round yellow fruits"
+  ],
+  "part_details": {
+    "leaves": "twice-pinnate compound leaves",
+    "leaflets": "toothed leaflets",
+    "flowers": "pale lilac star-shaped flowers",
+    "fruits": "round yellow fruits"
+  },
+  "spatial_relations": [
+    "The leaflets sit on side branches of the main compound leaf axis."
+  ],
+  "clip_prompt": "Plantae Tracheophyta Magnoliopsida Sapindales Meliaceae Melia azedarach (chinaberry)",
+  "visual_prompt": "Melia azedarach, twice-divided-leaved flowering tree, green foliage, pale lilac flowers, yellow berries, twice-pinnate compound leaves, toothed leaflets, pale lilac star-shaped flowers, round yellow fruits",
+  "_metadata": {
+    "#vietnamese_name": "Xoan",
+    "taxonomic_rank": "species",
+    "identification_status": "vernacular_match",
+    "gbif_taxon_key": 5914287
+  }
+}

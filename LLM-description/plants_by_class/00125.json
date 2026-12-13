@@ -1,0 +1,40 @@
+{
+  "class_id": "00125",
+  "class_name": "Plantae Tracheophyta Magnoliopsida Rosales Rosaceae Prunus arborea",
+  "scientific_name": "Prunus arborea",
+  "taxonomy": {
+    "kingdom": "Plantae",
+    "phylum": "Tracheophyta",
+    "class": "Magnoliopsida",
+    "order": "Rosales",
+    "family": "Rosaceae",
+    "genus": "Prunus",
+    "species": "arborea"
+  },
+  "family": "Rosaceae",
+  "global_description": "The plant has the silhouette of a leathery-leaved flowering tree. The visible palette features green foliage, pale racemes, and smooth small fruit. Close views show its alternate leathery leaf blades, finely toothed to smooth edges, slender racemes of pale flowers, and small smooth drupes. The pale flowers are spaced along a slender raceme.",
+  "discriminative_attributes": [
+    "leathery-leaved flowering tree",
+    "alternate leathery leaf blades",
+    "finely toothed to smooth edges",
+    "slender racemes of pale flowers",
+    "small smooth drupes"
+  ],
+  "part_details": {
+    "leaves": "alternate leathery leaf blades",
+    "leaf edges": "finely toothed to smooth edges",
+    "flowers": "slender racemes of pale flowers",
+    "fruits": "small smooth drupes"
+  },
+  "spatial_relations": [
+    "The pale flowers are spaced along a slender raceme."
+  ],
+  "clip_prompt": "Plantae Tracheophyta Magnoliopsida Rosales Rosaceae Prunus arborea",
+  "visual_prompt": "Prunus arborea, leathery-leaved flowering tree, green foliage, pale racemes, smooth small fruit, alternate leathery leaf blades, finely toothed to smooth edges, slender racemes of pale flowers, small smooth drupes",
+  "_metadata": {
+    "#vietnamese_name": "Xoan đào",
+    "taxonomic_rank": "species",
+    "identification_status": "vernacular_match",
+    "gbif_taxon_key": 3021654
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "class_id": "00045",
+  "class_name": "Plantae Tracheophyta Magnoliopsida Fabales Fabaceae Sindora tonkinensis",
+  "scientific_name": "Sindora tonkinensis",
+  "taxonomy": {
+    "kingdom": "Plantae",
+    "phylum": "Tracheophyta",
+    "class": "Magnoliopsida",
+    "order": "Fabales",
+    "family": "Fabaceae",
+    "genus": "Sindora",
+    "species": "tonkinensis"
+  },
+  "family": "Fabaceae",
+  "global_description": "The plant has the silhouette of a pinnate-leaved tree. The visible palette features green leathery leaflets and woody brown pods. Close views show its pinnate compound leaves, broad paired leathery leaflets, flat woody pods, and scattered short pod spines. The small spines are spaced across the flattened pod surface.",
+  "discriminative_attributes": [
+    "pinnate-leaved tree",
+    "pinnate compound leaves",
+    "broad paired leathery leaflets",
+    "flat woody pods",
+    "scattered short pod spines"
+  ],
+  "part_details": {
+    "leaves": "pinnate compound leaves",
+    "leaflets": "broad paired leathery leaflets",
+    "pods": "flat woody pods",
+    "pod surface": "scattered short pod spines"
+  },
+  "spatial_relations": [
+    "The small spines are spaced across the flattened pod surface."
+  ],
+  "clip_prompt": "Plantae Tracheophyta Magnoliopsida Fabales Fabaceae Sindora tonkinensis",
+  "visual_prompt": "Sindora tonkinensis, pinnate-leaved tree, green leathery leaflets and woody brown pods, pinnate compound leaves, broad paired leathery leaflets, flat woody pods, scattered short pod spines",
+  "_metadata": {
+    "#vietnamese_name": "Gụ lau",
+    "taxonomic_rank": "species",
+    "identification_status": "vernacular_match",
+    "gbif_taxon_key": 2943394
+  }
+}

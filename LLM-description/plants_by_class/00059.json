@@ -1,0 +1,41 @@
+{
+  "class_id": "00059",
+  "class_name": "Plantae Tracheophyta Magnoliopsida Malpighiales Phyllanthaceae Aporosa dioica (common aporosa)",
+  "scientific_name": "Aporosa dioica",
+  "taxonomy": {
+    "kingdom": "Plantae",
+    "phylum": "Tracheophyta",
+    "class": "Magnoliopsida",
+    "order": "Malpighiales",
+    "family": "Phyllanthaceae",
+    "genus": "Aporosa",
+    "species": "dioica"
+  },
+  "english_common_name": "common aporosa",
+  "family": "Phyllanthaceae",
+  "global_description": "The plant has the silhouette of an elliptic-leaved broad-leaved plant. The visible palette features deep green leathery foliage and muted fruit tones. Close views show its alternate oval leathery leaves, small axillary flower spikes, small rounded fruits, and short individual fruit stalks. The short flower spikes arise beside the leaf bases.",
+  "discriminative_attributes": [
+    "elliptic-leaved broad-leaved plant",
+    "alternate oval leathery leaves",
+    "small axillary flower spikes",
+    "small rounded fruits",
+    "short individual fruit stalks"
+  ],
+  "part_details": {
+    "leaves": "alternate oval leathery leaves",
+    "flower spikes": "small axillary flower spikes",
+    "fruits": "small rounded fruits",
+    "fruit stalks": "short individual fruit stalks"
+  },
+  "spatial_relations": [
+    "The short flower spikes arise beside the leaf bases."
+  ],
+  "clip_prompt": "Plantae Tracheophyta Magnoliopsida Malpighiales Phyllanthaceae Aporosa dioica (common aporosa)",
+  "visual_prompt": "Aporosa dioica, elliptic-leaved broad-leaved plant, deep green leathery foliage and muted fruit tones, alternate oval leathery leaves, small axillary flower spikes, small rounded fruits, short individual fruit stalks",
+  "_metadata": {
+    "#vietnamese_name": "Thẩu tấu",
+    "taxonomic_rank": "species",
+    "identification_status": "vernacular_match",
+    "gbif_taxon_key": 5383383
+  }
+}

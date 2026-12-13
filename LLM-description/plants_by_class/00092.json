@@ -1,0 +1,41 @@
+{
+  "class_id": "00092",
+  "class_name": "Plantae Tracheophyta Magnoliopsida Myrtales Lythraceae Lagerstroemia speciosa (pride of India)",
+  "scientific_name": "Lagerstroemia speciosa",
+  "taxonomy": {
+    "kingdom": "Plantae",
+    "phylum": "Tracheophyta",
+    "class": "Magnoliopsida",
+    "order": "Myrtales",
+    "family": "Lythraceae",
+    "genus": "Lagerstroemia",
+    "species": "speciosa"
+  },
+  "english_common_name": "pride of India",
+  "family": "Lythraceae",
+  "global_description": "The plant has the silhouette of a large-leaved flowering tree. The visible palette features green leaves, purple-pink flowers, and brown woody capsules. Close views show its large opposite leaf blades, purple-pink flowers with wrinkled petals, upright flowering panicles, and round woody capsules. The flowering panicles stand upright at branch ends.",
+  "discriminative_attributes": [
+    "large-leaved flowering tree",
+    "large opposite leaf blades",
+    "purple-pink flowers with wrinkled petals",
+    "upright flowering panicles",
+    "round woody capsules"
+  ],
+  "part_details": {
+    "leaves": "large opposite leaf blades",
+    "flowers": "purple-pink flowers with wrinkled petals",
+    "panicles": "upright flowering panicles",
+    "capsules": "round woody capsules"
+  },
+  "spatial_relations": [
+    "The flowering panicles stand upright at branch ends."
+  ],
+  "clip_prompt": "Plantae Tracheophyta Magnoliopsida Myrtales Lythraceae Lagerstroemia speciosa (pride of India)",
+  "visual_prompt": "Lagerstroemia speciosa, large-leaved flowering tree, green leaves, purple-pink flowers, brown woody capsules, large opposite leaf blades, purple-pink flowers with wrinkled petals, upright flowering panicles, round woody capsules",
+  "_metadata": {
+    "#vietnamese_name": "Bằng lăng nước",
+    "taxonomic_rank": "species",
+    "identification_status": "vernacular_match",
+    "gbif_taxon_key": 3188724
+  }
+}

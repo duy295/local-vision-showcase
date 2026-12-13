@@ -1,0 +1,41 @@
+{
+  "class_id": "00100",
+  "class_name": "Plantae Tracheophyta Magnoliopsida Sapindales Meliaceae Aphanamixis polystachya (rohituka tree)",
+  "scientific_name": "Aphanamixis polystachya",
+  "taxonomy": {
+    "kingdom": "Plantae",
+    "phylum": "Tracheophyta",
+    "class": "Magnoliopsida",
+    "order": "Sapindales",
+    "family": "Meliaceae",
+    "genus": "Aphanamixis",
+    "species": "polystachya"
+  },
+  "english_common_name": "rohituka tree",
+  "family": "Meliaceae",
+  "global_description": "The plant has the silhouette of a large pinnate-leaved tree. The visible palette features green leaflets and bright fruit interiors. Close views show its large pinnate foliage, smooth-edged leaflets, branched flower clusters, and round capsules with bright arils. The bright arils sit inside the open round capsules.",
+  "discriminative_attributes": [
+    "large pinnate-leaved tree",
+    "large pinnate foliage",
+    "smooth-edged leaflets",
+    "branched flower clusters",
+    "round capsules with bright arils"
+  ],
+  "part_details": {
+    "leaves": "large pinnate foliage",
+    "leaflets": "smooth-edged leaflets",
+    "flowers": "branched flower clusters",
+    "fruits": "round capsules with bright arils"
+  },
+  "spatial_relations": [
+    "The bright arils sit inside the open round capsules."
+  ],
+  "clip_prompt": "Plantae Tracheophyta Magnoliopsida Sapindales Meliaceae Aphanamixis polystachya (rohituka tree)",
+  "visual_prompt": "Aphanamixis polystachya, large pinnate-leaved tree, green leaflets and bright fruit interiors, large pinnate foliage, smooth-edged leaflets, branched flower clusters, round capsules with bright arils",
+  "_metadata": {
+    "#vietnamese_name": "Gội gác",
+    "taxonomic_rank": "species",
+    "identification_status": "vernacular_match",
+    "gbif_taxon_key": 5597304
+  }
+}

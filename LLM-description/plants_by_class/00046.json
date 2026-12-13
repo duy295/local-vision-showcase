@@ -1,0 +1,39 @@
+{
+  "class_id": "00046",
+  "class_name": "Plantae Tracheophyta Magnoliopsida Malpighiales Clusiaceae Garcinia",
+  "scientific_name": "Garcinia",
+  "taxonomy": {
+    "kingdom": "Plantae",
+    "phylum": "Tracheophyta",
+    "class": "Magnoliopsida",
+    "order": "Malpighiales",
+    "family": "Clusiaceae",
+    "genus": "Garcinia"
+  },
+  "family": "Clusiaceae",
+  "global_description": "The plant has the silhouette of a broad-leaved evergreen tree. The visible palette features glossy green leaves and smooth-skinned fruit. Close views show its opposite leathery leaf blades, smooth unbroken edges, small fleshy fruits, and persistent fruit calyx. The calyx remains visible at the base of the fruit.",
+  "discriminative_attributes": [
+    "broad-leaved evergreen tree",
+    "opposite leathery leaf blades",
+    "smooth unbroken edges",
+    "small fleshy fruits",
+    "persistent fruit calyx"
+  ],
+  "part_details": {
+    "leaf blades": "opposite leathery leaf blades",
+    "leaf margins": "smooth unbroken edges",
+    "fruits": "small fleshy fruits",
+    "calyx": "persistent fruit calyx"
+  },
+  "spatial_relations": [
+    "The calyx remains visible at the base of the fruit."
+  ],
+  "clip_prompt": "Plantae Tracheophyta Magnoliopsida Malpighiales Clusiaceae Garcinia",
+  "visual_prompt": "Garcinia, broad-leaved evergreen tree, glossy green leaves and smooth-skinned fruit, opposite leathery leaf blades, smooth unbroken edges, small fleshy fruits, persistent fruit calyx",
+  "_metadata": {
+    "#vietnamese_name": "Bứa",
+    "taxonomic_rank": "genus",
+    "identification_status": "unresolved_species",
+    "gbif_taxon_key": 3189556
+  }
+}

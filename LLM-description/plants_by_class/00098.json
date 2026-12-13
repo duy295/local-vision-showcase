@@ -1,0 +1,40 @@
+{
+  "class_id": "00098",
+  "class_name": "Plantae Tracheophyta Magnoliopsida Magnoliales Magnoliaceae Magnolia dandyi",
+  "scientific_name": "Magnolia dandyi",
+  "taxonomy": {
+    "kingdom": "Plantae",
+    "phylum": "Tracheophyta",
+    "class": "Magnoliopsida",
+    "order": "Magnoliales",
+    "family": "Magnoliaceae",
+    "genus": "Magnolia",
+    "species": "dandyi"
+  },
+  "family": "Magnoliaceae",
+  "global_description": "The plant has the silhouette of a thick-leaved flowering tree. The visible palette features shiny green foliage, pale tepals, and red seeds. Close views show its thick glossy smooth-edged leaves, pale flowers with large tepals, woody aggregate fruits, and red seeds. The red seeds appear in the openings of a woody aggregate fruit.",
+  "discriminative_attributes": [
+    "thick-leaved flowering tree",
+    "thick glossy smooth-edged leaves",
+    "pale flowers with large tepals",
+    "woody aggregate fruits",
+    "red seeds"
+  ],
+  "part_details": {
+    "leaves": "thick glossy smooth-edged leaves",
+    "flowers": "pale flowers with large tepals",
+    "fruits": "woody aggregate fruits",
+    "seeds": "red seeds"
+  },
+  "spatial_relations": [
+    "The red seeds appear in the openings of a woody aggregate fruit."
+  ],
+  "clip_prompt": "Plantae Tracheophyta Magnoliopsida Magnoliales Magnoliaceae Magnolia dandyi",
+  "visual_prompt": "Magnolia dandyi, thick-leaved flowering tree, shiny green foliage, pale tepals, red seeds, thick glossy smooth-edged leaves, pale flowers with large tepals, woody aggregate fruits, red seeds",
+  "_metadata": {
+    "#vietnamese_name": "Vàng tâm",
+    "taxonomic_rank": "species",
+    "identification_status": "vernacular_match",
+    "gbif_taxon_key": 3153791
+  }
+}

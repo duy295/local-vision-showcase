@@ -1,0 +1,40 @@
+{
+  "class_id": "00084",
+  "class_name": "Plantae Tracheophyta Magnoliopsida Laurales Lauraceae Cryptocarya concinna",
+  "scientific_name": "Cryptocarya concinna",
+  "taxonomy": {
+    "kingdom": "Plantae",
+    "phylum": "Tracheophyta",
+    "class": "Magnoliopsida",
+    "order": "Laurales",
+    "family": "Lauraceae",
+    "genus": "Cryptocarya",
+    "species": "concinna"
+  },
+  "family": "Lauraceae",
+  "global_description": "The plant has the silhouette of a small-leaved evergreen tree. The visible palette features green leathery foliage and smooth fruit surfaces. Close views show its entire leathery leaf blades, tapering leaf tips, faint secondary veins, and smooth oval drupes. The small oval drupes occur near the leaves.",
+  "discriminative_attributes": [
+    "small-leaved evergreen tree",
+    "entire leathery leaf blades",
+    "tapering leaf tips",
+    "faint secondary veins",
+    "smooth oval drupes"
+  ],
+  "part_details": {
+    "leaves": "entire leathery leaf blades",
+    "leaf tips": "tapering leaf tips",
+    "leaf veins": "faint secondary veins",
+    "fruits": "smooth oval drupes"
+  },
+  "spatial_relations": [
+    "The small oval drupes occur near the leaves."
+  ],
+  "clip_prompt": "Plantae Tracheophyta Magnoliopsida Laurales Lauraceae Cryptocarya concinna",
+  "visual_prompt": "Cryptocarya concinna, small-leaved evergreen tree, green leathery foliage and smooth fruit surfaces, entire leathery leaf blades, tapering leaf tips, faint secondary veins, smooth oval drupes",
+  "_metadata": {
+    "#vietnamese_name": "Nanh chuột",
+    "taxonomic_rank": "species",
+    "identification_status": "provisional_species",
+    "gbif_taxon_key": 4177718
+  }
+}

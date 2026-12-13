@@ -1,0 +1,41 @@
+{
+  "class_id": "00030",
+  "class_name": "Plantae Tracheophyta Magnoliopsida Sapindales Burseraceae Canarium album (Chinese white olive)",
+  "scientific_name": "Canarium album",
+  "taxonomy": {
+    "kingdom": "Plantae",
+    "phylum": "Tracheophyta",
+    "class": "Magnoliopsida",
+    "order": "Sapindales",
+    "family": "Burseraceae",
+    "genus": "Canarium",
+    "species": "album"
+  },
+  "english_common_name": "Chinese white olive",
+  "family": "Burseraceae",
+  "global_description": "The plant has the silhouette of a pinnate-leaved tree. The visible palette features glossy green leaflets and smooth green fruits. Close views show its pinnate compound leaves, pointed shiny leaflets, elongated green drupes, and branched fruit clusters. The green drupes occupy the ends of smaller stalks within branching clusters.",
+  "discriminative_attributes": [
+    "pinnate-leaved tree",
+    "pinnate compound leaves",
+    "pointed shiny leaflets",
+    "elongated green drupes",
+    "branched fruit clusters"
+  ],
+  "part_details": {
+    "leaves": "pinnate compound leaves",
+    "leaflets": "pointed shiny leaflets",
+    "fruits": "elongated green drupes",
+    "fruit clusters": "branched fruit clusters"
+  },
+  "spatial_relations": [
+    "The green drupes occupy the ends of smaller stalks within branching clusters."
+  ],
+  "clip_prompt": "Plantae Tracheophyta Magnoliopsida Sapindales Burseraceae Canarium album (Chinese white olive)",
+  "visual_prompt": "Canarium album, pinnate-leaved tree, glossy green leaflets and smooth green fruits, pinnate compound leaves, pointed shiny leaflets, elongated green drupes, branched fruit clusters",
+  "_metadata": {
+    "#vietnamese_name": "Trám trắng",
+    "taxonomic_rank": "species",
+    "identification_status": "vernacular_match",
+    "gbif_taxon_key": 8269930
+  }
+}

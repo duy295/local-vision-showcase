@@ -1,0 +1,41 @@
+{
+  "class_id": "00105",
+  "class_name": "Plantae Tracheophyta Magnoliopsida Sapindales Meliaceae Toona sureni (red cedar)",
+  "scientific_name": "Toona sureni",
+  "taxonomy": {
+    "kingdom": "Plantae",
+    "phylum": "Tracheophyta",
+    "class": "Magnoliopsida",
+    "order": "Sapindales",
+    "family": "Meliaceae",
+    "genus": "Toona",
+    "species": "sureni"
+  },
+  "english_common_name": "red cedar",
+  "family": "Meliaceae",
+  "global_description": "The plant has the silhouette of a large pinnate-leaved canopy tree. The visible palette features green foliage, cream flowers, and brown capsule walls. Close views show its large pinnate compound leaves, pointed leaflet pairs, cream branched flower clusters, and dry capsules with thin winged seeds. The pointed leaflets extend along both sides of the main leaf stalk.",
+  "discriminative_attributes": [
+    "large pinnate-leaved canopy tree",
+    "large pinnate compound leaves",
+    "pointed leaflet pairs",
+    "cream branched flower clusters",
+    "dry capsules with thin winged seeds"
+  ],
+  "part_details": {
+    "leaves": "large pinnate compound leaves",
+    "leaflets": "pointed leaflet pairs",
+    "flowers": "cream branched flower clusters",
+    "capsules": "dry capsules with thin winged seeds"
+  },
+  "spatial_relations": [
+    "The pointed leaflets extend along both sides of the main leaf stalk."
+  ],
+  "clip_prompt": "Plantae Tracheophyta Magnoliopsida Sapindales Meliaceae Toona sureni (red cedar)",
+  "visual_prompt": "Toona sureni, large pinnate-leaved canopy tree, green foliage, cream flowers, brown capsule walls, large pinnate compound leaves, pointed leaflet pairs, cream branched flower clusters, dry capsules with thin winged seeds",
+  "_metadata": {
+    "#vietnamese_name": "Trương vân",
+    "taxonomic_rank": "species",
+    "identification_status": "vernacular_match",
+    "gbif_taxon_key": 7271494
+  }
+}

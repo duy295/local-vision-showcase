@@ -6,13 +6,17 @@ import os
 
 class StructureAwareClipLoss(nn.Module):
     def __init__(self, output_json_path, dataset_name='cifar100', label_to_classname=None, 
-                 alpha=0.2, alpha_soft=0.2, beta=0.8, max_rank_diff=50, device='cpu'):
+                 alpha=0.2, alpha_soft=0.2, beta=0.8, max_rank_diff=50, device='cpu',
+                 target_mode='soft', use_margin=True, negative_margin='alpha'):
         super(StructureAwareClipLoss, self).__init__()
         self.alpha = alpha
         self.alpha_soft = alpha_soft
         self.beta = beta
         self.max_rank_diff = float(max_rank_diff)
         self.device = device
+        self.target_mode = target_mode
+        self.use_margin = use_margin
+        self.negative_threshold = alpha + alpha_soft if negative_margin == 'alpha_max' else alpha
         
         # 1. Setup path & mapping
         dataset_map = {'cub200': 'CUB200', 'imagenetr': 'ImageNetR', 'cifar100': 'cifar100'}
@@ -62,12 +66,14 @@ class StructureAwareClipLoss(nn.Module):
         
         hybrid_sim_same = 0.5 * rank_sim + 0.5 * feat_sim
         target_same = self.beta + (0.987 - self.beta) * hybrid_sim_same
+        if self.target_mode == 'hard':
+            target_same = torch.ones_like(fuzzy_scores)
         
         # Loss MSE chính
         loss_same_mse = F.mse_loss(fuzzy_scores, target_same, reduction='none')
         loss_penalty_same = torch.pow(F.relu(self.beta - fuzzy_scores), 2)
         
-        loss_same_total = (loss_same_mse + 0.5 * loss_penalty_same) * is_same
+        loss_same_total = (loss_same_mse + 0.5 * self.use_margin * loss_penalty_same) * is_same
 
         # ====================================================
         # PHẦN 2: KHÁC CLASS (CLIP + FEATURE)
@@ -75,28 +81,19 @@ class StructureAwareClipLoss(nn.Module):
         loss_diff_total = torch.zeros_like(fuzzy_scores)
         
         if is_diff.sum() > 0:
-            batch_size = label1.shape[0]
-            emb1, emb2 = [], []
-            for i in range(batch_size):
-                if is_diff[i] > 0:
-                    emb1.append(self._load_embedding(label1[i].item()))
-                    emb2.append(self._load_embedding(label2[i].item()))
-                else:
-                    emb1.append(torch.zeros(512, device=self.device))
-                    emb2.append(torch.zeros(512, device=self.device))
-            
-            clip_sim = torch.sum(torch.stack(emb1) * torch.stack(emb2), dim=1)
-            clip_sim = torch.clamp(clip_sim, 0.0, 1.0)
-            
-            # Hybrid Sim cho Khác Class
-            hybrid_sim_diff = 0.5 * clip_sim + 0.5 * feat_sim
-            target_diff = self.alpha + (self.alpha_soft * hybrid_sim_diff)
+            target_diff = torch.zeros_like(fuzzy_scores)
+            if self.target_mode == 'soft':
+                neg = is_diff.bool()
+                emb1 = torch.stack([self._load_embedding(i) for i in label1[neg].tolist()])
+                emb2 = torch.stack([self._load_embedding(i) for i in label2[neg].tolist()])
+                clip_sim = (emb1 * emb2).sum(dim=1).clamp(0.0, 1.0)
+                target_diff[neg] = self.alpha + self.alpha_soft * (clip_sim + feat_sim[neg]) / 2
             
             # Loss MSE chính cho Diff class
             loss_diff_mse = F.mse_loss(fuzzy_scores, target_diff, reduction='none')
-            loss_penalty_diff = torch.pow(F.relu(fuzzy_scores - self.alpha), 2)
+            loss_penalty_diff = torch.pow(F.relu(fuzzy_scores - self.negative_threshold), 2)
             
-            loss_diff_total = (loss_diff_mse + 0.5 * loss_penalty_diff) * is_diff
+            loss_diff_total = (loss_diff_mse + 0.5 * self.use_margin * loss_penalty_diff) * is_diff
 
         # ====================================================
         # PHẦN 3: CÂN BẰNG GRADIENT
