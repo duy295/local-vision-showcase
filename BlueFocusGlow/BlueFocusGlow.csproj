@@ -1,0 +1,16 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net8.0-windows</TargetFramework>
+    <Nullable>enable</Nullable>
+    <UseWindowsForms>true</UseWindowsForms>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <AllowUnsafeBlocks>true</AllowUnsafeBlocks>
+    <ApplicationHighDpiMode>PerMonitorV2</ApplicationHighDpiMode>
+    <AssemblyName>BlueFocusGlow</AssemblyName>
+    <Product>BlueFocus - Viền Xanh Tập Trung</Product>
+    <Description>Ứng dụng tạo viền ánh sáng xanh dịu mắt xung quanh màn hình giúp tập trung học tập</Description>
+  </PropertyGroup>
+
+</Project>

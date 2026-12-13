@@ -6,11 +6,10 @@
 
 Notebook mặc định đọc `/content/drive/MyDrive/anh-co-Lan`. Các thư mục `0001`, `0002`, `0003` tương ứng với ID `00001`, `00002`, `00003` trong [plants_by_class](../LLM-description/plants_by_class/). Ví dụ `0001/` được đọc theo `class_id` của [00001.json](../LLM-description/plants_by_class/00001.json), tên khoa học `Fokienia hodginsii`. Embedding được tra bằng cùng ID, ví dụ `00001_final.json`.
 
-- Mỗi lớp dùng **tối đa 50 ảnh đầu theo thứ tự tự nhiên của tên file**. Ví dụ `img2.jpg` đứng trước `img10.jpg`. Đổi giới hạn bằng `TRAIN_IMAGES_PER_CLASS` trong Colab. Thứ tự lấy ảnh vào split cố định, còn sampler lấy cặp ảnh khi train bằng seed.
-- Nếu chưa có split, chọn ảnh train trước và chừa tối thiểu một ảnh mỗi lớp cho validation và một ảnh cho test. Validation lấy khoảng 10% số ảnh của lớp trong phần còn lại, với điều kiện vẫn còn ảnh test. Test dùng các ảnh còn lại. Nếu đã chia sẵn `train`, `val` và `test`, cap 50 ảnh trong `train` và giữ hai tập đánh giá. Với `train` và `test` sẵn có, trích validation từ phần ảnh train còn lại.
-- Chạy lại bước `prepare` để tạo manifest cho 100 lớp base. Manifest lưu giới hạn ảnh, ánh xạ ID sang tên khoa học, đường dẫn tương đối và SHA-256 của từng ảnh.
-- Mỗi lớp được train cần ít nhất 2 ảnh train, 1 ảnh validation và 1 ảnh test sau khi bỏ bản sao chính xác. Nếu có ảnh chụp liên tiếp của cùng cây, dùng split được nhóm theo cây hoặc buổi chụp.
-- Mặc định, lượt train base dùng **100 lớp đầu theo ID `00001`–`00100`**. Validation và test của lượt này cũng dùng 100 lớp base. Các lớp `00101`–`00156` dành cho những session sau. Muốn chọn một danh sách base khác, đặt `BASE_IDS_FILE` thành đường dẫn file TXT có tối đa 100 ID, mỗi dòng một ID. Có thể ghi `0001` hoặc `00001`.
+- `prepare` tạo hai tập `train` và `test`. Train gồm tối đa 50 ảnh đầu mỗi lớp theo thứ tự tự nhiên của tên file, cộng các ảnh trước đây dành cho validation. Vì vậy số ảnh train thực tế có thể vượt 50. Điều chỉnh mức ban đầu bằng `TRAIN_IMAGES_PER_CLASS` trong Colab.
+- `prepare` giữ phân bổ ảnh test cũ nếu dữ liệu và cấu hình giống nhau. Với dữ liệu chia sẵn, ảnh từ `val` hoặc `validation` vào tập train, còn ảnh từ `test` tiếp tục dùng để đánh giá. Trainer cũng tự gộp validation vào train khi đọc manifest ba tập từ lượt cũ.
+- Manifest lưu giới hạn ảnh trước khi gộp, số ảnh gộp theo lớp, ánh xạ ID sang tên khoa học, đường dẫn tương đối và SHA-256 của từng ảnh. Mỗi lớp cần ít nhất 2 ảnh train và 1 ảnh test sau khi bỏ bản sao chính xác. Nếu có ảnh chụp liên tiếp của cùng cây, dùng split được nhóm theo cây hoặc buổi chụp.
+- Dòng lệnh mặc định chọn **100 lớp đầu theo ID `00001`–`00100`**. Notebook bỏ thêm `00008` theo `EXCLUDED_BASE_IDS`. Các lớp `00101`–`00156` dành cho những session sau. Muốn chọn một danh sách base khác, đặt `BASE_IDS_FILE` thành đường dẫn file TXT có tối đa 100 ID, mỗi dòng một ID. Có thể ghi `0001` hoặc `00001`.
 
 ## Chạy bằng dòng lệnh
 
@@ -37,9 +36,9 @@ Trainer gọi trực tiếp [StructureAwareClipLoss](../backbone/loss.py) với 
 - **Cặp khác lớp.** Target là `0.05 + 0.2 × trung_bình(cosine_BioCLIP, cosine_ảnh)`. `cosine_BioCLIP` lấy từ hai embedding văn bản tương ứng với hai ID lớp. Cosine được giới hạn trong khoảng 0–1 trước khi ghép vào target.
 - Loss tính MSE giữa điểm fuzzy và target, cộng penalty khi điểm cùng lớp dưới 0.9 hoặc điểm khác lớp trên 0.05. Loss lấy trung bình riêng cho từng nhóm cặp rồi cộng hai giá trị để số lượng cặp khác nhau trong batch vẫn có trọng số cân bằng.
 
-Checkpoint được chọn theo macro top-1 validation sau giai đoạn warm-up. Điểm test được tính một lần bằng checkpoint được chọn và các exemplar từ tập train.
+Trainer đánh giá test một lần bằng trọng số ở epoch cuối và các exemplar từ tập train. Trong lúc huấn luyện, log hiển thị số epoch và train loss.
 
-Thư mục run chứa `splits.json`, `ranks.json`, `support.json`, `metrics.json`, `best.pth`, `backbone_full.pth`, `relation_full.pth` và `score_combiner_full.pth`. Ba tệp cuối tương thích với `FuzzyModel.load`. Mỗi lần chạy chọn một `--run-dir` mới.
+Thư mục run chứa `splits.json`, `ranks.json`, `support.json`, `metrics.json`, `last.pth`, `backbone_full.pth`, `relation_full.pth` và `score_combiner_full.pth`. `last.pth` chứa toàn bộ trọng số của epoch cuối. Ba tệp thành phần tương thích với `FuzzyModel.load`. Mỗi lần chạy chọn một `--run-dir` mới.
 
 ## Sinh exemplar sau khi train
 

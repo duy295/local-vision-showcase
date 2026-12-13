@@ -16,7 +16,9 @@ from Model.FuzzyModel import FuzzyModel
 from backbone.loss import StructureAwareClipLoss
 from src.bioclip_plants import PROJECT_ROOT, positive_int, read_classes
 from utils.samplers import HybridHardRelationSampler
-from utils.vietforest import TRAIN_IMAGES_PER_CLASS, PlantImages, load_splits, prepare_splits, write_json
+from utils.vietforest import (
+    TRAIN_IMAGES_PER_CLASS, PlantImages, load_splits, merge_validation_into_train, prepare_splits, write_json,
+)
 
 
 DEFAULT_CLASSES = PROJECT_ROOT / "LLM-description" / "plants_by_class"
@@ -151,7 +153,7 @@ def fit_epoch(model, loader, loss_fn, optimizer, scaler, ranks, frozen):
     return total_loss / len(loader)
 
 
-def save_best(model, path):
+def save_checkpoint(model, path):
     tmp = path.with_suffix(".tmp")
     torch.save(model.state_dict(), tmp)
     tmp.replace(path)
@@ -175,7 +177,7 @@ def train(args):
     print(f"Preparing training data on {device}.", flush=True)
     root = args.dataset_root.resolve(strict=True)
     catalog = read_classes(args.classes)
-    splits = load_splits(root, args.manifest, catalog)
+    splits = merge_validation_into_train(load_splits(root, args.manifest, catalog))
     class_ids = splits["class_ids"]
     neighbors = semantic_neighbors(args.embeddings, class_ids, catalog) if args.target_mode == "soft" else {}
     clean = transforms.Compose([transforms.Resize(256), transforms.CenterCrop(224), transforms.ToTensor(), NORMALIZE])
@@ -217,9 +219,6 @@ def train(args):
     support = choose_support(sets["train"], ranks, args.support_per_class)
     write_json(args.run_dir / "support.json", [sets["train"].rows[i] for i in support.indices])
     support_loader = DataLoader(support, batch_size=args.batch_size, **loader_options)
-    val_loader = DataLoader(sets["val"], batch_size=min(args.batch_size, 16), **loader_options)
-    test_loader = DataLoader(sets["test"], batch_size=min(args.batch_size, 16), **loader_options)
-    best_path = args.run_dir / "best.pth"
     report = {
         "device": str(device), "seed": args.seed, "target_mode": args.target_mode,
         "class_ids": class_ids, "history": [], "split_sizes": {key: len(ds) for key, ds in sets.items()},
@@ -230,7 +229,6 @@ def train(args):
             "batch_size", "support_per_class", "lr", "freeze_backbone",
         )},
     }
-    best_val = -1.0
     for epoch in range(args.epochs):
         print(f"Epoch {epoch + 1}/{args.epochs} | training {args.steps_per_epoch} batches", flush=True)
         if epoch < args.warmup_epochs:
@@ -246,21 +244,19 @@ def train(args):
         train_loader = DataLoader(train_images, batch_sampler=sampler, **loader_options)
         loss = fit_epoch(model, train_loader, loss_fn, optimizer, scaler, ranks, args.freeze_backbone)
         print(f"Epoch {epoch + 1}/{args.epochs} | train loss {loss:.6f}", flush=True)
-        val = evaluate(model, support_loader, val_loader, len(class_ids))
-        if epoch >= args.warmup_epochs and val["macro_top1"] > best_val:
-            best_val = val["macro_top1"]
-            report["best_epoch"] = epoch + 1
-            save_best(model, best_path)
-        report["history"].append({"epoch": epoch + 1, "train_loss": loss, "val": val})
+        report["history"].append({"epoch": epoch + 1, "train_loss": loss})
         write_json(args.run_dir / "metrics.json", report)
-        print(f"Epoch {epoch + 1}/{args.epochs} | val macro top-1 {val['macro_top1']:.4f}", flush=True)
 
-    model.load_state_dict(torch.load(best_path, map_location=device, weights_only=True))
+    checkpoint = args.run_dir / "last.pth"
+    save_checkpoint(model, checkpoint)
     for filename, component in (
         ("backbone_full.pth", model.backbone), ("relation_full.pth", model.relation),
         ("score_combiner_full.pth", model.combiner),
     ):
-        save_best(component, args.run_dir / filename)
+        save_checkpoint(component, args.run_dir / filename)
+    report["checkpoint_epoch"] = args.epochs
+    print(f"Evaluating the test split with {checkpoint.name} from epoch {args.epochs}.", flush=True)
+    test_loader = DataLoader(sets["test"], batch_size=min(args.batch_size, 16), **loader_options)
     report["test"] = evaluate(model, support_loader, test_loader, len(class_ids))
     write_json(args.run_dir / "metrics.json", report)
     print(json.dumps(report["test"], indent=2))
@@ -283,7 +279,7 @@ def main():
             )
             cmd.add_argument(
                 "--train-images-per-class", type=positive_int, default=TRAIN_IMAGES_PER_CLASS,
-                help="Cap training at the first N naturally ordered images per class (default: 50).",
+                help="Select the first N training images per class before merging validation (default: 50).",
             )
         else:
             cmd.add_argument("--run-dir", type=Path, required=True)
