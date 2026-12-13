@@ -1,0 +1,156 @@
+P001: Dear Dr Le,
+P002: Your manuscript "FCET-FSCIL: Few-Shot Class-Incremental Learning Method Based
+P003: on Fuzzy Concept and Exemplar Theory" has now been assessed. If there are any reviewer comments on your manuscript, you can find them at the end of this email.
+P004: Regrettably, your manuscript has been rejected for publication in Machine Learning.
+P005: Editor Comments
+P006: "Nine reviewers have evaluated this submission and they scored it as revise x9. The reason for larger number of reviewers is that emergency reviewers were assigned and then regular reviewers also submitted their reviews, albeit with delay. As it stands, reviewers have many concerns such as the limited absolute classification accuracy on some benchmarks, the construction heavily leaning on empirical design, is somewhat incremental novelty, among others. On balance, this submission needs major reworking and thus it cannot proceed in this ACML journal cycle."
+P007: -Piotr Koniusz
+P008: Thank you for the opportunity to review your work. I'm sorry that we cannot be more positive on this occasion and hope you will not be deterred from submitting future work to Machine Learning.
+P009: Kind regards,
+P010: Michelangelo Ceci
+P011: Editor-in-Chief
+P012: Machine Learning
+P013: Transfer recommendation
+P014: While I'm sorry we cannot publish your work in Machine Learning, your manuscript may be a good fit for one of our other journals.
+P015: What’s next
+P016: At Springer Nature we provide a free service to give authors a range of personalised journal recommendations. The submitting author will receive a notification with more information shortly.
+P017: If you decide to proceed with this option and transfer your manuscript to a different journal, the details from your previous submission will be retained, making the process faster.
+P018: Reviewer Comments:
+P019: Reviewer 1
+P020: Summary:
+P021: This manuscript proposes FCET-FSCIL, an exemplar-based framework for few-shot class-incremental learning that replaces conventional prototype representations with representative exemplar sets. The method introduces a fuzzy similarity scorer for measuring concept consistency and selecting representative exemplars, while a CLIP-based semantic prior retrieves related base-class exemplars to provide transferable evidence for novel classes. A KAN-based classifier is further employed to refine the final prediction from exemplar-matching scores. Experiments on CIFAR-100, CUB-200, and ImageNet-R demonstrate reduced performance degradation across incremental sessions, with particularly strong improvements in performance-drop metrics. The exemplar-based formulation is reasonably motivated, especially for classes exhibiting substantial intra-class variation.
+P022: However, the current experiments do not sufficiently isolate the contributions of fuzzy similarity learning, exemplar transfer, CLIP-based retrieval, and KAN-based refinement. In addition, the CLIP-related evaluation contains inconsistencies between the table description and the surrounding discussion. The reported gains primarily reflect improved retention rather than consistently improved absolute accuracy. Overall, the manuscript presents a potentially useful FSCIL representation strategy, but substantial methodological clarification and controlled experimental validation are required.
+P023: Strength:
+P024: 1.The exemplar-based representation is well motivated and provides a useful alternative to the commonly used prototype-based representation in FSCIL.
+P025: 2.The fuzzy similarity score is reasonably designed for representative exemplar selection and matching.
+P026: 3.Experiments on three standard FSCIL benchmarks show relatively stable performance across incremental sessions.
+P027: Weakness:
+P028: 1.The contribution of the CLIP-based exemplar transfer is not fully validated. A direct comparison with and without transferred exemplars would be helpful.-->MUỐN THÊM VÀO CLIP KO SỬ DỤNG THÌ SAO (Ở ĐOẠN SINH EXEMPLAR THÔI)
+P029: The CLIP experiment in Table 4 is inconsistent with the discussion on fine-grained datasets and should be checked carefully.
+P030: 2.The role of the KAN classifier is not sufficiently analyzed. It is unclear how much improvement actually comes from this additional refinement module.--> CHỈNH SỬA RA XEM KAN SẼ HOẠT ĐỘNG NHƯ NÀO 
+P031: CÓ CHẠY SẴN MLP LẦN KAN ĐỂ TEST RỒI
+P032: 3.The method achieves a smaller performance drop, but its absolute accuracy is not consistently better. More discussion on this trade-off is needed.---> CẦN THẢO LUẬN THÊM VỀ GÌ VẬY
+P033: 4.Some important details of the fuzzy similarity learning are missing, making the current method difficult to reproduce.
+P034: → NÊN GHI RÕ RÀNG CÁC THỨ TỪ FEATURE EXTRACT ĐẾN CÁC CÁI KIA
+P035: CÁC HÀM LOSS GIÁ TRỊ THẾ NÀO
+P036: Các hyperparameter quan trọng
+P037: Pair sampling 
+P038: 5.The influence of the exemplar memory size and transferred exemplar number has not been sufficiently studied.
+P039: → CẦN THÊM NHIỀU CÁI 
+P040: Reviewer 2
+P041: This paper addresses the challenging problem of Few-Shot Class-Incremental Learning (FSCIL) by proposing a novel exemplar-based framework grounded in fuzzy concept consistency. Instead of relying on single-prototype matching, the proposed FCET-FSCIL method represents each class using a compact representative exemplar memory and performs classification through concept-consistency matching. The authors introduce a lightweight pairwise fuzzy similarity scorer, a principled exemplar selection mechanism for base classes, and a transfer-based exemplar construction strategy for novel classes using CLIP priors. The experimental results on CIFAR-100, CUB-200, and ImageNet-R demonstrate that the method achieves strong stability and reduced performance drop across incremental sessions. The paper is well-written, the motivation is clear, and the technical contributions are solid.
+P042: 1. The paper states that "all compared methods are evaluated using their officially reported or publicly released implementations," but the experimental settings (e.g., number of epochs, learning rates, batch sizes) for the compared methods are not specified. Please clarify whether the same training protocol was used for all methods or whether the original settings were followed.--> thuần được reported từ các copy reported numbers từ original paper 
+P043: 2. The discussion section (4.5) acknowledges that the method does not achieve SOTA accuracy on all benchmarks. However, the paper could provide a more specific analysis of the failure cases or scenarios where the exemplar-based approach underperforms. For example, does the method struggle when novel classes are semantically distant from base classes? Please add a more detailed discussion of limitations.
+P044: → THÊM TRƯỜNG HỢP MÀ CÁI CLASS FROM BASE VÀ NOVEL KHÁC NHAU
+P045: 3. The abstract is too concise. It does not reflect completely the work reported in this paper. It should be expanded with more information.
+P046: → NÊN THÊM MẤY CÂU KIỂU NHƯ NÀY “FCET achieves PD of 7.35% on CIFAR-100 and 10.93% on CUB-200... ”
+P047: 4. The captions of Figures 1 and 2 can be improved to make them more illustrative.
+P048: → SỬA CAPTION Stage 1 Stage 2 Stage 3 làm gì;
+P049: base → novel transfer ở đâu.
+P050: 5. Authors claim that ``Future work could explore how to further improve accuracy by incorporating lightweight adaptation mechanisms''. However, no literature is provided to support their future work. Please make sure the Future work about adaptation mechanisms is sufficient and relevant to the readership, including some recent representative methods. Some representative works include 
+P051: Multi-Source Domain Adaptation by Causal-Guided Adaptive Multimodal Diffusion Networks, 
+P052: and
+P053: Make Source-Free Transfer Great: Dynamic Uncertainty-Driven Confident Fusion for Multi-Source-Free Domain Adaptation.
+P054: 6. Additional proofreading is recommended to further improve the manuscript.
+P055: Reviewer 3
+P056: This paper proposes a lightweight framework named FCET-FSCIL to tackle the Few-Shot Class-Incremental Learning (FSCIL) task. The methodological design exhibits clear innovation by departing from the traditional single-prototype-centric modeling paradigm. Instead, it adopts a representation-oriented perspective, combining Fuzzy Concept Consistency with Exemplar Memory, and leverages CLIP vision-language priors to transfer sample evidence across classes to mitigate new-class data scarcity. The experimental evaluation is comprehensive, demonstrating minimal Performance Drop (PD) and stable incremental performance on the CIFAR-100, CUB-200, and ImageNet-R datasets. The paper is well-structured, though there remains room for improvement regarding technical details, depth of comparative experiments, and limitation analysis.
+P057: 1. Equations (5) and (6) introduce soft target parameters and boundary constraints such as $\alpha, \alpha_{max}, \beta, \gamma$. The paper does not clarify the rationale behind setting these hyperparameters across different datasets. It is recommended to supplement parameter sensitivity analyses or visual demonstrations showing the adjustment effects of the Fuzzy Relationship Loss (FRL).
+P058: → GIẢI THÍCH CÁCH CHỌN CÁC BIẾN TẠI SAO LẠI THẾ NÀY
+P059: 2. Regarding the exemplar memory capacity $M_c$, the number of retrieved relevant base classes $K_{rel}$, and the candidate inputs $K_{cls}$ for the KAN classifier, it is suggested to supplement ablation results under different $K_{rel}$ and $K_{cls}$ values to clarify the impact of each hyperparameter on the final classification accuracy.
+P060: →THIẾU 
+P061: 3. Although the paper conducts thorough comparisons with classical and recent methods such as CEC, FACT, and CLOSER, Tables 1 and 2 do not cover newly proposed FSCIL works from 2024–2025. Adding the latest state-of-the-art (SOTA) comparative methods is recommended to better highlight the framework's competitive advantage.
+P062: → CÁI NÀY KO ĐÚNG VÌ LÀ CÒN CÁC PAPER KHÁC TÔI CŨNG SO SÁNH MÀ 
+P063: 4. The Fuzzy Relationship Loss in Equations (8)–(10) incorporates soft-target matching terms and margin penalty terms ($\max(0, \beta-s_{ij})^2$ and $\max(0, s_{ij}-\alpha_{max})^2$). Table 3 does not analyze the independent contribution of the margin penalty constraint; adding an ablation variant is advised to clarify the marginal benefit of each loss component.
+P064: → THIẾU ABLATION + Improvement đến từ fuzzy soft target hay margin ?
+P065: 5. The paper does not discuss failure cases of FCET-FSCIL under conditions where the semantic correlation between new and base classes is extremely weak (causing CLIP retrieval failure) or when sample noise is extremely high. Providing a failure case analysis and outlining future directions (e.g., adaptive threshold filtering or local feature perception) would strengthen the manuscript.
+P066: –TỨC LÀ TRƯỜNG HỢP MÀ BASE VÀ NOVEL KHÔNG CÓ ĐIỂM CHUNG ĐỂ MÀ CHÚNG CÓ THỂ ĐI VAY MƯỢN
+P067: 6. Recent advances in image processing should be cited and discussed accordingly:
+P068: (1) https://doi.org/10.1109/TIP.2026.3725863
+P069: (2) https://doi.org/10.1109/LSP.2025.3551201
+P070: (3) https://doi.org/10.1109/TCSVT.2025.3609735
+P071: (4) http://dx.doi.org/10.1007/s00371-024-03511-2
+P072: (5) https://doi.org/10.1016/j.knosys.2026.115362
+P073: → CITE MẤY BÀI NÀY LÀM GÌ ??
+P074: 7. In Equation (8), the positive and negative sample losses $\mathcal{L}_{same}$ and $\mathcal{L}_{diff}$ are directly summed. The authors should further discuss the configuration of loss weights (e.g., introducing a weight-balancing coefficient) rather than relying solely on empirical settings, and address strategies for handling imbalanced numbers of positive and negative pairs.
+P075: → THÊM CƠ CHẾ ĐỂ BALANCE WEIGHT GIỮA 2 HÀM LOSS
+P076: 8. Section 4.4 mentions that performance on fine-grained datasets (e.g., CUB-200) is constrained by high local feature similarity. A more specific root-cause analysis is recommended (e.g., global CLIP text/image features struggling to capture subtle part-level differences). Future work should explore extending single global features into adaptive multi-scale or local part-aware exemplar matching to improve fine-grained representation and classification quality.
+P077: Evidence đâu cho việc global CLIP/global representation chính là nguyên nhân? 
+P078: → ROOT CAUSE ĐỂ LÀM GÌ KHI MÀ CÁC DATA LOÀI CHIM ĐÃ CHẮC CHẮN LÀ NHƯ NHAU
+P079: Reviewer 4
+P080: FCET-FSCIL: Few-Shot Class-Incremental Learning Method Based on Fuzzy Concept and Exemplar Theory
+P081: In this paper, the authors revisit FSCIL from a representation-centered perspective and propose a lightweight exemplar-based framework built on fuzzy concept consistency. Instead of relying on a prototype-centered decision rule, our method represents each class as a representative exemplar memory and performs recognition by matching a query against representative image sets. Some experiments have been conduced to verify the proposed method. However, the following issues should be addressed.
+P082: 1. The organization of the paper should be given in the last place of the Introduction.
+P083: → CÓ NHẤT THIẾT CẦN KO 
+P084: 2. Some related methods should be discussed, such as 10.1109/TIP.2025.3581007, 10.1109/TMM.2026.3651024; 10.1109/TMM.2026.3651089, 10.1109/TMM.2025.3543094; 10.1109/TMM.2024.3358062.
+P085: → KO THẤY GIỐNG NHAU LẮM
+P086: 3. More description should be given in Figure 1 for easy understanding.
+P087: → THÊM CAPTION 1 ĐỂ CÓ THỂ RÕ RÀNG HƠN NỮA
+P088: 4. Some format should be revised, such as the sentences below Equs. (13) and (24).
+P089: → KO THẤY CẦN LÀM GÌ LẮM
+P090: 5. More analysis should be given, such as the parameter sensitivity analysis.
+P091: → THÊM VỀ CÁI CÁC HYPERPARA
+P092: Reviewer 5
+P093: This paper proposes FCET-FSCIL, a representation-centered framework for few-shot class-incremental learning that replaces conventional single-prototype representations with representative exemplar sets. The method combines a fuzzy pairwise similarity scorer, exemplar selection and cross-class exemplar transfer assisted by CLIP priors, and a KAN-based score refinement module, and is evaluated on CIFAR-100, CUB-200, and ImageNet-R.
+P094: The methodological novelty is somewhat incremental, as the overall framework largely combines exemplar memory, pairwise similarity learning, CLIP-based semantic retrieval, and KAN-based score refinement, while the specific contribution of each component beyond existing exemplar- and metric-learning paradigms is not sufficiently established.
+P095: The comparison protocol raises a fairness concern because FCET-FSCIL explicitly stores multiple representative images for each base class and reuses these exemplars throughout incremental sessions, whereas many compared FSCIL methods operate under substantially different or more restrictive memory assumptions; the actual image-memory budget and matched-memory comparisons are not reported.
+P096: → KHÓ HIỂU VÌ NẾU VẬY THÌ SO SÁNH KIỂU GÌ ?? TẠI SAO TÔI PHẢI SO SÁNH VỚI PAPER MÀ HỌ KO DÙNG CÁI EXEMPLAR
+P097: SAME MEMORY BUDGET LÀ KO THỂ MÀ 
+P098: The following references can be included to enrich the scope and novelty of the manuscript. Adaptive Fuzzy Degradation Perception Based on CLIP Prior for All-in-One Image Restoration, Color3D: Controllable and Consistent 3D Colorization with Personalized Colorizer, Separating anything from image in context, Removing multiple hybrid adverse weather in video via a unified model.
+P099: Please compare the learned fuzzy similarity with simpler alternatives such as cosine similarity, Euclidean distance, or a conventional pairwise MLP to demonstrate that the fuzzy formulation itself is necessary.
+P100: → KO ĐỌC CÁI IDEA BẮT NGUỒN BÀI BÁO CỦA MÌNH + VIỆC MÀ HỌ SO SÁNH KHI MÀ CÁI COSINE/EUCLID NÓ ĐỀU ÁNH XẠ CÁI MULTI FEATURE ĐÃ ĐƯỢC EXTRACT THÀNH SỐ CHIỀU ĐƠN GIẢN HAY ĐÚNG HƠN GẮN CHO NÓ 1 THƯỚC ĐO KHÔNG ĐÚNG VÌ BẢN CHẤT 2 ẢNH ĐÃ KHÔNG THỂ NÀO SO SÁNH TRÊN CÙNG 1 DẢI THANG ĐO ĐƯỢC 
+P101: TRÍCH CÁCH TRẢ LỜI “Nó giả định rằng semantic similarity có thể được mô tả bằng góc giữa hai vector trong latent space.TỪ COSINE ĐẾN EUCLIDE ĐẾU ÁNH XẠ CÁC FEATURE THÀNH CÁC VECTO TRONG KO GIAN ĐỂ GIẢ ĐỊNH CÁI CORRELATION CHO CHÚNG 
+P102: Trong khi FCET của trước tiên xây một pairwise representation  ”
+P103: → ĐÁNH GIÁ HỌ KO ĐỌC KỸ
+P104: Please provide component-wise ablations for the fuzzy similarity scorer, fuzzy relation loss, CLIP-based transfer mechanism, transferred exemplars, and KAN refinement module.
+P105: → ĐÃ CÓ ABLATION RỒI CHẲNG QUA KO ĐC ACPT NÊN KO GỬI
+P106: Reviewer 6 
+P107: This manuscript presents FCET-FSCIL, a representation-centered framework for Few-Shot Class-Incremental Learning that replaces conventional single-prototype class representations with compact sets of representative exemplars and performs recognition through fuzzy concept-consistency matching. This manuscript presents a lightweight fuzzy similarity scorer built upon a frozen feature extractor to estimate pairwise conceptual consistency, which is subsequently used to construct representative exemplar memories for base classes. This manuscript presents a transfer mechanism for novel classes that uses CLIP-based semantic priors to retrieve related base classes and transfers high-confidence base exemplars according to their semantic relevance and fuzzy agreement with the available few-shot samples. This manuscript presents experiments on CIFAR-100, CUB-200, and ImageNet-R, reporting substantially reduced performance degradation across incremental sessions, including PD values of 7.35, 10.93, and 7.70 percentage points, respectively, although the method does not achieve the highest absolute accuracy on every benchmark.
+P108: Questions for authors:
+P109: 1. Could the authors provide a component-wise ablation study that independently removes the fuzzy relation scorer, CLIP-based related-class retrieval, transferred base exemplars, and the KAN-based score-refinement classifier?
+P110: → BỎ MẤY CÁI KIA THÌ CÓ TÁC DỤNG GÌ À 1 3 5 ĐỀU NÓI 
+P111: XEM XÉT
+P112: 2. How do the authors ensure that transferring actual exemplars from semantically related base classes into the exemplar set of a novel class does not introduce class-identity contamination or negative transfer?
+P113: → CƠ CHẾ ĐỂ XÉT XEM CONCEPT THÌ CÒN DỰA VÀO ĐÂU CHỈ CÓ 1 MÌNH NÓ
+P114: VÍ DỤ CLASS CHÓ VÀ SÓI LÀ BASE GIỜ CÓ CLASS MỚI LÀ CON CÁO LÀ NOVEL VẬY THÌ CÓ VÀI BỨC ẢNH SẼ MƯỢN TỪ CLASS CHÓ VÀ SÓI ĐỂ TẠO THÀNH EXEMPLAR VÀ TỪ ĐÓ SAU ĐỂ SO SÁNH TÍNH TOÁN XEM CÓ ĐÚNG KO MÀ NÊN NGHĨ LÀ VIỆC MISS CONCEPT LÀ KO THỂ 
+P115: 3. Could the authors clarify how \(\rho_{ij}\), \(\phi_{ij}\), and \(\kappa_{ij}\) in the fuzzy positive/negative targets are concretely computed, and provide sensitivity analysis for \(\alpha\), \(\alpha_{\max}\), \(\beta\), and \(\gamma\)?
+P116: → NÓI RÕ RÀNG RA 
+P117: 4. Given that FCET-FSCIL obtains markedly lower base-session accuracy on CUB-200 (71.23%) than several competing methods while achieving the best PD, could the authors provide metrics that disentangle catastrophic forgetting from the initial base-model performance?
+P118: → KO HỢP LÝ CÓ PAPER NÀO LÀM VẬY ĐÂU ??
+P119: Reviewer 7
+P120: 1.The fuzzy similarity scorer is central to the method, yet its advantage over conventional metric-learning-based pairwise comparators (e.g., Siamese networks with cosine or Euclidean distance) is not rigorously justified. The paper claims that fuzzy memberships better capture uncertainty in few-shot scenarios, but no controlled experiment directly compares the proposed scorer with a plain similarity network trained under the same conditions. Such a comparison would isolate the benefit of the fuzzy formulation. Without it, the design choice appears ad hoc. I recommend adding an ablation where the scorer is replaced by a standard learned distance function while keeping all other components unchanged. Moreover, the training loss for the scorer is binary cross-entropy; the fuzzy interpretation would be more convincing if the output were calibrated via Platt scaling or if a custom fuzzy loss were used. These additions would strengthen the claim that the framework genuinely models concept uncertainty rather than merely outputting a smoothed similarity score.
+P121: →SO SÁNH FUZZY VỚI CÁI 
+P122: 2.The paper focuses on static image classification, but its core challenge—transferring exemplar evidence under severe data scarcity—closely relates to domain adaptation and temporal alignment in person re-identification (Re-ID), where models must generalize across cameras and viewpoints with limited labeled data. These works offer complementary perspectives on feature alignment, semantic consistency, and multi-scale matching that could improve the proposed transfer mechanism for novel classes. I strongly recommend the authors discuss and compare with the following relevant literature to broaden the contextualization and strengthen the empirical positioning of their method:
+P123: [1] Camera-aware graph multi-domain adaptive learning for unsupervised person re-identification[J]. Pattern Recognition, 2025, 161: 111217. DOI: 10.1016/j.patcog.2024.111217
+P124: [2]Multiscale Aligned Spatial–Temporal Interaction for Video-Based Person Re-Identification[J]. IEEE Transactions on Circuits and Systems for Video Technology,34(9):8536 - 8546. DOI: 10.1109/TCSVT.2024.3385362
+P125: [3] Context-Aided Semantic-Aware Self-Alignment for Video-Based Person Re-Identification[J]. IEEE Transactions on Circuits and Systems for Video Technology, 2025. DOI: 10.1109/TCSVT.2025.3531883
+P126: → TÓM LẠI THIẾU CITA CHO BÀI HỌ NHƯNG MÀ KO THẤY HAY
+P127: 3.The Kolmogorov–Arnold Network (KAN) classifier is introduced as a score-refinement module for top candidate classes, but its necessity over a simple linear layer or multi-layer perceptron is not empirically verified. Given that the core of the method already performs exemplar matching, the added complexity of KAN should be justified by ablation. The authors should report performance with and without this refinement module, using the same top-K candidate inputs. If the improvement is marginal, the KAN component could be replaced by a cheaper alternative to maintain the claimed “lightweight” nature of the framework. Additionally, the training details of this module—such as whether it is updated incrementally or only on base classes—are unclear and should be clarified.
+P128: → CÓ BÀI HAY KIỂU SO SÁNH MLP VÀ KAN
+P129: Reviewer 8
+P130: This paper proposes FCET-FSCIL, a few-shot incremental learning method based on fuzzy concept and example theory. Instead of relying solely on a single-class prototype, this method maintains a representative example set for each class and measures the conceptual consistency between the query image and the class example set through a lightweight fuzzy similarity network. For new classes, the method further utilizes CLIP visual language priors to transfer example evidence from semantically related base classes to alleviate the instability of new class representations under few-shot conditions. Experiments were conducted on FSCIL benchmarks such as CIFAR-100, CUB-200, and ImageNet-R. The results show that the proposed method has advantages in reducing performance degradation and maintaining long-term stability, but its absolute accuracy on some datasets is still not superior. The main comments are as follows:
+P131: 1. The absolute classification accuracy of the method on some benchmarks remains limited. Although FCET-FSCIL achieved a relatively low performance drop on CUB-200, its base session and final session accuracy were lower than many existing methods. For example, on CUB-200, FCET-FSCIL's A0 was 71.23 and A10 was 60.30, while methods like SAVC and CLOSER showed higher initial or final accuracy. Therefore, it is recommended that the authors more objectively distinguish between "stability advantage" and "overall recognition performance advantage."
+P132: → SỬA CÁCH CLAIM “FCET provides a strong stability advantage and competitive overall recognition performance. ”
+P133: 2. The construction process of new class examples relies heavily on external priors and empirical design. The paper uses CLIP image/text encoder, LLM to generate category descriptions, semantically related base class retrieval, fuzzy similarity filtering, and diversity suppression to construct new class example sets. However, the prompt design, Krel, Mtr, τ, and other hyperparameters in these steps can affect the final results. It is recommended that the authors supplement with more systematic parameter sensitivity analysis and robustness experiments under different external priors.
+P134: → TẠI SAO CHỌN THRESHOLD CÁC THỨ
+P135: 3. The training details of the fuzzy similarity network still need further clarification. The paper proposes learning ηω through positive and negative image pairs and constructing soft objectives such as structural proximity, visual affinity, and semantic relevance. However, the specific calculation methods of ρij, φij, and κij, the sampling ratio of positive and negative sample pairs, and the training stability under class imbalance are not sufficiently explained. It is recommended that the authors supplement more detailed implementation information to improve reproducibility.
+P136: → CHỈNH HAY NÓI RÕ Ở 
+P137: 4. Fair comparisons with state-of-the-art strong baselines still need improvement. While the paper states that some results are from official reports or publicly available implementations, different methods may use different backbones, pre-training methods, input resolutions, incremental protocols, and hyperparameter tuning budgets. Furthermore, FCET-FSCIL uses ResNet-50 and CLIP/LLM priors. It is recommended that the authors further clarify whether all compared methods use the same external knowledge and the same feature extractor; otherwise, performance differences may not be entirely due to the proposed example representation mechanism.
+P138: → ??? CÓ THỂ CHẠY ĐƯỢC À VÌ PAPER MÌNH ĐỀ XUẤT CÁI LẠ CÁI MỚI THÌ SAO CÓ THỂ ĐƯỢC
+P139: 5. Insufficient analysis of computational and storage overhead. FCET-FSCIL requires maintaining a sample set for each category and matching the query sample with samples from all known categories during inference. As the number of categories and samples increases, the costs of retrieval and similarity calculations may rise significantly. It is recommended that the authors supplement their analysis with inference time, sample storage size, efficiency-performance trade-offs under different exemplar budgets, and a comparison of computational costs with prototype-based methods.
+P140: → NÓI RÕ STORAGE CÁC THỨ SAO
+P141: Reviewer 9
+P142: The manuscript proposes FCET-FSCIL, an exemplar-based framework for few-shot class-incremental learning. The representation-centered perspective is interesting, but several methodological and experimental issues require further clarification and validation.
+P143: 1. Several quantities used to construct the fuzzy targets are insufficiently defined. The computation of structural proximity, visual affinity, and inter-class semantic relatedness should be described more precisely.
+P144: 2. The role of the KAN classifier remains unclear. Since it is fitted using base-session candidate scores, the authors should explain why it generalizes to unseen incremental classes and provide an ablation against simpler alternatives.
+P145: → EXPLAIN THẾ NÀO
+P146: 3. The related work could be broadened to include recent advances in robust adaptation and knowledge transfer under distribution shifts. The authors may consider discussing the following relevant studies:
+P147: [1] Towards Better Stability and Adaptability: Improve Online Self-Training for Model Adaptation in Semantic Segmentation.
+P148: [2] Learning Pseudo-Relations for Cross-Domain Semantic Segmentation.
+P149: [3] Stable Neighbor Denoising for Source-Free Domain Adaptive Segmentation.
+P150: [4] FisherTune: Fisher-Guided Robust Tuning of Vision Foundation Models for Domain Generalized Segmentation.
+P151: [5] Connectivity-Driven Pseudo-Labeling Makes Stronger Cross-Domain Segmenters.
+P152: [6] Pseudo-SD: Pseudo Controlled Stable Diffusion for Semi-Supervised and Cross-Domain Semantic Segmentation.
+P153: CITE
+P154: [7] SeCoV2: Semantic Connectivity-Driven Pseudo-Labeling for Robust Cross-Domain Semantic Segmentation.
+P155: 4. The ablation study should better isolate the main components. In particular, fuzzy similarity learning, exemplar selection, CLIP-based retrieval, exemplar transfer, and KAN refinement should be evaluated separately.
+P156: 5. The efficiency claim needs quantitative support. Exemplar matching grows with both the number of classes and stored exemplars; memory usage, inference time, and scalability should therefore be reported.

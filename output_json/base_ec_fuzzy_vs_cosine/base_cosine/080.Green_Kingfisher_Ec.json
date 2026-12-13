@@ -1,0 +1,109 @@
+{
+  "class_name": "080.Green_Kingfisher",
+  "class_idx": 79,
+  "num_images_in_class": 30,
+  "ec_size_requested": 20,
+  "ec_size_actual": 20,
+  "Ec": [
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\080.Green_Kingfisher\\Green_Kingfisher_0031_71229.jpg",
+      "mean_similarity": 0.9558296203613281,
+      "rank": 1
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\080.Green_Kingfisher\\Green_Kingfisher_0020_71155.jpg",
+      "mean_similarity": 0.9545016884803772,
+      "rank": 2
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\080.Green_Kingfisher\\Green_Kingfisher_0091_71248.jpg",
+      "mean_similarity": 0.9508509039878845,
+      "rank": 3
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\080.Green_Kingfisher\\Green_Kingfisher_0096_71080.jpg",
+      "mean_similarity": 0.9501197934150696,
+      "rank": 4
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\080.Green_Kingfisher\\Green_Kingfisher_0058_70998.jpg",
+      "mean_similarity": 0.9486095309257507,
+      "rank": 5
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\080.Green_Kingfisher\\Green_Kingfisher_0063_71345.jpg",
+      "mean_similarity": 0.948469877243042,
+      "rank": 6
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\080.Green_Kingfisher\\Green_Kingfisher_0059_71119.jpg",
+      "mean_similarity": 0.9484341740608215,
+      "rank": 7
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\080.Green_Kingfisher\\Green_Kingfisher_0097_71102.jpg",
+      "mean_similarity": 0.9483017921447754,
+      "rank": 8
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\080.Green_Kingfisher\\Green_Kingfisher_0069_71053.jpg",
+      "mean_similarity": 0.9480350017547607,
+      "rank": 9
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\080.Green_Kingfisher\\Green_Kingfisher_0032_71050.jpg",
+      "mean_similarity": 0.9476285576820374,
+      "rank": 10
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\080.Green_Kingfisher\\Green_Kingfisher_0081_70953.jpg",
+      "mean_similarity": 0.947605550289154,
+      "rank": 11
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\080.Green_Kingfisher\\Green_Kingfisher_0067_71093.jpg",
+      "mean_similarity": 0.9474101662635803,
+      "rank": 12
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\080.Green_Kingfisher\\Green_Kingfisher_0071_71255.jpg",
+      "mean_similarity": 0.9462345838546753,
+      "rank": 13
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\080.Green_Kingfisher\\Green_Kingfisher_0022_71223.jpg",
+      "mean_similarity": 0.9457468390464783,
+      "rank": 14
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\080.Green_Kingfisher\\Green_Kingfisher_0027_71048.jpg",
+      "mean_similarity": 0.9452803730964661,
+      "rank": 15
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\080.Green_Kingfisher\\Green_Kingfisher_0062_70985.jpg",
+      "mean_similarity": 0.9442912340164185,
+      "rank": 16
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\080.Green_Kingfisher\\Green_Kingfisher_0065_71132.jpg",
+      "mean_similarity": 0.9441512227058411,
+      "rank": 17
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\080.Green_Kingfisher\\Green_Kingfisher_0066_71200.jpg",
+      "mean_similarity": 0.9441013336181641,
+      "rank": 18
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\080.Green_Kingfisher\\Green_Kingfisher_0094_71112.jpg",
+      "mean_similarity": 0.9421705007553101,
+      "rank": 19
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\080.Green_Kingfisher\\Green_Kingfisher_0018_71189.jpg",
+      "mean_similarity": 0.941605806350708,
+      "rank": 20
+    }
+  ]
+}

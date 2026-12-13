@@ -1,0 +1,3 @@
+Using EC JSON from: c:\users\fpt shop\coding problem\llm via fscil\artifacts\model_modul_validation\fixtures\kan_ec
+{"epoch": 1, "train_loss": 0.718698538839817, "train_acc": 0.125, "val_loss": 0.7982638716697692, "val_acc": 0.5}
+Saved KAN checkpoint: C:\Users\FPT SHOP\CODING PROBLEM\LLM via FSCIL\artifacts\model_modul_validation\kan\kan.pth

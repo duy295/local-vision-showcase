@@ -1,0 +1,109 @@
+{
+  "class_name": "009.Brewer_Blackbird",
+  "class_idx": 8,
+  "num_images_in_class": 30,
+  "ec_size_requested": 20,
+  "ec_size_actual": 20,
+  "Ec": [
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\009.Brewer_Blackbird\\Brewer_Blackbird_0035_2611.jpg",
+      "mean_similarity": 0.9430648684501648,
+      "rank": 1
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\009.Brewer_Blackbird\\Brewer_Blackbird_0116_2327.jpg",
+      "mean_similarity": 0.9426024556159973,
+      "rank": 2
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\009.Brewer_Blackbird\\Brewer_Blackbird_0140_2586.jpg",
+      "mean_similarity": 0.9421581625938416,
+      "rank": 3
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\009.Brewer_Blackbird\\Brewer_Blackbird_0018_2261.jpg",
+      "mean_similarity": 0.9410755634307861,
+      "rank": 4
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\009.Brewer_Blackbird\\Brewer_Blackbird_0064_2290.jpg",
+      "mean_similarity": 0.9401363730430603,
+      "rank": 5
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\009.Brewer_Blackbird\\Brewer_Blackbird_0078_2659.jpg",
+      "mean_similarity": 0.9396052956581116,
+      "rank": 6
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\009.Brewer_Blackbird\\Brewer_Blackbird_0139_2567.jpg",
+      "mean_similarity": 0.9392596483230591,
+      "rank": 7
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\009.Brewer_Blackbird\\Brewer_Blackbird_0133_2324.jpg",
+      "mean_similarity": 0.9382320046424866,
+      "rank": 8
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\009.Brewer_Blackbird\\Brewer_Blackbird_0002_2278.jpg",
+      "mean_similarity": 0.9372483491897583,
+      "rank": 9
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\009.Brewer_Blackbird\\Brewer_Blackbird_0142_2636.jpg",
+      "mean_similarity": 0.9356296062469482,
+      "rank": 10
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\009.Brewer_Blackbird\\Brewer_Blackbird_0103_2273.jpg",
+      "mean_similarity": 0.9355472922325134,
+      "rank": 11
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\009.Brewer_Blackbird\\Brewer_Blackbird_0131_2289.jpg",
+      "mean_similarity": 0.9344650506973267,
+      "rank": 12
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\009.Brewer_Blackbird\\Brewer_Blackbird_0097_2322.jpg",
+      "mean_similarity": 0.9325197339057922,
+      "rank": 13
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\009.Brewer_Blackbird\\Brewer_Blackbird_0095_2610.jpg",
+      "mean_similarity": 0.9325187802314758,
+      "rank": 14
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\009.Brewer_Blackbird\\Brewer_Blackbird_0030_2268.jpg",
+      "mean_similarity": 0.9302976131439209,
+      "rank": 15
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\009.Brewer_Blackbird\\Brewer_Blackbird_0132_2293.jpg",
+      "mean_similarity": 0.9292863011360168,
+      "rank": 16
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\009.Brewer_Blackbird\\Brewer_Blackbird_0079_2343.jpg",
+      "mean_similarity": 0.9290902614593506,
+      "rank": 17
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\009.Brewer_Blackbird\\Brewer_Blackbird_0115_2279.jpg",
+      "mean_similarity": 0.9286215901374817,
+      "rank": 18
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\009.Brewer_Blackbird\\Brewer_Blackbird_0087_2622.jpg",
+      "mean_similarity": 0.9285831451416016,
+      "rank": 19
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\009.Brewer_Blackbird\\Brewer_Blackbird_0082_2593.jpg",
+      "mean_similarity": 0.925416886806488,
+      "rank": 20
+    }
+  ]
+}

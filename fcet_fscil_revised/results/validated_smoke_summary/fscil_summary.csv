@@ -1,0 +1,3 @@
+dataset,experiment_id,protocol_hash,n_seeds,parent_run_ids,mean_average_session_accuracy_pct,std_average_session_accuracy_pct,mean_final_accuracy_pct,std_final_accuracy_pct,mean_PD_pp,std_PD_pp,mean_base_decline_pp,std_base_decline_pp
+cub200,E00,,1,validated_E00_20,,,90.0,,,,,
+cub200,E01,,1,validated_E01_20,,,80.0,,,,,

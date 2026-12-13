@@ -1,0 +1,18 @@
+ Ec_result/120.fox_sparrow_Ec.json |  20 [32m++[m[31m---[m
+ README.md                         |  11 [32m+++[m
+ backbone/calculate_score.py       |   9 [32m+[m[31m-[m
+ colab_vietforest_fuzzy.ipynb      |  54 [32m+++++++++[m[31m---[m
+ docs/BIOCLIP_VIETFOREST.md        |   2 [32m+[m
+ docs/VIETFOREST_FUZZY.md          |  33 [32m+++++++[m
+ requirements.txt                  |   3 [32m+[m[31m-[m
+ src/bioclip_plants.py             |  41 [32m+++++++[m[31m--[m
+ test.py                           |  57 [32m+++[m[31m---------[m
+ train/Ec_generate.py              | 139 [32m+++++++++++++++[m[31m---------------[m
+ train/Ec_synthesizer.py           | 111 [32m++++++++++++[m[31m------------[m
+ train/main.py                     |  87 [32m+++++++++++[m[31m--------[m
+ train/new_train.py                |  39 [32m++++[m[31m-----[m
+ train/predict_all.py              | 176 [32m++++++++++++++++++[m[31m--------------------[m
+ train/vietforest_fuzzy.py         |  10 [32m++[m[31m-[m
+ utils/data_loader.py              |   8 [32m+[m[31m-[m
+ utils/vietforest.py               |  29 [32m++++++[m[31m-[m
+ 17 files changed, 471 insertions(+), 358 deletions(-)

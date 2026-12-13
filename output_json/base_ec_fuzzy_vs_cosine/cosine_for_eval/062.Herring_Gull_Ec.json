@@ -1,0 +1,109 @@
+{
+  "class_name": "062.Herring_Gull",
+  "class_idx": 61,
+  "num_images_in_class": 30,
+  "ec_size_requested": 20,
+  "ec_size_actual": 20,
+  "Ec": [
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\062.Herring_Gull\\Herring_Gull_0039_46420.jpg",
+      "mean_similarity": 0.9509270191192627,
+      "rank": 1
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\062.Herring_Gull\\Herring_Gull_0143_46461.jpg",
+      "mean_similarity": 0.9494560360908508,
+      "rank": 2
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\062.Herring_Gull\\Herring_Gull_0139_47006.jpg",
+      "mean_similarity": 0.9489176273345947,
+      "rank": 3
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\062.Herring_Gull\\Herring_Gull_0048_46061.jpg",
+      "mean_similarity": 0.9481761455535889,
+      "rank": 4
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\062.Herring_Gull\\Herring_Gull_0105_46113.jpg",
+      "mean_similarity": 0.9475078582763672,
+      "rank": 5
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\062.Herring_Gull\\Herring_Gull_0052_46810.jpg",
+      "mean_similarity": 0.9471228122711182,
+      "rank": 6
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\062.Herring_Gull\\Herring_Gull_0054_46164.jpg",
+      "mean_similarity": 0.9470438957214355,
+      "rank": 7
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\062.Herring_Gull\\Herring_Gull_0042_46637.jpg",
+      "mean_similarity": 0.9460543990135193,
+      "rank": 8
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\062.Herring_Gull\\Herring_Gull_0116_47222.jpg",
+      "mean_similarity": 0.9447610974311829,
+      "rank": 9
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\062.Herring_Gull\\Herring_Gull_0130_46675.jpg",
+      "mean_similarity": 0.9439957141876221,
+      "rank": 10
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\062.Herring_Gull\\Herring_Gull_0114_46956.jpg",
+      "mean_similarity": 0.9410067796707153,
+      "rank": 11
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\062.Herring_Gull\\Herring_Gull_0004_48046.jpg",
+      "mean_similarity": 0.9401874542236328,
+      "rank": 12
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\062.Herring_Gull\\Herring_Gull_0064_47832.jpg",
+      "mean_similarity": 0.9395266771316528,
+      "rank": 13
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\062.Herring_Gull\\Herring_Gull_0140_46455.jpg",
+      "mean_similarity": 0.9387142062187195,
+      "rank": 14
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\062.Herring_Gull\\Herring_Gull_0106_46930.jpg",
+      "mean_similarity": 0.9386307001113892,
+      "rank": 15
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\062.Herring_Gull\\Herring_Gull_0034_48824.jpg",
+      "mean_similarity": 0.9386022090911865,
+      "rank": 16
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\062.Herring_Gull\\Herring_Gull_0095_48058.jpg",
+      "mean_similarity": 0.9378103613853455,
+      "rank": 17
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\062.Herring_Gull\\Herring_Gull_0026_48041.jpg",
+      "mean_similarity": 0.9375237822532654,
+      "rank": 18
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\062.Herring_Gull\\Herring_Gull_0010_46425.jpg",
+      "mean_similarity": 0.9370401501655579,
+      "rank": 19
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\062.Herring_Gull\\Herring_Gull_0047_46218.jpg",
+      "mean_similarity": 0.9362207651138306,
+      "rank": 20
+    }
+  ]
+}

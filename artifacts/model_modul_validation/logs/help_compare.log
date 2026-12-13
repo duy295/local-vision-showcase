@@ -1,0 +1,9 @@
+usage: compare.py [-h] {train,test} ...
+
+Train/test canonical KAN and an MLP head on the same CLIP/fuzzy signals.
+
+positional arguments:
+  {train,test}
+
+options:
+  -h, --help    show this help message and exit

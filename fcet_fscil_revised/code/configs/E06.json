@@ -1,0 +1,1 @@
+{"experiment_id":"E06","dataset":"cub200","scorer":"learned_pairwise","target_mode":"soft","use_margin":false,"balance_mode":"original","refiner":"kan","implementation_status":"loss_toggle_only","rebuild":["scorer","memory","matching","candidate_inputs","refiner"]}

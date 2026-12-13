@@ -1,0 +1,109 @@
+{
+  "class_name": "022.Chuck_will_Widow",
+  "class_idx": 21,
+  "num_images_in_class": 30,
+  "ec_size_requested": 20,
+  "ec_size_actual": 20,
+  "Ec": [
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\022.Chuck_will_Widow\\Chuck_Will_Widow_0037_796961.jpg",
+      "mean_similarity": 0.957371175289154,
+      "rank": 1
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\022.Chuck_will_Widow\\Chuck_Will_Widow_0023_796979.jpg",
+      "mean_similarity": 0.9571008086204529,
+      "rank": 2
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\022.Chuck_will_Widow\\Chuck_Will_Widow_0018_796980.jpg",
+      "mean_similarity": 0.9569098353385925,
+      "rank": 3
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\022.Chuck_will_Widow\\Chuck_Will_Widow_0024_796993.jpg",
+      "mean_similarity": 0.9561696648597717,
+      "rank": 4
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\022.Chuck_will_Widow\\Chuck_Will_Widow_0016_796974.jpg",
+      "mean_similarity": 0.9545559883117676,
+      "rank": 5
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\022.Chuck_will_Widow\\Chuck_Will_Widow_0054_22782.jpg",
+      "mean_similarity": 0.9526801109313965,
+      "rank": 6
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\022.Chuck_will_Widow\\Chuck_Will_Widow_0043_797001.jpg",
+      "mean_similarity": 0.9525054097175598,
+      "rank": 7
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\022.Chuck_will_Widow\\Chuck_Will_Widow_0035_796985.jpg",
+      "mean_similarity": 0.9519404768943787,
+      "rank": 8
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\022.Chuck_will_Widow\\Chuck_Will_Widow_0004_796957.jpg",
+      "mean_similarity": 0.9517026543617249,
+      "rank": 9
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\022.Chuck_will_Widow\\Chuck_Will_Widow_0050_22750.jpg",
+      "mean_similarity": 0.9516481161117554,
+      "rank": 10
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\022.Chuck_will_Widow\\Chuck_Will_Widow_0049_22747.jpg",
+      "mean_similarity": 0.9500455856323242,
+      "rank": 11
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\022.Chuck_will_Widow\\Chuck_Will_Widow_0008_796968.jpg",
+      "mean_similarity": 0.9498916268348694,
+      "rank": 12
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\022.Chuck_will_Widow\\Chuck_Will_Widow_0026_796963.jpg",
+      "mean_similarity": 0.9493158459663391,
+      "rank": 13
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\022.Chuck_will_Widow\\Chuck_Will_Widow_0048_796995.jpg",
+      "mean_similarity": 0.9481110572814941,
+      "rank": 14
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\022.Chuck_will_Widow\\Chuck_Will_Widow_0034_796969.jpg",
+      "mean_similarity": 0.9479979276657104,
+      "rank": 15
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\022.Chuck_will_Widow\\Chuck_Will_Widow_0012_796956.jpg",
+      "mean_similarity": 0.9472107291221619,
+      "rank": 16
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\022.Chuck_will_Widow\\Chuck_Will_Widow_0005_796998.jpg",
+      "mean_similarity": 0.946738064289093,
+      "rank": 17
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\022.Chuck_will_Widow\\Chuck_Will_Widow_0007_796958.jpg",
+      "mean_similarity": 0.9466716051101685,
+      "rank": 18
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\022.Chuck_will_Widow\\Chuck_Will_Widow_0006_796986.jpg",
+      "mean_similarity": 0.9456303119659424,
+      "rank": 19
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\022.Chuck_will_Widow\\Chuck_Will_Widow_0046_796966.jpg",
+      "mean_similarity": 0.9450373649597168,
+      "rank": 20
+    }
+  ]
+}

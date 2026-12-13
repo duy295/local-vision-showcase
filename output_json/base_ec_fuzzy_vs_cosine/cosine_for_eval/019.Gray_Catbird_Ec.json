@@ -1,0 +1,109 @@
+{
+  "class_name": "019.Gray_Catbird",
+  "class_idx": 18,
+  "num_images_in_class": 30,
+  "ec_size_requested": 20,
+  "ec_size_actual": 20,
+  "Ec": [
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\019.Gray_Catbird\\Gray_Catbird_0055_20671.jpg",
+      "mean_similarity": 0.9402198791503906,
+      "rank": 1
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\019.Gray_Catbird\\Gray_Catbird_0141_21174.jpg",
+      "mean_similarity": 0.9390689134597778,
+      "rank": 2
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\019.Gray_Catbird\\Gray_Catbird_0006_20867.jpg",
+      "mean_similarity": 0.9388493299484253,
+      "rank": 3
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\019.Gray_Catbird\\Gray_Catbird_0080_20139.jpg",
+      "mean_similarity": 0.9387845993041992,
+      "rank": 4
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\019.Gray_Catbird\\Gray_Catbird_0090_21464.jpg",
+      "mean_similarity": 0.9384364485740662,
+      "rank": 5
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\019.Gray_Catbird\\Gray_Catbird_0094_21303.jpg",
+      "mean_similarity": 0.9366738796234131,
+      "rank": 6
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\019.Gray_Catbird\\Gray_Catbird_0100_20674.jpg",
+      "mean_similarity": 0.9366315603256226,
+      "rank": 7
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\019.Gray_Catbird\\Gray_Catbird_0042_20546.jpg",
+      "mean_similarity": 0.9353796243667603,
+      "rank": 8
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\019.Gray_Catbird\\Gray_Catbird_0050_20763.jpg",
+      "mean_similarity": 0.9326552748680115,
+      "rank": 9
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\019.Gray_Catbird\\Gray_Catbird_0126_19446.jpg",
+      "mean_similarity": 0.9326040744781494,
+      "rank": 10
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\019.Gray_Catbird\\Gray_Catbird_0074_19601.jpg",
+      "mean_similarity": 0.9311285018920898,
+      "rank": 11
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\019.Gray_Catbird\\Gray_Catbird_0048_20558.jpg",
+      "mean_similarity": 0.9307790994644165,
+      "rank": 12
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\019.Gray_Catbird\\Gray_Catbird_0045_20950.jpg",
+      "mean_similarity": 0.9305141568183899,
+      "rank": 13
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\019.Gray_Catbird\\Gray_Catbird_0127_20034.jpg",
+      "mean_similarity": 0.9294013977050781,
+      "rank": 14
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\019.Gray_Catbird\\Gray_Catbird_0134_20596.jpg",
+      "mean_similarity": 0.9278550744056702,
+      "rank": 15
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\019.Gray_Catbird\\Gray_Catbird_0107_20513.jpg",
+      "mean_similarity": 0.9277589917182922,
+      "rank": 16
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\019.Gray_Catbird\\Gray_Catbird_0111_19550.jpg",
+      "mean_similarity": 0.9268412590026855,
+      "rank": 17
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\019.Gray_Catbird\\Gray_Catbird_0067_21043.jpg",
+      "mean_similarity": 0.924908459186554,
+      "rank": 18
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\019.Gray_Catbird\\Gray_Catbird_0129_20987.jpg",
+      "mean_similarity": 0.9230683445930481,
+      "rank": 19
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\019.Gray_Catbird\\Gray_Catbird_0023_20668.jpg",
+      "mean_similarity": 0.9228100776672363,
+      "rank": 20
+    }
+  ]
+}

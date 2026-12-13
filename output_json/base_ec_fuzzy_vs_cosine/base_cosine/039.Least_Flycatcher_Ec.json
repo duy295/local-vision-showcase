@@ -1,0 +1,109 @@
+{
+  "class_name": "039.Least_Flycatcher",
+  "class_idx": 38,
+  "num_images_in_class": 30,
+  "ec_size_requested": 20,
+  "ec_size_actual": 20,
+  "Ec": [
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\039.Least_Flycatcher\\Least_Flycatcher_0013_30240.jpg",
+      "mean_similarity": 0.9338670969009399,
+      "rank": 1
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\039.Least_Flycatcher\\Least_Flycatcher_0060_30214.jpg",
+      "mean_similarity": 0.9317602515220642,
+      "rank": 2
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\039.Least_Flycatcher\\Least_Flycatcher_0081_30380.jpg",
+      "mean_similarity": 0.9302000403404236,
+      "rank": 3
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\039.Least_Flycatcher\\Least_Flycatcher_0077_30296.jpg",
+      "mean_similarity": 0.9286192655563354,
+      "rank": 4
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\039.Least_Flycatcher\\Least_Flycatcher_0036_30213.jpg",
+      "mean_similarity": 0.9243428707122803,
+      "rank": 5
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\039.Least_Flycatcher\\Least_Flycatcher_0067_30397.jpg",
+      "mean_similarity": 0.9233365654945374,
+      "rank": 6
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\039.Least_Flycatcher\\Least_Flycatcher_0099_30200.jpg",
+      "mean_similarity": 0.9231951236724854,
+      "rank": 7
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\039.Least_Flycatcher\\Least_Flycatcher_0049_30361.jpg",
+      "mean_similarity": 0.923066258430481,
+      "rank": 8
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\039.Least_Flycatcher\\Least_Flycatcher_0011_30222.jpg",
+      "mean_similarity": 0.9215648174285889,
+      "rank": 9
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\039.Least_Flycatcher\\Least_Flycatcher_0026_30434.jpg",
+      "mean_similarity": 0.9199485778808594,
+      "rank": 10
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\039.Least_Flycatcher\\Least_Flycatcher_0033_30449.jpg",
+      "mean_similarity": 0.9190764427185059,
+      "rank": 11
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\039.Least_Flycatcher\\Least_Flycatcher_0065_30357.jpg",
+      "mean_similarity": 0.9190571308135986,
+      "rank": 12
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\039.Least_Flycatcher\\Least_Flycatcher_0019_30358.jpg",
+      "mean_similarity": 0.9188482165336609,
+      "rank": 13
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\039.Least_Flycatcher\\Least_Flycatcher_0021_30355.jpg",
+      "mean_similarity": 0.918472945690155,
+      "rank": 14
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\039.Least_Flycatcher\\Least_Flycatcher_0063_30190.jpg",
+      "mean_similarity": 0.9177740812301636,
+      "rank": 15
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\039.Least_Flycatcher\\Least_Flycatcher_0070_30147.jpg",
+      "mean_similarity": 0.9168638586997986,
+      "rank": 16
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\039.Least_Flycatcher\\Least_Flycatcher_0093_30435.jpg",
+      "mean_similarity": 0.916702926158905,
+      "rank": 17
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\039.Least_Flycatcher\\Least_Flycatcher_0010_30149.jpg",
+      "mean_similarity": 0.9153914451599121,
+      "rank": 18
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\039.Least_Flycatcher\\Least_Flycatcher_0076_30117.jpg",
+      "mean_similarity": 0.9124133586883545,
+      "rank": 19
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\039.Least_Flycatcher\\Least_Flycatcher_0095_30277.jpg",
+      "mean_similarity": 0.9120921492576599,
+      "rank": 20
+    }
+  ]
+}

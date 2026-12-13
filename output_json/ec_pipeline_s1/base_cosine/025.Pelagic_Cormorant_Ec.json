@@ -1,0 +1,159 @@
+{
+  "class_name": "025.Pelagic_Cormorant",
+  "class_idx": 24,
+  "num_images_in_class": 30,
+  "ec_size_requested": 30,
+  "ec_size_actual": 30,
+  "Ec": [
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\025.Pelagic_Cormorant\\Pelagic_Cormorant_0057_24002.jpg",
+      "mean_similarity": 0.9247618913650513,
+      "rank": 1
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\025.Pelagic_Cormorant\\Pelagic_Cormorant_0062_23623.jpg",
+      "mean_similarity": 0.9238418936729431,
+      "rank": 2
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\025.Pelagic_Cormorant\\Pelagic_Cormorant_0088_23855.jpg",
+      "mean_similarity": 0.9226587414741516,
+      "rank": 3
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\025.Pelagic_Cormorant\\Pelagic_Cormorant_0085_23821.jpg",
+      "mean_similarity": 0.9225054979324341,
+      "rank": 4
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\025.Pelagic_Cormorant\\Pelagic_Cormorant_0012_23565.jpg",
+      "mean_similarity": 0.9186460375785828,
+      "rank": 5
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\025.Pelagic_Cormorant\\Pelagic_Cormorant_0026_23792.jpg",
+      "mean_similarity": 0.9184136986732483,
+      "rank": 6
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\025.Pelagic_Cormorant\\Pelagic_Cormorant_0037_23889.jpg",
+      "mean_similarity": 0.9176435470581055,
+      "rank": 7
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\025.Pelagic_Cormorant\\Pelagic_Cormorant_0029_23545.jpg",
+      "mean_similarity": 0.9163773655891418,
+      "rank": 8
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\025.Pelagic_Cormorant\\Pelagic_Cormorant_0054_23812.jpg",
+      "mean_similarity": 0.9161200523376465,
+      "rank": 9
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\025.Pelagic_Cormorant\\Pelagic_Cormorant_0061_23548.jpg",
+      "mean_similarity": 0.9157609939575195,
+      "rank": 10
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\025.Pelagic_Cormorant\\Pelagic_Cormorant_0080_23890.jpg",
+      "mean_similarity": 0.9151555895805359,
+      "rank": 11
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\025.Pelagic_Cormorant\\Pelagic_Cormorant_0024_23712.jpg",
+      "mean_similarity": 0.9148858189582825,
+      "rank": 12
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\025.Pelagic_Cormorant\\Pelagic_Cormorant_0044_23536.jpg",
+      "mean_similarity": 0.9147706627845764,
+      "rank": 13
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\025.Pelagic_Cormorant\\Pelagic_Cormorant_0035_23849.jpg",
+      "mean_similarity": 0.914211094379425,
+      "rank": 14
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\025.Pelagic_Cormorant\\Pelagic_Cormorant_0084_23836.jpg",
+      "mean_similarity": 0.9103817343711853,
+      "rank": 15
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\025.Pelagic_Cormorant\\Pelagic_Cormorant_0038_23643.jpg",
+      "mean_similarity": 0.9089646339416504,
+      "rank": 16
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\025.Pelagic_Cormorant\\Pelagic_Cormorant_0093_23722.jpg",
+      "mean_similarity": 0.9079763293266296,
+      "rank": 17
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\025.Pelagic_Cormorant\\Pelagic_Cormorant_0017_23875.jpg",
+      "mean_similarity": 0.9076807498931885,
+      "rank": 18
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\025.Pelagic_Cormorant\\Pelagic_Cormorant_0053_23760.jpg",
+      "mean_similarity": 0.9071941375732422,
+      "rank": 19
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\025.Pelagic_Cormorant\\Pelagic_Cormorant_0047_23718.jpg",
+      "mean_similarity": 0.9071413278579712,
+      "rank": 20
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\025.Pelagic_Cormorant\\Pelagic_Cormorant_0008_23602.jpg",
+      "mean_similarity": 0.9046274423599243,
+      "rank": 21
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\025.Pelagic_Cormorant\\Pelagic_Cormorant_0083_23557.jpg",
+      "mean_similarity": 0.9038993120193481,
+      "rank": 22
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\025.Pelagic_Cormorant\\Pelagic_Cormorant_0086_23719.jpg",
+      "mean_similarity": 0.9017691612243652,
+      "rank": 23
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\025.Pelagic_Cormorant\\Pelagic_Cormorant_0055_23415.jpg",
+      "mean_similarity": 0.900113046169281,
+      "rank": 24
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\025.Pelagic_Cormorant\\Pelagic_Cormorant_0011_23667.jpg",
+      "mean_similarity": 0.8959762454032898,
+      "rank": 25
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\025.Pelagic_Cormorant\\Pelagic_Cormorant_0022_23802.jpg",
+      "mean_similarity": 0.8949527144432068,
+      "rank": 26
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\025.Pelagic_Cormorant\\Pelagic_Cormorant_0019_23546.jpg",
+      "mean_similarity": 0.8931509852409363,
+      "rank": 27
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\025.Pelagic_Cormorant\\Pelagic_Cormorant_0064_23641.jpg",
+      "mean_similarity": 0.8903115391731262,
+      "rank": 28
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\025.Pelagic_Cormorant\\Pelagic_Cormorant_0018_23880.jpg",
+      "mean_similarity": 0.8780198097229004,
+      "rank": 29
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\025.Pelagic_Cormorant\\Pelagic_Cormorant_0100_23894.jpg",
+      "mean_similarity": 0.8727183938026428,
+      "rank": 30
+    }
+  ]
+}

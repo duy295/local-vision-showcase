@@ -1,0 +1,47 @@
+usage: Ec_synthesizer_cosine.py [-h] --base_ec_dir BASE_EC_DIR
+                                [--base_class_limit BASE_CLASS_LIMIT]
+                                (--fewshot_dir FEWSHOT_DIR | --fewshot_manifest FEWSHOT_MANIFEST)
+                                [--n_shots N_SHOTS]
+                                [--class_limit CLASS_LIMIT]
+                                [--backbone_pth BACKBONE_PTH] --output_dir
+                                OUTPUT_DIR [--n_segments N_SEGMENTS]
+                                [--n_repr_per_seg N_REPR_PER_SEG]
+                                [--top_n_classes TOP_N_CLASSES]
+                                [--top_k_per_img TOP_K_PER_IMG]
+                                [--consensus_t CONSENSUS_T]
+                                [--dedup_thresh DEDUP_THRESH]
+                                [--max_exemplars MAX_EXEMPLARS]
+                                [--top_per_seg TOP_PER_SEG]
+                                [--emphasis EMPHASIS]
+                                [--hybrid_lambda HYBRID_LAMBDA]
+                                [--first_class_idx FIRST_CLASS_IDX]
+                                [--device {cpu,cuda}]
+                                [--cpu_threads CPU_THREADS]
+
+Cosine-only counterpart of train/Ec_synthesizer.py; no CLIP/relation weights.
+
+options:
+  -h, --help            show this help message and exit
+  --base_ec_dir BASE_EC_DIR
+  --base_class_limit BASE_CLASS_LIMIT
+  --fewshot_dir FEWSHOT_DIR
+                        Training-only novel class image directories
+  --fewshot_manifest FEWSHOT_MANIFEST
+                        Training-only JSON {image_path,true_class} records
+  --n_shots N_SHOTS
+  --class_limit CLASS_LIMIT
+  --backbone_pth BACKBONE_PTH
+  --output_dir OUTPUT_DIR
+  --n_segments N_SEGMENTS
+  --n_repr_per_seg N_REPR_PER_SEG
+  --top_n_classes TOP_N_CLASSES
+  --top_k_per_img TOP_K_PER_IMG
+  --consensus_t CONSENSUS_T
+  --dedup_thresh DEDUP_THRESH
+  --max_exemplars MAX_EXEMPLARS
+  --top_per_seg TOP_PER_SEG
+  --emphasis EMPHASIS
+  --hybrid_lambda HYBRID_LAMBDA
+  --first_class_idx FIRST_CLASS_IDX
+  --device {cpu,cuda}
+  --cpu_threads CPU_THREADS

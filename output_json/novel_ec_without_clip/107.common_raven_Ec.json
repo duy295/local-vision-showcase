@@ -1,0 +1,456 @@
+{
+  "class_name": "Common Raven",
+  "class_idx": 107,
+  "class_folder": "107.Common_Raven",
+  "num_images_in_class": 10,
+  "ec_size_requested": 40,
+  "ec_size_actual": 40,
+  "num_fewshot": 10,
+  "num_synthesized": 30,
+  "donor_cap": 30,
+  "construction_clip": false,
+  "fewshot_emphasis_weight": 3.0,
+  "hybrid_lambda": 0.6,
+  "related_base_classes": [
+    {
+      "class_key": "american_crow",
+      "relevance_score": 9.4578
+    },
+    {
+      "class_key": "fish_crow",
+      "relevance_score": 9.4356
+    },
+    {
+      "class_key": "shiny_cowbird",
+      "relevance_score": 9.404
+    },
+    {
+      "class_key": "brewer_blackbird",
+      "relevance_score": 9.3592
+    },
+    {
+      "class_key": "boat_tailed_grackle",
+      "relevance_score": 9.2631
+    },
+    {
+      "class_key": "groove_billed_ani",
+      "relevance_score": 9.1999
+    },
+    {
+      "class_key": "bronzed_cowbird",
+      "relevance_score": 9.1253
+    },
+    {
+      "class_key": "rusty_blackbird",
+      "relevance_score": 9.1003
+    },
+    {
+      "class_key": "gray_catbird",
+      "relevance_score": 8.32
+    },
+    {
+      "class_key": "red_winged_blackbird",
+      "relevance_score": 8.3033
+    }
+  ],
+  "Ec": [
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\107.Common_Raven\\Common_Raven_0079_101100.jpg",
+      "mean_similarity": 0.30000000000000004,
+      "rank": 1,
+      "source": "fewshot",
+      "weight": 3.0,
+      "mean_similarity_to_fewshot_backbone": 0.979215
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\107.Common_Raven\\Common_Raven_0009_102112.jpg",
+      "mean_similarity": 0.30000000000000004,
+      "rank": 2,
+      "source": "fewshot",
+      "weight": 3.0,
+      "mean_similarity_to_fewshot_backbone": 0.979215
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\107.Common_Raven\\Common_Raven_0001_101213.jpg",
+      "mean_similarity": 0.30000000000000004,
+      "rank": 3,
+      "source": "fewshot",
+      "weight": 3.0,
+      "mean_similarity_to_fewshot_backbone": 0.979215
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\107.Common_Raven\\Common_Raven_0099_102534.jpg",
+      "mean_similarity": 0.30000000000000004,
+      "rank": 4,
+      "source": "fewshot",
+      "weight": 3.0,
+      "mean_similarity_to_fewshot_backbone": 0.979215
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\107.Common_Raven\\Common_Raven_0035_101466.jpg",
+      "mean_similarity": 0.30000000000000004,
+      "rank": 5,
+      "source": "fewshot",
+      "weight": 3.0,
+      "mean_similarity_to_fewshot_backbone": 0.979215
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\107.Common_Raven\\Common_Raven_0029_102039.jpg",
+      "mean_similarity": 0.30000000000000004,
+      "rank": 6,
+      "source": "fewshot",
+      "weight": 3.0,
+      "mean_similarity_to_fewshot_backbone": 0.979215
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\107.Common_Raven\\Common_Raven_0116_101350.jpg",
+      "mean_similarity": 0.30000000000000004,
+      "rank": 7,
+      "source": "fewshot",
+      "weight": 3.0,
+      "mean_similarity_to_fewshot_backbone": 0.979215
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\107.Common_Raven\\Common_Raven_0010_101390.jpg",
+      "mean_similarity": 0.30000000000000004,
+      "rank": 8,
+      "source": "fewshot",
+      "weight": 3.0,
+      "mean_similarity_to_fewshot_backbone": 0.979215
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\107.Common_Raven\\Common_Raven_0119_101595.jpg",
+      "mean_similarity": 0.30000000000000004,
+      "rank": 9,
+      "source": "fewshot",
+      "weight": 3.0,
+      "mean_similarity_to_fewshot_backbone": 0.979215
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\107.Common_Raven\\Common_Raven_0072_102443.jpg",
+      "mean_similarity": 0.30000000000000004,
+      "rank": 10,
+      "source": "fewshot",
+      "weight": 3.0,
+      "mean_similarity_to_fewshot_backbone": 0.979215
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\049.Boat_tailed_Grackle\\Boat_Tailed_Grackle_0112_33841.jpg",
+      "mean_similarity": 0.9792155,
+      "rank": 11,
+      "source": "synthesized",
+      "weight": 1.0,
+      "mean_similarity_to_fewshot_backbone": 0.979216
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\030.Fish_Crow\\Fish_Crow_0033_25915.jpg",
+      "mean_similarity": 0.9792154000000001,
+      "rank": 12,
+      "source": "synthesized",
+      "weight": 1.0,
+      "mean_similarity_to_fewshot_backbone": 0.979215
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\049.Boat_tailed_Grackle\\Boat_Tailed_Grackle_0086_33818.jpg",
+      "mean_similarity": 0.9792154000000001,
+      "rank": 13,
+      "source": "synthesized",
+      "weight": 1.0,
+      "mean_similarity_to_fewshot_backbone": 0.979215
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\049.Boat_tailed_Grackle\\Boat_Tailed_Grackle_0113_33490.jpg",
+      "mean_similarity": 0.9792153000000001,
+      "rank": 14,
+      "source": "synthesized",
+      "weight": 1.0,
+      "mean_similarity_to_fewshot_backbone": 0.979215
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\004.Groove_billed_Ani\\Groove_Billed_Ani_0091_1728.jpg",
+      "mean_similarity": 0.9792153000000001,
+      "rank": 15,
+      "source": "synthesized",
+      "weight": 1.0,
+      "mean_similarity_to_fewshot_backbone": 0.979215
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\011.Rusty_Blackbird\\Rusty_Blackbird_0009_6853.jpg",
+      "mean_similarity": 0.9792153000000001,
+      "rank": 16,
+      "source": "synthesized",
+      "weight": 1.0,
+      "mean_similarity_to_fewshot_backbone": 0.979215
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\027.Shiny_Cowbird\\Shiny_Cowbird_0086_24386.jpg",
+      "mean_similarity": 0.9792153000000001,
+      "rank": 17,
+      "source": "synthesized",
+      "weight": 1.0,
+      "mean_similarity_to_fewshot_backbone": 0.979215
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\009.Brewer_Blackbird\\Brewer_Blackbird_0132_2293.jpg",
+      "mean_similarity": 0.9792153000000001,
+      "rank": 18,
+      "source": "synthesized",
+      "weight": 1.0,
+      "mean_similarity_to_fewshot_backbone": 0.979215
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\049.Boat_tailed_Grackle\\Boat_Tailed_Grackle_0100_33985.jpg",
+      "mean_similarity": 0.9792152000000001,
+      "rank": 19,
+      "source": "synthesized",
+      "weight": 1.0,
+      "mean_similarity_to_fewshot_backbone": 0.979215
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\049.Boat_tailed_Grackle\\Boat_Tailed_Grackle_0027_33743.jpg",
+      "mean_similarity": 0.9792152000000001,
+      "rank": 20,
+      "source": "synthesized",
+      "weight": 1.0,
+      "mean_similarity_to_fewshot_backbone": 0.979215
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\049.Boat_tailed_Grackle\\Boat_Tailed_Grackle_0068_33387.jpg",
+      "mean_similarity": 0.9792152000000001,
+      "rank": 21,
+      "source": "synthesized",
+      "weight": 1.0,
+      "mean_similarity_to_fewshot_backbone": 0.979215
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\030.Fish_Crow\\Fish_Crow_0022_26062.jpg",
+      "mean_similarity": 0.9792152000000001,
+      "rank": 22,
+      "source": "synthesized",
+      "weight": 1.0,
+      "mean_similarity_to_fewshot_backbone": 0.979215
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\027.Shiny_Cowbird\\Shiny_Cowbird_0083_796834.jpg",
+      "mean_similarity": 0.9792152000000001,
+      "rank": 23,
+      "source": "synthesized",
+      "weight": 1.0,
+      "mean_similarity_to_fewshot_backbone": 0.979215
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\029.American_Crow\\American_Crow_0047_25397.jpg",
+      "mean_similarity": 0.9792152000000001,
+      "rank": 24,
+      "source": "synthesized",
+      "weight": 1.0,
+      "mean_similarity_to_fewshot_backbone": 0.979215
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\030.Fish_Crow\\Fish_Crow_0058_25999.jpg",
+      "mean_similarity": 0.9792152000000001,
+      "rank": 25,
+      "source": "synthesized",
+      "weight": 1.0,
+      "mean_similarity_to_fewshot_backbone": 0.979215
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\049.Boat_tailed_Grackle\\Boat_Tailed_Grackle_0041_33396.jpg",
+      "mean_similarity": 0.9792152000000001,
+      "rank": 26,
+      "source": "synthesized",
+      "weight": 1.0,
+      "mean_similarity_to_fewshot_backbone": 0.979215
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\004.Groove_billed_Ani\\Groove_Billed_Ani_0071_1559.jpg",
+      "mean_similarity": 0.9792152000000001,
+      "rank": 27,
+      "source": "synthesized",
+      "weight": 1.0,
+      "mean_similarity_to_fewshot_backbone": 0.979215
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\030.Fish_Crow\\Fish_Crow_0005_25912.jpg",
+      "mean_similarity": 0.9792152000000001,
+      "rank": 28,
+      "source": "synthesized",
+      "weight": 1.0,
+      "mean_similarity_to_fewshot_backbone": 0.979215
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\029.American_Crow\\American_Crow_0119_25610.jpg",
+      "mean_similarity": 0.9792151000000001,
+      "rank": 29,
+      "source": "synthesized",
+      "weight": 1.0,
+      "mean_similarity_to_fewshot_backbone": 0.979215
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\049.Boat_tailed_Grackle\\Boat_Tailed_Grackle_0028_33777.jpg",
+      "mean_similarity": 0.9792151000000001,
+      "rank": 30,
+      "source": "synthesized",
+      "weight": 1.0,
+      "mean_similarity_to_fewshot_backbone": 0.979215
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\011.Rusty_Blackbird\\Rusty_Blackbird_0122_6736.jpg",
+      "mean_similarity": 0.9792151000000001,
+      "rank": 31,
+      "source": "synthesized",
+      "weight": 1.0,
+      "mean_similarity_to_fewshot_backbone": 0.979215
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\029.American_Crow\\American_Crow_0003_25130.jpg",
+      "mean_similarity": 0.979215,
+      "rank": 32,
+      "source": "synthesized",
+      "weight": 1.0,
+      "mean_similarity_to_fewshot_backbone": 0.979215
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\004.Groove_billed_Ani\\Groove_Billed_Ani_0006_1763.jpg",
+      "mean_similarity": 0.979215,
+      "rank": 33,
+      "source": "synthesized",
+      "weight": 1.0,
+      "mean_similarity_to_fewshot_backbone": 0.979215
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\030.Fish_Crow\\Fish_Crow_0068_25859.jpg",
+      "mean_similarity": 0.979215,
+      "rank": 34,
+      "source": "synthesized",
+      "weight": 1.0,
+      "mean_similarity_to_fewshot_backbone": 0.979215
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\004.Groove_billed_Ani\\Groove_Billed_Ani_0012_1784.jpg",
+      "mean_similarity": 0.979215,
+      "rank": 35,
+      "source": "synthesized",
+      "weight": 1.0,
+      "mean_similarity_to_fewshot_backbone": 0.979215
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\004.Groove_billed_Ani\\Groove_Billed_Ani_0055_1501.jpg",
+      "mean_similarity": 0.979215,
+      "rank": 36,
+      "source": "synthesized",
+      "weight": 1.0,
+      "mean_similarity_to_fewshot_backbone": 0.979215
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\009.Brewer_Blackbird\\Brewer_Blackbird_0030_2268.jpg",
+      "mean_similarity": 0.979215,
+      "rank": 37,
+      "source": "synthesized",
+      "weight": 1.0,
+      "mean_similarity_to_fewshot_backbone": 0.979215
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\004.Groove_billed_Ani\\Groove_Billed_Ani_0019_1585.jpg",
+      "mean_similarity": 0.979215,
+      "rank": 38,
+      "source": "synthesized",
+      "weight": 1.0,
+      "mean_similarity_to_fewshot_backbone": 0.979215
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\004.Groove_billed_Ani\\Groove_Billed_Ani_0065_1502.jpg",
+      "mean_similarity": 0.979215,
+      "rank": 39,
+      "source": "synthesized",
+      "weight": 1.0,
+      "mean_similarity_to_fewshot_backbone": 0.979215
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\011.Rusty_Blackbird\\Rusty_Blackbird_0001_6548.jpg",
+      "mean_similarity": 0.979215,
+      "rank": 40,
+      "source": "synthesized",
+      "weight": 1.0,
+      "mean_similarity_to_fewshot_backbone": 0.979215
+    }
+  ],
+  "debug": {
+    "total_candidates": 165,
+    "after_voting": 165,
+    "after_dedup": 30,
+    "dedup_mode": "backbone",
+    "top_segments": [
+      {
+        "class": "049.Boat_tailed_Grackle",
+        "seg": 3,
+        "hybrid": 1.3525,
+        "magnitude": 9.7922,
+        "borda": 481.0
+      },
+      {
+        "class": "049.Boat_tailed_Grackle",
+        "seg": 2,
+        "hybrid": 1.192,
+        "magnitude": 9.7922,
+        "borda": 464.0
+      },
+      {
+        "class": "030.Fish_Crow",
+        "seg": 0,
+        "hybrid": 1.17,
+        "magnitude": 9.7922,
+        "borda": 457.0
+      },
+      {
+        "class": "027.Shiny_Cowbird",
+        "seg": 1,
+        "hybrid": 0.8556,
+        "magnitude": 9.7922,
+        "borda": 391.0
+      },
+      {
+        "class": "029.American_Crow",
+        "seg": 4,
+        "hybrid": 0.8242,
+        "magnitude": 9.7922,
+        "borda": 381.0
+      },
+      {
+        "class": "004.Groove_billed_Ani",
+        "seg": 0,
+        "hybrid": 0.7803,
+        "magnitude": 9.7922,
+        "borda": 367.0
+      },
+      {
+        "class": "029.American_Crow",
+        "seg": 1,
+        "hybrid": 0.7202,
+        "magnitude": 9.7922,
+        "borda": 382.0
+      },
+      {
+        "class": "029.American_Crow",
+        "seg": 0,
+        "hybrid": 0.6951,
+        "magnitude": 9.7922,
+        "borda": 374.0
+      },
+      {
+        "class": "030.Fish_Crow",
+        "seg": 3,
+        "hybrid": 0.6826,
+        "magnitude": 9.7922,
+        "borda": 370.0
+      },
+      {
+        "class": "049.Boat_tailed_Grackle",
+        "seg": 0,
+        "hybrid": 0.6763,
+        "magnitude": 9.7922,
+        "borda": 368.0
+      }
+    ]
+  }
+}

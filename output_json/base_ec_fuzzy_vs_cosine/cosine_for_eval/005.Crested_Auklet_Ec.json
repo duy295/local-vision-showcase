@@ -1,0 +1,109 @@
+{
+  "class_name": "005.Crested_Auklet",
+  "class_idx": 4,
+  "num_images_in_class": 30,
+  "ec_size_requested": 20,
+  "ec_size_actual": 20,
+  "Ec": [
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\005.Crested_Auklet\\Crested_Auklet_0010_794907.jpg",
+      "mean_similarity": 0.9574294090270996,
+      "rank": 1
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\005.Crested_Auklet\\Crested_Auklet_0076_785252.jpg",
+      "mean_similarity": 0.9557521343231201,
+      "rank": 2
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\005.Crested_Auklet\\Crested_Auklet_0030_794937.jpg",
+      "mean_similarity": 0.9557376503944397,
+      "rank": 3
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\005.Crested_Auklet\\Crested_Auklet_0019_794925.jpg",
+      "mean_similarity": 0.9556313753128052,
+      "rank": 4
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\005.Crested_Auklet\\Crested_Auklet_0005_794922.jpg",
+      "mean_similarity": 0.9545095562934875,
+      "rank": 5
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\005.Crested_Auklet\\Crested_Auklet_0072_785260.jpg",
+      "mean_similarity": 0.9530596137046814,
+      "rank": 6
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\005.Crested_Auklet\\Crested_Auklet_0001_794941.jpg",
+      "mean_similarity": 0.9527193307876587,
+      "rank": 7
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\005.Crested_Auklet\\Crested_Auklet_0040_794912.jpg",
+      "mean_similarity": 0.951623797416687,
+      "rank": 8
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\005.Crested_Auklet\\Crested_Auklet_0047_794918.jpg",
+      "mean_similarity": 0.9514694809913635,
+      "rank": 9
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\005.Crested_Auklet\\Crested_Auklet_0062_794968.jpg",
+      "mean_similarity": 0.9509857296943665,
+      "rank": 10
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\005.Crested_Auklet\\Crested_Auklet_0039_794944.jpg",
+      "mean_similarity": 0.9508388042449951,
+      "rank": 11
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\005.Crested_Auklet\\Crested_Auklet_0069_785258.jpg",
+      "mean_similarity": 0.9505045413970947,
+      "rank": 12
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\005.Crested_Auklet\\Crested_Auklet_0066_785251.jpg",
+      "mean_similarity": 0.9503752589225769,
+      "rank": 13
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\005.Crested_Auklet\\Crested_Auklet_0045_794940.jpg",
+      "mean_similarity": 0.9498928785324097,
+      "rank": 14
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\005.Crested_Auklet\\Crested_Auklet_0063_794901.jpg",
+      "mean_similarity": 0.9492591023445129,
+      "rank": 15
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\005.Crested_Auklet\\Crested_Auklet_0073_785248.jpg",
+      "mean_similarity": 0.9483962059020996,
+      "rank": 16
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\005.Crested_Auklet\\Crested_Auklet_0067_785249.jpg",
+      "mean_similarity": 0.9480671286582947,
+      "rank": 17
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\005.Crested_Auklet\\Crested_Auklet_0061_794904.jpg",
+      "mean_similarity": 0.9479368925094604,
+      "rank": 18
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\005.Crested_Auklet\\Crested_Auklet_0029_1824.jpg",
+      "mean_similarity": 0.9475951790809631,
+      "rank": 19
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\005.Crested_Auklet\\Crested_Auklet_0057_794932.jpg",
+      "mean_similarity": 0.9444898366928101,
+      "rank": 20
+    }
+  ]
+}

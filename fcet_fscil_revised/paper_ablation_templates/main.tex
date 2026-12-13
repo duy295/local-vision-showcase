@@ -1,0 +1,77 @@
+\documentclass[10pt,a4paper]{article}
+\usepackage[margin=22mm]{geometry}
+\usepackage{booktabs}
+\usepackage{amsmath}
+\newcommand{\pending}{\textemdash}
+\newcommand{\avgacc}{A_{\mathrm{avg}}}
+\newcommand{\finalacc}{A_T}
+\newcommand{\baseacc}{A_T^{\mathrm{base}}}
+\newcommand{\novelacc}{A_T^{\mathrm{novel}}}
+\title{FCET-FSCIL: Ablation Tables for the Revised Manuscript}
+\author{}
+\date{}
+\begin{document}
+\maketitle
+
+\noindent\textbf{Working templates, not experimental results.}
+Every dash marks an unmeasured result.
+Use the same split, feature-extractor policy, five-shot support draws,
+query manifest, and seed list within each comparison. State the actual
+dataset and number of seeds when replacing each caption.
+Report accuracy in percent and PD in percentage points.
+Select hyperparameters on eligible validation data.
+
+\section{Independent component ablations}
+\input{tables/components.tex}
+
+\section{Fuzzy scorer and loss}
+\input{tables/frl.tex}
+
+\section{Refinement and generalization}
+\input{tables/refiners.tex}
+
+\section{External priors}
+\input{tables/priors.tex}
+
+\section{Exemplar budgets}
+Sweep the base exemplar cap over 5, 15 and 30, and the donor cap
+over 5, 15 and 25 with five fixed support images. Report the realized
+donor counts. Compare fuzzy and random selection at the same base cap.
+
+\paragraph{Retention.}
+Plot all-class, base-class, and novel-class accuracy over incremental
+sessions. Base and novel subset accuracy must both use prediction over
+all seen classes, not a subset-restricted label space.
+Report $A_0$, $\finalacc$, $\avgacc$, and
+$\mathrm{PD}=A_0-\finalacc$ together.
+A smaller PD alone does not establish better absolute accuracy or
+less base-class forgetting.
+
+\paragraph{Pair balance.}
+Report positive/negative pair counts, sampling ratio, per-group loss
+reduction, and weighting. A balance ablation is useful when attributing
+stability to weighting; adding a new coefficient is a separate design
+decision, not an automatic requirement.
+
+\paragraph{Candidate diagnostics.}
+Report candidate recall and accuracy conditional on the true class being
+in the candidate set. The candidate list must not depend on the query
+ground-truth label.
+
+\section{Storage limitation}
+FCET retains multiple exemplars per class. The storage required for their
+images or cached features can grow with the number of seen classes and
+the exemplar budget. The realized overhead depends on the selected
+exemplars and how they are cached.
+
+\paragraph{Reusing the tables.}
+Copy the required table blocks into the manuscript or include the files
+with \verb|\input|. Define \verb|\pending|, \verb|\avgacc|,
+\verb|\finalacc|, \verb|\baseacc|, and \verb|\novelacc| in its preamble,
+or replace those macros by their definitions. Load \verb|booktabs| and
+\verb|amsmath|. For a two-column manuscript use \verb|table*| when a
+table does not fit at a readable font size. These captions contain
+working notes that must be replaced by the actual experimental settings
+before submission.
+
+\end{document}

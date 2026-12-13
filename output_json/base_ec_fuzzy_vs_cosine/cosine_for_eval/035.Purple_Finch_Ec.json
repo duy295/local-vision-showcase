@@ -1,0 +1,109 @@
+{
+  "class_name": "035.Purple_Finch",
+  "class_idx": 34,
+  "num_images_in_class": 30,
+  "ec_size_requested": 20,
+  "ec_size_actual": 20,
+  "Ec": [
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\035.Purple_Finch\\Purple_Finch_0113_27547.jpg",
+      "mean_similarity": 0.9612991809844971,
+      "rank": 1
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\035.Purple_Finch\\Purple_Finch_0074_28101.jpg",
+      "mean_similarity": 0.960432231426239,
+      "rank": 2
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\035.Purple_Finch\\Purple_Finch_0032_27305.jpg",
+      "mean_similarity": 0.9604180455207825,
+      "rank": 3
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\035.Purple_Finch\\Purple_Finch_0036_27641.jpg",
+      "mean_similarity": 0.9588830471038818,
+      "rank": 4
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\035.Purple_Finch\\Purple_Finch_0005_27512.jpg",
+      "mean_similarity": 0.9582247138023376,
+      "rank": 5
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\035.Purple_Finch\\Purple_Finch_0081_27913.jpg",
+      "mean_similarity": 0.9576809406280518,
+      "rank": 6
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\035.Purple_Finch\\Purple_Finch_0104_28088.jpg",
+      "mean_similarity": 0.9574763774871826,
+      "rank": 7
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\035.Purple_Finch\\Purple_Finch_0092_27264.jpg",
+      "mean_similarity": 0.957064151763916,
+      "rank": 8
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\035.Purple_Finch\\Purple_Finch_0071_27443.jpg",
+      "mean_similarity": 0.9569112658500671,
+      "rank": 9
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\035.Purple_Finch\\Purple_Finch_0082_27639.jpg",
+      "mean_similarity": 0.9567298293113708,
+      "rank": 10
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\035.Purple_Finch\\Purple_Finch_0013_27506.jpg",
+      "mean_similarity": 0.9566646814346313,
+      "rank": 11
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\035.Purple_Finch\\Purple_Finch_0102_27308.jpg",
+      "mean_similarity": 0.95503169298172,
+      "rank": 12
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\035.Purple_Finch\\Purple_Finch_0053_27543.jpg",
+      "mean_similarity": 0.9540298581123352,
+      "rank": 13
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\035.Purple_Finch\\Purple_Finch_0108_28143.jpg",
+      "mean_similarity": 0.9535683989524841,
+      "rank": 14
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\035.Purple_Finch\\Purple_Finch_0134_27526.jpg",
+      "mean_similarity": 0.9524585604667664,
+      "rank": 15
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\035.Purple_Finch\\Purple_Finch_0094_27323.jpg",
+      "mean_similarity": 0.9518065452575684,
+      "rank": 16
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\035.Purple_Finch\\Purple_Finch_0111_27293.jpg",
+      "mean_similarity": 0.9499069452285767,
+      "rank": 17
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\035.Purple_Finch\\Purple_Finch_0025_28174.jpg",
+      "mean_similarity": 0.9494885802268982,
+      "rank": 18
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\035.Purple_Finch\\Purple_Finch_0048_27670.jpg",
+      "mean_similarity": 0.9493383169174194,
+      "rank": 19
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\035.Purple_Finch\\Purple_Finch_0088_28076.jpg",
+      "mean_similarity": 0.9480972290039062,
+      "rank": 20
+    }
+  ]
+}

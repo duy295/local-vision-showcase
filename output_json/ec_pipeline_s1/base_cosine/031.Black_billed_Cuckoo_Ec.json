@@ -1,0 +1,159 @@
+{
+  "class_name": "031.Black_billed_Cuckoo",
+  "class_idx": 30,
+  "num_images_in_class": 30,
+  "ec_size_requested": 30,
+  "ec_size_actual": 30,
+  "Ec": [
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\031.Black_billed_Cuckoo\\Black_Billed_Cuckoo_0047_26176.jpg",
+      "mean_similarity": 0.934953510761261,
+      "rank": 1
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\031.Black_billed_Cuckoo\\Black_Billed_Cuckoo_0092_795313.jpg",
+      "mean_similarity": 0.9340568780899048,
+      "rank": 2
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\031.Black_billed_Cuckoo\\Black_Billed_Cuckoo_0028_26165.jpg",
+      "mean_similarity": 0.9335886836051941,
+      "rank": 3
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\031.Black_billed_Cuckoo\\Black_Billed_Cuckoo_0096_26204.jpg",
+      "mean_similarity": 0.9334073662757874,
+      "rank": 4
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\031.Black_billed_Cuckoo\\Black_Billed_Cuckoo_0077_26222.jpg",
+      "mean_similarity": 0.932935357093811,
+      "rank": 5
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\031.Black_billed_Cuckoo\\Black_Billed_Cuckoo_0088_26217.jpg",
+      "mean_similarity": 0.9325965046882629,
+      "rank": 6
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\031.Black_billed_Cuckoo\\Black_Billed_Cuckoo_0062_795309.jpg",
+      "mean_similarity": 0.9303049445152283,
+      "rank": 7
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\031.Black_billed_Cuckoo\\Black_Billed_Cuckoo_0075_795298.jpg",
+      "mean_similarity": 0.9295353293418884,
+      "rank": 8
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\031.Black_billed_Cuckoo\\Black_Billed_Cuckoo_0055_26223.jpg",
+      "mean_similarity": 0.9293125867843628,
+      "rank": 9
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\031.Black_billed_Cuckoo\\Black_Billed_Cuckoo_0093_795316.jpg",
+      "mean_similarity": 0.9290259480476379,
+      "rank": 10
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\031.Black_billed_Cuckoo\\Black_Billed_Cuckoo_0058_795292.jpg",
+      "mean_similarity": 0.9280734658241272,
+      "rank": 11
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\031.Black_billed_Cuckoo\\Black_Billed_Cuckoo_0090_26311.jpg",
+      "mean_similarity": 0.9280096292495728,
+      "rank": 12
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\031.Black_billed_Cuckoo\\Black_Billed_Cuckoo_0031_26318.jpg",
+      "mean_similarity": 0.9278824925422668,
+      "rank": 13
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\031.Black_billed_Cuckoo\\Black_Billed_Cuckoo_0069_795326.jpg",
+      "mean_similarity": 0.9271982312202454,
+      "rank": 14
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\031.Black_billed_Cuckoo\\Black_Billed_Cuckoo_0005_26161.jpg",
+      "mean_similarity": 0.9263462424278259,
+      "rank": 15
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\031.Black_billed_Cuckoo\\Black_Billed_Cuckoo_0061_795327.jpg",
+      "mean_similarity": 0.9261820316314697,
+      "rank": 16
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\031.Black_billed_Cuckoo\\Black_Billed_Cuckoo_0084_26175.jpg",
+      "mean_similarity": 0.9229410290718079,
+      "rank": 17
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\031.Black_billed_Cuckoo\\Black_Billed_Cuckoo_0054_26313.jpg",
+      "mean_similarity": 0.9224145412445068,
+      "rank": 18
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\031.Black_billed_Cuckoo\\Black_Billed_Cuckoo_0070_795310.jpg",
+      "mean_similarity": 0.9220779538154602,
+      "rank": 19
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\031.Black_billed_Cuckoo\\Black_Billed_Cuckoo_0001_26242.jpg",
+      "mean_similarity": 0.9190075397491455,
+      "rank": 20
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\031.Black_billed_Cuckoo\\Black_Billed_Cuckoo_0066_26303.jpg",
+      "mean_similarity": 0.9170931577682495,
+      "rank": 21
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\031.Black_billed_Cuckoo\\Black_Billed_Cuckoo_0057_795323.jpg",
+      "mean_similarity": 0.9146484732627869,
+      "rank": 22
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\031.Black_billed_Cuckoo\\Black_Billed_Cuckoo_0087_795300.jpg",
+      "mean_similarity": 0.9128358960151672,
+      "rank": 23
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\031.Black_billed_Cuckoo\\Black_Billed_Cuckoo_0086_26188.jpg",
+      "mean_similarity": 0.9127587676048279,
+      "rank": 24
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\031.Black_billed_Cuckoo\\Black_Billed_Cuckoo_0074_795286.jpg",
+      "mean_similarity": 0.9082664847373962,
+      "rank": 25
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\031.Black_billed_Cuckoo\\Black_Billed_Cuckoo_0082_26241.jpg",
+      "mean_similarity": 0.9051876068115234,
+      "rank": 26
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\031.Black_billed_Cuckoo\\Black_Billed_Cuckoo_0053_795321.jpg",
+      "mean_similarity": 0.9022841453552246,
+      "rank": 27
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\031.Black_billed_Cuckoo\\Black_Billed_Cuckoo_0079_26180.jpg",
+      "mean_similarity": 0.8952980041503906,
+      "rank": 28
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\031.Black_billed_Cuckoo\\Black_Billed_Cuckoo_0019_795329.jpg",
+      "mean_similarity": 0.8936132192611694,
+      "rank": 29
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\031.Black_billed_Cuckoo\\Black_Billed_Cuckoo_0081_26209.jpg",
+      "mean_similarity": 0.8414819240570068,
+      "rank": 30
+    }
+  ]
+}

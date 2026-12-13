@@ -1,0 +1,13 @@
+{
+  "status": "blocked_protocol_checkpoint",
+  "dataset": "imagenetr",
+  "source_defaults": {"scorer_train_epochs": 80, "scorer_train_batch_size": 1024, "alpha": 0.05, "alpha_soft": 0.2, "beta": 0.9, "candidate_pool_k": 12},
+  "clip_embedding_folder_found": "my_fscil_data/output_json/output_json/ImageNetR",
+  "official_protocol_file": null,
+  "fixed_support_manifest": null,
+  "backbone_checkpoint": null,
+  "relation_checkpoint": null,
+  "combiner_checkpoint": null,
+  "refiner_checkpoint": null,
+  "session_class_map": null
+}

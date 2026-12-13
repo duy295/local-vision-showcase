@@ -1,0 +1,109 @@
+{
+  "class_name": "081.Pied_Kingfisher",
+  "class_idx": 80,
+  "num_images_in_class": 30,
+  "ec_size_requested": 20,
+  "ec_size_actual": 20,
+  "Ec": [
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\081.Pied_Kingfisher\\Pied_Kingfisher_0109_72082.jpg",
+      "mean_similarity": 0.9713690876960754,
+      "rank": 1
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\081.Pied_Kingfisher\\Pied_Kingfisher_0073_72508.jpg",
+      "mean_similarity": 0.9707188010215759,
+      "rank": 2
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\081.Pied_Kingfisher\\Pied_Kingfisher_0075_72581.jpg",
+      "mean_similarity": 0.9706224799156189,
+      "rank": 3
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\081.Pied_Kingfisher\\Pied_Kingfisher_0017_72316.jpg",
+      "mean_similarity": 0.9701148867607117,
+      "rank": 4
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\081.Pied_Kingfisher\\Pied_Kingfisher_0046_72156.jpg",
+      "mean_similarity": 0.9682097434997559,
+      "rank": 5
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\081.Pied_Kingfisher\\Pied_Kingfisher_0071_72576.jpg",
+      "mean_similarity": 0.9677683115005493,
+      "rank": 6
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\081.Pied_Kingfisher\\Pied_Kingfisher_0093_72465.jpg",
+      "mean_similarity": 0.9671234488487244,
+      "rank": 7
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\081.Pied_Kingfisher\\Pied_Kingfisher_0029_72440.jpg",
+      "mean_similarity": 0.9670351147651672,
+      "rank": 8
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\081.Pied_Kingfisher\\Pied_Kingfisher_0011_72143.jpg",
+      "mean_similarity": 0.9666508436203003,
+      "rank": 9
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\081.Pied_Kingfisher\\Pied_Kingfisher_0121_72378.jpg",
+      "mean_similarity": 0.9664103388786316,
+      "rank": 10
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\081.Pied_Kingfisher\\Pied_Kingfisher_0106_71404.jpg",
+      "mean_similarity": 0.9661528468132019,
+      "rank": 11
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\081.Pied_Kingfisher\\Pied_Kingfisher_0128_72775.jpg",
+      "mean_similarity": 0.966003954410553,
+      "rank": 12
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\081.Pied_Kingfisher\\Pied_Kingfisher_0007_72438.jpg",
+      "mean_similarity": 0.965908944606781,
+      "rank": 13
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\081.Pied_Kingfisher\\Pied_Kingfisher_0014_72119.jpg",
+      "mean_similarity": 0.9656126499176025,
+      "rank": 14
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\081.Pied_Kingfisher\\Pied_Kingfisher_0019_72659.jpg",
+      "mean_similarity": 0.964350700378418,
+      "rank": 15
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\081.Pied_Kingfisher\\Pied_Kingfisher_0061_72193.jpg",
+      "mean_similarity": 0.9635388851165771,
+      "rank": 16
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\081.Pied_Kingfisher\\Pied_Kingfisher_0080_72199.jpg",
+      "mean_similarity": 0.9634484052658081,
+      "rank": 17
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\081.Pied_Kingfisher\\Pied_Kingfisher_0062_72379.jpg",
+      "mean_similarity": 0.9621798396110535,
+      "rank": 18
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\081.Pied_Kingfisher\\Pied_Kingfisher_0074_71830.jpg",
+      "mean_similarity": 0.9621455669403076,
+      "rank": 19
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\081.Pied_Kingfisher\\Pied_Kingfisher_0026_71875.jpg",
+      "mean_similarity": 0.9616745114326477,
+      "rank": 20
+    }
+  ]
+}

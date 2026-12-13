@@ -1,0 +1,5 @@
+run_id,session_id,owner_class_id,source_class_id,exemplar_id,source_session,is_transferred,feature_reference,retrieval_source,retrieval_score,fuzzy_agreement,selection_rank,threshold,selection_method
+smoke_E10_cub_subset,0,0,0,E:\DATASET-FSCIL\CUB_200_2011\building model\train\001.Black_footed_Albatross\Black_Footed_Albatross_0007_796138.jpg,unknown,False,,,,,1,,random
+smoke_E10_cub_subset,0,0,0,E:\DATASET-FSCIL\CUB_200_2011\building model\train\001.Black_footed_Albatross\Black_Footed_Albatross_0014_89.jpg,unknown,False,,,,,2,,random
+smoke_E10_cub_subset,0,1,1,E:\DATASET-FSCIL\CUB_200_2011\building model\train\002.Laysan_Albatross\Laysan_Albatross_0003_1033.jpg,unknown,False,,,,,1,,random
+smoke_E10_cub_subset,0,1,1,E:\DATASET-FSCIL\CUB_200_2011\building model\train\002.Laysan_Albatross\Laysan_Albatross_0005_565.jpg,unknown,False,,,,,2,,random

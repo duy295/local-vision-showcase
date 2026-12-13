@@ -1,0 +1,159 @@
+{
+  "class_name": "082.Ringed_Kingfisher",
+  "class_idx": 81,
+  "num_images_in_class": 30,
+  "ec_size_requested": 30,
+  "ec_size_actual": 30,
+  "Ec": [
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\082.Ringed_Kingfisher\\Ringed_Kingfisher_0011_72982.jpg",
+      "mean_similarity": 0.9560934901237488,
+      "rank": 1
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\082.Ringed_Kingfisher\\Ringed_Kingfisher_0098_73110.jpg",
+      "mean_similarity": 0.9541704058647156,
+      "rank": 2
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\082.Ringed_Kingfisher\\Ringed_Kingfisher_0014_72798.jpg",
+      "mean_similarity": 0.9541282653808594,
+      "rank": 3
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\082.Ringed_Kingfisher\\Ringed_Kingfisher_0050_73002.jpg",
+      "mean_similarity": 0.9520753026008606,
+      "rank": 4
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\082.Ringed_Kingfisher\\Ringed_Kingfisher_0028_73018.jpg",
+      "mean_similarity": 0.9520677924156189,
+      "rank": 5
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\082.Ringed_Kingfisher\\Ringed_Kingfisher_0021_72848.jpg",
+      "mean_similarity": 0.9520551562309265,
+      "rank": 6
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\082.Ringed_Kingfisher\\Ringed_Kingfisher_0015_72835.jpg",
+      "mean_similarity": 0.951400637626648,
+      "rank": 7
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\082.Ringed_Kingfisher\\Ringed_Kingfisher_0004_72966.jpg",
+      "mean_similarity": 0.9503759741783142,
+      "rank": 8
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\082.Ringed_Kingfisher\\Ringed_Kingfisher_0103_72894.jpg",
+      "mean_similarity": 0.9493390321731567,
+      "rank": 9
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\082.Ringed_Kingfisher\\Ringed_Kingfisher_0082_72955.jpg",
+      "mean_similarity": 0.9492884874343872,
+      "rank": 10
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\082.Ringed_Kingfisher\\Ringed_Kingfisher_0024_73178.jpg",
+      "mean_similarity": 0.9487259984016418,
+      "rank": 11
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\082.Ringed_Kingfisher\\Ringed_Kingfisher_0076_73095.jpg",
+      "mean_similarity": 0.9484948515892029,
+      "rank": 12
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\082.Ringed_Kingfisher\\Ringed_Kingfisher_0056_72863.jpg",
+      "mean_similarity": 0.9482278227806091,
+      "rank": 13
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\082.Ringed_Kingfisher\\Ringed_Kingfisher_0027_72948.jpg",
+      "mean_similarity": 0.9468890428543091,
+      "rank": 14
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\082.Ringed_Kingfisher\\Ringed_Kingfisher_0094_72998.jpg",
+      "mean_similarity": 0.9415707588195801,
+      "rank": 15
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\082.Ringed_Kingfisher\\Ringed_Kingfisher_0044_72976.jpg",
+      "mean_similarity": 0.940552294254303,
+      "rank": 16
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\082.Ringed_Kingfisher\\Ringed_Kingfisher_0041_72853.jpg",
+      "mean_similarity": 0.939138650894165,
+      "rank": 17
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\082.Ringed_Kingfisher\\Ringed_Kingfisher_0026_72867.jpg",
+      "mean_similarity": 0.9389805197715759,
+      "rank": 18
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\082.Ringed_Kingfisher\\Ringed_Kingfisher_0017_73145.jpg",
+      "mean_similarity": 0.9385808706283569,
+      "rank": 19
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\082.Ringed_Kingfisher\\Ringed_Kingfisher_0052_72871.jpg",
+      "mean_similarity": 0.9385554194450378,
+      "rank": 20
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\082.Ringed_Kingfisher\\Ringed_Kingfisher_0071_72958.jpg",
+      "mean_similarity": 0.9377695918083191,
+      "rank": 21
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\082.Ringed_Kingfisher\\Ringed_Kingfisher_0039_71052.jpg",
+      "mean_similarity": 0.9373328685760498,
+      "rank": 22
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\082.Ringed_Kingfisher\\Ringed_Kingfisher_0057_72812.jpg",
+      "mean_similarity": 0.9321907758712769,
+      "rank": 23
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\082.Ringed_Kingfisher\\Ringed_Kingfisher_0108_73169.jpg",
+      "mean_similarity": 0.9290568828582764,
+      "rank": 24
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\082.Ringed_Kingfisher\\Ringed_Kingfisher_0008_72943.jpg",
+      "mean_similarity": 0.9274065494537354,
+      "rank": 25
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\082.Ringed_Kingfisher\\Ringed_Kingfisher_0029_73165.jpg",
+      "mean_similarity": 0.9250870943069458,
+      "rank": 26
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\082.Ringed_Kingfisher\\Ringed_Kingfisher_0016_73029.jpg",
+      "mean_similarity": 0.9241265058517456,
+      "rank": 27
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\082.Ringed_Kingfisher\\Ringed_Kingfisher_0053_72875.jpg",
+      "mean_similarity": 0.9231412410736084,
+      "rank": 28
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\082.Ringed_Kingfisher\\Ringed_Kingfisher_0042_72913.jpg",
+      "mean_similarity": 0.915479302406311,
+      "rank": 29
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\082.Ringed_Kingfisher\\Ringed_Kingfisher_0077_72872.jpg",
+      "mean_similarity": 0.9138050675392151,
+      "rank": 30
+    }
+  ]
+}

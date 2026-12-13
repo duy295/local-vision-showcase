@@ -1,0 +1,159 @@
+{
+  "class_name": "089.Hooded_Merganser",
+  "class_idx": 88,
+  "num_images_in_class": 30,
+  "ec_size_requested": 30,
+  "ec_size_actual": 30,
+  "Ec": [
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\089.Hooded_Merganser\\Hooded_Merganser_0070_79054.jpg",
+      "mean_similarity": 0.9592938423156738,
+      "rank": 1
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\089.Hooded_Merganser\\Hooded_Merganser_0061_796723.jpg",
+      "mean_similarity": 0.9586560726165771,
+      "rank": 2
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\089.Hooded_Merganser\\Hooded_Merganser_0090_796774.jpg",
+      "mean_similarity": 0.9580658674240112,
+      "rank": 3
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\089.Hooded_Merganser\\Hooded_Merganser_0084_78954.jpg",
+      "mean_similarity": 0.9578569531440735,
+      "rank": 4
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\089.Hooded_Merganser\\Hooded_Merganser_0049_79136.jpg",
+      "mean_similarity": 0.9577419757843018,
+      "rank": 5
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\089.Hooded_Merganser\\Hooded_Merganser_0059_79016.jpg",
+      "mean_similarity": 0.957123339176178,
+      "rank": 6
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\089.Hooded_Merganser\\Hooded_Merganser_0089_796740.jpg",
+      "mean_similarity": 0.9563432931900024,
+      "rank": 7
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\089.Hooded_Merganser\\Hooded_Merganser_0073_796726.jpg",
+      "mean_similarity": 0.955765962600708,
+      "rank": 8
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\089.Hooded_Merganser\\Hooded_Merganser_0021_796732.jpg",
+      "mean_similarity": 0.9548842310905457,
+      "rank": 9
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\089.Hooded_Merganser\\Hooded_Merganser_0023_796784.jpg",
+      "mean_similarity": 0.9538299441337585,
+      "rank": 10
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\089.Hooded_Merganser\\Hooded_Merganser_0083_796773.jpg",
+      "mean_similarity": 0.9536024928092957,
+      "rank": 11
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\089.Hooded_Merganser\\Hooded_Merganser_0079_796768.jpg",
+      "mean_similarity": 0.9534119963645935,
+      "rank": 12
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\089.Hooded_Merganser\\Hooded_Merganser_0032_79032.jpg",
+      "mean_similarity": 0.9528687596321106,
+      "rank": 13
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\089.Hooded_Merganser\\Hooded_Merganser_0053_796728.jpg",
+      "mean_similarity": 0.9503284096717834,
+      "rank": 14
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\089.Hooded_Merganser\\Hooded_Merganser_0013_796754.jpg",
+      "mean_similarity": 0.9498781561851501,
+      "rank": 15
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\089.Hooded_Merganser\\Hooded_Merganser_0040_78984.jpg",
+      "mean_similarity": 0.9496167302131653,
+      "rank": 16
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\089.Hooded_Merganser\\Hooded_Merganser_0011_796750.jpg",
+      "mean_similarity": 0.9493052959442139,
+      "rank": 17
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\089.Hooded_Merganser\\Hooded_Merganser_0058_796770.jpg",
+      "mean_similarity": 0.948764979839325,
+      "rank": 18
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\089.Hooded_Merganser\\Hooded_Merganser_0034_796762.jpg",
+      "mean_similarity": 0.9481144547462463,
+      "rank": 19
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\089.Hooded_Merganser\\Hooded_Merganser_0057_796742.jpg",
+      "mean_similarity": 0.9446175694465637,
+      "rank": 20
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\089.Hooded_Merganser\\Hooded_Merganser_0085_79146.jpg",
+      "mean_similarity": 0.9437614679336548,
+      "rank": 21
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\089.Hooded_Merganser\\Hooded_Merganser_0015_79132.jpg",
+      "mean_similarity": 0.9427863955497742,
+      "rank": 22
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\089.Hooded_Merganser\\Hooded_Merganser_0024_796779.jpg",
+      "mean_similarity": 0.9423045516014099,
+      "rank": 23
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\089.Hooded_Merganser\\Hooded_Merganser_0036_796771.jpg",
+      "mean_similarity": 0.940900444984436,
+      "rank": 24
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\089.Hooded_Merganser\\Hooded_Merganser_0066_796755.jpg",
+      "mean_similarity": 0.939710259437561,
+      "rank": 25
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\089.Hooded_Merganser\\Hooded_Merganser_0006_796778.jpg",
+      "mean_similarity": 0.932404637336731,
+      "rank": 26
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\089.Hooded_Merganser\\Hooded_Merganser_0078_78959.jpg",
+      "mean_similarity": 0.9306768774986267,
+      "rank": 27
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\089.Hooded_Merganser\\Hooded_Merganser_0093_79075.jpg",
+      "mean_similarity": 0.9305988550186157,
+      "rank": 28
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\089.Hooded_Merganser\\Hooded_Merganser_0014_796739.jpg",
+      "mean_similarity": 0.9304981231689453,
+      "rank": 29
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\089.Hooded_Merganser\\Hooded_Merganser_0075_78977.jpg",
+      "mean_similarity": 0.9195703864097595,
+      "rank": 30
+    }
+  ]
+}

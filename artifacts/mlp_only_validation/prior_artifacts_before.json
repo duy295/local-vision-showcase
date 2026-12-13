@@ -1,0 +1,198 @@
+{
+  "C:\\Users\\FPT SHOP\\CODING PROBLEM\\LLM via FSCIL\\artifacts\\model_modul_validation\\commands.json": {
+    "sha256": "d3388a22f1481d9727f10935f5f3539805eb1c8fd6e11d2dc050d21c4e0a1182",
+    "mtime_ns": 1795046371358639700
+  },
+  "C:\\Users\\FPT SHOP\\CODING PROBLEM\\LLM via FSCIL\\artifacts\\model_modul_validation\\fuzzy_synthesis_counts.json": {
+    "sha256": "9fabe019a00bbe6c369c03b096bfe88d79be6041a635b8a70e308a3e8d4459ee",
+    "mtime_ns": 1795046264091694900
+  },
+  "C:\\Users\\FPT SHOP\\CODING PROBLEM\\LLM via FSCIL\\artifacts\\model_modul_validation\\interruption.json": {
+    "sha256": "a214cee1de9ba4cf0e5f970419bfa6119a3d4e2957c3ac787e08413586dfb79f",
+    "mtime_ns": 1795046203070592800
+  },
+  "C:\\Users\\FPT SHOP\\CODING PROBLEM\\LLM via FSCIL\\artifacts\\model_modul_validation\\summary.json": {
+    "sha256": "74a4b4206d85dafec5a9620b022b007474144caba6fb16a01972f9dd64962828",
+    "mtime_ns": 1795046376623116900
+  },
+  "C:\\Users\\FPT SHOP\\CODING PROBLEM\\LLM via FSCIL\\artifacts\\model_modul_validation\\comparison\\kan.pth": {
+    "sha256": "91bb32d166d5f54795e0b29186ebd970087a2d98edd6415398c760eb8afd1fc4",
+    "mtime_ns": 1795046091052282900
+  },
+  "C:\\Users\\FPT SHOP\\CODING PROBLEM\\LLM via FSCIL\\artifacts\\model_modul_validation\\comparison\\mlp.pth": {
+    "sha256": "4a4451165161091f3c7e2da0123b56c6d97a6782373cc1b1e29c88803668f9af",
+    "mtime_ns": 1795046091285658400
+  },
+  "C:\\Users\\FPT SHOP\\CODING PROBLEM\\LLM via FSCIL\\artifacts\\model_modul_validation\\comparison\\test.json": {
+    "sha256": "160cb339872e3b7fff4339b737b9323fac2cdf1a92cfa8cda293202c7a4fcfd9",
+    "mtime_ns": 1795046104244603600
+  },
+  "C:\\Users\\FPT SHOP\\CODING PROBLEM\\LLM via FSCIL\\artifacts\\model_modul_validation\\comparison\\train_comparison.json": {
+    "sha256": "6d7832643f5ab1255069839a39101faa65bdc522e3f1db30ab15a29aea81bdca",
+    "mtime_ns": 1795046091357787000
+  },
+  "C:\\Users\\FPT SHOP\\CODING PROBLEM\\LLM via FSCIL\\artifacts\\model_modul_validation\\cosine\\test.json": {
+    "sha256": "2045589e53011990566ffce80c1a99a933e23a94ae2e7ca1ca148594439f8f8b",
+    "mtime_ns": 1795046225134451900
+  },
+  "C:\\Users\\FPT SHOP\\CODING PROBLEM\\LLM via FSCIL\\artifacts\\model_modul_validation\\cosine\\ec\\003.sooty_albatross_Ec.json": {
+    "sha256": "b2617f0c31036f25e8dc66420b971d3754bfb7794aea755b1548c77fc314cf66",
+    "mtime_ns": 1795046215061872700
+  },
+  "C:\\Users\\FPT SHOP\\CODING PROBLEM\\LLM via FSCIL\\artifacts\\model_modul_validation\\cosine\\ec\\004.groove_billed_ani_Ec.json": {
+    "sha256": "193fa1e4b2fc21d8368036423f149594c49de8ea0fba881cdbef112067227290",
+    "mtime_ns": 1795046215256170500
+  },
+  "C:\\Users\\FPT SHOP\\CODING PROBLEM\\LLM via FSCIL\\artifacts\\model_modul_validation\\cosine\\ec\\cosine_synthesis_summary.json": {
+    "sha256": "ec90e0cc2455f63884e80157828a339d24657b3d08d7717a8fe81e4f32c15c32",
+    "mtime_ns": 1795046215257170500
+  },
+  "C:\\Users\\FPT SHOP\\CODING PROBLEM\\LLM via FSCIL\\artifacts\\model_modul_validation\\fixtures\\novel.json": {
+    "sha256": "576bdab9cf7387f3f3ab92aa1fcc858a610c432dec3fcab2a728efdabc9a08c9",
+    "mtime_ns": 1795045977949973200
+  },
+  "C:\\Users\\FPT SHOP\\CODING PROBLEM\\LLM via FSCIL\\artifacts\\model_modul_validation\\fixtures\\novel_test.json": {
+    "sha256": "26ff11957bf3909955858f1bc1b92aa5d1018019eb66c66cbdc645e314de905e",
+    "mtime_ns": 1795045977950972100
+  },
+  "C:\\Users\\FPT SHOP\\CODING PROBLEM\\LLM via FSCIL\\artifacts\\model_modul_validation\\fixtures\\test.json": {
+    "sha256": "06a875e345548bae18dee3e1e8826264da68dc8715ea3e63f8eaddb69809648a",
+    "mtime_ns": 1795045977948973700
+  },
+  "C:\\Users\\FPT SHOP\\CODING PROBLEM\\LLM via FSCIL\\artifacts\\model_modul_validation\\fixtures\\test_unlabeled.json": {
+    "sha256": "96882bd4e9675328cba49ac0cfafa45bd94adf962a0af97be31dfb81f26a6b78",
+    "mtime_ns": 1795045977950972100
+  },
+  "C:\\Users\\FPT SHOP\\CODING PROBLEM\\LLM via FSCIL\\artifacts\\model_modul_validation\\fixtures\\train.json": {
+    "sha256": "fe24e22d29a8585df729f881b73484eb022c879cb5126f7fbb96de50b25238db",
+    "mtime_ns": 1795045977947947500
+  },
+  "C:\\Users\\FPT SHOP\\CODING PROBLEM\\LLM via FSCIL\\artifacts\\model_modul_validation\\fixtures\\base_ec\\001.Black_footed_Albatross_Ec.json": {
+    "sha256": "1413b6c86d268e7287a4768e6dd50477fd96a7dc578d75285baf142445c4f660",
+    "mtime_ns": 1795045977937740500
+  },
+  "C:\\Users\\FPT SHOP\\CODING PROBLEM\\LLM via FSCIL\\artifacts\\model_modul_validation\\fixtures\\base_ec\\002.Laysan_Albatross_Ec.json": {
+    "sha256": "65e14df667e6812028ebe45c599d8532ff624c47ef37a5887f3132b72ba4b34c",
+    "mtime_ns": 1795045977942145000
+  },
+  "C:\\Users\\FPT SHOP\\CODING PROBLEM\\LLM via FSCIL\\artifacts\\model_modul_validation\\fixtures\\kan_ec\\001.Black_footed_Albatross_Ec.json": {
+    "sha256": "eac9d4d80e459a7db35616fb57f10a3eeb1e85e42a259ef7dfef8eeae4a3cf6f",
+    "mtime_ns": 1795045977936741700
+  },
+  "C:\\Users\\FPT SHOP\\CODING PROBLEM\\LLM via FSCIL\\artifacts\\model_modul_validation\\fixtures\\kan_ec\\002.Laysan_Albatross_Ec.json": {
+    "sha256": "5677bf12cc27ea3416fb4f1db0892b935b413adab55f81af1844f93d7069364c",
+    "mtime_ns": 1795045977940147800
+  },
+  "C:\\Users\\FPT SHOP\\CODING PROBLEM\\LLM via FSCIL\\artifacts\\model_modul_validation\\fuzzy_ec\\003.sooty_albatross_Ec.json": {
+    "sha256": "058a019a89f87f7cf3bee54ecd728c18cc59ddda97158da03fdc73035cf189c3",
+    "mtime_ns": 1795046263851024900
+  },
+  "C:\\Users\\FPT SHOP\\CODING PROBLEM\\LLM via FSCIL\\artifacts\\model_modul_validation\\fuzzy_ec\\004.groove_billed_ani_Ec.json": {
+    "sha256": "4c4e9d99f1c907d18e5bbd78608239fcc9723dd12df23a74d563157b7a88dc03",
+    "mtime_ns": 1795046264089181600
+  },
+  "C:\\Users\\FPT SHOP\\CODING PROBLEM\\LLM via FSCIL\\artifacts\\model_modul_validation\\kan\\kan.pth": {
+    "sha256": "91bb32d166d5f54795e0b29186ebd970087a2d98edd6415398c760eb8afd1fc4",
+    "mtime_ns": 1795046053195508100
+  },
+  "C:\\Users\\FPT SHOP\\CODING PROBLEM\\LLM via FSCIL\\artifacts\\model_modul_validation\\kan\\test.json": {
+    "sha256": "9dacca78b3c761744453007a7a629e27dd4fe6cb3a4543211e67281a127c6c24",
+    "mtime_ns": 1795046066274897700
+  },
+  "C:\\Users\\FPT SHOP\\CODING PROBLEM\\LLM via FSCIL\\artifacts\\model_modul_validation\\kan\\train.json": {
+    "sha256": "602055641346b4a6151d75aa223d2473792278e4a047510843b014c3e12d3285",
+    "mtime_ns": 1795046053198093700
+  },
+  "C:\\Users\\FPT SHOP\\CODING PROBLEM\\LLM via FSCIL\\artifacts\\model_modul_validation\\kan\\unlabeled.json": {
+    "sha256": "5473961cd30f508b40a8735dc99b6ab829f7458df112c25fec2982f3592ae503",
+    "mtime_ns": 1795046078722996200
+  },
+  "C:\\Users\\FPT SHOP\\CODING PROBLEM\\LLM via FSCIL\\artifacts\\model_modul_validation\\logs\\comparison_test.log": {
+    "sha256": "2a4239d0d129a6f7ae81ecc70b189a9322228e7641596ac750419a4247eab13f",
+    "mtime_ns": 1795046104246006400
+  },
+  "C:\\Users\\FPT SHOP\\CODING PROBLEM\\LLM via FSCIL\\artifacts\\model_modul_validation\\logs\\comparison_train.log": {
+    "sha256": "6f2d08408b2c770e8a65418a396ac5021807b7b7b7e5035b70b6d7be42c6ea26",
+    "mtime_ns": 1795046091359786300
+  },
+  "C:\\Users\\FPT SHOP\\CODING PROBLEM\\LLM via FSCIL\\artifacts\\model_modul_validation\\logs\\cosine_synthesis.log": {
+    "sha256": "141e8fd49d6adf607a0f60a01fd3e646a52c5bdefbef744cd17e86e84667c027",
+    "mtime_ns": 1795046215258487500
+  },
+  "C:\\Users\\FPT SHOP\\CODING PROBLEM\\LLM via FSCIL\\artifacts\\model_modul_validation\\logs\\cosine_test.log": {
+    "sha256": "c5b7e919bbfee5198b62737369ace53711a7197025b04561c9bb6e06847570b0",
+    "mtime_ns": 1795046225135449300
+  },
+  "C:\\Users\\FPT SHOP\\CODING PROBLEM\\LLM via FSCIL\\artifacts\\model_modul_validation\\logs\\fuzzy_synthesis.log": {
+    "sha256": "de9913bc8c71c0e252051572198ddd92ab44abe47d612c6d3b5f506f5de57e40",
+    "mtime_ns": 1795046117535577500
+  },
+  "C:\\Users\\FPT SHOP\\CODING PROBLEM\\LLM via FSCIL\\artifacts\\model_modul_validation\\logs\\fuzzy_synthesis_verified.log": {
+    "sha256": "3a15cf5186d302f78576b589c73ad1f4beaa8632b14b20f0eede8c7763c951a4",
+    "mtime_ns": 1795046264092709100
+  },
+  "C:\\Users\\FPT SHOP\\CODING PROBLEM\\LLM via FSCIL\\artifacts\\model_modul_validation\\logs\\help_compare.log": {
+    "sha256": "6e30eb9362d152f54edfab12d9abcc98e3525af1c93c7fef37bd8df94b02556d",
+    "mtime_ns": 1795046004415715100
+  },
+  "C:\\Users\\FPT SHOP\\CODING PROBLEM\\LLM via FSCIL\\artifacts\\model_modul_validation\\logs\\help_Ec_generate.log": {
+    "sha256": "b30de5c37a55956d8ac5cad93c12b55dc9b7de1263b909c636f11c0b362e28ac",
+    "mtime_ns": 1795046038986793600
+  },
+  "C:\\Users\\FPT SHOP\\CODING PROBLEM\\LLM via FSCIL\\artifacts\\model_modul_validation\\logs\\help_Ec_synthesizer_cosine.log": {
+    "sha256": "e53ccb4dc452f7e7a7d58ced8ca8afc634a861d5c1daea25583604052292d353",
+    "mtime_ns": 1795046018925815600
+  },
+  "C:\\Users\\FPT SHOP\\CODING PROBLEM\\LLM via FSCIL\\artifacts\\model_modul_validation\\logs\\help_Kan-model.log": {
+    "sha256": "c509a042675b9afef0ed890a6b25da00f5c7e06a2985fec7760b034a091f8129",
+    "mtime_ns": 1795045997094474900
+  },
+  "C:\\Users\\FPT SHOP\\CODING PROBLEM\\LLM via FSCIL\\artifacts\\model_modul_validation\\logs\\help_plot_exemplars.log": {
+    "sha256": "6e9115cbd10dd28d2a928edf71d16f9e6d7ff8a3cef894787fd0f0a198597fcc",
+    "mtime_ns": 1795046012141018700
+  },
+  "C:\\Users\\FPT SHOP\\CODING PROBLEM\\LLM via FSCIL\\artifacts\\model_modul_validation\\logs\\help_predict_all.log": {
+    "sha256": "b3a73fa212fb22175e517485c587efdbedb472ca24f0393122c47ede58e462cd",
+    "mtime_ns": 1795046032341449500
+  },
+  "C:\\Users\\FPT SHOP\\CODING PROBLEM\\LLM via FSCIL\\artifacts\\model_modul_validation\\logs\\help_test_cosine.log": {
+    "sha256": "b9e65083c84862b750566ffc66c16e6e77dcc7239fcc645eb55bfe1685078c16",
+    "mtime_ns": 1795046025608758400
+  },
+  "C:\\Users\\FPT SHOP\\CODING PROBLEM\\LLM via FSCIL\\artifacts\\model_modul_validation\\logs\\kan_test.log": {
+    "sha256": "5fe5cf2e75d2f113f46432b2c5aebc4771066fe04945fac23eab88a26ebfbfdb",
+    "mtime_ns": 1795046066276916700
+  },
+  "C:\\Users\\FPT SHOP\\CODING PROBLEM\\LLM via FSCIL\\artifacts\\model_modul_validation\\logs\\kan_train.log": {
+    "sha256": "622d085c8f3c870c4eb557eb468b13a5cd0a73c7b79c4b6689041efa4be65036",
+    "mtime_ns": 1795046053200108700
+  },
+  "C:\\Users\\FPT SHOP\\CODING PROBLEM\\LLM via FSCIL\\artifacts\\model_modul_validation\\logs\\kan_unlabeled.log": {
+    "sha256": "80fa967be5bc7ca888c3985c44e9ea8067ea405110a2206a53b1aa94bf42ebd1",
+    "mtime_ns": 1795046078725023200
+  },
+  "C:\\Users\\FPT SHOP\\CODING PROBLEM\\LLM via FSCIL\\artifacts\\model_modul_validation\\logs\\tsne_fewshot_baseline.log": {
+    "sha256": "286045b89c85eb6a1d858a352b5175aa17020290fbee6a224ae34a400c6d93ff",
+    "mtime_ns": 1795046358531833800
+  },
+  "C:\\Users\\FPT SHOP\\CODING PROBLEM\\LLM via FSCIL\\artifacts\\model_modul_validation\\logs\\unit_tests.log": {
+    "sha256": "16e33db264be17381927c7412b7d86b056bce3e638994088c10b03a7a8c3de94",
+    "mtime_ns": 1795045990197310500
+  },
+  "C:\\Users\\FPT SHOP\\CODING PROBLEM\\LLM via FSCIL\\artifacts\\model_modul_validation\\logs\\unit_tests_final.log": {
+    "sha256": "2bd6aa2063a919b6810d2858188b2cc2f95a018fcfeb3cea4624655b156e8cde",
+    "mtime_ns": 1795046369992735100
+  },
+  "C:\\Users\\FPT SHOP\\CODING PROBLEM\\LLM via FSCIL\\artifacts\\model_modul_validation\\tsne\\coordinates.csv": {
+    "sha256": "4548d4a8b4cc4d14afcbed7ca9af0edca6e2de50858ab2838e1c6a40544f7eab",
+    "mtime_ns": 1795046358526841300
+  },
+  "C:\\Users\\FPT SHOP\\CODING PROBLEM\\LLM via FSCIL\\artifacts\\model_modul_validation\\tsne\\exemplars_tsne.png": {
+    "sha256": "07f25701515690eb8dc9dae385cc8c75df67262d1b5776c839dfcc9135445a99",
+    "mtime_ns": 1795046358525839200
+  },
+  "C:\\Users\\FPT SHOP\\CODING PROBLEM\\LLM via FSCIL\\artifacts\\model_modul_validation\\tsne\\metadata.json": {
+    "sha256": "274e111f85683c08fd96a7a7a4b83b729d4a36309e861252855eecd042a316e3",
+    "mtime_ns": 1795046358528157700
+  }
+}

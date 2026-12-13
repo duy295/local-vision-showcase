@@ -1,0 +1,109 @@
+{
+  "class_name": "027.Shiny_Cowbird",
+  "class_idx": 26,
+  "num_images_in_class": 30,
+  "ec_size_requested": 20,
+  "ec_size_actual": 20,
+  "Ec": [
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\027.Shiny_Cowbird\\Shiny_Cowbird_0006_796864.jpg",
+      "mean_similarity": 0.9431907534599304,
+      "rank": 1
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\027.Shiny_Cowbird\\Shiny_Cowbird_0044_24239.jpg",
+      "mean_similarity": 0.9417704343795776,
+      "rank": 2
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\027.Shiny_Cowbird\\Shiny_Cowbird_0026_796847.jpg",
+      "mean_similarity": 0.9415158629417419,
+      "rank": 3
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\027.Shiny_Cowbird\\Shiny_Cowbird_0025_24444.jpg",
+      "mean_similarity": 0.9405605792999268,
+      "rank": 4
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\027.Shiny_Cowbird\\Shiny_Cowbird_0061_796874.jpg",
+      "mean_similarity": 0.9404309988021851,
+      "rank": 5
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\027.Shiny_Cowbird\\Shiny_Cowbird_0047_24210.jpg",
+      "mean_similarity": 0.9403974413871765,
+      "rank": 6
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\027.Shiny_Cowbird\\Shiny_Cowbird_0002_24380.jpg",
+      "mean_similarity": 0.939876139163971,
+      "rank": 7
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\027.Shiny_Cowbird\\Shiny_Cowbird_0075_24335.jpg",
+      "mean_similarity": 0.938072144985199,
+      "rank": 8
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\027.Shiny_Cowbird\\Shiny_Cowbird_0021_796870.jpg",
+      "mean_similarity": 0.9369509816169739,
+      "rank": 9
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\027.Shiny_Cowbird\\Shiny_Cowbird_0036_24274.jpg",
+      "mean_similarity": 0.9359520077705383,
+      "rank": 10
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\027.Shiny_Cowbird\\Shiny_Cowbird_0070_796832.jpg",
+      "mean_similarity": 0.934052050113678,
+      "rank": 11
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\027.Shiny_Cowbird\\Shiny_Cowbird_0040_24379.jpg",
+      "mean_similarity": 0.9324988126754761,
+      "rank": 12
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\027.Shiny_Cowbird\\Shiny_Cowbird_0010_24439.jpg",
+      "mean_similarity": 0.9321274757385254,
+      "rank": 13
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\027.Shiny_Cowbird\\Shiny_Cowbird_0064_796848.jpg",
+      "mean_similarity": 0.9321221709251404,
+      "rank": 14
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\027.Shiny_Cowbird\\Shiny_Cowbird_0034_796849.jpg",
+      "mean_similarity": 0.9310470819473267,
+      "rank": 15
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\027.Shiny_Cowbird\\Shiny_Cowbird_0001_796860.jpg",
+      "mean_similarity": 0.9309787154197693,
+      "rank": 16
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\027.Shiny_Cowbird\\Shiny_Cowbird_0066_24358.jpg",
+      "mean_similarity": 0.9304531812667847,
+      "rank": 17
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\027.Shiny_Cowbird\\Shiny_Cowbird_0017_796853.jpg",
+      "mean_similarity": 0.9299174547195435,
+      "rank": 18
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\027.Shiny_Cowbird\\Shiny_Cowbird_0076_24363.jpg",
+      "mean_similarity": 0.9298656582832336,
+      "rank": 19
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\027.Shiny_Cowbird\\Shiny_Cowbird_0062_24271.jpg",
+      "mean_similarity": 0.9290122985839844,
+      "rank": 20
+    }
+  ]
+}

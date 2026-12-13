@@ -1,0 +1,456 @@
+{
+  "class_name": "Horned Puffin",
+  "class_idx": 106,
+  "class_folder": "106.Horned_Puffin",
+  "num_images_in_class": 10,
+  "ec_size_requested": 40,
+  "ec_size_actual": 40,
+  "num_fewshot": 10,
+  "num_synthesized": 30,
+  "donor_cap": 30,
+  "construction_clip": true,
+  "fewshot_emphasis_weight": 3.0,
+  "hybrid_lambda": 0.6,
+  "related_base_classes": [
+    {
+      "class_key": "parakeet_auklet",
+      "relevance_score": 7.2682
+    },
+    {
+      "class_key": "rhinoceros_auklet",
+      "relevance_score": 7.2035
+    },
+    {
+      "class_key": "western_gull",
+      "relevance_score": 7.0505
+    },
+    {
+      "class_key": "laysan_albatross",
+      "relevance_score": 7.0112
+    },
+    {
+      "class_key": "crested_auklet",
+      "relevance_score": 6.9584
+    },
+    {
+      "class_key": "slaty_backed_gull",
+      "relevance_score": 6.9542
+    },
+    {
+      "class_key": "hooded_merganser",
+      "relevance_score": 6.9499
+    },
+    {
+      "class_key": "pigeon_guillemot",
+      "relevance_score": 6.9292
+    },
+    {
+      "class_key": "northern_fulmar",
+      "relevance_score": 6.9289
+    },
+    {
+      "class_key": "california_gull",
+      "relevance_score": 6.9078
+    }
+  ],
+  "Ec": [
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\106.Horned_Puffin\\Horned_Puffin_0055_100882.jpg",
+      "mean_similarity": 0.30000000000000004,
+      "rank": 1,
+      "source": "fewshot",
+      "weight": 3.0,
+      "mean_similarity_to_fewshot_backbone": 0.979214
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\106.Horned_Puffin\\Horned_Puffin_0007_100699.jpg",
+      "mean_similarity": 0.30000000000000004,
+      "rank": 2,
+      "source": "fewshot",
+      "weight": 3.0,
+      "mean_similarity_to_fewshot_backbone": 0.979214
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\106.Horned_Puffin\\Horned_Puffin_0001_100973.jpg",
+      "mean_similarity": 0.30000000000000004,
+      "rank": 3,
+      "source": "fewshot",
+      "weight": 3.0,
+      "mean_similarity_to_fewshot_backbone": 0.979214
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\106.Horned_Puffin\\Horned_Puffin_0062_100693.jpg",
+      "mean_similarity": 0.30000000000000004,
+      "rank": 4,
+      "source": "fewshot",
+      "weight": 3.0,
+      "mean_similarity_to_fewshot_backbone": 0.979215
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\106.Horned_Puffin\\Horned_Puffin_0024_100620.jpg",
+      "mean_similarity": 0.30000000000000004,
+      "rank": 5,
+      "source": "fewshot",
+      "weight": 3.0,
+      "mean_similarity_to_fewshot_backbone": 0.979214
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\106.Horned_Puffin\\Horned_Puffin_0022_100766.jpg",
+      "mean_similarity": 0.30000000000000004,
+      "rank": 6,
+      "source": "fewshot",
+      "weight": 3.0,
+      "mean_similarity_to_fewshot_backbone": 0.979214
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\106.Horned_Puffin\\Horned_Puffin_0066_100877.jpg",
+      "mean_similarity": 0.30000000000000004,
+      "rank": 7,
+      "source": "fewshot",
+      "weight": 3.0,
+      "mean_similarity_to_fewshot_backbone": 0.979214
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\106.Horned_Puffin\\Horned_Puffin_0012_100763.jpg",
+      "mean_similarity": 0.30000000000000004,
+      "rank": 8,
+      "source": "fewshot",
+      "weight": 3.0,
+      "mean_similarity_to_fewshot_backbone": 0.979214
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\106.Horned_Puffin\\Horned_Puffin_0081_101054.jpg",
+      "mean_similarity": 0.30000000000000004,
+      "rank": 9,
+      "source": "fewshot",
+      "weight": 3.0,
+      "mean_similarity_to_fewshot_backbone": 0.979214
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\106.Horned_Puffin\\Horned_Puffin_0042_100760.jpg",
+      "mean_similarity": 0.30000000000000004,
+      "rank": 10,
+      "source": "fewshot",
+      "weight": 3.0,
+      "mean_similarity_to_fewshot_backbone": 0.979214
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\008.Rhinoceros_Auklet\\Rhinoceros_Auklet_0010_797545.jpg",
+      "mean_similarity": 0.9792146000000002,
+      "rank": 11,
+      "source": "synthesized",
+      "weight": 1.0,
+      "mean_similarity_to_fewshot_backbone": 0.979215
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\008.Rhinoceros_Auklet\\Rhinoceros_Auklet_0006_797512.jpg",
+      "mean_similarity": 0.9792145,
+      "rank": 12,
+      "source": "synthesized",
+      "weight": 1.0,
+      "mean_similarity_to_fewshot_backbone": 0.979215
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\058.Pigeon_Guillemot\\Pigeon_Guillemot_0025_40511.jpg",
+      "mean_similarity": 0.9792145,
+      "rank": 13,
+      "source": "synthesized",
+      "weight": 1.0,
+      "mean_similarity_to_fewshot_backbone": 0.979215
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\005.Crested_Auklet\\Crested_Auklet_0066_785251.jpg",
+      "mean_similarity": 0.9792145,
+      "rank": 14,
+      "source": "synthesized",
+      "weight": 1.0,
+      "mean_similarity_to_fewshot_backbone": 0.979214
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\058.Pigeon_Guillemot\\Pigeon_Guillemot_0058_40184.jpg",
+      "mean_similarity": 0.9792145,
+      "rank": 15,
+      "source": "synthesized",
+      "weight": 1.0,
+      "mean_similarity_to_fewshot_backbone": 0.979215
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\008.Rhinoceros_Auklet\\Rhinoceros_Auklet_0043_2096.jpg",
+      "mean_similarity": 0.9792144,
+      "rank": 16,
+      "source": "synthesized",
+      "weight": 1.0,
+      "mean_similarity_to_fewshot_backbone": 0.979214
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\008.Rhinoceros_Auklet\\Rhinoceros_Auklet_0005_2111.jpg",
+      "mean_similarity": 0.9792144,
+      "rank": 17,
+      "source": "synthesized",
+      "weight": 1.0,
+      "mean_similarity_to_fewshot_backbone": 0.979214
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\008.Rhinoceros_Auklet\\Rhinoceros_Auklet_0017_2155.jpg",
+      "mean_similarity": 0.9792144,
+      "rank": 18,
+      "source": "synthesized",
+      "weight": 1.0,
+      "mean_similarity_to_fewshot_backbone": 0.979214
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\058.Pigeon_Guillemot\\Pigeon_Guillemot_0005_40375.jpg",
+      "mean_similarity": 0.9792144,
+      "rank": 19,
+      "source": "synthesized",
+      "weight": 1.0,
+      "mean_similarity_to_fewshot_backbone": 0.979214
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\058.Pigeon_Guillemot\\Pigeon_Guillemot_0095_39867.jpg",
+      "mean_similarity": 0.9792144,
+      "rank": 20,
+      "source": "synthesized",
+      "weight": 1.0,
+      "mean_similarity_to_fewshot_backbone": 0.979214
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\007.Parakeet_Auklet\\Parakeet_Auklet_0024_2045.jpg",
+      "mean_similarity": 0.9792144,
+      "rank": 21,
+      "source": "synthesized",
+      "weight": 1.0,
+      "mean_similarity_to_fewshot_backbone": 0.979214
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\058.Pigeon_Guillemot\\Pigeon_Guillemot_0024_39814.jpg",
+      "mean_similarity": 0.9792144,
+      "rank": 22,
+      "source": "synthesized",
+      "weight": 1.0,
+      "mean_similarity_to_fewshot_backbone": 0.979214
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\058.Pigeon_Guillemot\\Pigeon_Guillemot_0028_40046.jpg",
+      "mean_similarity": 0.9792144,
+      "rank": 23,
+      "source": "synthesized",
+      "weight": 1.0,
+      "mean_similarity_to_fewshot_backbone": 0.979214
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\008.Rhinoceros_Auklet\\Rhinoceros_Auklet_0032_797516.jpg",
+      "mean_similarity": 0.9792143,
+      "rank": 24,
+      "source": "synthesized",
+      "weight": 1.0,
+      "mean_similarity_to_fewshot_backbone": 0.979214
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\058.Pigeon_Guillemot\\Pigeon_Guillemot_0098_39902.jpg",
+      "mean_similarity": 0.9792143,
+      "rank": 25,
+      "source": "synthesized",
+      "weight": 1.0,
+      "mean_similarity_to_fewshot_backbone": 0.979214
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\008.Rhinoceros_Auklet\\Rhinoceros_Auklet_0014_797522.jpg",
+      "mean_similarity": 0.9792143,
+      "rank": 26,
+      "source": "synthesized",
+      "weight": 1.0,
+      "mean_similarity_to_fewshot_backbone": 0.979214
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\008.Rhinoceros_Auklet\\Rhinoceros_Auklet_0013_797537.jpg",
+      "mean_similarity": 0.9792143,
+      "rank": 27,
+      "source": "synthesized",
+      "weight": 1.0,
+      "mean_similarity_to_fewshot_backbone": 0.979214
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\008.Rhinoceros_Auklet\\Rhinoceros_Auklet_0049_797543.jpg",
+      "mean_similarity": 0.9792143,
+      "rank": 28,
+      "source": "synthesized",
+      "weight": 1.0,
+      "mean_similarity_to_fewshot_backbone": 0.979214
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\007.Parakeet_Auklet\\Parakeet_Auklet_0043_795948.jpg",
+      "mean_similarity": 0.9792143,
+      "rank": 29,
+      "source": "synthesized",
+      "weight": 1.0,
+      "mean_similarity_to_fewshot_backbone": 0.979214
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\008.Rhinoceros_Auklet\\Rhinoceros_Auklet_0019_797513.jpg",
+      "mean_similarity": 0.9792142,
+      "rank": 30,
+      "source": "synthesized",
+      "weight": 1.0,
+      "mean_similarity_to_fewshot_backbone": 0.979214
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\005.Crested_Auklet\\Crested_Auklet_0018_1817.jpg",
+      "mean_similarity": 0.9792142,
+      "rank": 31,
+      "source": "synthesized",
+      "weight": 1.0,
+      "mean_similarity_to_fewshot_backbone": 0.979214
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\008.Rhinoceros_Auklet\\Rhinoceros_Auklet_0008_797531.jpg",
+      "mean_similarity": 0.9792142,
+      "rank": 32,
+      "source": "synthesized",
+      "weight": 1.0,
+      "mean_similarity_to_fewshot_backbone": 0.979214
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\058.Pigeon_Guillemot\\Pigeon_Guillemot_0026_40126.jpg",
+      "mean_similarity": 0.9792142,
+      "rank": 33,
+      "source": "synthesized",
+      "weight": 1.0,
+      "mean_similarity_to_fewshot_backbone": 0.979214
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\058.Pigeon_Guillemot\\Pigeon_Guillemot_0034_40074.jpg",
+      "mean_similarity": 0.9792142,
+      "rank": 34,
+      "source": "synthesized",
+      "weight": 1.0,
+      "mean_similarity_to_fewshot_backbone": 0.979214
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\007.Parakeet_Auklet\\Parakeet_Auklet_0073_795939.jpg",
+      "mean_similarity": 0.9792141000000001,
+      "rank": 35,
+      "source": "synthesized",
+      "weight": 1.0,
+      "mean_similarity_to_fewshot_backbone": 0.979214
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\008.Rhinoceros_Auklet\\Rhinoceros_Auklet_0011_797530.jpg",
+      "mean_similarity": 0.9792141000000001,
+      "rank": 36,
+      "source": "synthesized",
+      "weight": 1.0,
+      "mean_similarity_to_fewshot_backbone": 0.979214
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\007.Parakeet_Auklet\\Parakeet_Auklet_0019_795987.jpg",
+      "mean_similarity": 0.9792141000000001,
+      "rank": 37,
+      "source": "synthesized",
+      "weight": 1.0,
+      "mean_similarity_to_fewshot_backbone": 0.979214
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\089.Hooded_Merganser\\Hooded_Merganser_0066_796755.jpg",
+      "mean_similarity": 0.9792141000000001,
+      "rank": 38,
+      "source": "synthesized",
+      "weight": 1.0,
+      "mean_similarity_to_fewshot_backbone": 0.979214
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\058.Pigeon_Guillemot\\Pigeon_Guillemot_0053_39876.jpg",
+      "mean_similarity": 0.9792141000000001,
+      "rank": 39,
+      "source": "synthesized",
+      "weight": 1.0,
+      "mean_similarity_to_fewshot_backbone": 0.979214
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\005.Crested_Auklet\\Crested_Auklet_0003_794962.jpg",
+      "mean_similarity": 0.979214,
+      "rank": 40,
+      "source": "synthesized",
+      "weight": 1.0,
+      "mean_similarity_to_fewshot_backbone": 0.979214
+    }
+  ],
+  "debug": {
+    "total_candidates": 164,
+    "after_voting": 164,
+    "after_dedup": 30,
+    "dedup_mode": "backbone",
+    "top_segments": [
+      {
+        "class": "008.Rhinoceros_Auklet",
+        "seg": 2,
+        "hybrid": 1.5656,
+        "magnitude": 9.7921,
+        "borda": 474.0
+      },
+      {
+        "class": "008.Rhinoceros_Auklet",
+        "seg": 0,
+        "hybrid": 1.4301,
+        "magnitude": 9.7921,
+        "borda": 454.0
+      },
+      {
+        "class": "008.Rhinoceros_Auklet",
+        "seg": 3,
+        "hybrid": 1.4214,
+        "magnitude": 9.7921,
+        "borda": 451.0
+      },
+      {
+        "class": "058.Pigeon_Guillemot",
+        "seg": 3,
+        "hybrid": 1.4069,
+        "magnitude": 9.7921,
+        "borda": 446.0
+      },
+      {
+        "class": "058.Pigeon_Guillemot",
+        "seg": 2,
+        "hybrid": 1.2772,
+        "magnitude": 9.7921,
+        "borda": 428.0
+      },
+      {
+        "class": "005.Crested_Auklet",
+        "seg": 2,
+        "hybrid": 1.2599,
+        "magnitude": 9.7921,
+        "borda": 422.0
+      },
+      {
+        "class": "005.Crested_Auklet",
+        "seg": 4,
+        "hybrid": 1.231,
+        "magnitude": 9.7921,
+        "borda": 412.0
+      },
+      {
+        "class": "007.Parakeet_Auklet",
+        "seg": 0,
+        "hybrid": 1.1532,
+        "magnitude": 9.7921,
+        "borda": 412.0
+      },
+      {
+        "class": "008.Rhinoceros_Auklet",
+        "seg": 4,
+        "hybrid": 1.1503,
+        "magnitude": 9.7921,
+        "borda": 411.0
+      },
+      {
+        "class": "008.Rhinoceros_Auklet",
+        "seg": 1,
+        "hybrid": 1.1301,
+        "magnitude": 9.7921,
+        "borda": 404.0
+      }
+    ]
+  }
+}

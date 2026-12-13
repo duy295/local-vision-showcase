@@ -1,0 +1,2 @@
+Using EC JSON from: c:\users\fpt shop\coding problem\llm via fscil\artifacts\model_modul_validation\fixtures\kan_ec
+{'kan': {'total_images': 4, 'labeled_images': 4, 'correct': 4, 'accuracy': 100.0, 'candidate_misses': 0, 'parameters': 29441}, 'mlp': {'total_images': 4, 'labeled_images': 4, 'correct': 3, 'accuracy': 75.0, 'candidate_misses': 0, 'parameters': 31297}}

@@ -1,0 +1,98 @@
+{
+  "class_name": "Sooty Albatross",
+  "class_idx": 3,
+  "class_folder": "003.Sooty_Albatross",
+  "num_images_in_class": 2,
+  "ec_size_requested": 4,
+  "ec_size_actual": 4,
+  "num_fewshot": 2,
+  "num_synthesized": 2,
+  "fewshot_emphasis_weight": 3.0,
+  "hybrid_lambda": 0.6,
+  "related_base_classes": [
+    {
+      "class_key": "laysan_albatross",
+      "relevance_score": 1.727
+    },
+    {
+      "class_key": "black_footed_albatross",
+      "relevance_score": 1.6304
+    }
+  ],
+  "Ec": [
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\003.Sooty_Albatross\\Sooty_Albatross_0001_1071.jpg",
+      "mean_similarity": 0.30000000000000004,
+      "rank": 1,
+      "source": "fewshot",
+      "weight": 3.0,
+      "owner_class_id": 3,
+      "source_class_id": 3,
+      "is_transferred": false,
+      "selection_method": "fewshot_support",
+      "mean_similarity_to_fewshot_backbone": 0.979215
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\003.Sooty_Albatross\\Sooty_Albatross_0014_796373.jpg",
+      "mean_similarity": 0.30000000000000004,
+      "rank": 2,
+      "source": "fewshot",
+      "weight": 3.0,
+      "owner_class_id": 3,
+      "source_class_id": 3,
+      "is_transferred": false,
+      "selection_method": "fewshot_support",
+      "mean_similarity_to_fewshot_backbone": 0.979215
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\002.Laysan_Albatross\\Laysan_Albatross_0003_1033.jpg",
+      "mean_similarity": 0.19584290000000001,
+      "rank": 3,
+      "source": "synthesized",
+      "weight": 1.0,
+      "owner_class_id": 3,
+      "source_class_id": "laysan_albatross",
+      "is_transferred": true,
+      "selection_method": "segment_vote_dedup",
+      "retrieval_source": "backbone_visual",
+      "retrieval_score": 1.7270097732543945,
+      "mean_similarity_to_fewshot_backbone": 0.979214
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\001.Black_footed_Albatross\\Black_Footed_Albatross_0007_796138.jpg",
+      "mean_similarity": 0.1958428,
+      "rank": 4,
+      "source": "synthesized",
+      "weight": 1.0,
+      "owner_class_id": 3,
+      "source_class_id": "black_footed_albatross",
+      "is_transferred": true,
+      "selection_method": "segment_vote_dedup",
+      "retrieval_source": "backbone_visual",
+      "retrieval_score": 1.630373477935791,
+      "mean_similarity_to_fewshot_backbone": 0.979214
+    }
+  ],
+  "debug": {
+    "total_candidates": 4,
+    "after_voting": 4,
+    "after_dedup": 2,
+    "dedup_mode": "backbone",
+    "top_segments": [
+      {
+        "class": "002.Laysan_Albatross",
+        "seg": 0,
+        "hybrid": 0.3604,
+        "magnitude": 1.9584,
+        "borda": 3.0
+      },
+      {
+        "class": "001.Black_footed_Albatross",
+        "seg": 0,
+        "hybrid": -0.7207,
+        "magnitude": 1.9584,
+        "borda": 3.0
+      }
+    ]
+  }
+}

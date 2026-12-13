@@ -1,0 +1,159 @@
+{
+  "class_name": "036.Northern_Flicker",
+  "class_idx": 35,
+  "num_images_in_class": 30,
+  "ec_size_requested": 30,
+  "ec_size_actual": 30,
+  "Ec": [
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\036.Northern_Flicker\\Northern_Flicker_0096_28623.jpg",
+      "mean_similarity": 0.9534624218940735,
+      "rank": 1
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\036.Northern_Flicker\\Northern_Flicker_0110_28602.jpg",
+      "mean_similarity": 0.9527948498725891,
+      "rank": 2
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\036.Northern_Flicker\\Northern_Flicker_0138_28476.jpg",
+      "mean_similarity": 0.9522883296012878,
+      "rank": 3
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\036.Northern_Flicker\\Northern_Flicker_0024_29041.jpg",
+      "mean_similarity": 0.9496938586235046,
+      "rank": 4
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\036.Northern_Flicker\\Northern_Flicker_0107_28667.jpg",
+      "mean_similarity": 0.9488341212272644,
+      "rank": 5
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\036.Northern_Flicker\\Northern_Flicker_0057_28606.jpg",
+      "mean_similarity": 0.9484829306602478,
+      "rank": 6
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\036.Northern_Flicker\\Northern_Flicker_0111_28402.jpg",
+      "mean_similarity": 0.9480547308921814,
+      "rank": 7
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\036.Northern_Flicker\\Northern_Flicker_0059_28488.jpg",
+      "mean_similarity": 0.948029637336731,
+      "rank": 8
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\036.Northern_Flicker\\Northern_Flicker_0008_28591.jpg",
+      "mean_similarity": 0.9472243189811707,
+      "rank": 9
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\036.Northern_Flicker\\Northern_Flicker_0091_28799.jpg",
+      "mean_similarity": 0.9468981623649597,
+      "rank": 10
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\036.Northern_Flicker\\Northern_Flicker_0035_28332.jpg",
+      "mean_similarity": 0.9459142684936523,
+      "rank": 11
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\036.Northern_Flicker\\Northern_Flicker_0077_28341.jpg",
+      "mean_similarity": 0.945260763168335,
+      "rank": 12
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\036.Northern_Flicker\\Northern_Flicker_0050_28284.jpg",
+      "mean_similarity": 0.9432715177536011,
+      "rank": 13
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\036.Northern_Flicker\\Northern_Flicker_0123_28381.jpg",
+      "mean_similarity": 0.942116916179657,
+      "rank": 14
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\036.Northern_Flicker\\Northern_Flicker_0011_28466.jpg",
+      "mean_similarity": 0.9420938491821289,
+      "rank": 15
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\036.Northern_Flicker\\Northern_Flicker_0105_28836.jpg",
+      "mean_similarity": 0.9419848918914795,
+      "rank": 16
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\036.Northern_Flicker\\Northern_Flicker_0078_28338.jpg",
+      "mean_similarity": 0.9416652321815491,
+      "rank": 17
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\036.Northern_Flicker\\Northern_Flicker_0075_28729.jpg",
+      "mean_similarity": 0.9413688778877258,
+      "rank": 18
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\036.Northern_Flicker\\Northern_Flicker_0036_28681.jpg",
+      "mean_similarity": 0.9397308230400085,
+      "rank": 19
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\036.Northern_Flicker\\Northern_Flicker_0004_28854.jpg",
+      "mean_similarity": 0.939242959022522,
+      "rank": 20
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\036.Northern_Flicker\\Northern_Flicker_0139_28419.jpg",
+      "mean_similarity": 0.9387537240982056,
+      "rank": 21
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\036.Northern_Flicker\\Northern_Flicker_0016_28603.jpg",
+      "mean_similarity": 0.9384722113609314,
+      "rank": 22
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\036.Northern_Flicker\\Northern_Flicker_0118_28500.jpg",
+      "mean_similarity": 0.9373974800109863,
+      "rank": 23
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\036.Northern_Flicker\\Northern_Flicker_0037_28751.jpg",
+      "mean_similarity": 0.9351792335510254,
+      "rank": 24
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\036.Northern_Flicker\\Northern_Flicker_0069_28924.jpg",
+      "mean_similarity": 0.9333973526954651,
+      "rank": 25
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\036.Northern_Flicker\\Northern_Flicker_0106_28441.jpg",
+      "mean_similarity": 0.9303526282310486,
+      "rank": 26
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\036.Northern_Flicker\\Northern_Flicker_0054_28913.jpg",
+      "mean_similarity": 0.9278848171234131,
+      "rank": 27
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\036.Northern_Flicker\\Northern_Flicker_0085_28378.jpg",
+      "mean_similarity": 0.9261905550956726,
+      "rank": 28
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\036.Northern_Flicker\\Northern_Flicker_0095_28938.jpg",
+      "mean_similarity": 0.9260474443435669,
+      "rank": 29
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\036.Northern_Flicker\\Northern_Flicker_0132_28313.jpg",
+      "mean_similarity": 0.9122710824012756,
+      "rank": 30
+    }
+  ]
+}

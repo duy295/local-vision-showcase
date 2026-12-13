@@ -1,0 +1,48 @@
+test_evaluation_predictions_are_label_independent (test_model_modul_comparison.ComparisonTests.test_evaluation_predictions_are_label_independent) ... ok
+test_kan_is_exact_model_class (test_model_modul_comparison.ComparisonTests.test_kan_is_exact_model_class) ... ok
+test_mismatched_protocol_is_rejected (test_model_modul_comparison.ComparisonTests.test_mismatched_protocol_is_rejected) ... ok
+test_mlp_state_keys_logits_and_embeddings_match_revised (test_model_modul_comparison.ComparisonTests.test_mlp_state_keys_logits_and_embeddings_match_revised) ... ok
+test_revised_kan_matches_model_after_frontend_prefix_mapping (test_model_modul_comparison.ComparisonTests.test_revised_kan_matches_model_after_frontend_prefix_mapping) ... ok
+test_shared_training_and_checkpoint_protocol (test_model_modul_comparison.ComparisonTests.test_shared_training_and_checkpoint_protocol) ... ok
+test_cosine_priority_excludes_self_and_ignores_old_rank (test_model_modul_cosine.CosineTests.test_cosine_priority_excludes_self_and_ignores_old_rank) ... ok
+test_early_class_limits_preserve_numeric_order_directory_and_merged (test_model_modul_cosine.CosineTests.test_early_class_limits_preserve_numeric_order_directory_and_merged) ... ok
+test_manual_scores_opposite_orthogonal_identical_and_average (test_model_modul_cosine.CosineTests.test_manual_scores_opposite_orthogonal_identical_and_average) ... ok
+test_original_pipeline_stages_remain_shared_and_backbone_only_load (test_model_modul_cosine.CosineTests.test_original_pipeline_stages_remain_shared_and_backbone_only_load) ... ok
+test_prediction_labels_only_change_metrics_and_no_fuzzy_or_clip (test_model_modul_cosine.CosineTests.test_prediction_labels_only_change_metrics_and_no_fuzzy_or_clip) ... ok
+test_query_overlap_guard_covers_copied_and_unselected_candidates (test_model_modul_cosine.CosineTests.test_query_overlap_guard_covers_copied_and_unselected_candidates) ... ok
+test_backbone_and_original_clip_kan_scripts_unchanged (test_model_modul_fuzzy.FuzzyCompatibilityTests.test_backbone_and_original_clip_kan_scripts_unchanged) ... ok
+test_ec_scorer_and_rankings_delegate_without_changed_results (test_model_modul_fuzzy.FuzzyCompatibilityTests.test_ec_scorer_and_rankings_delegate_without_changed_results) ... ok
+test_features_preserve_raw_and_normalized_conventions (test_model_modul_fuzzy.FuzzyCompatibilityTests.test_features_preserve_raw_and_normalized_conventions) ... ok
+test_missing_checkpoint_combiner_and_wrapped_keys (test_model_modul_fuzzy.FuzzyCompatibilityTests.test_missing_checkpoint_combiner_and_wrapped_keys) ... ok
+test_no_combiner_preserves_ec_generate_average_fallback (test_model_modul_fuzzy.FuzzyCompatibilityTests.test_no_combiner_preserves_ec_generate_average_fallback) ... ok
+test_predict_caller_preserves_fuzzy_and_cosine_outputs (test_model_modul_fuzzy.FuzzyCompatibilityTests.test_predict_caller_preserves_fuzzy_and_cosine_outputs) ... ok
+test_profiles_match_original_combiners_in_eval_and_train (test_model_modul_fuzzy.FuzzyCompatibilityTests.test_profiles_match_original_combiners_in_eval_and_train) ... ok
+test_real_checkpoints_and_feature_scores_match_old_math (test_model_modul_fuzzy.FuzzyCompatibilityTests.test_real_checkpoints_and_feature_scores_match_old_math) ... ok
+test_training_outputs_gradients_and_batchnorm_match (test_model_modul_fuzzy.FuzzyCompatibilityTests.test_training_outputs_gradients_and_batchnorm_match) ... ok
+test_checkpoint_roundtrip_preserves_exact_predictions (test_model_modul_kan.KANModelTests.test_checkpoint_roundtrip_preserves_exact_predictions) ... ok
+test_external_test_guard_rejects_paths_and_copies (test_model_modul_kan.KANModelTests.test_external_test_guard_rejects_paths_and_copies) ... ok
+test_labels_never_change_candidates_features_or_probabilities (test_model_modul_kan.KANModelTests.test_labels_never_change_candidates_features_or_probabilities) ... ok
+test_legacy_feature_values_preserved_for_independent_pool (test_model_modul_kan.KANModelTests.test_legacy_feature_values_preserved_for_independent_pool) ... ok
+test_manifest_relative_paths_and_unlabeled_single_image (test_model_modul_kan.KANModelTests.test_manifest_relative_paths_and_unlabeled_single_image) ... ok
+test_missing_training_target_is_rejected (test_model_modul_kan.KANModelTests.test_missing_training_target_is_rejected) ... ok
+test_model_class_is_original_kan (test_model_modul_kan.KANModelTests.test_model_class_is_original_kan) ... ok
+test_train_validation_queries_cannot_overlap_support_by_path_or_content (test_model_modul_kan.KANModelTests.test_train_validation_queries_cannot_overlap_support_by_path_or_content) ... ok
+test_training_split_and_normalization_exclude_validation (test_model_modul_kan.KANModelTests.test_training_split_and_normalization_exclude_validation) ... ok
+test_average_is_literal_centroid_in_same_feature_space (test_model_modul_tsne.TSNEExemplarTests.test_average_is_literal_centroid_in_same_feature_space) ... ok
+test_directory_class_limit_and_invalid_sources (test_model_modul_tsne.TSNEExemplarTests.test_directory_class_limit_and_invalid_sources) ... ok
+test_per_class_and_merged_sources_preserve_entries_and_order (test_model_modul_tsne.TSNEExemplarTests.test_per_class_and_merged_sources_preserve_entries_and_order) ... ok
+test_plot_artifact_has_valid_png_and_class_mapping (test_model_modul_tsne.TSNEExemplarTests.test_plot_artifact_has_valid_png_and_class_mapping) ... ok
+test_projection_fits_all_points_once_and_caps_perplexity (test_model_modul_tsne.TSNEExemplarTests.test_projection_fits_all_points_once_and_caps_perplexity) ... ok
+test_provenance_flag_compares_actual_average_paths (test_model_modul_tsne.TSNEExemplarTests.test_provenance_flag_compares_actual_average_paths) ... ok
+
+----------------------------------------------------------------------
+Ran 36 tests in 4.546s
+
+OK
+{"epoch": 1, "train_loss": 0.9116801738739013, "train_acc": 0.4, "val_loss": 0.8495456874370574, "val_acc": 1.0}
+{"epoch": 1, "train_loss": 0.8992918729782104, "train_acc": 0.6, "val_loss": 0.9174835860729216, "val_acc": 0.0}
+{"epoch": 1, "train_loss": 1.7398354262113571, "train_acc": 0.5, "val_loss": 1.7467183113098146, "val_acc": 0.5}
+{"epoch": 1, "train_loss": 1.7663532048463821, "train_acc": 0.125, "val_loss": 1.7577795028686525, "val_acc": 0.5}
+{"output_dir": "C:\\Users\\FPT SHOP\\AppData\\Local\\Temp\\tmps8bdle6f\\selected", "points": 3, "perplexity": 2.0}
+{"output_dir": "C:\\Users\\FPT SHOP\\AppData\\Local\\Temp\\tmps8bdle6f\\same_paths", "points": 3, "perplexity": 2.0}
+{"output_dir": "C:\\Users\\FPT SHOP\\AppData\\Local\\Temp\\tmps8bdle6f\\different_paths", "points": 3, "perplexity": 2.0}

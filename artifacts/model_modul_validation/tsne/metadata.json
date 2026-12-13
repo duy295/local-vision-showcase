@@ -1,0 +1,248 @@
+{
+  "synth_ec_source": "C:\\Users\\FPT SHOP\\CODING PROBLEM\\LLM via FSCIL\\artifacts\\model_modul_validation\\fuzzy_ec",
+  "average_ec_source": "C:\\Users\\FPT SHOP\\CODING PROBLEM\\LLM via FSCIL\\artifacts\\model_modul_validation\\fuzzy_ec",
+  "average_input_kind": "all source='fewshot' entries from full synthesizer EC before plot limits",
+  "plotted_ec_images_per_class_limit": 0,
+  "average_fewshot_counts": {
+    "groove_billed_ani": 2,
+    "sooty_albatross": 2
+  },
+  "average_uses_same_selected_images": false,
+  "extractor": "FuzzyModel.backbone (unchanged HybridResNetBackbone)",
+  "weights": "C:\\Users\\FPT SHOP\\CODING PROBLEM\\LLM via FSCIL\\weights",
+  "profile": "predict",
+  "feature": "final",
+  "feature_dimension": 512,
+  "normalization": "Each image feature is L2-normalized along feature dimension before projection/averaging.",
+  "average_formula": "arithmetic_mean(L2(feature(fewshot_image)) for fewshot_image in source_paths); no donor/synthesized images; no renormalization of mean",
+  "projection": "One TSNE.fit_transform on concatenation of plotted EC image vectors and few-shot class average vectors",
+  "distance": "euclidean",
+  "seed": 42,
+  "perplexity_requested": 30.0,
+  "perplexity_effective": 9.0,
+  "max_iter": 500,
+  "class_indices": {
+    "0": "groove_billed_ani",
+    "1": "sooty_albatross"
+  },
+  "counts": {
+    "synthesizer_ec": 8,
+    "average": 2
+  },
+  "points": [
+    {
+      "method": "synthesizer_ec",
+      "class_key": "groove_billed_ani",
+      "class_name": "004.Groove_billed_Ani",
+      "source": "fewshot",
+      "image_path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\004.Groove_billed_Ani\\Groove_Billed_Ani_0002_1670.jpg",
+      "source_paths": [
+        "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\004.Groove_billed_Ani\\Groove_Billed_Ani_0002_1670.jpg"
+      ],
+      "ec_entry": {
+        "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\004.Groove_billed_Ani\\Groove_Billed_Ani_0002_1670.jpg",
+        "mean_similarity": 0.30000000000000004,
+        "rank": 1,
+        "source": "fewshot",
+        "weight": 3.0,
+        "mean_similarity_to_fewshot_backbone": 0.979216,
+        "source_json": "C:\\Users\\FPT SHOP\\CODING PROBLEM\\LLM via FSCIL\\artifacts\\model_modul_validation\\fuzzy_ec\\004.groove_billed_ani_Ec.json"
+      }
+    },
+    {
+      "method": "synthesizer_ec",
+      "class_key": "groove_billed_ani",
+      "class_name": "004.Groove_billed_Ani",
+      "source": "fewshot",
+      "image_path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\004.Groove_billed_Ani\\Groove_Billed_Ani_0004_1528.jpg",
+      "source_paths": [
+        "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\004.Groove_billed_Ani\\Groove_Billed_Ani_0004_1528.jpg"
+      ],
+      "ec_entry": {
+        "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\004.Groove_billed_Ani\\Groove_Billed_Ani_0004_1528.jpg",
+        "mean_similarity": 0.30000000000000004,
+        "rank": 2,
+        "source": "fewshot",
+        "weight": 3.0,
+        "mean_similarity_to_fewshot_backbone": 0.979216,
+        "source_json": "C:\\Users\\FPT SHOP\\CODING PROBLEM\\LLM via FSCIL\\artifacts\\model_modul_validation\\fuzzy_ec\\004.groove_billed_ani_Ec.json"
+      }
+    },
+    {
+      "method": "synthesizer_ec",
+      "class_key": "groove_billed_ani",
+      "class_name": "004.Groove_billed_Ani",
+      "source": "synthesized",
+      "image_path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\001.Black_footed_Albatross\\Black_Footed_Albatross_0009_34.jpg",
+      "source_paths": [
+        "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\001.Black_footed_Albatross\\Black_Footed_Albatross_0009_34.jpg"
+      ],
+      "ec_entry": {
+        "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\001.Black_footed_Albatross\\Black_Footed_Albatross_0009_34.jpg",
+        "mean_similarity": 0.1958427,
+        "rank": 3,
+        "source": "synthesized",
+        "weight": 1.0,
+        "mean_similarity_to_fewshot_backbone": 0.979214,
+        "source_json": "C:\\Users\\FPT SHOP\\CODING PROBLEM\\LLM via FSCIL\\artifacts\\model_modul_validation\\fuzzy_ec\\004.groove_billed_ani_Ec.json"
+      }
+    },
+    {
+      "method": "synthesizer_ec",
+      "class_key": "groove_billed_ani",
+      "class_name": "004.Groove_billed_Ani",
+      "source": "synthesized",
+      "image_path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\002.Laysan_Albatross\\Laysan_Albatross_0006_702.jpg",
+      "source_paths": [
+        "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\002.Laysan_Albatross\\Laysan_Albatross_0006_702.jpg"
+      ],
+      "ec_entry": {
+        "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\002.Laysan_Albatross\\Laysan_Albatross_0006_702.jpg",
+        "mean_similarity": 0.1958427,
+        "rank": 4,
+        "source": "synthesized",
+        "weight": 1.0,
+        "mean_similarity_to_fewshot_backbone": 0.979213,
+        "source_json": "C:\\Users\\FPT SHOP\\CODING PROBLEM\\LLM via FSCIL\\artifacts\\model_modul_validation\\fuzzy_ec\\004.groove_billed_ani_Ec.json"
+      }
+    },
+    {
+      "method": "synthesizer_ec",
+      "class_key": "sooty_albatross",
+      "class_name": "003.Sooty_Albatross",
+      "source": "fewshot",
+      "image_path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\003.Sooty_Albatross\\Sooty_Albatross_0001_1071.jpg",
+      "source_paths": [
+        "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\003.Sooty_Albatross\\Sooty_Albatross_0001_1071.jpg"
+      ],
+      "ec_entry": {
+        "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\003.Sooty_Albatross\\Sooty_Albatross_0001_1071.jpg",
+        "mean_similarity": 0.30000000000000004,
+        "rank": 1,
+        "source": "fewshot",
+        "weight": 3.0,
+        "mean_similarity_to_fewshot_backbone": 0.979215,
+        "source_json": "C:\\Users\\FPT SHOP\\CODING PROBLEM\\LLM via FSCIL\\artifacts\\model_modul_validation\\fuzzy_ec\\003.sooty_albatross_Ec.json"
+      }
+    },
+    {
+      "method": "synthesizer_ec",
+      "class_key": "sooty_albatross",
+      "class_name": "003.Sooty_Albatross",
+      "source": "fewshot",
+      "image_path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\003.Sooty_Albatross\\Sooty_Albatross_0014_796373.jpg",
+      "source_paths": [
+        "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\003.Sooty_Albatross\\Sooty_Albatross_0014_796373.jpg"
+      ],
+      "ec_entry": {
+        "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\003.Sooty_Albatross\\Sooty_Albatross_0014_796373.jpg",
+        "mean_similarity": 0.30000000000000004,
+        "rank": 2,
+        "source": "fewshot",
+        "weight": 3.0,
+        "mean_similarity_to_fewshot_backbone": 0.979215,
+        "source_json": "C:\\Users\\FPT SHOP\\CODING PROBLEM\\LLM via FSCIL\\artifacts\\model_modul_validation\\fuzzy_ec\\003.sooty_albatross_Ec.json"
+      }
+    },
+    {
+      "method": "synthesizer_ec",
+      "class_key": "sooty_albatross",
+      "class_name": "003.Sooty_Albatross",
+      "source": "synthesized",
+      "image_path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\002.Laysan_Albatross\\Laysan_Albatross_0003_1033.jpg",
+      "source_paths": [
+        "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\002.Laysan_Albatross\\Laysan_Albatross_0003_1033.jpg"
+      ],
+      "ec_entry": {
+        "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\002.Laysan_Albatross\\Laysan_Albatross_0003_1033.jpg",
+        "mean_similarity": 0.19584290000000001,
+        "rank": 3,
+        "source": "synthesized",
+        "weight": 1.0,
+        "mean_similarity_to_fewshot_backbone": 0.979214,
+        "source_json": "C:\\Users\\FPT SHOP\\CODING PROBLEM\\LLM via FSCIL\\artifacts\\model_modul_validation\\fuzzy_ec\\003.sooty_albatross_Ec.json"
+      }
+    },
+    {
+      "method": "synthesizer_ec",
+      "class_key": "sooty_albatross",
+      "class_name": "003.Sooty_Albatross",
+      "source": "synthesized",
+      "image_path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\001.Black_footed_Albatross\\Black_Footed_Albatross_0009_34.jpg",
+      "source_paths": [
+        "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\001.Black_footed_Albatross\\Black_Footed_Albatross_0009_34.jpg"
+      ],
+      "ec_entry": {
+        "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\001.Black_footed_Albatross\\Black_Footed_Albatross_0009_34.jpg",
+        "mean_similarity": 0.19584290000000001,
+        "rank": 4,
+        "source": "synthesized",
+        "weight": 1.0,
+        "mean_similarity_to_fewshot_backbone": 0.979214,
+        "source_json": "C:\\Users\\FPT SHOP\\CODING PROBLEM\\LLM via FSCIL\\artifacts\\model_modul_validation\\fuzzy_ec\\003.sooty_albatross_Ec.json"
+      }
+    },
+    {
+      "method": "average",
+      "class_key": "groove_billed_ani",
+      "class_name": "004.Groove_billed_Ani",
+      "source": "fewshot_arithmetic_mean",
+      "image_path": "",
+      "source_paths": [
+        "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\004.Groove_billed_Ani\\Groove_Billed_Ani_0002_1670.jpg",
+        "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\004.Groove_billed_Ani\\Groove_Billed_Ani_0004_1528.jpg"
+      ],
+      "ec_entries": [
+        {
+          "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\004.Groove_billed_Ani\\Groove_Billed_Ani_0002_1670.jpg",
+          "mean_similarity": 0.30000000000000004,
+          "rank": 1,
+          "source": "fewshot",
+          "weight": 3.0,
+          "mean_similarity_to_fewshot_backbone": 0.979216,
+          "source_json": "C:\\Users\\FPT SHOP\\CODING PROBLEM\\LLM via FSCIL\\artifacts\\model_modul_validation\\fuzzy_ec\\004.groove_billed_ani_Ec.json"
+        },
+        {
+          "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\004.Groove_billed_Ani\\Groove_Billed_Ani_0004_1528.jpg",
+          "mean_similarity": 0.30000000000000004,
+          "rank": 2,
+          "source": "fewshot",
+          "weight": 3.0,
+          "mean_similarity_to_fewshot_backbone": 0.979216,
+          "source_json": "C:\\Users\\FPT SHOP\\CODING PROBLEM\\LLM via FSCIL\\artifacts\\model_modul_validation\\fuzzy_ec\\004.groove_billed_ani_Ec.json"
+        }
+      ]
+    },
+    {
+      "method": "average",
+      "class_key": "sooty_albatross",
+      "class_name": "003.Sooty_Albatross",
+      "source": "fewshot_arithmetic_mean",
+      "image_path": "",
+      "source_paths": [
+        "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\003.Sooty_Albatross\\Sooty_Albatross_0001_1071.jpg",
+        "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\003.Sooty_Albatross\\Sooty_Albatross_0014_796373.jpg"
+      ],
+      "ec_entries": [
+        {
+          "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\003.Sooty_Albatross\\Sooty_Albatross_0001_1071.jpg",
+          "mean_similarity": 0.30000000000000004,
+          "rank": 1,
+          "source": "fewshot",
+          "weight": 3.0,
+          "mean_similarity_to_fewshot_backbone": 0.979215,
+          "source_json": "C:\\Users\\FPT SHOP\\CODING PROBLEM\\LLM via FSCIL\\artifacts\\model_modul_validation\\fuzzy_ec\\003.sooty_albatross_Ec.json"
+        },
+        {
+          "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\003.Sooty_Albatross\\Sooty_Albatross_0014_796373.jpg",
+          "mean_similarity": 0.30000000000000004,
+          "rank": 2,
+          "source": "fewshot",
+          "weight": 3.0,
+          "mean_similarity_to_fewshot_backbone": 0.979215,
+          "source_json": "C:\\Users\\FPT SHOP\\CODING PROBLEM\\LLM via FSCIL\\artifacts\\model_modul_validation\\fuzzy_ec\\003.sooty_albatross_Ec.json"
+        }
+      ]
+    }
+  ]
+}

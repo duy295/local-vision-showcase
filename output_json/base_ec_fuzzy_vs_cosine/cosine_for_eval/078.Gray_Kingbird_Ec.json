@@ -1,0 +1,109 @@
+{
+  "class_name": "078.Gray_Kingbird",
+  "class_idx": 77,
+  "num_images_in_class": 30,
+  "ec_size_requested": 20,
+  "ec_size_actual": 20,
+  "Ec": [
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\078.Gray_Kingbird\\Gray_Kingbird_0018_70241.jpg",
+      "mean_similarity": 0.9437944293022156,
+      "rank": 1
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\078.Gray_Kingbird\\Gray_Kingbird_0068_70292.jpg",
+      "mean_similarity": 0.9367356300354004,
+      "rank": 2
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\078.Gray_Kingbird\\Gray_Kingbird_0083_70162.jpg",
+      "mean_similarity": 0.93574458360672,
+      "rank": 3
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\078.Gray_Kingbird\\Gray_Kingbird_0059_795030.jpg",
+      "mean_similarity": 0.934490978717804,
+      "rank": 4
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\078.Gray_Kingbird\\Gray_Kingbird_0025_70152.jpg",
+      "mean_similarity": 0.9340649843215942,
+      "rank": 5
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\078.Gray_Kingbird\\Gray_Kingbird_0009_795023.jpg",
+      "mean_similarity": 0.9322569966316223,
+      "rank": 6
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\078.Gray_Kingbird\\Gray_Kingbird_0045_70256.jpg",
+      "mean_similarity": 0.9314522743225098,
+      "rank": 7
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\078.Gray_Kingbird\\Gray_Kingbird_0040_70313.jpg",
+      "mean_similarity": 0.9311860203742981,
+      "rank": 8
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\078.Gray_Kingbird\\Gray_Kingbird_0023_795035.jpg",
+      "mean_similarity": 0.930939793586731,
+      "rank": 9
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\078.Gray_Kingbird\\Gray_Kingbird_0060_795021.jpg",
+      "mean_similarity": 0.9304830431938171,
+      "rank": 10
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\078.Gray_Kingbird\\Gray_Kingbird_0069_70082.jpg",
+      "mean_similarity": 0.9302868247032166,
+      "rank": 11
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\078.Gray_Kingbird\\Gray_Kingbird_0028_70303.jpg",
+      "mean_similarity": 0.930008590221405,
+      "rank": 12
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\078.Gray_Kingbird\\Gray_Kingbird_0041_70119.jpg",
+      "mean_similarity": 0.9284753203392029,
+      "rank": 13
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\078.Gray_Kingbird\\Gray_Kingbird_0062_795026.jpg",
+      "mean_similarity": 0.9282898902893066,
+      "rank": 14
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\078.Gray_Kingbird\\Gray_Kingbird_0063_70287.jpg",
+      "mean_similarity": 0.9264181852340698,
+      "rank": 15
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\078.Gray_Kingbird\\Gray_Kingbird_0050_70056.jpg",
+      "mean_similarity": 0.9255695343017578,
+      "rank": 16
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\078.Gray_Kingbird\\Gray_Kingbird_0022_70155.jpg",
+      "mean_similarity": 0.924866795539856,
+      "rank": 17
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\078.Gray_Kingbird\\Gray_Kingbird_0037_70050.jpg",
+      "mean_similarity": 0.9238611459732056,
+      "rank": 18
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\078.Gray_Kingbird\\Gray_Kingbird_0071_70100.jpg",
+      "mean_similarity": 0.9232839345932007,
+      "rank": 19
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\078.Gray_Kingbird\\Gray_Kingbird_0035_795027.jpg",
+      "mean_similarity": 0.9222900867462158,
+      "rank": 20
+    }
+  ]
+}

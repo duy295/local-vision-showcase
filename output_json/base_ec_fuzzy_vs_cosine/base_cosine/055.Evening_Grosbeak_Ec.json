@@ -1,0 +1,109 @@
+{
+  "class_name": "055.Evening_Grosbeak",
+  "class_idx": 54,
+  "num_images_in_class": 30,
+  "ec_size_requested": 20,
+  "ec_size_actual": 20,
+  "Ec": [
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\055.Evening_Grosbeak\\Evening_Grosbeak_0104_37661.jpg",
+      "mean_similarity": 0.9599583148956299,
+      "rank": 1
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\055.Evening_Grosbeak\\Evening_Grosbeak_0102_37927.jpg",
+      "mean_similarity": 0.9592925310134888,
+      "rank": 2
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\055.Evening_Grosbeak\\Evening_Grosbeak_0027_37824.jpg",
+      "mean_similarity": 0.9591311812400818,
+      "rank": 3
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\055.Evening_Grosbeak\\Evening_Grosbeak_0001_37437.jpg",
+      "mean_similarity": 0.9590302109718323,
+      "rank": 4
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\055.Evening_Grosbeak\\Evening_Grosbeak_0130_37813.jpg",
+      "mean_similarity": 0.9571760892868042,
+      "rank": 5
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\055.Evening_Grosbeak\\Evening_Grosbeak_0112_37922.jpg",
+      "mean_similarity": 0.9571147561073303,
+      "rank": 6
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\055.Evening_Grosbeak\\Evening_Grosbeak_0057_37392.jpg",
+      "mean_similarity": 0.9558706283569336,
+      "rank": 7
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\055.Evening_Grosbeak\\Evening_Grosbeak_0079_37979.jpg",
+      "mean_similarity": 0.9558544754981995,
+      "rank": 8
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\055.Evening_Grosbeak\\Evening_Grosbeak_0100_37863.jpg",
+      "mean_similarity": 0.9553894996643066,
+      "rank": 9
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\055.Evening_Grosbeak\\Evening_Grosbeak_0072_37301.jpg",
+      "mean_similarity": 0.9549292325973511,
+      "rank": 10
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\055.Evening_Grosbeak\\Evening_Grosbeak_0070_37767.jpg",
+      "mean_similarity": 0.9540664553642273,
+      "rank": 11
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\055.Evening_Grosbeak\\Evening_Grosbeak_0022_37761.jpg",
+      "mean_similarity": 0.953001856803894,
+      "rank": 12
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\055.Evening_Grosbeak\\Evening_Grosbeak_0069_37684.jpg",
+      "mean_similarity": 0.952125608921051,
+      "rank": 13
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\055.Evening_Grosbeak\\Evening_Grosbeak_0033_37707.jpg",
+      "mean_similarity": 0.9513608813285828,
+      "rank": 14
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\055.Evening_Grosbeak\\Evening_Grosbeak_0046_37280.jpg",
+      "mean_similarity": 0.9500764608383179,
+      "rank": 15
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\055.Evening_Grosbeak\\Evening_Grosbeak_0132_38025.jpg",
+      "mean_similarity": 0.9499940872192383,
+      "rank": 16
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\055.Evening_Grosbeak\\Evening_Grosbeak_0044_37938.jpg",
+      "mean_similarity": 0.9496274590492249,
+      "rank": 17
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\055.Evening_Grosbeak\\Evening_Grosbeak_0034_37349.jpg",
+      "mean_similarity": 0.9485410451889038,
+      "rank": 18
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\055.Evening_Grosbeak\\Evening_Grosbeak_0075_37302.jpg",
+      "mean_similarity": 0.9477934241294861,
+      "rank": 19
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\055.Evening_Grosbeak\\Evening_Grosbeak_0016_37613.jpg",
+      "mean_similarity": 0.9468147158622742,
+      "rank": 20
+    }
+  ]
+}

@@ -1,0 +1,5 @@
+dataset,experiment_id,protocol_hash,session_id,n_seeds,mean_accuracy_pct,std_accuracy_pct,parent_run_ids
+cub200,E00,,summary,1,90.0,,validated_E00_20
+cub200,E00,,9,1,90.0,,validated_E00_20
+cub200,E01,,summary,1,80.0,,validated_E01_20
+cub200,E01,,9,1,80.0,,validated_E01_20

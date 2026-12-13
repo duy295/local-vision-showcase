@@ -1,0 +1,118 @@
+{
+  "class_name": "American Redstart",
+  "class_idx": 109,
+  "class_folder": "109.American_Redstart",
+  "num_images_in_class": 10,
+  "ec_size_requested": 30,
+  "ec_size_actual": 10,
+  "num_fewshot": 10,
+  "num_synthesized": 0,
+  "fewshot_emphasis_weight": 3.0,
+  "hybrid_lambda": 0.6,
+  "related_base_classes": [],
+  "Ec": [
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\109.American_Redstart\\American_Redstart_0009_103974.jpg",
+      "mean_similarity": 0.30000000000000004,
+      "rank": 1,
+      "source": "fewshot",
+      "weight": 3.0,
+      "source_class_id": 109,
+      "owner_class_id": 109,
+      "is_transferred": false
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\109.American_Redstart\\American_Redstart_0013_103677.jpg",
+      "mean_similarity": 0.30000000000000004,
+      "rank": 2,
+      "source": "fewshot",
+      "weight": 3.0,
+      "source_class_id": 109,
+      "owner_class_id": 109,
+      "is_transferred": false
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\109.American_Redstart\\American_Redstart_0022_103701.jpg",
+      "mean_similarity": 0.30000000000000004,
+      "rank": 3,
+      "source": "fewshot",
+      "weight": 3.0,
+      "source_class_id": 109,
+      "owner_class_id": 109,
+      "is_transferred": false
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\109.American_Redstart\\American_Redstart_0024_103042.jpg",
+      "mean_similarity": 0.30000000000000004,
+      "rank": 4,
+      "source": "fewshot",
+      "weight": 3.0,
+      "source_class_id": 109,
+      "owner_class_id": 109,
+      "is_transferred": false
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\109.American_Redstart\\American_Redstart_0027_103168.jpg",
+      "mean_similarity": 0.30000000000000004,
+      "rank": 5,
+      "source": "fewshot",
+      "weight": 3.0,
+      "source_class_id": 109,
+      "owner_class_id": 109,
+      "is_transferred": false
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\109.American_Redstart\\American_Redstart_0031_102890.jpg",
+      "mean_similarity": 0.30000000000000004,
+      "rank": 6,
+      "source": "fewshot",
+      "weight": 3.0,
+      "source_class_id": 109,
+      "owner_class_id": 109,
+      "is_transferred": false
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\109.American_Redstart\\American_Redstart_0033_103783.jpg",
+      "mean_similarity": 0.30000000000000004,
+      "rank": 7,
+      "source": "fewshot",
+      "weight": 3.0,
+      "source_class_id": 109,
+      "owner_class_id": 109,
+      "is_transferred": false
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\109.American_Redstart\\American_Redstart_0036_103231.jpg",
+      "mean_similarity": 0.30000000000000004,
+      "rank": 8,
+      "source": "fewshot",
+      "weight": 3.0,
+      "source_class_id": 109,
+      "owner_class_id": 109,
+      "is_transferred": false
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\109.American_Redstart\\American_Redstart_0045_102823.jpg",
+      "mean_similarity": 0.30000000000000004,
+      "rank": 9,
+      "source": "fewshot",
+      "weight": 3.0,
+      "source_class_id": 109,
+      "owner_class_id": 109,
+      "is_transferred": false
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\109.American_Redstart\\American_Redstart_0049_103176.jpg",
+      "mean_similarity": 0.30000000000000004,
+      "rank": 10,
+      "source": "fewshot",
+      "weight": 3.0,
+      "source_class_id": 109,
+      "owner_class_id": 109,
+      "is_transferred": false
+    }
+  ],
+  "debug": {
+    "transfer_enabled": false
+  }
+}

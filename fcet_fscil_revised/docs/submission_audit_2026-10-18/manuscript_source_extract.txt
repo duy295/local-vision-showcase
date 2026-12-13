@@ -1,0 +1,845 @@
+=== PDF PAGE 1 ===
+FCET-FSCIL: Few-Shot Class-Incremental
+Learning Method Based on Fuzzy Concept and
+Exemplar Theory
+Hoang Duy Linh Pham, Duy-Tung Nguyen, Thi Lan Le
+Hanoi University of Science and Technology, Hanoi, Vietnam.
+*Corresponding author(s). E-mail(s): lan.lethi1@hust.edu.vn;
+Contributing authors: linh.phd221891@sis.hust.edu.vn;
+tungnd@soict.hust.edu.vn;
+Abstract
+Few-Shot Class-Incremental Learning (FSCIL) aims to continuously acquire
+novel classes from only a few samples while preserving previously learned knowl-
+edge. Although recent methods have explored stronger backbones, prompting
+strategies, and calibration mechanisms, class representation in FSCIL remains
+largely prototype-centric. Such a compact representation is often insufficient for
+few-shot and fine-grained incremental scenarios, where a class may be better
+characterized by multiple complementary pieces of visual evidence rather than
+a single center. In this work, we revisit FSCIL from a representation-centered
+perspective and propose a lightweight exemplar-based framework built on fuzzy
+concept consistency. Instead of relying on a prototype-centered decision rule, our
+method represents each class as a representative exemplar memory and performs
+recognition by matching a query against representative image sets. To alleviate
+severe data scarcity in novel classes, we further incorporate transferable exemplar
+evidence from semantically related base classes using off-the-shelf vision-language
+priors, while keeping trainable components minimal. Experiments on standard
+FSCIL benchmarks show that the proposed framework yields stable incremen-
+tal behavior and effectively mitigates performance degradation across sessions,
+while maintaining competitive recognition performance. These findings suggest
+that improving FSCIL does not necessarily require a stronger backbone, but can
+also arise from a more expressive and reliable class representation.
+Keywords:few-shot class-incremental learning, fuzzy similarity learning,
+exemplar-based representation
+1
+
+=== PDF PAGE 2 ===
+1 Introduction
+Few-Shot Class-Incremental Learning (FSCIL) considers a challenging setting in
+which a recognition model must continuously learn novel categories from only a few
+labeled samples while preserving knowledge of previously learned classes [1]. This set-
+ting combines the difficulties of few-shot learning and continual learning: the model
+must generalize under extremely limited supervision [2] while remaining robust to
+catastrophic forgetting [1].
+Since its introduction, FSCIL has inspired a wide range of approaches, includ-
+ing meta-learning-based methods [3], specialized architectures [4], optimization-based
+strategies [5], rehearsal mechanisms [6, 7], and, more recently, prompt-based or
+pretrained-model-driven paradigms [8, 9]. Despite their methodological differences,
+most existing FSCIL methods remain largelyprototype-centric, in the sense that each
+class is ultimately represented by a single prototype or other compact class-level
+statistic [1, 10, 11].
+While effective, such a compact representation is often too coarse for few-shot and
+fine-grained scenarios. In these settings, a class may be better characterized by multiple
+complementary visual cues rather than a single center. We argue that the limitation of
+FSCIL does not necessarily stem from the lack of a stronger backbone, but from how
+class semantics are represented and how class membership is determined under severe
+few-shot uncertainty. When a class is reduced to a single center, much of the semantic
+variation needed for incremental recognition is lost, making visually similar classes
+increasingly difficult to separate as sessions proceed. Existing calibration strategies
+mainly transfer information through whole prototypes or global feature statistics [6,
+12]. Prompt-based methods, in contrast, primarily refine feature generation rather
+than revisiting the decision process itself [8, 9].
+These observations suggest that FSCIL may require a class representation and
+decision mechanism beyond prototype-only matching. More importantly, the main
+contribution of this work is not a stronger backbone, but a different representation
+perspective for FSCIL: shifting from single-prototype matching to representative-
+exemplar-memory-based reasoning. By leveraging complementary priors from pre-
+trained vision-language models and exemplar-based visual memory, our method
+reduces the need for heavy task-specific retraining. A natural perspective for this
+shift comes from Exemplar Theory, which models concepts through multiple stored
+instances rather than a single abstract prototype [13, 14]. Such a view is well suited
+to ambiguous category boundaries and similarity-based reasoning [15]. Motivated by
+this perspective, we argue that FSCIL classification should rely on whether a query
+is conceptually consistent with a representative exemplar set of a class, rather than
+whether it is close to a single prototype. Based on this idea, we propose FCET-FSCIL:
+an FSCIL framework that reformulates recognition as aconcept-consistency matching
+problem. Instead of representing each class by a single center, our method maintains
+a compact representative exemplar memory for each class, instantiated as a represen-
+tative exemplar set. Specifically, we first train a lightweight pairwise fuzzy similarity
+scorer that measures the conceptual consistency between two images, and then use it
+to construct representative exemplar setsE c for base classes. During incremental ses-
+sions, these exemplar sets serve as transferable conceptual anchors, allowing the model
+2
+
+=== PDF PAGE 3 ===
+to enrich the representation of novel classes under severe few-shot scarcity. In this
+way, our method introduces a different decision mechanism centered on concept-level
+agreement over representative image sets, rather than prototype-only matching.
+The contributions of this work are threefold:
+• We revisit FSCIL from a class-representation perspective and formulate classi-
+fication as concept-consistency matching between a query image and class-wise
+representative exemplar memory.
+• We introduce a lightweight pairwise fuzzy similarity scorer to model concept con-
+sistency, enabling reliable exemplar-set construction and transferable exemplar
+evidence for novel classes under few-shot scarcity.
+• We develop a compact representative exemplar memory framework that improves
+long-term stability and reduces performance degradation across incremental ses-
+sions, highlighting representative-set-based decision making as a promising direction
+for robust FSCIL.
+2 Related work
+Incremental learning.Incremental learning also referred to as continual or lifelong
+learning, studies how models acquire knowledge from sequential tasks while preserving
+performance on previously learned ones [16, 17]. Among task-, domain-, and class-
+incremental settings, class-incremental learning (CIL) is the most challenging because
+all learned classes must be jointly recognized at inference time. Existing CIL meth-
+ods are commonly grouped into regularization-, architecture-, and rehearsal-based
+approaches [6, 7]. Regularization- and architecture-based methods mitigate forget-
+ting by constraining parameter updates or expanding model capacity [18], but often
+degrade in long-term settings due to limited scalability or reliance on task identity [19].
+Rehearsal-based methods instead retain a compact memory of past samples and replay
+them during incremental training, achieving strong performance in CIL [6, 7]. Their
+success, however, depends heavily on selecting representative samples under strict
+memory budgets, which becomes especially challenging in FSCIL.
+Few-shot class-incremental learning.FSCIL studies the problem of incre-
+mentally learning novel classes from only a few labeled samples, typically under a
+two-stage protocol with base training followed by incremental updates under severe
+data scarcity. Most FSCIL methods [3, 10, 20–26] follow a feature-freezing paradigm,
+where the backbone learned on base classes is kept fixed and incremental recogni-
+tion is handled through prototype-based or non-parametric classifiers. While effective
+for reducing catastrophic forgetting, these methods depend strongly on the rep-
+resentational completeness of base features and often struggle when novel classes
+exhibit distribution shift or unseen semantic attributes. Several extensions explore
+specialized architectures [4], optimization strategies [5], generative augmentation [27],
+and boundary-aware designs [28]. More recently, prompt-based methods [8, 9] and
+CLIP-based FSCIL approaches [29] have further improved adaptation by exploiting
+pretrained representations. However, these methods remain largely class-centric and
+often struggle when incremental concepts are weakly aligned with the pretraining dis-
+tribution or require reusable knowledge transfer beyond fixed prototypes and prompts.
+3
+
+=== PDF PAGE 4 ===
+In contrast, our method learns class-agnostic exemplar relations directly from images
+by exploiting semantic attributes shared across classes, enabling reusable cross-class
+exemplar evidence under extreme data scarcity.
+Fuzzy logic and uncertainty modeling.Fuzzy logic models uncertainty
+through soft memberships, originating from fuzzy set theory [30] and possibility
+theory [31]. It has been widely applied in machine learning to handle uncertainty,
+imprecision, and partial observability [32], and recent studies reformulate classifi-
+cation as membership estimation rather than deterministic decision learning [15].
+In visual recognition, fuzzy multiview methods improve robustness under noisy or
+incomplete observations [33], while fuzzy inference systems have also been used in
+privacy-preserving medical diagnosis and uncertain control settings [34]. Despite these
+successes, fuzzy modeling remains largely underexplored in FSCIL, where uncertainty
+estimation and knowledge reuse from limited data are both critical.
+3 Proposed Method
+3.1 Preliminaries
+Before introducing the proposed method, we first present several fundamental concepts
+and definitions that are essential for understanding the formulation and design of our
+approach.
+FSCIL.Following existing FSCIL works, the learning process is defined as a
+sequence of (1 +T) sessions, denoted by{S 0, S1, . . . , ST }. These sessions are divided
+into two consecutive phases:
+• Base phase (the first sessionS 0):duringS 0, the model is trained on a set of
+base classes with sufficient labeled samples.
+• Incremental phase (sessionsS 1 ∼S T):during each incremental sessionS t, the
+model learns a set of novel classes under the few-shot setting, typically following
+anN-wayK-shot protocol, where each session introducesNnew classes withK
+labeled samples per class.
+LetD t ={(x t,i, yt,i)}Nt
+i=1 denote the training set for sessionS t, whereN t =|D t|is the
+number of training samples in this session. Here,x t,i ∈ X t denotes an input image
+andy t,i ∈ Y t denotes its corresponding label. The label sets of different sessions are
+assumed to be mutually disjoint, i.e.,Y t ∩ Yt′ =∅for allt̸=t ′. LetY ≤t =St
+i=0 Yi
+denote the set of all classes introduced from the base session to sessionS t.
+At sessionS t, the model only has access to the current training setD t, while
+training data from previous sessions may be unavailable or only partially accessi-
+ble. Nevertheless, the model is required to correctly classify samples from all classes
+observed so far. In our formulation, the proposed FSCIL model contains three main
+components: a frozen image feature extractorf θ :X →R d, a fuzzy similarity scorer
+ηω :X ×X →[0,1], and a classifierh ψ parameterized byψ. Here,h ψ denotes the KAN-
+based classifier used in the exemplar matching stage, rather than the fuzzy relation
+scoring network. Given a query imageq, the prediction is obtained by first computing
+exemplar-matching scores over all classes inY ≤t and then refining the top candidate
+4
+
+=== PDF PAGE 5 ===
+scores byh ψ:
+p(q) =h ψ(sKcls(q)) , ˆy=c i∗, i ∗ = arg max
+i
+[p(q)]i,(1)
+wheres Kcls(q) is the vector of the top-K cls class-matching scores andc i∗ is the
+corresponding predicted class. The detailed construction ofs Kcls(q) is given in
+Section 3.5.
+Exemplar-based fuzzy condition.In FSCIL, category boundaries are often
+ambiguous because visually similar samples from different classes may share common
+semantic attributes. To model this uncertainty, we adopt a fuzzy-set perspective, where
+a concept is represented by a membership function that quantifies the degree to which
+a sample belongs to that concept [30].
+From an exemplar-based viewpoint, letE k ={e k,1, . . . , ek,Mk }denote the rep-
+resentative exemplar set of classk, whereM k =|E k|is the number of exemplars
+assigned to that class. Instead of determining class membership using only the single
+most similar exemplar, we estimate the membership of a query sampleqto classkby
+aggregating concept evidence from all exemplars inE k:
+mk(q) = 1
+Mk
+MkX
+j=1
+ηω(q, ek,j),(2)
+whereη ω(q, ek,j) measures the fuzzy similarity, or concept consistency, betweenqand
+exemplare k,j. Sinceη ω(·,·)∈[0,1], the normalized scorem k(q) also lies in [0,1]
+and can be interpreted as a fuzzy membership score. In this way, a query image
+can partially match multiple class concepts, reflecting the fact that different classes
+may share overlapping visual attributes. Therefore, class membership is determined
+by accumulated evidence over a representative exemplar set, providing a fuzzy and
+uncertainty-aware basis for incremental classification.
+Fig. 1Overview of the proposed method.
+5
+
+=== PDF PAGE 6 ===
+3.2 Overview
+We proposeFuzzyConcept andExemplarTheory forFew-ShotClass-Incremental
+Learning (FCET-FSCIL), an exemplar-based framework for FSCIL. Instead of repre-
+senting each class with a single prototype, our method models each class using a small
+set of reliable exemplars, enabling a more flexible characterization of class member-
+ship. This is particularly important in FSCIL, where novel classes are introduced with
+only a few training samples, making their representations highly unstable.
+Our framework constructs class-wise exemplar sets using a learned fuzzy similarity
+function. For base classes, this function is used to identify representative exem-
+plars that preserve richer intra-class evidence. For novel classes, we further enhance
+their representations by transferring informative exemplar evidence from semantically
+related base classes. At inference time, a query image is matched against the exemplar
+sets of all seen classes, and the final prediction is refined by the KAN-based classifier
+hψ using the highest-ranked candidate scores.
+As illustrated in Fig. 1, our framework consists of three stages: learning a fuzzy sim-
+ilarity model; constructing exemplar sets for base and novel classes using the learned
+similarity; and classifying a query image via exemplar matching. The overall procedure
+is summarized in Algorithm 1.
+3.3 Fuzzy similarity learning
+The fuzzy similarity scorer provides a principled mechanism for measuring the extent
+to which two images share the same underlying semantic concept. Inspired by [15],
+we train a fuzzy similarity scorerη ω(xi, xj)∈[0,1] for an image pair (x i, xj), where
+the output represents the likelihood that the two images belong to the same concept
+class. As illustrated in Fig. 2, the scorer consists of a frozen image feature extractor
+fθ and a lightweight fuzzy relation headr ω.
+Fig. 2The overall architecture of our fuzzy similarity network. First, a pre-trained model extracts
+the initial knowledge representations. These features are then fed into the Fuzzy Relation Scoring
+Network to compute a relation score. Finally, the score is optimized using a loss function based on
+whether the samples belong to the same or different classes.
+For a pair (x i, xj), we first construct a pairwise representation
+zij = Π (fθ(xi), fθ(xj)) ,(3)
+6
+
+=== PDF PAGE 7 ===
+Algorithm 1Representative Exemplar Framework for FSCIL
+Require:Base data{D base
+c }c∈Cbase, incremental sessions{S t}T
+t=1, frozen encoderf θ,
+fuzzy relation headr ω, KAN classifierh ψ, budgetsM c,M tr,K rel, andK cls
+Ensure:Exemplar memoryE ≤T ={E c |c∈ Y ≤T }and prediction rule in Eq. (25)
+1:Trainr ω on base-class image pairs withf θ frozen by minimizingL FRL in Eq. (8)
+2:Defineη ω(xi, xj) =σ (rω (Π(fθ(xi), fθ(xj))))
+3:foreach base classc∈ C base do
+4:Compute Rep c(xc,i) by Eq. (12) for allx c,i ∈ Dbase
+c
+5:Compute Sup c(xc,i) by Eq. (13) for allx c,i ∈ Dbase
+c
+6:Compute Sel c(xc,i) = Repc(xc,i) Supc(xc,i)
+7:BuildE c by retaining the top-M c samples according to Sel c(xc,i)
+8:end for
+9:Fith ψ on base-session candidate score vectorss Kcls(·) and their corresponding
+labels
+10:foreach incremental sessionS t,t= 1, . . . , Tdo
+11:foreach novel classn∈ Y t with few-shot setX n do
+12:ComputeU n(c) for allc∈ C base by Eq. (18)
+13:Retrieve related base classesB Krel(n) by Eq. (19)
+14:foreach candidate exemplare∈ S
+c∈BKrel(n) Ec do
+15:ComputeR n(e) by Eq. (20)
+16:Compute Tr n(e) =U n(c(e))Rn(e)
+17:end for
+18:Select diverse transferred exemplars eEn
+19:Form the novel exemplar setE n =X n ∪ eEn
+20:AddE n to the exemplar memory
+21:end for
+22:end for
+23:foreach query imageqdo
+24:Computem c(q) = 1
+|Ec|
+P
+e∈Ec ηω(q, e) for eachc∈ Y ≤T
+25:RetrieveC Kcls(q) and forms Kcls(q)
+26:Computep(q) =h ψ(sKcls(q)) and output ˆyby Eq. (25)
+27:end for
+where Π(·,·) denotes a pairwise feature composition operator, such as concatenation
+together with element-wise difference or product. The fuzzy similarity score is then
+computed as
+sij =η ω(xi, xj) =σ (rω(zij)) ,(4)
+wherer ω(·) denotes the trainable MLP-based fuzzy relation scoring network andσ(·)
+is the sigmoid function. In this formulation,f θ is kept frozen and only the parameters
+ωofr ω are optimized during fuzzy similarity learning. The notationh ψ is reserved for
+the KAN-based classifier in Section 3.5.
+LetPandNdenote the sets of positive and negative image pairs, respectively,
+where (i, j)∈ Pindicates a same-class pair and (i, j)∈ Nindicates a different-class
+7
+
+=== PDF PAGE 8 ===
+pair. For same-class pairs, the target similarity is defined by combining structural
+proximity and visual affinity:
+t+
+ij =β+ (γ−β) ρij +φ ij
+2 ,(5)
+wheret +
+ij is the soft target for a positive pair,ρ ij ∈[0,1] characterizes within-class
+structural proximity,φ ij ∈[0,1] captures feature-space visual affinity,βis the lower
+desired similarity level for positive pairs, andγis the upper target level.
+For different-class pairs, the target similarity is defined as
+t−
+ij =α+ (α max −α) κij +φ ij
+2 ,(6)
+wheret −
+ij is the soft target for a negative pair,κij ∈[0,1] represents inter-class semantic
+relatedness,αis the lower target level for negative pairs, andα max is the maximum
+allowed target level for semantically related negative pairs. We require
+0≤α < α max < β < γ≤1,(7)
+so that negative pairs, even when semantically related, are encouraged to receive lower
+scores than positive pairs.
+Based on the above definitions, we formulate the overall training objective as the
+Fuzzy Relation Loss(FRL):
+LFRL =L same +L diff,(8)
+where
+Lsame = 1
+|P|
+X
+(i,j)∈P
+
+(sij −t +
+ij)2 + 1
+2 max(0, β−s ij)2
+
+,(9)
+Ldiff = 1
+|N |
+X
+(i,j)∈N
+
+(sij −t −
+ij)2 + 1
+2 max(0, sij −α max)2
+
+.(10)
+The first term in each loss matches the predicted similarity to the corresponding soft
+target, while the margin terms discourage positive pairs from falling belowβand
+negative pairs from exceedingα max.
+3.4 Exemplar Set Construction
+Given a learned fuzzy similarity scorerη ω, our goal is to construct a compact yet
+informative exemplar setE c for each classc. We first describe exemplar construction
+for base classes, and then extend it to novel classes under few-shot incremental settings.
+The procedure is illustrated in Fig. 3.
+3.4.1 Representative Exemplar Set for Base Classes
+After learning the fuzzy similarity scorerη ω(·,·) we build an exemplar set for each
+base class by identifying the samples that best reflect the shared distribution of that
+8
+
+=== PDF PAGE 9 ===
+Fig. 3Novel class exemplar construction by transfer. Stage 1 retrieves semantically related base
+classes for a few-shot novel class through semantic alignment between novel visual features and
+CLIP-encoded base-class representations, where the latter combine LLM-generated descriptions and
+visual prototypes. Stage 2 applies the proposed Fuzzy Similarity Network to identify high-confidence
+transferable exemplar evidence by modeling fine-grained correspondence between novel samples and
+retrieved base exemplars. Stage 3 aggregates the selected evidence from multiple related base classes
+to form an enriched exemplar set for the novel class, alleviating missing attributes caused by few-shot
+scarcity.
+class. For a base classc∈ C base with training samplesD base
+c ={x c,1, . . . , xc,Nc}, where
+Nc =|D base
+c |, we first compute the pairwise concept-consistency matrix
+Q(c)
+ij =η ω(xc,i, xc,j), x c,i, xc,j ∈ Dbase
+c .(11)
+Based on these pairwise scores, we define the representativeness of each sample
+xc,i as
+Repc(xc,i) = 1
+Nc −1
+X
+j̸=i
+ηω(xc,i, xc,j).(12)
+To further measure how broadly a sample is supported within the class, we compute
+its support ratio
+Supc(xc,i) = 1
+Nc −1
+X
+j̸=i
+I(ηω(xc,i, xc,j)≥τ ) ,(13)
+whereI(·) is the indicator function andτis a consistency threshold. We then define
+the final selection score as
+Selc(xc,i) = Repc(xc,i)·Sup c(xc,i).(14)
+A larger score indicates thatx c,i is not only highly similar on average to other samples,
+but also consistently supported by a large portion of the class. We therefore rank
+all samples inD base
+c according to Sel c(xc,i) and retain the top-M c samples as the
+representative exemplar set:
+Ec = TopMc
+ 
+{xc,i ∈ Dbase
+c },Sel c(xc,i)
+
+,(15)
+whereM c ≤N c is the exemplar budget for classc. Thus, the representative exemplar
+set captures the recurrent shared distribution of the base class without relying on a
+single compact prototype.
+9
+
+=== PDF PAGE 10 ===
+3.4.2 Synthetic Exemplar Construction for Novel Classes
+For a novel classn, only a few training samples are available:
+Xn ={x (n)
+i }Nn
+i=1,(16)
+whereN n =|X n|is the number of available samples for classn, which equals the
+shot number in a standardK-shot incremental session. Using only these samples is
+often insufficient to form a stable class representation. To alleviate this limitation, we
+enrich the novel class by transferring exemplar evidence from semantically related base
+classes. As illustrated in Fig. 3, this novel-class exemplar construction is performed
+through a three-stage pipeline and is re-executed at each new incremental session to
+generate updated exemplar sets for the newly introduced classes.
+For an imagexand a base classcwith text descriptiond c, generated from the class
+name by an LLM using a fixed class-description prompt, we define the CLIP-based
+semantic prior as
+µ(x, c) = cos
+ 
+ΦCLIP
+img (x),Φ CLIP
+text (dc)
+
+,(17)
+where ΦCLIP
+img (·) and ΦCLIP
+text (·) denote the CLIP image and text encoders. For each novel
+classn, the semantic support of base classcis aggregated over its few-shot samples:
+Un(c) = 1
+Nn
+NnX
+i=1
+µ(x(n)
+i , c),(18)
+and the top-K rel related base classes are retained as
+BKrel(n) = TopKrel ({c∈ C base}, Un(c)) ,(19)
+whereK rel denotes the number of retrieved related base classes and should not be
+confused with the shot number in theN-wayK-shot protocol.
+For each candidate exemplare∈ S
+c∈BKrel(n) Ec, we measure its agreement with
+the few-shot samples by
+Rn(e) = 1
+Nn
+NnX
+i=1
+ηω
+
+x(n)
+i , e
+
+,(20)
+whereη ω(·,·) is the learned concept-consistency scorer. We then define the transfer
+score as
+Trn(e) =U n(c(e))·R n(e),(21)
+wherec(e) denotes the base class containing exemplare. This score favors exemplars
+that are both semantically relevant at the class level and consistently supported at
+the instance level.
+Candidate exemplars are ranked by Tr n(e), and only diverse high-confidence
+exemplars are retained by suppressing redundant ones. The final exemplar set is
+En =X n ∪ eEn,(22)
+10
+
+=== PDF PAGE 11 ===
+where eEn denotes the selected transferred exemplars. In this way, the representation
+of a novel class is enriched beyond the original few-shot samples.
+3.5 Classification by Exemplar Matching
+Given a query imagex, we compare it with the exemplar set of each seen classc∈ Y ≤t.
+The fuzzy membership score ofqto classcis defined as
+mc(q) = 1
+|Ec|
+X
+e∈Ec
+ηω(q, e),(23)
+whereE c denotes the exemplar set of classc. A larger score indicates stronger concept
+consistency between the query and classc.
+Rather than directly predicting the class with the maximum membership score, we
+retain the top-K cls candidate classes
+CKcls(q) ={c 1, . . . , cKcls }= Top Kcls ({c∈ Y ≤t}, mc(q)) ,(24)
+We then apply the KAN-based classifierh ψ [35] tos Kcls(q) to model the relations
+among the most competitive classes:
+p(q) =h ψ (sKcls(q)) , ˆy=c i∗, i ∗ = arg max
+i∈{1,...,Kcls}
+[p(q)]i.(25)
+Here,h ψ is the classifier introduced in the preliminaries and is implemented as a KAN-
+based score-refinement module. This refinement is particularly beneficial in FSCIL,
+where highly similar classes often yield only small score differences, making direct
+score-based selection unreliable.
+4 Experiments
+We evaluate our method on standard FSCIL benchmarks and compare it with
+recent SOTA approaches[1]. We first describe the experimental setup, including
+datasets, evaluation protocol, and implementation details. We then report benchmark
+comparisons, followed by ablation studies and further analysis.
+4.1 Experimental Setup
+Datasets.Following prior FSCIL studies, we evaluate our method on three widely
+used benchmarks: CIFAR-100 [36], CUB-200 [37], and ImageNet-R [38]. CIFAR-100 is
+evaluated under a 1+8 session protocol, where 60 classes are used for base training and
+the remaining 40 classes are split into eight incremental sessions, with 5 classes and 5
+training samples per class in each session. CUB-200 and ImageNet-R follow a 1 + 10
+session protocol, where 100 classes are used in the base session and the remaining 100
+novel classes are divided into ten incremental sessions under a 10-way 5-shot setting.
+11
+
+=== PDF PAGE 12 ===
+Evaluation protocol.Following prior works [1], letA t denote the Top-1 accuracy
+over all seen classes after sessiont. We report the average accuracy
+Aavg = 1
+T+ 1
+TX
+t=0
+At,(26)
+and the performance drop
+PD =A 0 −A T ,(27)
+whereA 0 andA T denote the accuracies at the base and final sessions, respectively.
+Implementation details.All experiments are implemented in PyTorch and
+conducted on a single NVIDIA RTX 3090 GPU. We adopt ResNet-50 [39], pretrained
+on ImageNet-1K, as the backbone, and resize all input images to 224×224. The model
+is trained for 80 epochs using the Adam optimizer. The learning rate is set to 10 −4
+for CIFAR-100 and CUB-200, and 10 −6 for ImageNet-R. The batch size is 100 for
+CIFAR-100 and 64 for CUB-200 and ImageNet-R.
+4.2 Obtained results
+T able 1Incremental learning results on CUB-200 over 10 sessions. Best PD is shown inbold.
+Method Accuracy in each session (%)↑ Avg↑PD↓
+0 1 2 3 4 5 6 7 8 9 10
+TOPIC [1] 68.68 62.49 54.81 49.99 45.25 41.40 38.35 35.36 32.22 28.31 26.26 43.92 42.42
+F2M [5] 81.0778.1675.5772.89 70.86 68.17 67.0165.26 63.36 61.76 60.26 69.49 20.81
+CEC [10] 75.85 71.94 68.50 63.50 62.43 58.27 57.73 55.81 54.83 53.52 52.28 61.33 23.57
+IDLVQ-C [3] 77.37 74.72 70.28 67.13 65.34 63.52 62.10 61.54 59.04 58.68 57.81 65.23 19.56
+ALICE [22] 77.40 72.70 70.60 67.20 65.90 63.40 62.90 61.90 60.50 60.60 60.10 65.75 17.30
+CLOM [40] 79.57 76.07 72.94 69.82 67.80 65.56 63.94 62.59 60.62 60.34 59.58 67.17 19.99
+EntropyReg [21] 75.90 72.14 68.64 63.76 62.58 59.11 57.82 55.89 54.92 53.58 52.39 61.34 23.51
+LIMIT [25] 75.89 73.55 71.99 68.14 67.42 63.61 62.40 61.35 59.91 58.66 57.41 65.48 18.48
+MetaFSCIL [41] 75.90 72.41 68.78 64.78 62.96 59.99 58.30 56.85 54.78 53.82 52.64 61.83 23.26
+FACT [11] 75.90 73.23 70.84 66.13 65.56 62.15 61.74 59.83 58.41 57.89 56.94 64.78 18.96
+S3C [20] 80.62 77.55 73.19 68.54 68.05 64.33 63.58 62.07 60.61 59.79 58.95 67.57 21.67
+SAVC [23]81.8577.9274.9570.21 69.96 67.02 66.16 65.30 63.84 63.15 62.50 69.35 19.35
+NC-FSCIL [24] 80.45 75.98 72.30 70.28 68.17 65.16 64.43 63.25 60.66 60.01 59.44 67.10 21.01
+GKEAL [26] 78.88 75.62 72.32 68.62 67.23 64.26 62.98 61.89 60.20 59.21 58.67 65.46 20.21
+CABD [42] 79.12 75.37 72.80 69.05 67.53 65.12 64.00 63.51 61.87 61.47 60.93 67.34 18.19
+CLOSER [43] 79.40 75.92 73.50 70.47 69.24 67.22 66.7365.69 64.00 64.02 63.5868.52 15.82
+FCET-FSCIL71.23 68.41 67.46 67.01 65.50 63.54 62.59 61.16 60.35 60.36 60.30 64.7210.93
+Table 1 and Table 2 compare our method with representative FSCIL baselines and
+recent SOTA approaches on standard benchmarks. All compared methods are evalu-
+ated using their officially reported or publicly released implementations, following the
+best-performing configurations specified in the original papers to ensure a fair com-
+parison. Although several competing approaches achieve higher accuracy in the base
+session, their performance degrades rapidly as new sessions are introduced, leading
+to a larger performance drop. In contrast, our method maintains a much more stable
+12
+
+=== PDF PAGE 13 ===
+T able 2Incremental learning results on CIFAR-100 over 8 sessions. Best PD is shown inbold.
+Method Accuracy in each session (%)↑ PD↓
+0 1 2 3 4 5 6 7 8
+ERDIL [44] 73.62 68.22 65.14 61.84 58.35 55.54 52.51 50.16 48.23 25.39
+CEC [10] 73.07 68.88 65.26 61.19 58.09 55.57 53.22 51.34 49.14 23.93
+CLOM [40] 74.20 69.83 66.17 62.39 59.26 56.48 54.36 52.16 50.25 23.95
+EntropyReg [21] 74.40 70.20 66.54 62.51 59.71 56.58 54.52 52.39 50.14 24.26
+FACT [11] 74.60 72.09 67.56 63.52 61.38 58.36 56.28 54.24 52.10 22.50
+LIMIT [25] 73.81 72.09 67.87 63.89 60.70 57.77 55.67 53.52 51.23 22.58
+MetaFSCIL [41] 74.50 70.10 66.84 62.77 59.48 56.52 54.36 52.56 49.97 24.53
+GKEAL [26] 74.01 70.45 67.01 63.08 60.01 57.30 55.50 53.39 51.40 22.61
+CLOSER [43] 75.72 71.83 68.32 64.62 61.91 59.25 57.53 55.43 53.32 22.40
+Flexi-FSCIL [45] 79.54 76.35 73.89 70.07 68.51 66.43 63.17 61.33 59.78 19.76
+FCET-FSCIL 84.32 82.87 81.79 79.86 79.26 79.21 79.01 78.51 76.97 7.35
+accuracy trajectory across incremental sessions, indicating stronger knowledge reten-
+tion and reduced catastrophic forgetting. This trend is especially evident on CUB-200,
+where our method exhibits only a gradual decline from 71.23% to 60.30% over ten
+incremental sessions, achieving the lowest performance drop (PD) among all compared
+methods.
+These results further suggest that the proposed approach provides a more flexible
+mechanism for accommodating new classes. By preserving richer class-level evi-
+dence rather than relying solely on compact class prototypes, it is better suited for
+incremental updates while remaining stable with respect to previously learned classes.
+4.3 Ablation Studies
+4.3.1 Effect of exemplar set size and transfer mechanism
+T able 3Ablation study on exemplar set size and transfer mechanism on CUB-200. PD denotes
+performance drop.
+MethodA 0 ↑A 10 ↑PD (%)↓
+Prototype-only (TOPIC [1]) 68.68 26.26 42.42
+Exemplar (size=15) 71.68 62.15 9.53
+Exemplar (size=20) 71.68 61.25 10.43
+Exemplar (size=15, uniformly) 71.23 60.30 10.93
+We analyze the effect of exemplar set size and the transfer mechanism in Table 3.
+Compared with the prototype-only baseline, exemplar-based variants substantially
+reduce performance drop, highlighting the benefit of preserving richer class-level evi-
+dence. In the standard setting, we select top-ranked exemplars, and the variants with
+15 and 20 exemplars achieve very similar final-session accuracy and PD. We further
+evaluate a size-15 uniformly distributed variant, where exemplars are selected evenly
+from the ordered exemplar set instead of taking only the top ones. Its performance
+remains close to that of the standard settings, suggesting that the differences among
+these selection strategies are minor.
+13
+
+=== PDF PAGE 14 ===
+4.3.2 Effect on fine-grained datasets
+T able 4Comparison between CLIP and our method across 10 sessions in CIFAR-100 . Best PD is
+shown inbold.
+Method Accuracy in each session (%)↑ PD↓
+0 1 2 3 4 5 6 7 8 9 10
+CLIP Zero-shot 52.03 50.21 48.10 45.98 44.59 43.62 41.91 41.32 40.79 39.98 39.16 12.05
+FCET-FSCIL71.23 68.41 67.46 67.01 65.50 63.54 62.59 61.16 60.35 60.36 60.3010.93
+Finally, we analyze the role of the vision-language prior on fine-grained datasets
+such as CUB-200 [37]. In this setting, zero-shot CLIP mainly serves as a semantic
+reference, since its accuracy is often limited when class differences are subtle and
+highly overlapping. Thus, heavy reliance on CLIP may overlook discriminative visual
+details. In contrast, our framework uses CLIP only as a lightweight prior for retrieving
+related base classes, which improves robustness. The performance drop after removing
+this prior further confirms its complementary role, as shown in Table 4.
+T able 5Comparison with representative FSCIL methods on CIFAR-100, CUB-200, and
+ImageNet-R.
+Method CIF AR-100 CUB-200 ImageNet-R
+A0 ↑A 8 ↑PD↓A 0 ↑A 10 ↑PD↓A 0 ↑A 10 ↑PD↓
+CEC 73.07 49.14 23.93 75.85 52.28 23.57 72.00 47.63 24.37
+CLOM 74.20 50.25 23.95 79.57 59.58 19.99 73.08 48.00 25.08
+GKEAL 74.01 51.40 22.61 78.88 58.67 20.21 73.59 51.31 22.28
+CLOSER 75.72 53.32 22.40 79.4063.5815.8276.0253.33 22.29
+FACT 77.10 56.94 20.16 75.90 56.94 18.96 71.50 52.40 19.10
+ALICE 79.20 60.10 19.10 77.40 60.10 17.30 73.20 55.60 17.60
+SAVC81.8562.50 19.35 81.85 62.50 19.35 75.40 58.10 17.30
+FCET-FSCIL 84.32 76.97 7.3571.23 60.3010.9370.5062.80 7.70
+4.3.3 Robustness to intra-class variance
+We further investigate the robustness of the proposed method under varying degrees
+of intra-class variance across different datasets. Since large intra-class variation is well
+known to cause accuracy degradation in later incremental sessions, particularly in
+prototype-based approaches where class representations become increasingly ambigu-
+ous, we defer a detailed analysis of accuracy decay patterns and dataset-specific
+characteristics to the Discussion section. Here, we focus on the overall robustness
+trend. In contrast to existing methods, our approach exhibits strong stability across
+incremental sessions by leveraging fuzzy similarity learning and exemplar aggregation,
+which effectively mitigate the adverse effects of visual diversity within classes. Con-
+sequently, the performance degradation is significantly reduced even on datasets with
+14
+
+=== PDF PAGE 15 ===
+Fig. 4Performance comparison on CIFAR-100 and CUB-200 across incremental sessions.
+high intra-class variability. As shown in Figure 4 and Table 5, our method consis-
+tently maintains stable accuracy throughout all incremental sessions on both datasets,
+despite their distinct data distributions.
+4.3.4 Approximation quality of novel exemplar construction
+To evaluate the reconstruction capability of the proposed transfer-based exemplar
+construction, we compare the synthesized exemplar set with the original refer-
+ence exemplar set in terms of their underlying data distributions. Specifically, we
+analyze feature-space proximity, score consistency, and embedding-space alignment
+through UMAP visualization, as illustrated in Fig. 5 and. Notably, despite being
+generated through different mechanisms, the synthesized and original exemplar sets
+exhibit highly similar distributional structures, indicating that our method effectively
+reconstructs the intrinsic data characteristics of novel classes.
+4.4 Discussion
+Impact of global and local feature characteristics.The performance differences
+across datasets primarily stem from the roles of global and local feature representa-
+tions. In CIFAR-100, classes are well separated in the global feature space, allowing our
+method to effectively reconstruct class-level feature distributions via the synthesized
+exemplar setE c. The transfer-based distillation preserves sufficient global structure,
+enabling stable fuzzy similarity-based prediction as the number of classes increases,
+which leads to consistent accuracy and strong long-term performance.
+Robustness under fine-grained intra-class variability.In contrast, CUB-200
+poses a fine-grained challenge where classes share similar global appearances and dif-
+fer mainly in subtle local features, resulting in increased latent-space ambiguity. While
+many prototype-based methods suffer from feature overlap and severe performance
+degradation as sessions progress, our approach remains robust by preserving class-wise
+feature distributions rather than individual prototypes. Although the absolute accu-
+racy is lower due to limited local discriminability, our method achieves a significantly
+reduced performance drop, demonstrating strong stability under fine-grained settings.
+15
+
+=== PDF PAGE 16 ===
+Fig. 5UMAP comparison of standard and transfer-based novel exemplars. The proposed set remains
+close to the standard exemplar region, indicating a reasonable approximation under few-shot scarcity.
+4.5 Limitations and future work
+This work presents a conceptually different approach to class incremental learning,
+particularly for the few-shot setting. Instead of following the common paradigm of
+designing increasingly complex models to handle all tasks simultaneously, we shift
+the focus toward effectively reusing and combining pretrained models with minimal
+trainable components. Our method demonstrates that solving challenging incremental
+learning problems does not necessarily require large-scale model updates or heavily
+engineered architectures; rather, a shift in perspective that leverages what has already
+been learned can be practically effective.
+This observation-driven design suggests an alternative direction to existing
+prototype-centric methods, offering researchers an alternative path that prioritizes effi-
+ciency and simplicity. A limitation of this study is that our approach does not achieve
+SOTA accuracy on all benchmarks, as the current design trades off some performance
+for efficiency and stability. Future work could explore how to further improve accuracy
+by incorporating lightweight adaptation mechanisms while preserving the core philos-
+ophy of minimal retraining. Extending this framework to other incremental learning
+settings and larger-scale applications would also be a natural next step.
+5 Conclusion
+We presented a simple and lightweight FSCIL framework that approaches the prob-
+lem from the perspective of class representation rather than backbone scaling. More
+importantly, the value of this work lies not only in its empirical performance, but also
+in introducing a different perspective on FSCIL beyond conventional prototype-centric
+design. Our results suggest that improving FSCIL does not always require a larger
+or more complex backbone; in many cases, what is missing is a more expressive way
+16
+
+=== PDF PAGE 17 ===
+to represent class semantics under incremental learning. Our method represents each
+class as a compact fuzzy concept memory built from representative visual exemplars
+and performs classification by aggregating concept-consistency evidence over exem-
+plar sets. Despite its simplicity, the proposed framework shows consistent long-term
+stability, reduced performance degradation across incremental sessions, and practical
+efficiency under limited computational resources. These findings suggest that a simple
+representation-centered design can provide a stable and competitive alternative for
+FSCIL, while highlighting the potential of class representation as an important direc-
+tion for future research. In future work, we will further study how to reduce forgetting
+and better balance base-session retention with novel-session adaptation.
+References
+[1] Tao, X., Hong, X., Chang, X., Dong, S., Wei, X., Gong, Y.: Few-shot class-
+incremental learning. In: IEEE/CVF Conference on Computer Vision and Pattern
+Recognition (2020)
+[2] Wang, Y., Yao, Q., Kwok, J.T., Ni, L.M.: Generalizing from a few examples: A
+survey on few-shot learning. ACM Computing Surveys53(3), 63–16334 (2020)
+https://doi.org/10.1145/3386252
+[3] Chen, K., Lee, C.-G.: Incremental few-shot learning via vector quantization in
+deep embedded space. In: International Conference on Learning Representations
+(2021)
+[4] Yang, B., Lin, M., Zhang, Y., Liu, B., Liang, X., Ji, R., Ye, Q.: Dynamic support
+network for few-shot class incremental learning. IEEE Transactions on Pattern
+Analysis and Machine Intelligence45(3), 2945–2951 (2022)
+[5] Shi, G., Chen, J., Zhang, W., Zhan, L.-M., Wu, X.-M.: Overcoming catastrophic
+forgetting in incremental few-shot learning by finding flat minima. In: Advances
+in Neural Information Processing Systems, vol. 34, pp. 6747–6761 (2021)
+[6] Cheraghian, A., Rahman, S., Fang, P., Roy, S.K., Petersson, L., Harandi, M.:
+Semantic-aware knowledge distillation for few-shot class-incremental learning. In:
+IEEE/CVF Conference on Computer Vision and Pattern Recognition, pp. 2534–
+2543 (2021)
+[7] Kukleva, A., Kuehne, H., Schiele, B.: Generalized and incremental few-shot learn-
+ing by explicit learning and calibration without forgetting. In: Proceedings of the
+IEEE/CVF International Conference on Computer Vision (2021)
+[8] Smith, J.S., Karlinsky, L., Gutta, V., Cascante-Bonilla, P., Kim, D., Arbelle, A.,
+Panda, R., Feris, R., Kira, Z.: Coda-prompt: Continual decomposed attention-
+based prompting for rehearsal-free continual learning. In: IEEE/CVF Conference
+on Computer Vision and Pattern Recognition (2023)
+17
+
+=== PDF PAGE 18 ===
+[9] Wang, Z., Zhang, Z., Lee, C.-Y., Zhang, H., Sun, R., Ren, X., Su, G., Perot,
+V., Dy, J., Pfister, T.: Learning to prompt for continual learning. In: IEEE/CVF
+Conference on Computer Vision and Pattern Recognition (2022)
+[10] Zhang, C., Song, N., Lin, G., Zheng, Y., Pan, P., Xu, Y.: Few-shot incremen-
+tal learning with continually evolved classifiers. In: IEEE/CVF Conference on
+Computer Vision and Pattern Recognition (2021)
+[11] Zhou, D.-W., Wang, F.-Y., Ye, H.-J., Ma, L., Pu, S., Zhan, D.-C.: Forward
+compatible few-shot class-incremental learning. In: IEEE/CVF Conference on
+Computer Vision and Pattern Recognition, pp. 9046–9056 (2022)
+[12] Akyurek, A.F., Akyurek, E., Wijaya, D.T., Andreas, J.: Subspace regularizers for
+few-shot class incremental learning. arXiv preprint arXiv:2110.07059 (2021)
+[13] Nosofsky, R.M.: Similarity scaling and cognitive process models. Annual Review
+of Psychology (1992)
+[14] Medin, D.L., Schaffer, M.M.: Context theory of classification learning. Psycho-
+logical Review (1978)
+[15] Cui, J., Liang, J.: Fuzzy learning machine. In: Advances in Neural Information
+Processing Systems, vol. 35 (2022)
+[16] Ven, G.M., Tolias, A.S.: Three scenarios for continual learning. arXiv preprint
+arXiv:1904.07734 (2019)
+[17] Tiwari, P.: A survey on few-shot class incremental learning. Neural Networks169,
+307–324 (2024)
+[18] Zenke, F., Poole, B., Ganguli, S.: Continual learning through synaptic intelligence.
+In: International Conference on Machine Learning, vol. 70, pp. 3987–3995 (2017)
+[19] Zhu, F., Zhang, X.-Y., Wang, C., Yin, F., Liu, C.-L.: Prototype augmentation
+and self-supervision for incremental learning. In: Proceedings of the IEEE/CVF
+Conference on Computer Vision and Pattern Recognition, pp. 5871–5880. IEEE,
+??? (2021)
+[20] Kalla, J., Biswas, S.: S3c: Self-supervised stochastic classifiers for few-shot class-
+incremental learning. In: European Conference on Computer Vision (2022)
+[21] Liu, H., Gu, L., Chi, Z., Wang, Y., Yu, Y., Chen, J., Tang, J.: Few-shot
+class-incremental learning via entropy-regularized data-free replay. In: European
+Conference on Computer Vision (2022)
+[22] Peng, C., Zhao, K., Wang, T., Li, M., Lovell, B.C.: Few-shot class-incremental
+learning from an open-set perspective. In: European Conference on Computer
+Vision (2022)
+18
+
+=== PDF PAGE 19 ===
+[23] Song, Z., Zhao, Y., Shi, Y., Peng, P., Yuan, L., Tian, Y.: Learning with fan-
+tasy: Semantic-aware virtual contrastive constraint for few-shot class-incremental
+learning. In: IEEE/CVF Conference on Computer Vision and Pattern Recognition
+(2023)
+[24] Yang, Y., Yuan, H., Li, X., Lin, Z., Torr, P., Tao, D.: Neural collapse inspired
+feature-classifier alignment for few-shot class-incremental learning. In: Interna-
+tional Conference on Learning Representations (2023)
+[25] Zhou, D.-W., Ye, H.-J., Ma, L., Xie, D., Pu, S., Zhan, D.-C.: Few-shot class-
+incremental learning by sampling multi-phase tasks. IEEE Transactions on
+Pattern Analysis and Machine Intelligence45(11), 12816–12831 (2023)
+[26] Zhuang, H., Weng, Z., He, R., Lin, Z., Zeng, Z.: Gkeal: Gaussian kernel embed-
+ded analytic learning for few-shot class-incremental learning. In: IEEE/CVF
+Conference on Computer Vision and Pattern Recognition (2023)
+[27] Wu, R., Zhao, Y., Chen, G., Li, J.: Diffusion-classifier synergy: Reward-aligned
+learning via mutual boosting loop for fscil. In: Advances in Neural Information
+Processing Systems (2025). Poster
+[28] Li, L., Tan, Y., Yang, S., Cheng, H., Dong, Y., Yang, L.: Adaptive decision
+boundary for few-shot class-incremental learning. In: Proceedings of the AAAI
+Conference on Artificial Intelligence (2025)
+[29] Huang, Z., Chen, Z., Chen, Z., Zhou, E., Xu, X., Goh, R.S.M., Liu, Y., Zuo, W.,
+Feng, C.: Learning prompt with distribution-based feature replay for few-shot
+class-incremental learning. arXiv preprint arXiv:2401.01598 (2024)
+[30] Zadeh, L.A.: Fuzzy sets. Information and Control8(3), 338–353 (1965) https:
+//doi.org/10.1016/S0019-9958(65)90241-X
+[31] Zadeh, L.A.: Fuzzy sets as a basis for a theory of possibility. Fuzzy Sets and
+Systems1(1), 3–28 (1978)
+[32] Lin, C.-F., Wang, S.-D.: Fuzzy support vector machines. IEEE Transactions on
+Neural Networks13(2), 464–471 (2002)
+[33] Duan, S., Sun, Y., Peng, D., Duan, G., Peng, X., Hu, P.: Deep fuzzy multi-
+view learning for reliable classification. In: International Conference on Machine
+Learning (2025). PMLR
+[34] Li, H.X., Gatland, H.B.: Design and analysis of fuzzy pid controllers. IEEE
+Transactions on Systems, Man, and Cybernetics, Part B34(2), 972–985 (2004)
+[35] Liu, Z., Wang, Y., Vaidya, S., Ruehle, F., Halverson, J., Soljaˇ ci´ c, M., Hou, T.Y.,
+Tegmark, M.: Kan: Kolmogorov-arnold networks. In: International Conference on
+19
+
+=== PDF PAGE 20 ===
+Learning Representations (2025)
+[36] Krizhevsky, A.: Learning multiple layers of features from tiny images. Technical
+report, University of Toronto (2009)
+[37] Wah, C., Branson, S., Welinder, P., Perona, P., Belongie, S.: The caltech-ucsd
+birds-200-2011 dataset. Technical Report CNS-TR-2011-001, California Institute
+of Technology (2011)
+[38] Hendrycks, D., Basart, S., Mu, N., Kadavath, S., Wang, F., Dorundo, E., Desai,
+R., Zhu, T., Parajuli, S., Guo, M., Song, D., Steinhardt, J., Gilmer, J.: The many
+faces of robustness: A critical analysis of out-of-distribution generalization. In:
+Proceedings of the IEEE/CVF International Conference on Computer Vision, pp.
+8340–8349 (2021)
+[39] He, K., Zhang, X., Ren, S., Sun, J.: Deep residual learning for image recogni-
+tion. In: Proceedings of the IEEE Conference on Computer Vision and Pattern
+Recognition, pp. 770–778 (2016)
+[40] Zou, Y., Zhang, S., Li, Y., Li, R.: Margin-based few-shot class-incremental learn-
+ing with class-level overfitting mitigation. In: Advances in Neural Information
+Processing Systems, vol. 35, pp. 27267–27279 (2022)
+[41] Chi, Z., Gu, L., Liu, H., Wang, Y., Yu, Y., Tang, J.: Metafscil: A meta-learning
+approach for few-shot class incremental learning. In: IEEE/CVF Conference on
+Computer Vision and Pattern Recognition (2022)
+[42] Zhao, L., Lu, J., Xu, Y., Cheng, Z., Guo, D., Niu, Y., Fang, X.: Few-shot
+class-incremental learning via class-aware bilateral distillation. In: IEEE/CVF
+Conference on Computer Vision and Pattern Recognition (2023)
+[43] Wang, Y., Su, L., Zhang, Y., Miao, C., Wang, F., Wu, X.-S.: Closer: A
+class-specific logit-shifting strategy for few-shot class-incremental learning. In:
+European Conference on Computer Vision (2024)
+[44] Dong, S., Hong, X., Tao, X., Chang, X., Wei, X., Gong, Y.: Few-shot class-
+incremental learning via relation knowledge distillation. In: Proceedings of the
+AAAI Conference on Artificial Intelligence, vol. 35, pp. 1255–1263 (2021)
+[45] Xie, W., Wang, Y., Liu, C., Jiang, Z., Yang, X.: Flexi-fscil: Adaptive knowl-
+edge retention for breaking the stability-plasticity dilemma in few-shot class-
+incremental learning. In: Proceedings of the IEEE/CVF International Conference
+on Computer Vision (ICCV), pp. 2451–2460 (2025)
+20

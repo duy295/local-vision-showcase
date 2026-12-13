@@ -1,0 +1,159 @@
+{
+  "class_name": "044.Frigatebird",
+  "class_idx": 43,
+  "num_images_in_class": 30,
+  "ec_size_requested": 30,
+  "ec_size_actual": 30,
+  "Ec": [
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\044.Frigatebird\\Frigatebird_0107_42773.jpg",
+      "mean_similarity": 0.9314731955528259,
+      "rank": 1
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\044.Frigatebird\\Frigatebird_0035_43420.jpg",
+      "mean_similarity": 0.9290758371353149,
+      "rank": 2
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\044.Frigatebird\\Frigatebird_0114_42807.jpg",
+      "mean_similarity": 0.9281609058380127,
+      "rank": 3
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\044.Frigatebird\\Frigatebird_0012_43062.jpg",
+      "mean_similarity": 0.9254940748214722,
+      "rank": 4
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\044.Frigatebird\\Frigatebird_0008_43058.jpg",
+      "mean_similarity": 0.9254204034805298,
+      "rank": 5
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\044.Frigatebird\\Frigatebird_0001_43101.jpg",
+      "mean_similarity": 0.9246144890785217,
+      "rank": 6
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\044.Frigatebird\\Frigatebird_0084_43006.jpg",
+      "mean_similarity": 0.9241028428077698,
+      "rank": 7
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\044.Frigatebird\\Frigatebird_0053_43220.jpg",
+      "mean_similarity": 0.9231590628623962,
+      "rank": 8
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\044.Frigatebird\\Frigatebird_0080_43064.jpg",
+      "mean_similarity": 0.9215120673179626,
+      "rank": 9
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\044.Frigatebird\\Frigatebird_0040_42860.jpg",
+      "mean_similarity": 0.9207571744918823,
+      "rank": 10
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\044.Frigatebird\\Frigatebird_0059_42838.jpg",
+      "mean_similarity": 0.9205480217933655,
+      "rank": 11
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\044.Frigatebird\\Frigatebird_0068_42795.jpg",
+      "mean_similarity": 0.9202094078063965,
+      "rank": 12
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\044.Frigatebird\\Frigatebird_0021_42913.jpg",
+      "mean_similarity": 0.9196657538414001,
+      "rank": 13
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\044.Frigatebird\\Frigatebird_0116_43410.jpg",
+      "mean_similarity": 0.9186113476753235,
+      "rank": 14
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\044.Frigatebird\\Frigatebird_0090_43511.jpg",
+      "mean_similarity": 0.9172499775886536,
+      "rank": 15
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\044.Frigatebird\\Frigatebird_0051_43043.jpg",
+      "mean_similarity": 0.9166948795318604,
+      "rank": 16
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\044.Frigatebird\\Frigatebird_0082_42989.jpg",
+      "mean_similarity": 0.9162520170211792,
+      "rank": 17
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\044.Frigatebird\\Frigatebird_0057_43016.jpg",
+      "mean_similarity": 0.9154658317565918,
+      "rank": 18
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\044.Frigatebird\\Frigatebird_0095_42785.jpg",
+      "mean_similarity": 0.9149659276008606,
+      "rank": 19
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\044.Frigatebird\\Frigatebird_0005_42828.jpg",
+      "mean_similarity": 0.9144155979156494,
+      "rank": 20
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\044.Frigatebird\\Frigatebird_0049_43044.jpg",
+      "mean_similarity": 0.9139642119407654,
+      "rank": 21
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\044.Frigatebird\\Frigatebird_0119_43042.jpg",
+      "mean_similarity": 0.9124858975410461,
+      "rank": 22
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\044.Frigatebird\\Frigatebird_0112_43394.jpg",
+      "mean_similarity": 0.9115698933601379,
+      "rank": 23
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\044.Frigatebird\\Frigatebird_0115_42973.jpg",
+      "mean_similarity": 0.9098537564277649,
+      "rank": 24
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\044.Frigatebird\\Frigatebird_0022_43457.jpg",
+      "mean_similarity": 0.9094971418380737,
+      "rank": 25
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\044.Frigatebird\\Frigatebird_0070_43516.jpg",
+      "mean_similarity": 0.9064380526542664,
+      "rank": 26
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\044.Frigatebird\\Frigatebird_0045_42823.jpg",
+      "mean_similarity": 0.903817892074585,
+      "rank": 27
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\044.Frigatebird\\Frigatebird_0047_43039.jpg",
+      "mean_similarity": 0.8994435667991638,
+      "rank": 28
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\044.Frigatebird\\Frigatebird_0006_43381.jpg",
+      "mean_similarity": 0.895289957523346,
+      "rank": 29
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\044.Frigatebird\\Frigatebird_0004_43221.jpg",
+      "mean_similarity": 0.8733557462692261,
+      "rank": 30
+    }
+  ]
+}

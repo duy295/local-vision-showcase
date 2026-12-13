@@ -1,0 +1,109 @@
+{
+  "class_name": "051.Horned_Grebe",
+  "class_idx": 50,
+  "num_images_in_class": 30,
+  "ec_size_requested": 20,
+  "ec_size_actual": 20,
+  "Ec": [
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\051.Horned_Grebe\\Horned_Grebe_0070_34514.jpg",
+      "mean_similarity": 0.9537903070449829,
+      "rank": 1
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\051.Horned_Grebe\\Horned_Grebe_0011_34687.jpg",
+      "mean_similarity": 0.9534555673599243,
+      "rank": 2
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\051.Horned_Grebe\\Horned_Grebe_0088_35023.jpg",
+      "mean_similarity": 0.9518886208534241,
+      "rank": 3
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\051.Horned_Grebe\\Horned_Grebe_0031_34626.jpg",
+      "mean_similarity": 0.9516397714614868,
+      "rank": 4
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\051.Horned_Grebe\\Horned_Grebe_0002_34577.jpg",
+      "mean_similarity": 0.9509265422821045,
+      "rank": 5
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\051.Horned_Grebe\\Horned_Grebe_0040_34548.jpg",
+      "mean_similarity": 0.9504495859146118,
+      "rank": 6
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\051.Horned_Grebe\\Horned_Grebe_0098_34662.jpg",
+      "mean_similarity": 0.9496791362762451,
+      "rank": 7
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\051.Horned_Grebe\\Horned_Grebe_0112_34864.jpg",
+      "mean_similarity": 0.9491532444953918,
+      "rank": 8
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\051.Horned_Grebe\\Horned_Grebe_0017_35073.jpg",
+      "mean_similarity": 0.9486768245697021,
+      "rank": 9
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\051.Horned_Grebe\\Horned_Grebe_0019_34811.jpg",
+      "mean_similarity": 0.948655366897583,
+      "rank": 10
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\051.Horned_Grebe\\Horned_Grebe_0101_35203.jpg",
+      "mean_similarity": 0.948369026184082,
+      "rank": 11
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\051.Horned_Grebe\\Horned_Grebe_0066_34738.jpg",
+      "mean_similarity": 0.9474073648452759,
+      "rank": 12
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\051.Horned_Grebe\\Horned_Grebe_0093_34720.jpg",
+      "mean_similarity": 0.9468600153923035,
+      "rank": 13
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\051.Horned_Grebe\\Horned_Grebe_0072_34497.jpg",
+      "mean_similarity": 0.9464992880821228,
+      "rank": 14
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\051.Horned_Grebe\\Horned_Grebe_0055_35104.jpg",
+      "mean_similarity": 0.9453918933868408,
+      "rank": 15
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\051.Horned_Grebe\\Horned_Grebe_0046_34926.jpg",
+      "mean_similarity": 0.9452266097068787,
+      "rank": 16
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\051.Horned_Grebe\\Horned_Grebe_0090_34640.jpg",
+      "mean_similarity": 0.9447504281997681,
+      "rank": 17
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\051.Horned_Grebe\\Horned_Grebe_0099_34989.jpg",
+      "mean_similarity": 0.9443987011909485,
+      "rank": 18
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\051.Horned_Grebe\\Horned_Grebe_0078_34799.jpg",
+      "mean_similarity": 0.9435281753540039,
+      "rank": 19
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\051.Horned_Grebe\\Horned_Grebe_0103_34822.jpg",
+      "mean_similarity": 0.9428313374519348,
+      "rank": 20
+    }
+  ]
+}

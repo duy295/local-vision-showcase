@@ -1,0 +1,118 @@
+{
+  "class_name": "Whip poor Will",
+  "class_idx": 105,
+  "class_folder": "105.Whip_poor_Will",
+  "num_images_in_class": 10,
+  "ec_size_requested": 30,
+  "ec_size_actual": 10,
+  "num_fewshot": 10,
+  "num_synthesized": 0,
+  "fewshot_emphasis_weight": 3.0,
+  "hybrid_lambda": 0.6,
+  "related_base_classes": [],
+  "Ec": [
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\105.Whip_poor_Will\\Whip_Poor_Will_0001_796411.jpg",
+      "mean_similarity": 0.30000000000000004,
+      "rank": 1,
+      "source": "fewshot",
+      "weight": 3.0,
+      "source_class_id": 105,
+      "owner_class_id": 105,
+      "is_transferred": false
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\105.Whip_poor_Will\\Whip_Poor_Will_0003_796409.jpg",
+      "mean_similarity": 0.30000000000000004,
+      "rank": 2,
+      "source": "fewshot",
+      "weight": 3.0,
+      "source_class_id": 105,
+      "owner_class_id": 105,
+      "is_transferred": false
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\105.Whip_poor_Will\\Whip_Poor_Will_0004_100479.jpg",
+      "mean_similarity": 0.30000000000000004,
+      "rank": 3,
+      "source": "fewshot",
+      "weight": 3.0,
+      "source_class_id": 105,
+      "owner_class_id": 105,
+      "is_transferred": false
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\105.Whip_poor_Will\\Whip_Poor_Will_0006_22800.jpg",
+      "mean_similarity": 0.30000000000000004,
+      "rank": 4,
+      "source": "fewshot",
+      "weight": 3.0,
+      "source_class_id": 105,
+      "owner_class_id": 105,
+      "is_transferred": false
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\105.Whip_poor_Will\\Whip_Poor_Will_0007_796431.jpg",
+      "mean_similarity": 0.30000000000000004,
+      "rank": 5,
+      "source": "fewshot",
+      "weight": 3.0,
+      "source_class_id": 105,
+      "owner_class_id": 105,
+      "is_transferred": false
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\105.Whip_poor_Will\\Whip_Poor_Will_0008_796420.jpg",
+      "mean_similarity": 0.30000000000000004,
+      "rank": 6,
+      "source": "fewshot",
+      "weight": 3.0,
+      "source_class_id": 105,
+      "owner_class_id": 105,
+      "is_transferred": false
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\105.Whip_poor_Will\\Whip_Poor_Will_0009_796423.jpg",
+      "mean_similarity": 0.30000000000000004,
+      "rank": 7,
+      "source": "fewshot",
+      "weight": 3.0,
+      "source_class_id": 105,
+      "owner_class_id": 105,
+      "is_transferred": false
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\105.Whip_poor_Will\\Whip_Poor_Will_0010_100464.jpg",
+      "mean_similarity": 0.30000000000000004,
+      "rank": 8,
+      "source": "fewshot",
+      "weight": 3.0,
+      "source_class_id": 105,
+      "owner_class_id": 105,
+      "is_transferred": false
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\105.Whip_poor_Will\\Whip_Poor_Will_0011_796416.jpg",
+      "mean_similarity": 0.30000000000000004,
+      "rank": 9,
+      "source": "fewshot",
+      "weight": 3.0,
+      "source_class_id": 105,
+      "owner_class_id": 105,
+      "is_transferred": false
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\105.Whip_poor_Will\\Whip_Poor_Will_0012_796414.jpg",
+      "mean_similarity": 0.30000000000000004,
+      "rank": 10,
+      "source": "fewshot",
+      "weight": 3.0,
+      "source_class_id": 105,
+      "owner_class_id": 105,
+      "is_transferred": false
+    }
+  ],
+  "debug": {
+    "transfer_enabled": false
+  }
+}

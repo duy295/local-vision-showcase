@@ -1,0 +1,19 @@
+{
+  "class_name": "001.Black_footed_Albatross",
+  "class_idx": 0,
+  "num_images_in_class": 4,
+  "ec_size_requested": 2,
+  "ec_size_actual": 2,
+  "Ec": [
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\001.Black_footed_Albatross\\Black_Footed_Albatross_0010_796097.jpg",
+      "mean_similarity": 0.9290006160736084,
+      "rank": 1
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\001.Black_footed_Albatross\\Black_Footed_Albatross_0009_34.jpg",
+      "mean_similarity": 0.9122260808944702,
+      "rank": 2
+    }
+  ]
+}

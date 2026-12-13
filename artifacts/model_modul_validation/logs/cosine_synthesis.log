@@ -1,0 +1,37 @@
+Loading base EC for 2 classes...
+Load EC:   0%|          | 0/2 [00:00<?, ?it/s]
+EC extract:   0%|          | 0/3 [00:00<?, ?it/s][A
+EC extract:  33%|███▎      | 1/3 [00:01<00:02,  1.45s/it][A
+                                                         [ALoad EC:  50%|█████     | 1/2 [00:01<00:01,  1.52s/it]
+EC extract:   0%|          | 0/3 [00:00<?, ?it/s][A
+                                                 [ALoad EC: 100%|██████████| 2/2 [00:01<00:00,  1.24it/s]
+Loaded 2 base classes EC
+
+============================================================
+Synthesizing: 003.Sooty_Albatross  (idx=3, 2 few-shot)
+============================================================
+EC extract:   0%|          | 0/2 [00:00<?, ?it/s]                                                 Step 1+2: 2 related (T=1)
+  002.Laysan_Albatross           score=1.7597
+  001.Black_footed_Albatross     score=1.6855
+
+Step 4: 2 segments from 2 related classes
+Top 5 segments:
+  002.Laysan_Albatross           seg=0  hybrid=1.000  mag=1.852  borda=4
+  001.Black_footed_Albatross     seg=0  hybrid=-1.000  mag=1.788  borda=2
+EC extract:   0%|          | 0/4 [00:00<?, ?it/s]EC extract: 100%|██████████| 4/4 [00:00<00:00, 39.03it/s]                                                         
+Ec = 2 few-shot + 2 synthesized = 4 (requested 4)
+
+============================================================
+Synthesizing: 004.Groove_billed_Ani  (idx=4, 2 few-shot)
+============================================================
+EC extract:   0%|          | 0/2 [00:00<?, ?it/s]                                                 Step 1+2: 2 related (T=1)
+  001.Black_footed_Albatross     score=1.1638
+  002.Laysan_Albatross           score=1.1021
+
+Step 4: 2 segments from 2 related classes
+Top 5 segments:
+  001.Black_footed_Albatross     seg=0  hybrid=0.600  mag=1.573  borda=3
+  002.Laysan_Albatross           seg=0  hybrid=-0.600  mag=1.549  borda=3
+EC extract:   0%|          | 0/4 [00:00<?, ?it/s]EC extract: 100%|██████████| 4/4 [00:00<00:00, 35.97it/s]                                                         
+Ec = 2 few-shot + 2 synthesized = 4 (requested 4)
+Saved cosine EC for 2 novel classes in C:\Users\FPT SHOP\CODING PROBLEM\LLM via FSCIL\artifacts\model_modul_validation\cosine\ec

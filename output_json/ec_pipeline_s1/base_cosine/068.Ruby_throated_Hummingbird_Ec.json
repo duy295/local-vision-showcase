@@ -1,0 +1,159 @@
+{
+  "class_name": "068.Ruby_throated_Hummingbird",
+  "class_idx": 67,
+  "num_images_in_class": 30,
+  "ec_size_requested": 30,
+  "ec_size_actual": 30,
+  "Ec": [
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\068.Ruby_throated_Hummingbird\\Ruby_Throated_Hummingbird_0064_57387.jpg",
+      "mean_similarity": 0.9351337552070618,
+      "rank": 1
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\068.Ruby_throated_Hummingbird\\Ruby_Throated_Hummingbird_0027_58191.jpg",
+      "mean_similarity": 0.935018002986908,
+      "rank": 2
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\068.Ruby_throated_Hummingbird\\Ruby_Throated_Hummingbird_0098_57514.jpg",
+      "mean_similarity": 0.9341505169868469,
+      "rank": 3
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\068.Ruby_throated_Hummingbird\\Ruby_Throated_Hummingbird_0010_58285.jpg",
+      "mean_similarity": 0.933228611946106,
+      "rank": 4
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\068.Ruby_throated_Hummingbird\\Ruby_Throated_Hummingbird_0058_57298.jpg",
+      "mean_similarity": 0.9330769181251526,
+      "rank": 5
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\068.Ruby_throated_Hummingbird\\Ruby_Throated_Hummingbird_0083_57397.jpg",
+      "mean_similarity": 0.9316627979278564,
+      "rank": 6
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\068.Ruby_throated_Hummingbird\\Ruby_Throated_Hummingbird_0078_57208.jpg",
+      "mean_similarity": 0.9305928349494934,
+      "rank": 7
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\068.Ruby_throated_Hummingbird\\Ruby_Throated_Hummingbird_0111_58141.jpg",
+      "mean_similarity": 0.9299410581588745,
+      "rank": 8
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\068.Ruby_throated_Hummingbird\\Ruby_Throated_Hummingbird_0003_58269.jpg",
+      "mean_similarity": 0.9294878244400024,
+      "rank": 9
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\068.Ruby_throated_Hummingbird\\Ruby_Throated_Hummingbird_0096_57505.jpg",
+      "mean_similarity": 0.9285677075386047,
+      "rank": 10
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\068.Ruby_throated_Hummingbird\\Ruby_Throated_Hummingbird_0042_57431.jpg",
+      "mean_similarity": 0.9268898963928223,
+      "rank": 11
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\068.Ruby_throated_Hummingbird\\Ruby_Throated_Hummingbird_0088_57366.jpg",
+      "mean_similarity": 0.9260351061820984,
+      "rank": 12
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\068.Ruby_throated_Hummingbird\\Ruby_Throated_Hummingbird_0034_58148.jpg",
+      "mean_similarity": 0.9255334138870239,
+      "rank": 13
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\068.Ruby_throated_Hummingbird\\Ruby_Throated_Hummingbird_0059_58210.jpg",
+      "mean_similarity": 0.9253156185150146,
+      "rank": 14
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\068.Ruby_throated_Hummingbird\\Ruby_Throated_Hummingbird_0071_57886.jpg",
+      "mean_similarity": 0.9252749681472778,
+      "rank": 15
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\068.Ruby_throated_Hummingbird\\Ruby_Throated_Hummingbird_0024_57969.jpg",
+      "mean_similarity": 0.9249697923660278,
+      "rank": 16
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\068.Ruby_throated_Hummingbird\\Ruby_Throated_Hummingbird_0055_57781.jpg",
+      "mean_similarity": 0.9230097532272339,
+      "rank": 17
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\068.Ruby_throated_Hummingbird\\Ruby_Throated_Hummingbird_0106_57976.jpg",
+      "mean_similarity": 0.9225404262542725,
+      "rank": 18
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\068.Ruby_throated_Hummingbird\\Ruby_Throated_Hummingbird_0084_58311.jpg",
+      "mean_similarity": 0.9222643375396729,
+      "rank": 19
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\068.Ruby_throated_Hummingbird\\Ruby_Throated_Hummingbird_0110_57851.jpg",
+      "mean_similarity": 0.9207530617713928,
+      "rank": 20
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\068.Ruby_throated_Hummingbird\\Ruby_Throated_Hummingbird_0030_57422.jpg",
+      "mean_similarity": 0.9199410080909729,
+      "rank": 21
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\068.Ruby_throated_Hummingbird\\Ruby_Throated_Hummingbird_0054_57364.jpg",
+      "mean_similarity": 0.9192579984664917,
+      "rank": 22
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\068.Ruby_throated_Hummingbird\\Ruby_Throated_Hummingbird_0049_57891.jpg",
+      "mean_similarity": 0.9182130098342896,
+      "rank": 23
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\068.Ruby_throated_Hummingbird\\Ruby_Throated_Hummingbird_0095_57990.jpg",
+      "mean_similarity": 0.915803849697113,
+      "rank": 24
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\068.Ruby_throated_Hummingbird\\Ruby_Throated_Hummingbird_0119_57575.jpg",
+      "mean_similarity": 0.9083648920059204,
+      "rank": 25
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\068.Ruby_throated_Hummingbird\\Ruby_Throated_Hummingbird_0117_58092.jpg",
+      "mean_similarity": 0.9082909822463989,
+      "rank": 26
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\068.Ruby_throated_Hummingbird\\Ruby_Throated_Hummingbird_0107_57339.jpg",
+      "mean_similarity": 0.9059723615646362,
+      "rank": 27
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\068.Ruby_throated_Hummingbird\\Ruby_Throated_Hummingbird_0045_57347.jpg",
+      "mean_similarity": 0.9029288291931152,
+      "rank": 28
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\068.Ruby_throated_Hummingbird\\Ruby_Throated_Hummingbird_0001_58162.jpg",
+      "mean_similarity": 0.9026433229446411,
+      "rank": 29
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\068.Ruby_throated_Hummingbird\\Ruby_Throated_Hummingbird_0079_58075.jpg",
+      "mean_similarity": 0.8917444348335266,
+      "rank": 30
+    }
+  ]
+}

@@ -1,0 +1,159 @@
+{
+  "class_name": "066.Western_Gull",
+  "class_idx": 65,
+  "num_images_in_class": 30,
+  "ec_size_requested": 30,
+  "ec_size_actual": 30,
+  "Ec": [
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\066.Western_Gull\\Western_Gull_0128_53852.jpg",
+      "mean_similarity": 0.968867838382721,
+      "rank": 1
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\066.Western_Gull\\Western_Gull_0051_54320.jpg",
+      "mean_similarity": 0.9684277772903442,
+      "rank": 2
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\066.Western_Gull\\Western_Gull_0006_53504.jpg",
+      "mean_similarity": 0.968194305896759,
+      "rank": 3
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\066.Western_Gull\\Western_Gull_0089_55306.jpg",
+      "mean_similarity": 0.9674161672592163,
+      "rank": 4
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\066.Western_Gull\\Western_Gull_0073_54118.jpg",
+      "mean_similarity": 0.9659361243247986,
+      "rank": 5
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\066.Western_Gull\\Western_Gull_0080_53445.jpg",
+      "mean_similarity": 0.96552973985672,
+      "rank": 6
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\066.Western_Gull\\Western_Gull_0028_55680.jpg",
+      "mean_similarity": 0.9652374386787415,
+      "rank": 7
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\066.Western_Gull\\Western_Gull_0030_54083.jpg",
+      "mean_similarity": 0.965031623840332,
+      "rank": 8
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\066.Western_Gull\\Western_Gull_0114_55644.jpg",
+      "mean_similarity": 0.9629953503608704,
+      "rank": 9
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\066.Western_Gull\\Western_Gull_0058_53882.jpg",
+      "mean_similarity": 0.9629439115524292,
+      "rank": 10
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\066.Western_Gull\\Western_Gull_0093_54925.jpg",
+      "mean_similarity": 0.96029132604599,
+      "rank": 11
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\066.Western_Gull\\Western_Gull_0094_55156.jpg",
+      "mean_similarity": 0.9599340558052063,
+      "rank": 12
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\066.Western_Gull\\Western_Gull_0042_53843.jpg",
+      "mean_similarity": 0.9598382711410522,
+      "rank": 13
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\066.Western_Gull\\Western_Gull_0124_53838.jpg",
+      "mean_similarity": 0.9595136046409607,
+      "rank": 14
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\066.Western_Gull\\Western_Gull_0009_54768.jpg",
+      "mean_similarity": 0.9591922163963318,
+      "rank": 15
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\066.Western_Gull\\Western_Gull_0131_53349.jpg",
+      "mean_similarity": 0.959080159664154,
+      "rank": 16
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\066.Western_Gull\\Western_Gull_0025_55421.jpg",
+      "mean_similarity": 0.9586021900177002,
+      "rank": 17
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\066.Western_Gull\\Western_Gull_0122_40866.jpg",
+      "mean_similarity": 0.9573632478713989,
+      "rank": 18
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\066.Western_Gull\\Western_Gull_0115_54950.jpg",
+      "mean_similarity": 0.9570807218551636,
+      "rank": 19
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\066.Western_Gull\\Western_Gull_0022_54607.jpg",
+      "mean_similarity": 0.9565228223800659,
+      "rank": 20
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\066.Western_Gull\\Western_Gull_0052_53485.jpg",
+      "mean_similarity": 0.9557039141654968,
+      "rank": 21
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\066.Western_Gull\\Western_Gull_0062_53538.jpg",
+      "mean_similarity": 0.9552625417709351,
+      "rank": 22
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\066.Western_Gull\\Western_Gull_0004_55605.jpg",
+      "mean_similarity": 0.9552398920059204,
+      "rank": 23
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\066.Western_Gull\\Western_Gull_0097_54508.jpg",
+      "mean_similarity": 0.9549083709716797,
+      "rank": 24
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\066.Western_Gull\\Western_Gull_0057_55312.jpg",
+      "mean_similarity": 0.9541046023368835,
+      "rank": 25
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\066.Western_Gull\\Western_Gull_0002_54825.jpg",
+      "mean_similarity": 0.9480564594268799,
+      "rank": 26
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\066.Western_Gull\\Western_Gull_0117_44697.jpg",
+      "mean_similarity": 0.9458751082420349,
+      "rank": 27
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\066.Western_Gull\\Western_Gull_0098_53925.jpg",
+      "mean_similarity": 0.9396200180053711,
+      "rank": 28
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\066.Western_Gull\\Western_Gull_0036_54329.jpg",
+      "mean_similarity": 0.9391412138938904,
+      "rank": 29
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\066.Western_Gull\\Western_Gull_0090_53603.jpg",
+      "mean_similarity": 0.9366475939750671,
+      "rank": 30
+    }
+  ]
+}

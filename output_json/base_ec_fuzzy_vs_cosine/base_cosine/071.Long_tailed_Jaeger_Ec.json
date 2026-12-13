@@ -1,0 +1,109 @@
+{
+  "class_name": "071.Long_tailed_Jaeger",
+  "class_idx": 70,
+  "num_images_in_class": 30,
+  "ec_size_requested": 20,
+  "ec_size_actual": 20,
+  "Ec": [
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\071.Long_tailed_Jaeger\\Long_Tailed_Jaeger_0048_797087.jpg",
+      "mean_similarity": 0.928817093372345,
+      "rank": 1
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\071.Long_tailed_Jaeger\\Long_Tailed_Jaeger_0009_797070.jpg",
+      "mean_similarity": 0.9274418354034424,
+      "rank": 2
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\071.Long_tailed_Jaeger\\Long_Tailed_Jaeger_0058_60900.jpg",
+      "mean_similarity": 0.9261540770530701,
+      "rank": 3
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\071.Long_tailed_Jaeger\\Long_Tailed_Jaeger_0029_61101.jpg",
+      "mean_similarity": 0.9259323477745056,
+      "rank": 4
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\071.Long_tailed_Jaeger\\Long_Tailed_Jaeger_0062_797104.jpg",
+      "mean_similarity": 0.925352156162262,
+      "rank": 5
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\071.Long_tailed_Jaeger\\Long_Tailed_Jaeger_0053_60906.jpg",
+      "mean_similarity": 0.9237300157546997,
+      "rank": 6
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\071.Long_tailed_Jaeger\\Long_Tailed_Jaeger_0013_60887.jpg",
+      "mean_similarity": 0.9230429530143738,
+      "rank": 7
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\071.Long_tailed_Jaeger\\Long_Tailed_Jaeger_0050_797085.jpg",
+      "mean_similarity": 0.9205754995346069,
+      "rank": 8
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\071.Long_tailed_Jaeger\\Long_Tailed_Jaeger_0068_797093.jpg",
+      "mean_similarity": 0.9205601215362549,
+      "rank": 9
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\071.Long_tailed_Jaeger\\Long_Tailed_Jaeger_0037_797099.jpg",
+      "mean_similarity": 0.9178969264030457,
+      "rank": 10
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\071.Long_tailed_Jaeger\\Long_Tailed_Jaeger_0032_61177.jpg",
+      "mean_similarity": 0.9169408679008484,
+      "rank": 11
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\071.Long_tailed_Jaeger\\Long_Tailed_Jaeger_0070_797090.jpg",
+      "mean_similarity": 0.9166296124458313,
+      "rank": 12
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\071.Long_tailed_Jaeger\\Long_Tailed_Jaeger_0060_60886.jpg",
+      "mean_similarity": 0.9158558249473572,
+      "rank": 13
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\071.Long_tailed_Jaeger\\Long_Tailed_Jaeger_0021_797083.jpg",
+      "mean_similarity": 0.9154330492019653,
+      "rank": 14
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\071.Long_tailed_Jaeger\\Long_Tailed_Jaeger_0041_60891.jpg",
+      "mean_similarity": 0.9151590466499329,
+      "rank": 15
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\071.Long_tailed_Jaeger\\Long_Tailed_Jaeger_0001_797061.jpg",
+      "mean_similarity": 0.9143224358558655,
+      "rank": 16
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\071.Long_tailed_Jaeger\\Long_Tailed_Jaeger_0005_797062.jpg",
+      "mean_similarity": 0.9137591123580933,
+      "rank": 17
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\071.Long_tailed_Jaeger\\Long_Tailed_Jaeger_0056_797092.jpg",
+      "mean_similarity": 0.9128398299217224,
+      "rank": 18
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\071.Long_tailed_Jaeger\\Long_Tailed_Jaeger_0039_797089.jpg",
+      "mean_similarity": 0.9125894904136658,
+      "rank": 19
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\071.Long_tailed_Jaeger\\Long_Tailed_Jaeger_0054_797088.jpg",
+      "mean_similarity": 0.908958375453949,
+      "rank": 20
+    }
+  ]
+}

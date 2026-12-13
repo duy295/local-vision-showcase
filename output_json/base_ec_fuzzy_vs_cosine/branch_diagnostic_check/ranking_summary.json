@@ -1,0 +1,76 @@
+{
+  "groups": {
+    "overall": {
+      "count": 48,
+      "queries": 12,
+      "cosine_correct": 41,
+      "cosine_accuracy": 0.8541666666666666,
+      "fuzzy_correct": 37,
+      "fuzzy_accuracy": 0.7708333333333334
+    },
+    "agreement": {
+      "count": 36,
+      "queries": 12,
+      "cosine_correct": 32,
+      "cosine_accuracy": 0.8888888888888888,
+      "fuzzy_correct": 29,
+      "fuzzy_accuracy": 0.8055555555555556
+    },
+    "disagreement": {
+      "count": 12,
+      "queries": 9,
+      "cosine_correct": 9,
+      "cosine_accuracy": 0.75,
+      "fuzzy_correct": 8,
+      "fuzzy_accuracy": 0.6666666666666666
+    },
+    "tie": {
+      "count": 0,
+      "queries": 0,
+      "cosine_correct": 0,
+      "cosine_accuracy": null,
+      "fuzzy_correct": 0,
+      "fuzzy_accuracy": null
+    }
+  },
+  "case": {
+    "query_path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\test\\001.Black_footed_Albatross\\Black_Footed_Albatross_0061_796082.jpg",
+    "positive_path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\001.Black_footed_Albatross\\Black_Footed_Albatross_0023_796059.jpg",
+    "negative_path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\003.Sooty_Albatross\\Sooty_Albatross_0014_796373.jpg",
+    "positive_class": "001.Black_footed_Albatross",
+    "negative_class": "003.Sooty_Albatross",
+    "group": "disagreement",
+    "final_positive": 0.9161199331283569,
+    "final_negative": 0.9061853885650635,
+    "global_positive": 0.9334945678710938,
+    "global_negative": 0.9084359407424927,
+    "patch_positive": 0.8936008214950562,
+    "patch_negative": 0.9008541107177734,
+    "cosine_positive": 0.914405107498169,
+    "cosine_negative": 0.905158519744873,
+    "fuzzy_positive": 0.9317904114723206,
+    "fuzzy_negative": 0.9435271620750427,
+    "cosine_correct": true,
+    "fuzzy_correct": false
+  },
+  "base_classes": [
+    "001.Black_footed_Albatross",
+    "002.Laysan_Albatross",
+    "003.Sooty_Albatross",
+    "004.Groove_billed_Ani"
+  ],
+  "seed": 42,
+  "image_count": 79,
+  "train_dir": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train",
+  "test_dir": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\test",
+  "weights": "C:\\Users\\FPT SHOP\\CODING PROBLEM\\LLM via FSCIL\\weights",
+  "fuzzy_profile": "ec_generate",
+  "queries_per_class": 3,
+  "triplets_per_query": 4,
+  "sampling": "Seeded test queries and distinct train positive/negative combinations per query, sampled without using scores.",
+  "protocol": "Cosine averages three shifted cosine branch scores. Fuzzy uses the same features with the EC generation scorer.",
+  "tie_tolerance": 1e-07,
+  "group_rule": "Disagreement: at least one branch prefers each candidate. Agreement: all three strictly prefer the same candidate. Other cases are branch ties.",
+  "accuracy_rule": "Same-class score must exceed different-class score by more than tie_tolerance. Scorer ties count as incorrect.",
+  "case_rule": "First disagreement with different scorer preferences, otherwise first disagreement. If none exist, case is null."
+}

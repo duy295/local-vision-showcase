@@ -1,0 +1,159 @@
+{
+  "class_name": "047.American_Goldfinch",
+  "class_idx": 46,
+  "num_images_in_class": 30,
+  "ec_size_requested": 30,
+  "ec_size_actual": 30,
+  "Ec": [
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\047.American_Goldfinch\\American_Goldfinch_0122_32186.jpg",
+      "mean_similarity": 0.9638028144836426,
+      "rank": 1
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\047.American_Goldfinch\\American_Goldfinch_0014_32154.jpg",
+      "mean_similarity": 0.9635469913482666,
+      "rank": 2
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\047.American_Goldfinch\\American_Goldfinch_0001_32306.jpg",
+      "mean_similarity": 0.960446834564209,
+      "rank": 3
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\047.American_Goldfinch\\American_Goldfinch_0056_32169.jpg",
+      "mean_similarity": 0.9601114392280579,
+      "rank": 4
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\047.American_Goldfinch\\American_Goldfinch_0043_31993.jpg",
+      "mean_similarity": 0.9597684144973755,
+      "rank": 5
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\047.American_Goldfinch\\American_Goldfinch_0017_32272.jpg",
+      "mean_similarity": 0.9591248631477356,
+      "rank": 6
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\047.American_Goldfinch\\American_Goldfinch_0048_32885.jpg",
+      "mean_similarity": 0.9590498208999634,
+      "rank": 7
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\047.American_Goldfinch\\American_Goldfinch_0111_32022.jpg",
+      "mean_similarity": 0.9584517478942871,
+      "rank": 8
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\047.American_Goldfinch\\American_Goldfinch_0096_31876.jpg",
+      "mean_similarity": 0.9584155678749084,
+      "rank": 9
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\047.American_Goldfinch\\American_Goldfinch_0053_32359.jpg",
+      "mean_similarity": 0.9582971930503845,
+      "rank": 10
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\047.American_Goldfinch\\American_Goldfinch_0100_32183.jpg",
+      "mean_similarity": 0.9582297205924988,
+      "rank": 11
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\047.American_Goldfinch\\American_Goldfinch_0086_31887.jpg",
+      "mean_similarity": 0.9571885466575623,
+      "rank": 12
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\047.American_Goldfinch\\American_Goldfinch_0106_32182.jpg",
+      "mean_similarity": 0.95709627866745,
+      "rank": 13
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\047.American_Goldfinch\\American_Goldfinch_0121_32725.jpg",
+      "mean_similarity": 0.9569077491760254,
+      "rank": 14
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\047.American_Goldfinch\\American_Goldfinch_0104_32540.jpg",
+      "mean_similarity": 0.9557462334632874,
+      "rank": 15
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\047.American_Goldfinch\\American_Goldfinch_0087_32363.jpg",
+      "mean_similarity": 0.9553331136703491,
+      "rank": 16
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\047.American_Goldfinch\\American_Goldfinch_0135_32107.jpg",
+      "mean_similarity": 0.9541816711425781,
+      "rank": 17
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\047.American_Goldfinch\\American_Goldfinch_0091_31938.jpg",
+      "mean_similarity": 0.9538928866386414,
+      "rank": 18
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\047.American_Goldfinch\\American_Goldfinch_0133_32802.jpg",
+      "mean_similarity": 0.9525376558303833,
+      "rank": 19
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\047.American_Goldfinch\\American_Goldfinch_0089_32152.jpg",
+      "mean_similarity": 0.9521903991699219,
+      "rank": 20
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\047.American_Goldfinch\\American_Goldfinch_0046_32105.jpg",
+      "mean_similarity": 0.9513036608695984,
+      "rank": 21
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\047.American_Goldfinch\\American_Goldfinch_0126_32480.jpg",
+      "mean_similarity": 0.951038122177124,
+      "rank": 22
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\047.American_Goldfinch\\American_Goldfinch_0128_32333.jpg",
+      "mean_similarity": 0.9486244320869446,
+      "rank": 23
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\047.American_Goldfinch\\American_Goldfinch_0041_31969.jpg",
+      "mean_similarity": 0.9483961462974548,
+      "rank": 24
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\047.American_Goldfinch\\American_Goldfinch_0026_32222.jpg",
+      "mean_similarity": 0.94541996717453,
+      "rank": 25
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\047.American_Goldfinch\\American_Goldfinch_0045_31974.jpg",
+      "mean_similarity": 0.9444994926452637,
+      "rank": 26
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\047.American_Goldfinch\\American_Goldfinch_0003_32236.jpg",
+      "mean_similarity": 0.9442471265792847,
+      "rank": 27
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\047.American_Goldfinch\\American_Goldfinch_0092_32910.jpg",
+      "mean_similarity": 0.9418954253196716,
+      "rank": 28
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\047.American_Goldfinch\\American_Goldfinch_0134_32409.jpg",
+      "mean_similarity": 0.9404824376106262,
+      "rank": 29
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\047.American_Goldfinch\\American_Goldfinch_0037_32071.jpg",
+      "mean_similarity": 0.9247990250587463,
+      "rank": 30
+    }
+  ]
+}

@@ -1,0 +1,87 @@
+{
+  "output_json/session/test/test_s9_10_3.json": {
+    "input_rows": 5494,
+    "valid_groups": 5494,
+    "true_class_absent_strict": 938,
+    "candidate_lists_changed_by_truth_injection": 938,
+    "strict_candidate_recall_pct": 82.92682926829268,
+    "purpose": "diagnostic_only_no_model_accuracy"
+  },
+  "output_json/test_ablation_s0_original.json": {
+    "input_rows": 2864,
+    "valid_groups": 2864,
+    "true_class_absent_strict": 210,
+    "candidate_lists_changed_by_truth_injection": 210,
+    "strict_candidate_recall_pct": 92.66759776536313,
+    "purpose": "diagnostic_only_no_model_accuracy"
+  },
+  "memory_merge_probe": {
+    "loaded_class_names": [
+      "base"
+    ],
+    "per_class_novel_present_on_disk": true
+  },
+  "non_clip_matching_json_probe": {
+    "rows": 1,
+    "groups_accepted_by_runner": 0
+  },
+  "same_checkpoint_combiner_outputs_fixed_scores": {
+    "train": [
+      0.0023560139816254377,
+      0.030950011685490608,
+      0.9028327465057373
+    ],
+    "base_memory": [
+      0.0023560139816254377,
+      0.030950011685490608,
+      0.9028327465057373
+    ],
+    "matching": [
+      5.691382739314577e-06,
+      0.0010411371476948261,
+      0.9728925824165344
+    ],
+    "novel_memory": [
+      5.691382739314577e-06,
+      0.0010411371476948261,
+      0.9728925824165344
+    ]
+  },
+  "max_train_vs_matching_combiner_abs_difference": 0.07005983591079712,
+  "backbone_initial_trainable_parameters": {
+    "resnet": 22063104,
+    "projector": 1049088
+  },
+  "readme_relative_path_probe": {
+    "lineage_backbone_argument": "../../weights/backbone_full.pth",
+    "runner_resolves_to": "C:\\Users\\FPT SHOP\\weights\\backbone_full.pth",
+    "actual_checkpoint": "C:\\Users\\FPT SHOP\\CODING PROBLEM\\LLM via FSCIL\\weights\\backbone_full.pth",
+    "same_path": false
+  },
+  "run_inventory": {
+    "metadata_runs": 12,
+    "benchmark_measured": 0,
+    "smoke": 12
+  },
+  "paper_arithmetic": {
+    "cub_fcet_sessions": [
+      71.23,
+      68.41,
+      67.46,
+      67.01,
+      65.5,
+      63.54,
+      62.59,
+      61.16,
+      60.35,
+      60.36,
+      60.3
+    ],
+    "cub_reported_average": 64.72,
+    "cub_recomputed_average": 64.35545454545455,
+    "clip_table4_A0": 52.03,
+    "clip_table4_AT": 39.16,
+    "clip_table4_reported_PD": 12.05,
+    "clip_table4_recomputed_PD": 12.870000000000005
+  }
+}

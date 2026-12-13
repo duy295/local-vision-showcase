@@ -1,0 +1,109 @@
+{
+  "class_name": "053.Western_Grebe",
+  "class_idx": 52,
+  "num_images_in_class": 30,
+  "ec_size_requested": 20,
+  "ec_size_actual": 20,
+  "Ec": [
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\053.Western_Grebe\\Western_Grebe_0037_36469.jpg",
+      "mean_similarity": 0.9572733640670776,
+      "rank": 1
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\053.Western_Grebe\\Western_Grebe_0032_36439.jpg",
+      "mean_similarity": 0.9571330547332764,
+      "rank": 2
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\053.Western_Grebe\\Western_Grebe_0099_36112.jpg",
+      "mean_similarity": 0.9569905996322632,
+      "rank": 3
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\053.Western_Grebe\\Western_Grebe_0086_36478.jpg",
+      "mean_similarity": 0.956599235534668,
+      "rank": 4
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\053.Western_Grebe\\Western_Grebe_0057_36157.jpg",
+      "mean_similarity": 0.9562026858329773,
+      "rank": 5
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\053.Western_Grebe\\Western_Grebe_0080_36310.jpg",
+      "mean_similarity": 0.9561876058578491,
+      "rank": 6
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\053.Western_Grebe\\Western_Grebe_0075_36435.jpg",
+      "mean_similarity": 0.9553254246711731,
+      "rank": 7
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\053.Western_Grebe\\Western_Grebe_0004_36130.jpg",
+      "mean_similarity": 0.9541533589363098,
+      "rank": 8
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\053.Western_Grebe\\Western_Grebe_0001_36481.jpg",
+      "mean_similarity": 0.9524999856948853,
+      "rank": 9
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\053.Western_Grebe\\Western_Grebe_0014_36185.jpg",
+      "mean_similarity": 0.9521769881248474,
+      "rank": 10
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\053.Western_Grebe\\Western_Grebe_0045_36425.jpg",
+      "mean_similarity": 0.9519075751304626,
+      "rank": 11
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\053.Western_Grebe\\Western_Grebe_0061_36181.jpg",
+      "mean_similarity": 0.9513848423957825,
+      "rank": 12
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\053.Western_Grebe\\Western_Grebe_0088_36428.jpg",
+      "mean_similarity": 0.9508547186851501,
+      "rank": 13
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\053.Western_Grebe\\Western_Grebe_0034_36149.jpg",
+      "mean_similarity": 0.9499233961105347,
+      "rank": 14
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\053.Western_Grebe\\Western_Grebe_0067_36610.jpg",
+      "mean_similarity": 0.9499028921127319,
+      "rank": 15
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\053.Western_Grebe\\Western_Grebe_0025_36251.jpg",
+      "mean_similarity": 0.9495292901992798,
+      "rank": 16
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\053.Western_Grebe\\Western_Grebe_0007_36074.jpg",
+      "mean_similarity": 0.9494435787200928,
+      "rank": 17
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\053.Western_Grebe\\Western_Grebe_0050_36163.jpg",
+      "mean_similarity": 0.9491609930992126,
+      "rank": 18
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\053.Western_Grebe\\Western_Grebe_0046_36118.jpg",
+      "mean_similarity": 0.9482663869857788,
+      "rank": 19
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\053.Western_Grebe\\Western_Grebe_0093_36193.jpg",
+      "mean_similarity": 0.9481797218322754,
+      "rank": 20
+    }
+  ]
+}

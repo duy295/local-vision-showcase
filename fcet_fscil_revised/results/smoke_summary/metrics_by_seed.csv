@@ -1,0 +1,5 @@
+dataset,experiment_id,seed,protocol_hash,session_id,run_id,query_count,correct_count,accuracy_all_pct
+cub200,E00,42,,9,smoke_E00_cub_s9_mapped,20,18,90.0
+cub200,E00,42,,summary,smoke_E00_cub_s9_mapped,,,90.0
+cub200,E01,42,,9,smoke_E01_cub_s9_mapped,20,16,80.0
+cub200,E01,42,,summary,smoke_E01_cub_s9_mapped,,,80.0

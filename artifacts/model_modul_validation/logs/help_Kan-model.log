@@ -1,0 +1,14 @@
+usage: Kan-model.py [-h] {train,test} ...
+
+Images -> CLIP/fuzzy top-k -> original 41-feature probabilistic KAN. The
+original KAN architecture and loss are reused. Labels attach to targets after
+candidate selection and feature construction; inference needs no label.
+Probabilities are softmax over the selected candidate pool (not calibration).
+
+positional arguments:
+  {train,test}
+    train       Train using labeled training images only
+    test        Predict one or more images using saved configuration
+
+options:
+  -h, --help    show this help message and exit

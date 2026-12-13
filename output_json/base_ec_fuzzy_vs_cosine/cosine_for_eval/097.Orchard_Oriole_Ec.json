@@ -1,0 +1,109 @@
+{
+  "class_name": "097.Orchard_Oriole",
+  "class_idx": 96,
+  "num_images_in_class": 30,
+  "ec_size_requested": 20,
+  "ec_size_actual": 20,
+  "Ec": [
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\097.Orchard_Oriole\\Orchard_Oriole_0044_91360.jpg",
+      "mean_similarity": 0.925203263759613,
+      "rank": 1
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\097.Orchard_Oriole\\Orchard_Oriole_0046_91646.jpg",
+      "mean_similarity": 0.9243527054786682,
+      "rank": 2
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\097.Orchard_Oriole\\Orchard_Oriole_0091_91774.jpg",
+      "mean_similarity": 0.9239879250526428,
+      "rank": 3
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\097.Orchard_Oriole\\Orchard_Oriole_0098_91401.jpg",
+      "mean_similarity": 0.9236889481544495,
+      "rank": 4
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\097.Orchard_Oriole\\Orchard_Oriole_0092_92128.jpg",
+      "mean_similarity": 0.9218609929084778,
+      "rank": 5
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\097.Orchard_Oriole\\Orchard_Oriole_0023_91705.jpg",
+      "mean_similarity": 0.9208113551139832,
+      "rank": 6
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\097.Orchard_Oriole\\Orchard_Oriole_0032_91201.jpg",
+      "mean_similarity": 0.9202972054481506,
+      "rank": 7
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\097.Orchard_Oriole\\Orchard_Oriole_0048_91393.jpg",
+      "mean_similarity": 0.919379711151123,
+      "rank": 8
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\097.Orchard_Oriole\\Orchard_Oriole_0024_91755.jpg",
+      "mean_similarity": 0.9188353419303894,
+      "rank": 9
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\097.Orchard_Oriole\\Orchard_Oriole_0019_91338.jpg",
+      "mean_similarity": 0.9184895157814026,
+      "rank": 10
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\097.Orchard_Oriole\\Orchard_Oriole_0042_91678.jpg",
+      "mean_similarity": 0.9182981848716736,
+      "rank": 11
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\097.Orchard_Oriole\\Orchard_Oriole_0009_91902.jpg",
+      "mean_similarity": 0.9176600575447083,
+      "rank": 12
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\097.Orchard_Oriole\\Orchard_Oriole_0035_92003.jpg",
+      "mean_similarity": 0.9175065755844116,
+      "rank": 13
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\097.Orchard_Oriole\\Orchard_Oriole_0082_91654.jpg",
+      "mean_similarity": 0.9156132340431213,
+      "rank": 14
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\097.Orchard_Oriole\\Orchard_Oriole_0005_91682.jpg",
+      "mean_similarity": 0.9147724509239197,
+      "rank": 15
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\097.Orchard_Oriole\\Orchard_Oriole_0061_91941.jpg",
+      "mean_similarity": 0.9142760038375854,
+      "rank": 16
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\097.Orchard_Oriole\\Orchard_Oriole_0004_91275.jpg",
+      "mean_similarity": 0.9142000675201416,
+      "rank": 17
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\097.Orchard_Oriole\\Orchard_Oriole_0075_91847.jpg",
+      "mean_similarity": 0.9121230244636536,
+      "rank": 18
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\097.Orchard_Oriole\\Orchard_Oriole_0080_91417.jpg",
+      "mean_similarity": 0.9115009903907776,
+      "rank": 19
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\097.Orchard_Oriole\\Orchard_Oriole_0095_91345.jpg",
+      "mean_similarity": 0.905627965927124,
+      "rank": 20
+    }
+  ]
+}

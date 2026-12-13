@@ -1,0 +1,26 @@
+{
+  "001.Black_footed_Albatross": [
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\001.Black_footed_Albatross\\Black_Footed_Albatross_0010_796097.jpg",
+      "mean_similarity": 0.9290006160736084,
+      "rank": 1
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\001.Black_footed_Albatross\\Black_Footed_Albatross_0009_34.jpg",
+      "mean_similarity": 0.9122260808944702,
+      "rank": 2
+    }
+  ],
+  "002.Laysan_Albatross": [
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\002.Laysan_Albatross\\Laysan_Albatross_0005_565.jpg",
+      "mean_similarity": 0.9482403993606567,
+      "rank": 1
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\002.Laysan_Albatross\\Laysan_Albatross_0006_702.jpg",
+      "mean_similarity": 0.9482181072235107,
+      "rank": 2
+    }
+  ]
+}

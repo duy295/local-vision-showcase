@@ -1,0 +1,118 @@
+{
+  "class_name": "Common Raven",
+  "class_idx": 107,
+  "class_folder": "107.Common_Raven",
+  "num_images_in_class": 10,
+  "ec_size_requested": 30,
+  "ec_size_actual": 10,
+  "num_fewshot": 10,
+  "num_synthesized": 0,
+  "fewshot_emphasis_weight": 3.0,
+  "hybrid_lambda": 0.6,
+  "related_base_classes": [],
+  "Ec": [
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\107.Common_Raven\\Common_Raven_0001_101213.jpg",
+      "mean_similarity": 0.30000000000000004,
+      "rank": 1,
+      "source": "fewshot",
+      "weight": 3.0,
+      "source_class_id": 107,
+      "owner_class_id": 107,
+      "is_transferred": false
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\107.Common_Raven\\Common_Raven_0002_102582.jpg",
+      "mean_similarity": 0.30000000000000004,
+      "rank": 2,
+      "source": "fewshot",
+      "weight": 3.0,
+      "source_class_id": 107,
+      "owner_class_id": 107,
+      "is_transferred": false
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\107.Common_Raven\\Common_Raven_0007_102020.jpg",
+      "mean_similarity": 0.30000000000000004,
+      "rank": 3,
+      "source": "fewshot",
+      "weight": 3.0,
+      "source_class_id": 107,
+      "owner_class_id": 107,
+      "is_transferred": false
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\107.Common_Raven\\Common_Raven_0009_102112.jpg",
+      "mean_similarity": 0.30000000000000004,
+      "rank": 4,
+      "source": "fewshot",
+      "weight": 3.0,
+      "source_class_id": 107,
+      "owner_class_id": 107,
+      "is_transferred": false
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\107.Common_Raven\\Common_Raven_0010_101390.jpg",
+      "mean_similarity": 0.30000000000000004,
+      "rank": 5,
+      "source": "fewshot",
+      "weight": 3.0,
+      "source_class_id": 107,
+      "owner_class_id": 107,
+      "is_transferred": false
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\107.Common_Raven\\Common_Raven_0017_102044.jpg",
+      "mean_similarity": 0.30000000000000004,
+      "rank": 6,
+      "source": "fewshot",
+      "weight": 3.0,
+      "source_class_id": 107,
+      "owner_class_id": 107,
+      "is_transferred": false
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\107.Common_Raven\\Common_Raven_0028_102452.jpg",
+      "mean_similarity": 0.30000000000000004,
+      "rank": 7,
+      "source": "fewshot",
+      "weight": 3.0,
+      "source_class_id": 107,
+      "owner_class_id": 107,
+      "is_transferred": false
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\107.Common_Raven\\Common_Raven_0029_102039.jpg",
+      "mean_similarity": 0.30000000000000004,
+      "rank": 8,
+      "source": "fewshot",
+      "weight": 3.0,
+      "source_class_id": 107,
+      "owner_class_id": 107,
+      "is_transferred": false
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\107.Common_Raven\\Common_Raven_0035_101466.jpg",
+      "mean_similarity": 0.30000000000000004,
+      "rank": 9,
+      "source": "fewshot",
+      "weight": 3.0,
+      "source_class_id": 107,
+      "owner_class_id": 107,
+      "is_transferred": false
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\107.Common_Raven\\Common_Raven_0037_101096.jpg",
+      "mean_similarity": 0.30000000000000004,
+      "rank": 10,
+      "source": "fewshot",
+      "weight": 3.0,
+      "source_class_id": 107,
+      "owner_class_id": 107,
+      "is_transferred": false
+    }
+  ],
+  "debug": {
+    "transfer_enabled": false
+  }
+}

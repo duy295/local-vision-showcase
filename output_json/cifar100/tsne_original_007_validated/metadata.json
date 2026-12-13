@@ -1,0 +1,612 @@
+{
+  "synth_ec_source": "C:\\Users\\FPT SHOP\\CODING PROBLEM\\LLM via FSCIL\\Ec_result\\cifar100\\007.bee_Ec.json",
+  "average_ec_source": null,
+  "average_input_kind": "unavailable",
+  "average_unavailable_classes": [
+    "bee"
+  ],
+  "plotted_ec_images_per_class_limit": 0,
+  "ec_sizes": [
+    5,
+    10,
+    15,
+    20
+  ],
+  "plot_files": [
+    "exemplars_tsne_top5.png",
+    "exemplars_tsne_top10.png",
+    "exemplars_tsne_top15.png",
+    "exemplars_tsne_top20.png"
+  ],
+  "ec_image_counts_by_size": {
+    "5": {
+      "bee": 5
+    },
+    "10": {
+      "bee": 10
+    },
+    "15": {
+      "bee": 15
+    },
+    "20": {
+      "bee": 20
+    }
+  },
+  "average_fewshot_counts": {},
+  "average_uses_same_selected_images": false,
+  "extractor": "FuzzyModel.backbone (unchanged HybridResNetBackbone)",
+  "weights": "C:\\Users\\FPT SHOP\\CODING PROBLEM\\LLM via FSCIL\\weights",
+  "profile": "predict",
+  "feature": "final",
+  "feature_dimension": 512,
+  "normalization": "Each image feature is L2-normalized along feature dimension before projection/averaging.",
+  "average_formula": null,
+  "top5_ec_mean_formula": "arithmetic_mean(L2(feature(image)) for the first five ranked EC entries)",
+  "distance_to_top5_mean": "Euclidean distance to the class top-5 mean before t-SNE",
+  "projection": "One TSNE.fit_transform on the largest ranked EC selection and available top-5 EC and few-shot means; each size reuses those coordinates",
+  "distance": "euclidean",
+  "seed": 42,
+  "perplexity_requested": 30.0,
+  "perplexity_effective": 20.0,
+  "max_iter": 1000,
+  "class_indices": {
+    "0": "bee"
+  },
+  "counts": {
+    "synthesizer_ec": 20,
+    "top5_ec_mean": 1,
+    "average": 0
+  },
+  "points": [
+    {
+      "method": "synthesizer_ec",
+      "class_key": "bee",
+      "class_name": "bee",
+      "source": "unspecified",
+      "rank": 1,
+      "ec_position": 1,
+      "image_path": "E:\\DATASET-FSCIL\\CIFAR 100\\train\\007.bee\\honeybee_s_001229.png",
+      "source_paths": [
+        "E:\\DATASET-FSCIL\\CIFAR 100\\train\\007.bee\\honeybee_s_001229.png"
+      ],
+      "ec_entry": {
+        "path": "E:\\DATASET-FSCIL\\CIFAR 100\\train\\007.bee\\honeybee_s_001229.png",
+        "mean_similarity": 0.9424318671226501,
+        "rank": 1,
+        "source": "unspecified",
+        "source_json": "C:\\Users\\FPT SHOP\\CODING PROBLEM\\LLM via FSCIL\\Ec_result\\cifar100\\007.bee_Ec.json"
+      },
+      "distance_to_top5_mean": 0.3488527238368988,
+      "ec_sizes": [
+        5,
+        10,
+        15,
+        20
+      ]
+    },
+    {
+      "method": "synthesizer_ec",
+      "class_key": "bee",
+      "class_name": "bee",
+      "source": "unspecified",
+      "rank": 2,
+      "ec_position": 2,
+      "image_path": "E:\\DATASET-FSCIL\\CIFAR 100\\train\\007.bee\\honeybee_s_000943.png",
+      "source_paths": [
+        "E:\\DATASET-FSCIL\\CIFAR 100\\train\\007.bee\\honeybee_s_000943.png"
+      ],
+      "ec_entry": {
+        "path": "E:\\DATASET-FSCIL\\CIFAR 100\\train\\007.bee\\honeybee_s_000943.png",
+        "mean_similarity": 0.9422398209571838,
+        "rank": 2,
+        "source": "unspecified",
+        "source_json": "C:\\Users\\FPT SHOP\\CODING PROBLEM\\LLM via FSCIL\\Ec_result\\cifar100\\007.bee_Ec.json"
+      },
+      "distance_to_top5_mean": 0.33030006289482117,
+      "ec_sizes": [
+        5,
+        10,
+        15,
+        20
+      ]
+    },
+    {
+      "method": "synthesizer_ec",
+      "class_key": "bee",
+      "class_name": "bee",
+      "source": "unspecified",
+      "rank": 3,
+      "ec_position": 3,
+      "image_path": "E:\\DATASET-FSCIL\\CIFAR 100\\train\\007.bee\\bee_s_001662.png",
+      "source_paths": [
+        "E:\\DATASET-FSCIL\\CIFAR 100\\train\\007.bee\\bee_s_001662.png"
+      ],
+      "ec_entry": {
+        "path": "E:\\DATASET-FSCIL\\CIFAR 100\\train\\007.bee\\bee_s_001662.png",
+        "mean_similarity": 0.9420028924942017,
+        "rank": 3,
+        "source": "unspecified",
+        "source_json": "C:\\Users\\FPT SHOP\\CODING PROBLEM\\LLM via FSCIL\\Ec_result\\cifar100\\007.bee_Ec.json"
+      },
+      "distance_to_top5_mean": 0.3338709771633148,
+      "ec_sizes": [
+        5,
+        10,
+        15,
+        20
+      ]
+    },
+    {
+      "method": "synthesizer_ec",
+      "class_key": "bee",
+      "class_name": "bee",
+      "source": "unspecified",
+      "rank": 4,
+      "ec_position": 4,
+      "image_path": "E:\\DATASET-FSCIL\\CIFAR 100\\train\\007.bee\\apis_mellifera_s_000413.png",
+      "source_paths": [
+        "E:\\DATASET-FSCIL\\CIFAR 100\\train\\007.bee\\apis_mellifera_s_000413.png"
+      ],
+      "ec_entry": {
+        "path": "E:\\DATASET-FSCIL\\CIFAR 100\\train\\007.bee\\apis_mellifera_s_000413.png",
+        "mean_similarity": 0.9417731165885925,
+        "rank": 4,
+        "source": "unspecified",
+        "source_json": "C:\\Users\\FPT SHOP\\CODING PROBLEM\\LLM via FSCIL\\Ec_result\\cifar100\\007.bee_Ec.json"
+      },
+      "distance_to_top5_mean": 0.33281368017196655,
+      "ec_sizes": [
+        5,
+        10,
+        15,
+        20
+      ]
+    },
+    {
+      "method": "synthesizer_ec",
+      "class_key": "bee",
+      "class_name": "bee",
+      "source": "unspecified",
+      "rank": 5,
+      "ec_position": 5,
+      "image_path": "E:\\DATASET-FSCIL\\CIFAR 100\\train\\007.bee\\carpenter_bee_s_000353.png",
+      "source_paths": [
+        "E:\\DATASET-FSCIL\\CIFAR 100\\train\\007.bee\\carpenter_bee_s_000353.png"
+      ],
+      "ec_entry": {
+        "path": "E:\\DATASET-FSCIL\\CIFAR 100\\train\\007.bee\\carpenter_bee_s_000353.png",
+        "mean_similarity": 0.9417005777359009,
+        "rank": 5,
+        "source": "unspecified",
+        "source_json": "C:\\Users\\FPT SHOP\\CODING PROBLEM\\LLM via FSCIL\\Ec_result\\cifar100\\007.bee_Ec.json"
+      },
+      "distance_to_top5_mean": 0.32799243927001953,
+      "ec_sizes": [
+        5,
+        10,
+        15,
+        20
+      ]
+    },
+    {
+      "method": "synthesizer_ec",
+      "class_key": "bee",
+      "class_name": "bee",
+      "source": "unspecified",
+      "rank": 6,
+      "ec_position": 6,
+      "image_path": "E:\\DATASET-FSCIL\\CIFAR 100\\train\\007.bee\\bee_s_000067.png",
+      "source_paths": [
+        "E:\\DATASET-FSCIL\\CIFAR 100\\train\\007.bee\\bee_s_000067.png"
+      ],
+      "ec_entry": {
+        "path": "E:\\DATASET-FSCIL\\CIFAR 100\\train\\007.bee\\bee_s_000067.png",
+        "mean_similarity": 0.9416598677635193,
+        "rank": 6,
+        "source": "unspecified",
+        "source_json": "C:\\Users\\FPT SHOP\\CODING PROBLEM\\LLM via FSCIL\\Ec_result\\cifar100\\007.bee_Ec.json"
+      },
+      "distance_to_top5_mean": 0.45211851596832275,
+      "ec_sizes": [
+        10,
+        15,
+        20
+      ]
+    },
+    {
+      "method": "synthesizer_ec",
+      "class_key": "bee",
+      "class_name": "bee",
+      "source": "unspecified",
+      "rank": 7,
+      "ec_position": 7,
+      "image_path": "E:\\DATASET-FSCIL\\CIFAR 100\\train\\007.bee\\apis_mellifera_s_001822.png",
+      "source_paths": [
+        "E:\\DATASET-FSCIL\\CIFAR 100\\train\\007.bee\\apis_mellifera_s_001822.png"
+      ],
+      "ec_entry": {
+        "path": "E:\\DATASET-FSCIL\\CIFAR 100\\train\\007.bee\\apis_mellifera_s_001822.png",
+        "mean_similarity": 0.9416354894638062,
+        "rank": 7,
+        "source": "unspecified",
+        "source_json": "C:\\Users\\FPT SHOP\\CODING PROBLEM\\LLM via FSCIL\\Ec_result\\cifar100\\007.bee_Ec.json"
+      },
+      "distance_to_top5_mean": 0.40608665347099304,
+      "ec_sizes": [
+        10,
+        15,
+        20
+      ]
+    },
+    {
+      "method": "synthesizer_ec",
+      "class_key": "bee",
+      "class_name": "bee",
+      "source": "unspecified",
+      "rank": 8,
+      "ec_position": 8,
+      "image_path": "E:\\DATASET-FSCIL\\CIFAR 100\\train\\007.bee\\bee_s_000097.png",
+      "source_paths": [
+        "E:\\DATASET-FSCIL\\CIFAR 100\\train\\007.bee\\bee_s_000097.png"
+      ],
+      "ec_entry": {
+        "path": "E:\\DATASET-FSCIL\\CIFAR 100\\train\\007.bee\\bee_s_000097.png",
+        "mean_similarity": 0.9415780305862427,
+        "rank": 8,
+        "source": "unspecified",
+        "source_json": "C:\\Users\\FPT SHOP\\CODING PROBLEM\\LLM via FSCIL\\Ec_result\\cifar100\\007.bee_Ec.json"
+      },
+      "distance_to_top5_mean": 0.367452472448349,
+      "ec_sizes": [
+        10,
+        15,
+        20
+      ]
+    },
+    {
+      "method": "synthesizer_ec",
+      "class_key": "bee",
+      "class_name": "bee",
+      "source": "unspecified",
+      "rank": 9,
+      "ec_position": 9,
+      "image_path": "E:\\DATASET-FSCIL\\CIFAR 100\\train\\007.bee\\black_bee_s_000224.png",
+      "source_paths": [
+        "E:\\DATASET-FSCIL\\CIFAR 100\\train\\007.bee\\black_bee_s_000224.png"
+      ],
+      "ec_entry": {
+        "path": "E:\\DATASET-FSCIL\\CIFAR 100\\train\\007.bee\\black_bee_s_000224.png",
+        "mean_similarity": 0.9415720701217651,
+        "rank": 9,
+        "source": "unspecified",
+        "source_json": "C:\\Users\\FPT SHOP\\CODING PROBLEM\\LLM via FSCIL\\Ec_result\\cifar100\\007.bee_Ec.json"
+      },
+      "distance_to_top5_mean": 0.478842169046402,
+      "ec_sizes": [
+        10,
+        15,
+        20
+      ]
+    },
+    {
+      "method": "synthesizer_ec",
+      "class_key": "bee",
+      "class_name": "bee",
+      "source": "unspecified",
+      "rank": 10,
+      "ec_position": 10,
+      "image_path": "E:\\DATASET-FSCIL\\CIFAR 100\\train\\007.bee\\bee_s_002021.png",
+      "source_paths": [
+        "E:\\DATASET-FSCIL\\CIFAR 100\\train\\007.bee\\bee_s_002021.png"
+      ],
+      "ec_entry": {
+        "path": "E:\\DATASET-FSCIL\\CIFAR 100\\train\\007.bee\\bee_s_002021.png",
+        "mean_similarity": 0.9414770603179932,
+        "rank": 10,
+        "source": "unspecified",
+        "source_json": "C:\\Users\\FPT SHOP\\CODING PROBLEM\\LLM via FSCIL\\Ec_result\\cifar100\\007.bee_Ec.json"
+      },
+      "distance_to_top5_mean": 0.5585728883743286,
+      "ec_sizes": [
+        10,
+        15,
+        20
+      ]
+    },
+    {
+      "method": "synthesizer_ec",
+      "class_key": "bee",
+      "class_name": "bee",
+      "source": "unspecified",
+      "rank": 11,
+      "ec_position": 11,
+      "image_path": "E:\\DATASET-FSCIL\\CIFAR 100\\train\\007.bee\\honeybee_s_000005.png",
+      "source_paths": [
+        "E:\\DATASET-FSCIL\\CIFAR 100\\train\\007.bee\\honeybee_s_000005.png"
+      ],
+      "ec_entry": {
+        "path": "E:\\DATASET-FSCIL\\CIFAR 100\\train\\007.bee\\honeybee_s_000005.png",
+        "mean_similarity": 0.9414367079734802,
+        "rank": 11,
+        "source": "unspecified",
+        "source_json": "C:\\Users\\FPT SHOP\\CODING PROBLEM\\LLM via FSCIL\\Ec_result\\cifar100\\007.bee_Ec.json"
+      },
+      "distance_to_top5_mean": 0.4637020528316498,
+      "ec_sizes": [
+        15,
+        20
+      ]
+    },
+    {
+      "method": "synthesizer_ec",
+      "class_key": "bee",
+      "class_name": "bee",
+      "source": "unspecified",
+      "rank": 12,
+      "ec_position": 12,
+      "image_path": "E:\\DATASET-FSCIL\\CIFAR 100\\train\\007.bee\\apis_mellifera_s_000576.png",
+      "source_paths": [
+        "E:\\DATASET-FSCIL\\CIFAR 100\\train\\007.bee\\apis_mellifera_s_000576.png"
+      ],
+      "ec_entry": {
+        "path": "E:\\DATASET-FSCIL\\CIFAR 100\\train\\007.bee\\apis_mellifera_s_000576.png",
+        "mean_similarity": 0.9412961006164551,
+        "rank": 12,
+        "source": "unspecified",
+        "source_json": "C:\\Users\\FPT SHOP\\CODING PROBLEM\\LLM via FSCIL\\Ec_result\\cifar100\\007.bee_Ec.json"
+      },
+      "distance_to_top5_mean": 0.45935794711112976,
+      "ec_sizes": [
+        15,
+        20
+      ]
+    },
+    {
+      "method": "synthesizer_ec",
+      "class_key": "bee",
+      "class_name": "bee",
+      "source": "unspecified",
+      "rank": 13,
+      "ec_position": 13,
+      "image_path": "E:\\DATASET-FSCIL\\CIFAR 100\\train\\007.bee\\honeybee_s_000474.png",
+      "source_paths": [
+        "E:\\DATASET-FSCIL\\CIFAR 100\\train\\007.bee\\honeybee_s_000474.png"
+      ],
+      "ec_entry": {
+        "path": "E:\\DATASET-FSCIL\\CIFAR 100\\train\\007.bee\\honeybee_s_000474.png",
+        "mean_similarity": 0.9412954449653625,
+        "rank": 13,
+        "source": "unspecified",
+        "source_json": "C:\\Users\\FPT SHOP\\CODING PROBLEM\\LLM via FSCIL\\Ec_result\\cifar100\\007.bee_Ec.json"
+      },
+      "distance_to_top5_mean": 0.39942625164985657,
+      "ec_sizes": [
+        15,
+        20
+      ]
+    },
+    {
+      "method": "synthesizer_ec",
+      "class_key": "bee",
+      "class_name": "bee",
+      "source": "unspecified",
+      "rank": 14,
+      "ec_position": 14,
+      "image_path": "E:\\DATASET-FSCIL\\CIFAR 100\\train\\007.bee\\apis_mellifera_s_000628.png",
+      "source_paths": [
+        "E:\\DATASET-FSCIL\\CIFAR 100\\train\\007.bee\\apis_mellifera_s_000628.png"
+      ],
+      "ec_entry": {
+        "path": "E:\\DATASET-FSCIL\\CIFAR 100\\train\\007.bee\\apis_mellifera_s_000628.png",
+        "mean_similarity": 0.9412773251533508,
+        "rank": 14,
+        "source": "unspecified",
+        "source_json": "C:\\Users\\FPT SHOP\\CODING PROBLEM\\LLM via FSCIL\\Ec_result\\cifar100\\007.bee_Ec.json"
+      },
+      "distance_to_top5_mean": 0.39554548263549805,
+      "ec_sizes": [
+        15,
+        20
+      ]
+    },
+    {
+      "method": "synthesizer_ec",
+      "class_key": "bee",
+      "class_name": "bee",
+      "source": "unspecified",
+      "rank": 15,
+      "ec_position": 15,
+      "image_path": "E:\\DATASET-FSCIL\\CIFAR 100\\train\\007.bee\\apis_mellifera_s_001627.png",
+      "source_paths": [
+        "E:\\DATASET-FSCIL\\CIFAR 100\\train\\007.bee\\apis_mellifera_s_001627.png"
+      ],
+      "ec_entry": {
+        "path": "E:\\DATASET-FSCIL\\CIFAR 100\\train\\007.bee\\apis_mellifera_s_001627.png",
+        "mean_similarity": 0.9412769675254822,
+        "rank": 15,
+        "source": "unspecified",
+        "source_json": "C:\\Users\\FPT SHOP\\CODING PROBLEM\\LLM via FSCIL\\Ec_result\\cifar100\\007.bee_Ec.json"
+      },
+      "distance_to_top5_mean": 0.4059964716434479,
+      "ec_sizes": [
+        15,
+        20
+      ]
+    },
+    {
+      "method": "synthesizer_ec",
+      "class_key": "bee",
+      "class_name": "bee",
+      "source": "unspecified",
+      "rank": 16,
+      "ec_position": 16,
+      "image_path": "E:\\DATASET-FSCIL\\CIFAR 100\\train\\007.bee\\honeybee_s_000557.png",
+      "source_paths": [
+        "E:\\DATASET-FSCIL\\CIFAR 100\\train\\007.bee\\honeybee_s_000557.png"
+      ],
+      "ec_entry": {
+        "path": "E:\\DATASET-FSCIL\\CIFAR 100\\train\\007.bee\\honeybee_s_000557.png",
+        "mean_similarity": 0.9412356615066528,
+        "rank": 16,
+        "source": "unspecified",
+        "source_json": "C:\\Users\\FPT SHOP\\CODING PROBLEM\\LLM via FSCIL\\Ec_result\\cifar100\\007.bee_Ec.json"
+      },
+      "distance_to_top5_mean": 0.426439106464386,
+      "ec_sizes": [
+        20
+      ]
+    },
+    {
+      "method": "synthesizer_ec",
+      "class_key": "bee",
+      "class_name": "bee",
+      "source": "unspecified",
+      "rank": 17,
+      "ec_position": 17,
+      "image_path": "E:\\DATASET-FSCIL\\CIFAR 100\\train\\007.bee\\carniolan_bee_s_000131.png",
+      "source_paths": [
+        "E:\\DATASET-FSCIL\\CIFAR 100\\train\\007.bee\\carniolan_bee_s_000131.png"
+      ],
+      "ec_entry": {
+        "path": "E:\\DATASET-FSCIL\\CIFAR 100\\train\\007.bee\\carniolan_bee_s_000131.png",
+        "mean_similarity": 0.9411274790763855,
+        "rank": 17,
+        "source": "unspecified",
+        "source_json": "C:\\Users\\FPT SHOP\\CODING PROBLEM\\LLM via FSCIL\\Ec_result\\cifar100\\007.bee_Ec.json"
+      },
+      "distance_to_top5_mean": 0.4736603796482086,
+      "ec_sizes": [
+        20
+      ]
+    },
+    {
+      "method": "synthesizer_ec",
+      "class_key": "bee",
+      "class_name": "bee",
+      "source": "unspecified",
+      "rank": 18,
+      "ec_position": 18,
+      "image_path": "E:\\DATASET-FSCIL\\CIFAR 100\\train\\007.bee\\honeybee_s_000660.png",
+      "source_paths": [
+        "E:\\DATASET-FSCIL\\CIFAR 100\\train\\007.bee\\honeybee_s_000660.png"
+      ],
+      "ec_entry": {
+        "path": "E:\\DATASET-FSCIL\\CIFAR 100\\train\\007.bee\\honeybee_s_000660.png",
+        "mean_similarity": 0.9410872459411621,
+        "rank": 18,
+        "source": "unspecified",
+        "source_json": "C:\\Users\\FPT SHOP\\CODING PROBLEM\\LLM via FSCIL\\Ec_result\\cifar100\\007.bee_Ec.json"
+      },
+      "distance_to_top5_mean": 0.4968845844268799,
+      "ec_sizes": [
+        20
+      ]
+    },
+    {
+      "method": "synthesizer_ec",
+      "class_key": "bee",
+      "class_name": "bee",
+      "source": "unspecified",
+      "rank": 19,
+      "ec_position": 19,
+      "image_path": "E:\\DATASET-FSCIL\\CIFAR 100\\train\\007.bee\\bee_s_002283.png",
+      "source_paths": [
+        "E:\\DATASET-FSCIL\\CIFAR 100\\train\\007.bee\\bee_s_002283.png"
+      ],
+      "ec_entry": {
+        "path": "E:\\DATASET-FSCIL\\CIFAR 100\\train\\007.bee\\bee_s_002283.png",
+        "mean_similarity": 0.9410452246665955,
+        "rank": 19,
+        "source": "unspecified",
+        "source_json": "C:\\Users\\FPT SHOP\\CODING PROBLEM\\LLM via FSCIL\\Ec_result\\cifar100\\007.bee_Ec.json"
+      },
+      "distance_to_top5_mean": 0.44006145000457764,
+      "ec_sizes": [
+        20
+      ]
+    },
+    {
+      "method": "synthesizer_ec",
+      "class_key": "bee",
+      "class_name": "bee",
+      "source": "unspecified",
+      "rank": 20,
+      "ec_position": 20,
+      "image_path": "E:\\DATASET-FSCIL\\CIFAR 100\\train\\007.bee\\apis_mellifera_s_000028.png",
+      "source_paths": [
+        "E:\\DATASET-FSCIL\\CIFAR 100\\train\\007.bee\\apis_mellifera_s_000028.png"
+      ],
+      "ec_entry": {
+        "path": "E:\\DATASET-FSCIL\\CIFAR 100\\train\\007.bee\\apis_mellifera_s_000028.png",
+        "mean_similarity": 0.9407564997673035,
+        "rank": 20,
+        "source": "unspecified",
+        "source_json": "C:\\Users\\FPT SHOP\\CODING PROBLEM\\LLM via FSCIL\\Ec_result\\cifar100\\007.bee_Ec.json"
+      },
+      "distance_to_top5_mean": 0.4031500518321991,
+      "ec_sizes": [
+        20
+      ]
+    },
+    {
+      "method": "top5_ec_mean",
+      "class_key": "bee",
+      "class_name": "bee",
+      "source": "top5_ec_arithmetic_mean",
+      "rank": null,
+      "ec_position": null,
+      "image_path": "",
+      "source_paths": [
+        "E:\\DATASET-FSCIL\\CIFAR 100\\train\\007.bee\\honeybee_s_001229.png",
+        "E:\\DATASET-FSCIL\\CIFAR 100\\train\\007.bee\\honeybee_s_000943.png",
+        "E:\\DATASET-FSCIL\\CIFAR 100\\train\\007.bee\\bee_s_001662.png",
+        "E:\\DATASET-FSCIL\\CIFAR 100\\train\\007.bee\\apis_mellifera_s_000413.png",
+        "E:\\DATASET-FSCIL\\CIFAR 100\\train\\007.bee\\carpenter_bee_s_000353.png"
+      ],
+      "ec_entries": [
+        {
+          "path": "E:\\DATASET-FSCIL\\CIFAR 100\\train\\007.bee\\honeybee_s_001229.png",
+          "mean_similarity": 0.9424318671226501,
+          "rank": 1,
+          "source": "unspecified",
+          "source_json": "C:\\Users\\FPT SHOP\\CODING PROBLEM\\LLM via FSCIL\\Ec_result\\cifar100\\007.bee_Ec.json"
+        },
+        {
+          "path": "E:\\DATASET-FSCIL\\CIFAR 100\\train\\007.bee\\honeybee_s_000943.png",
+          "mean_similarity": 0.9422398209571838,
+          "rank": 2,
+          "source": "unspecified",
+          "source_json": "C:\\Users\\FPT SHOP\\CODING PROBLEM\\LLM via FSCIL\\Ec_result\\cifar100\\007.bee_Ec.json"
+        },
+        {
+          "path": "E:\\DATASET-FSCIL\\CIFAR 100\\train\\007.bee\\bee_s_001662.png",
+          "mean_similarity": 0.9420028924942017,
+          "rank": 3,
+          "source": "unspecified",
+          "source_json": "C:\\Users\\FPT SHOP\\CODING PROBLEM\\LLM via FSCIL\\Ec_result\\cifar100\\007.bee_Ec.json"
+        },
+        {
+          "path": "E:\\DATASET-FSCIL\\CIFAR 100\\train\\007.bee\\apis_mellifera_s_000413.png",
+          "mean_similarity": 0.9417731165885925,
+          "rank": 4,
+          "source": "unspecified",
+          "source_json": "C:\\Users\\FPT SHOP\\CODING PROBLEM\\LLM via FSCIL\\Ec_result\\cifar100\\007.bee_Ec.json"
+        },
+        {
+          "path": "E:\\DATASET-FSCIL\\CIFAR 100\\train\\007.bee\\carpenter_bee_s_000353.png",
+          "mean_similarity": 0.9417005777359009,
+          "rank": 5,
+          "source": "unspecified",
+          "source_json": "C:\\Users\\FPT SHOP\\CODING PROBLEM\\LLM via FSCIL\\Ec_result\\cifar100\\007.bee_Ec.json"
+        }
+      ],
+      "distance_to_top5_mean": null,
+      "ec_sizes": [
+        5,
+        10,
+        15,
+        20
+      ]
+    }
+  ]
+}

@@ -1,0 +1,159 @@
+{
+  "class_name": "092.Nighthawk",
+  "class_idx": 91,
+  "num_images_in_class": 30,
+  "ec_size_requested": 30,
+  "ec_size_actual": 30,
+  "Ec": [
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\092.Nighthawk\\Nighthawk_0073_83540.jpg",
+      "mean_similarity": 0.9533002376556396,
+      "rank": 1
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\092.Nighthawk\\Nighthawk_0027_84697.jpg",
+      "mean_similarity": 0.9515770673751831,
+      "rank": 2
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\092.Nighthawk\\Nighthawk_0057_82640.jpg",
+      "mean_similarity": 0.9463948011398315,
+      "rank": 3
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\092.Nighthawk\\Nighthawk_0051_82619.jpg",
+      "mean_similarity": 0.9456530809402466,
+      "rank": 4
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\092.Nighthawk\\Nighthawk_0068_82368.jpg",
+      "mean_similarity": 0.9449153542518616,
+      "rank": 5
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\092.Nighthawk\\Nighthawk_0083_83647.jpg",
+      "mean_similarity": 0.9443491697311401,
+      "rank": 6
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\092.Nighthawk\\Nighthawk_0076_82686.jpg",
+      "mean_similarity": 0.9434818625450134,
+      "rank": 7
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\092.Nighthawk\\Nighthawk_0004_84011.jpg",
+      "mean_similarity": 0.9421576261520386,
+      "rank": 8
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\092.Nighthawk\\Nighthawk_0063_795339.jpg",
+      "mean_similarity": 0.9414783120155334,
+      "rank": 9
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\092.Nighthawk\\Nighthawk_0067_795335.jpg",
+      "mean_similarity": 0.9410024285316467,
+      "rank": 10
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\092.Nighthawk\\Nighthawk_0046_82246.jpg",
+      "mean_similarity": 0.9409918785095215,
+      "rank": 11
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\092.Nighthawk\\Nighthawk_0055_83352.jpg",
+      "mean_similarity": 0.939879298210144,
+      "rank": 12
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\092.Nighthawk\\Nighthawk_0041_82183.jpg",
+      "mean_similarity": 0.9397642016410828,
+      "rank": 13
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\092.Nighthawk\\Nighthawk_0090_82579.jpg",
+      "mean_similarity": 0.9397032260894775,
+      "rank": 14
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\092.Nighthawk\\Nighthawk_0019_83850.jpg",
+      "mean_similarity": 0.9394553303718567,
+      "rank": 15
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\092.Nighthawk\\Nighthawk_0035_84077.jpg",
+      "mean_similarity": 0.9392634630203247,
+      "rank": 16
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\092.Nighthawk\\Nighthawk_0030_795338.jpg",
+      "mean_similarity": 0.9378272294998169,
+      "rank": 17
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\092.Nighthawk\\Nighthawk_0012_84333.jpg",
+      "mean_similarity": 0.936732828617096,
+      "rank": 18
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\092.Nighthawk\\Nighthawk_0045_82807.jpg",
+      "mean_similarity": 0.9363856315612793,
+      "rank": 19
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\092.Nighthawk\\Nighthawk_0050_84094.jpg",
+      "mean_similarity": 0.9346542358398438,
+      "rank": 20
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\092.Nighthawk\\Nighthawk_0022_84183.jpg",
+      "mean_similarity": 0.9339777827262878,
+      "rank": 21
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\092.Nighthawk\\Nighthawk_0061_82509.jpg",
+      "mean_similarity": 0.9331478476524353,
+      "rank": 22
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\092.Nighthawk\\Nighthawk_0082_82242.jpg",
+      "mean_similarity": 0.9308375716209412,
+      "rank": 23
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\092.Nighthawk\\Nighthawk_0003_82827.jpg",
+      "mean_similarity": 0.9303173422813416,
+      "rank": 24
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\092.Nighthawk\\Nighthawk_0014_82624.jpg",
+      "mean_similarity": 0.9302796125411987,
+      "rank": 25
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\092.Nighthawk\\Nighthawk_0034_82578.jpg",
+      "mean_similarity": 0.9292120933532715,
+      "rank": 26
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\092.Nighthawk\\Nighthawk_0032_795333.jpg",
+      "mean_similarity": 0.9253432750701904,
+      "rank": 27
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\092.Nighthawk\\Nighthawk_0043_84039.jpg",
+      "mean_similarity": 0.9251590967178345,
+      "rank": 28
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\092.Nighthawk\\Nighthawk_0058_83270.jpg",
+      "mean_similarity": 0.9207642674446106,
+      "rank": 29
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\092.Nighthawk\\Nighthawk_0018_83639.jpg",
+      "mean_similarity": 0.8817138671875,
+      "rank": 30
+    }
+  ]
+}

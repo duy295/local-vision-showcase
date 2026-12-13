@@ -1,0 +1,268 @@
+{
+  "checkpoint_dir": "c:\\users\\fpt shop\\coding problem\\llm via fscil\\output_json\\kan_vs_mlp_s0",
+  "base_ec_dir": "c:\\users\\fpt shop\\coding problem\\llm via fscil\\output_json\\kan_vs_mlp_s0_inputs\\base_support",
+  "novel_ec_dir": "c:\\users\\fpt shop\\coding problem\\llm via fscil\\output_json\\kan_vs_mlp_s0_inputs\\novel_cumulative",
+  "test_dir": "e:\\dataset-fscil\\cub_200_2011\\building model\\test",
+  "images_per_class": 0,
+  "shared_inputs_verified": true,
+  "shared_protocol_verified": false,
+  "kan_training_provenance_verified": false,
+  "mask_future_classes": true,
+  "requested_sessions": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10
+  ],
+  "sessions": [
+    {
+      "session": 0,
+      "seen_classes": 100,
+      "total_images": 2864,
+      "base_images": 2864,
+      "novel_images": 0,
+      "candidate_misses": 169,
+      "results": {
+        "kan": {
+          "correct": 1867,
+          "accuracy": 65.18854748603351,
+          "base_top1": 65.18854748603351,
+          "novel_top1": null
+        },
+        "mlp": {
+          "correct": 1816,
+          "accuracy": 63.40782122905028,
+          "base_top1": 63.40782122905028,
+          "novel_top1": null
+        }
+      }
+    },
+    {
+      "session": 1,
+      "seen_classes": 110,
+      "total_images": 3143,
+      "base_images": 2864,
+      "novel_images": 279,
+      "candidate_misses": 233,
+      "results": {
+        "kan": {
+          "correct": 1897,
+          "accuracy": 60.356347438752785,
+          "base_top1": 63.512569832402235,
+          "novel_top1": 27.956989247311828
+        },
+        "mlp": {
+          "correct": 1871,
+          "accuracy": 59.52911231307668,
+          "base_top1": 62.01117318435754,
+          "novel_top1": 34.05017921146953
+        }
+      }
+    },
+    {
+      "session": 2,
+      "seen_classes": 120,
+      "total_images": 3430,
+      "base_images": 2864,
+      "novel_images": 566,
+      "candidate_misses": 285,
+      "results": {
+        "kan": {
+          "correct": 1990,
+          "accuracy": 58.01749271137026,
+          "base_top1": 63.023743016759774,
+          "novel_top1": 32.685512367491164
+        },
+        "mlp": {
+          "correct": 1974,
+          "accuracy": 57.55102040816327,
+          "base_top1": 61.452513966480446,
+          "novel_top1": 37.80918727915194
+        }
+      }
+    },
+    {
+      "session": 3,
+      "seen_classes": 130,
+      "total_images": 3728,
+      "base_images": 2864,
+      "novel_images": 864,
+      "candidate_misses": 412,
+      "results": {
+        "kan": {
+          "correct": 2021,
+          "accuracy": 54.21137339055794,
+          "base_top1": 62.67458100558659,
+          "novel_top1": 26.15740740740741
+        },
+        "mlp": {
+          "correct": 2020,
+          "accuracy": 54.18454935622318,
+          "base_top1": 61.10335195530726,
+          "novel_top1": 31.25
+        }
+      }
+    },
+    {
+      "session": 4,
+      "seen_classes": 140,
+      "total_images": 4028,
+      "base_images": 2864,
+      "novel_images": 1164,
+      "candidate_misses": 495,
+      "results": {
+        "kan": {
+          "correct": 2081,
+          "accuracy": 51.663356504468716,
+          "base_top1": 62.150837988826815,
+          "novel_top1": 25.859106529209622
+        },
+        "mlp": {
+          "correct": 2100,
+          "accuracy": 52.13505461767627,
+          "base_top1": 60.614525139664806,
+          "novel_top1": 31.27147766323024
+        }
+      }
+    },
+    {
+      "session": 5,
+      "seen_classes": 150,
+      "total_images": 4326,
+      "base_images": 2864,
+      "novel_images": 1462,
+      "candidate_misses": 558,
+      "results": {
+        "kan": {
+          "correct": 2119,
+          "accuracy": 48.982894128525196,
+          "base_top1": 61.976256983240226,
+          "novel_top1": 23.529411764705884
+        },
+        "mlp": {
+          "correct": 2175,
+          "accuracy": 50.27739251040222,
+          "base_top1": 60.40502793296089,
+          "novel_top1": 30.437756497948016
+        }
+      }
+    },
+    {
+      "session": 6,
+      "seen_classes": 160,
+      "total_images": 4614,
+      "base_images": 2864,
+      "novel_images": 1750,
+      "candidate_misses": 633,
+      "results": {
+        "kan": {
+          "correct": 2159,
+          "accuracy": 46.79237104464673,
+          "base_top1": 61.76675977653631,
+          "novel_top1": 22.285714285714285
+        },
+        "mlp": {
+          "correct": 2230,
+          "accuracy": 48.331166016471606,
+          "base_top1": 60.020949720670394,
+          "novel_top1": 29.2
+        }
+      }
+    },
+    {
+      "session": 7,
+      "seen_classes": 170,
+      "total_images": 4911,
+      "base_images": 2864,
+      "novel_images": 2047,
+      "candidate_misses": 660,
+      "results": {
+        "kan": {
+          "correct": 2238,
+          "accuracy": 45.571166768478925,
+          "base_top1": 61.87150837988827,
+          "novel_top1": 22.765021983390326
+        },
+        "mlp": {
+          "correct": 2375,
+          "accuracy": 48.36082264304622,
+          "base_top1": 59.53212290502793,
+          "novel_top1": 32.73082559843674
+        }
+      }
+    },
+    {
+      "session": 8,
+      "seen_classes": 180,
+      "total_images": 5206,
+      "base_images": 2864,
+      "novel_images": 2342,
+      "candidate_misses": 732,
+      "results": {
+        "kan": {
+          "correct": 2282,
+          "accuracy": 43.83403764886669,
+          "base_top1": 61.522346368715084,
+          "novel_top1": 22.20324508966695
+        },
+        "mlp": {
+          "correct": 2483,
+          "accuracy": 47.69496734537073,
+          "base_top1": 59.252793296089386,
+          "novel_top1": 33.56105892399658
+        }
+      }
+    },
+    {
+      "session": 9,
+      "seen_classes": 190,
+      "total_images": 5494,
+      "base_images": 2864,
+      "novel_images": 2630,
+      "candidate_misses": 806,
+      "results": {
+        "kan": {
+          "correct": 2354,
+          "accuracy": 42.84674190025483,
+          "base_top1": 61.1731843575419,
+          "novel_top1": 22.88973384030418
+        },
+        "mlp": {
+          "correct": 2594,
+          "accuracy": 47.215143793228975,
+          "base_top1": 58.9036312849162,
+          "novel_top1": 34.48669201520912
+        }
+      }
+    },
+    {
+      "session": 10,
+      "seen_classes": 200,
+      "total_images": 5794,
+      "base_images": 2864,
+      "novel_images": 2930,
+      "candidate_misses": 891,
+      "results": {
+        "kan": {
+          "correct": 2425,
+          "accuracy": 41.85364169830859,
+          "base_top1": 60.89385474860335,
+          "novel_top1": 23.242320819112628
+        },
+        "mlp": {
+          "correct": 2690,
+          "accuracy": 46.427338626164996,
+          "base_top1": 58.798882681564244,
+          "novel_top1": 34.334470989761094
+        }
+      }
+    }
+  ]
+}

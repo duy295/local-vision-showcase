@@ -1,0 +1,17 @@
+{
+  "selection": "cosine",
+  "score_formula": "(mean(cos(final_q,final_s), cos(global_q,global_s), cos(patch_q,patch_s)) + 1) / 2",
+  "backbone": "c:\\users\\fpt shop\\coding problem\\llm via fscil\\weights\\backbone_full.pth",
+  "classes": {
+    "003.Sooty_Albatross": {
+      "num_fewshot": 2,
+      "num_synthesized": 2,
+      "ec_size_actual": 4
+    },
+    "004.Groove_billed_Ani": {
+      "num_fewshot": 2,
+      "num_synthesized": 2,
+      "ec_size_actual": 4
+    }
+  }
+}

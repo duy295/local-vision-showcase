@@ -1,0 +1,109 @@
+{
+  "class_name": "007.Parakeet_Auklet",
+  "class_idx": 6,
+  "num_images_in_class": 30,
+  "ec_size_requested": 20,
+  "ec_size_actual": 20,
+  "Ec": [
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\007.Parakeet_Auklet\\Parakeet_Auklet_0062_795958.jpg",
+      "mean_similarity": 0.9643200635910034,
+      "rank": 1
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\007.Parakeet_Auklet\\Parakeet_Auklet_0027_795925.jpg",
+      "mean_similarity": 0.9628075957298279,
+      "rank": 2
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\007.Parakeet_Auklet\\Parakeet_Auklet_0076_796001.jpg",
+      "mean_similarity": 0.9602779746055603,
+      "rank": 3
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\007.Parakeet_Auklet\\Parakeet_Auklet_0004_795921.jpg",
+      "mean_similarity": 0.960096538066864,
+      "rank": 4
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\007.Parakeet_Auklet\\Parakeet_Auklet_0069_795936.jpg",
+      "mean_similarity": 0.9597994089126587,
+      "rank": 5
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\007.Parakeet_Auklet\\Parakeet_Auklet_0012_795927.jpg",
+      "mean_similarity": 0.9584367871284485,
+      "rank": 6
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\007.Parakeet_Auklet\\Parakeet_Auklet_0001_795972.jpg",
+      "mean_similarity": 0.9582791924476624,
+      "rank": 7
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\007.Parakeet_Auklet\\Parakeet_Auklet_0035_795934.jpg",
+      "mean_similarity": 0.9579982161521912,
+      "rank": 8
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\007.Parakeet_Auklet\\Parakeet_Auklet_0059_795973.jpg",
+      "mean_similarity": 0.9567910432815552,
+      "rank": 9
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\007.Parakeet_Auklet\\Parakeet_Auklet_0080_795965.jpg",
+      "mean_similarity": 0.9567305445671082,
+      "rank": 10
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\007.Parakeet_Auklet\\Parakeet_Auklet_0028_795944.jpg",
+      "mean_similarity": 0.9567233324050903,
+      "rank": 11
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\007.Parakeet_Auklet\\Parakeet_Auklet_0048_795980.jpg",
+      "mean_similarity": 0.956331729888916,
+      "rank": 12
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\007.Parakeet_Auklet\\Parakeet_Auklet_0078_2004.jpg",
+      "mean_similarity": 0.9561338424682617,
+      "rank": 13
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\007.Parakeet_Auklet\\Parakeet_Auklet_0047_795956.jpg",
+      "mean_similarity": 0.9558526277542114,
+      "rank": 14
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\007.Parakeet_Auklet\\Parakeet_Auklet_0056_795926.jpg",
+      "mean_similarity": 0.9557238817214966,
+      "rank": 15
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\007.Parakeet_Auklet\\Parakeet_Auklet_0025_795975.jpg",
+      "mean_similarity": 0.9552265405654907,
+      "rank": 16
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\007.Parakeet_Auklet\\Parakeet_Auklet_0007_795932.jpg",
+      "mean_similarity": 0.9546188712120056,
+      "rank": 17
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\007.Parakeet_Auklet\\Parakeet_Auklet_0043_795948.jpg",
+      "mean_similarity": 0.9544081687927246,
+      "rank": 18
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\007.Parakeet_Auklet\\Parakeet_Auklet_0036_795943.jpg",
+      "mean_similarity": 0.9542260766029358,
+      "rank": 19
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\007.Parakeet_Auklet\\Parakeet_Auklet_0041_795933.jpg",
+      "mean_similarity": 0.9539967179298401,
+      "rank": 20
+    }
+  ]
+}

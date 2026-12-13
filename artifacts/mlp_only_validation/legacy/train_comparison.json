@@ -1,0 +1,124 @@
+{
+  "kan_implementation": "Model.kan_model.KANRanker (loaded, frozen, never trained)",
+  "mlp_implementation": "Revised MLP head with canonical modality/attention front-end math",
+  "reference_kan": {
+    "source_path": "C:\\Users\\FPT SHOP\\CODING PROBLEM\\LLM via FSCIL\\weights\\kan_fusion_ranker.pth",
+    "checkpoint_sha256": "a81511a3aed40cd6bed34e87526045fd7533bad5f8321e8fc793d4c035abd6b0",
+    "model_state_sha256": "09826d1bc7193755e2a05b7dfd9d762c6c1b37bb9940e96016afa61c0bce2eba",
+    "checkpoint_format": "legacy",
+    "kan_frozen": true,
+    "kan_trained_in_this_run": false,
+    "context_sha256": "e13ef36c061f1400c62f9a1dda33c2c9f442482410f9eb1cf9be8bd80e770b62"
+  },
+  "pipeline_config": {
+    "weights": "c:\\users\\fpt shop\\coding problem\\llm via fscil\\weights",
+    "ec_json_dir": "c:\\users\\fpt shop\\coding problem\\llm via fscil\\artifacts\\model_modul_validation\\fixtures\\kan_ec",
+    "embeddings_dir": "c:\\users\\fpt shop\\coding problem\\llm via fscil\\my_fscil_data\\output_json\\output_json\\cub200",
+    "novel_ec_dir": "",
+    "clip_model": "ViT-B-32",
+    "clip_pretrained": "laion2b_s34b_b79k",
+    "top_k": 2,
+    "candidate_pool_k": 12,
+    "num_segments": 0,
+    "image_per_ec": 0,
+    "ec_class_limit": 0
+  },
+  "shared_protocol_verified": false,
+  "shared_inputs_verified": true,
+  "kan_training_provenance_verified": false,
+  "results": {
+    "kan": {
+      "checkpoint": "C:\\Users\\FPT SHOP\\CODING PROBLEM\\LLM via FSCIL\\artifacts\\mlp_only_validation\\legacy\\kan.pth",
+      "parameters": 29441,
+      "metadata": {
+        "model_type": "kan",
+        "model_config": {
+          "in_dim": 41,
+          "hidden_dim": 64,
+          "grid_size": 16,
+          "dropout": 0.1,
+          "use_feature_encoder": true
+        },
+        "raw_legacy_config": {
+          "in_dim": 41,
+          "hidden_dim": 64,
+          "grid_size": 16,
+          "dropout": 0.1,
+          "candidate_pool_k": 12,
+          "loss_alpha": 0.15,
+          "loss_beta": 0.15,
+          "loss_gamma": 0.25,
+          "loss_rank_power": 1.0,
+          "use_feature_encoder": true,
+          "lambda_aux": 0.1
+        },
+        "training_provenance_verified": false
+      },
+      "trained": false
+    },
+    "mlp": {
+      "checkpoint": "C:\\Users\\FPT SHOP\\CODING PROBLEM\\LLM via FSCIL\\artifacts\\mlp_only_validation\\legacy\\mlp.pth",
+      "parameters": 31297,
+      "metadata": {
+        "model_type": "mlp",
+        "model_config": {
+          "in_dim": 41,
+          "hidden_dim": 64,
+          "grid_size": 16,
+          "dropout": 0.1,
+          "use_feature_encoder": true
+        },
+        "train_indices": [
+          7,
+          0,
+          2,
+          6,
+          4,
+          5,
+          1,
+          8
+        ],
+        "val_indices": [
+          3,
+          9
+        ],
+        "seed": 29,
+        "best_val_acc": 0.5,
+        "history": [
+          {
+            "epoch": 1,
+            "train_loss": 0.7297241762280464,
+            "train_acc": 0.375,
+            "val_loss": 0.7969190895557403,
+            "val_acc": 0.5
+          }
+        ],
+        "training_config": {
+          "epochs": 1,
+          "val_ratio": 0.2,
+          "lr": 0.001,
+          "weight_decay": 0.0001,
+          "patience": 10,
+          "lambda_aux": 0.1,
+          "loss_alpha": 0.15,
+          "loss_beta": 0.15,
+          "loss_gamma": 0.25,
+          "loss_rank_power": 1.0
+        },
+        "reference_kan": {
+          "source_path": "C:\\Users\\FPT SHOP\\CODING PROBLEM\\LLM via FSCIL\\weights\\kan_fusion_ranker.pth",
+          "checkpoint_sha256": "a81511a3aed40cd6bed34e87526045fd7533bad5f8321e8fc793d4c035abd6b0",
+          "model_state_sha256": "09826d1bc7193755e2a05b7dfd9d762c6c1b37bb9940e96016afa61c0bce2eba",
+          "checkpoint_format": "legacy",
+          "kan_frozen": true,
+          "kan_trained_in_this_run": false,
+          "context_sha256": "e13ef36c061f1400c62f9a1dda33c2c9f442482410f9eb1cf9be8bd80e770b62"
+        },
+        "query_input_mapping": [],
+        "label_provenance": "Labels supplied for MLP training; KAN checkpoint has no per-query labels to verify their historical values",
+        "training_protocol_scope": "New MLP split/seed using provided training queries; historical KAN split/seed unknown"
+      },
+      "trained": true
+    }
+  }
+}

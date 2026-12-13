@@ -1,0 +1,109 @@
+{
+  "class_name": "091.Mockingbird",
+  "class_idx": 90,
+  "num_images_in_class": 30,
+  "ec_size_requested": 20,
+  "ec_size_actual": 20,
+  "Ec": [
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\091.Mockingbird\\Mockingbird_0083_79862.jpg",
+      "mean_similarity": 0.9213894605636597,
+      "rank": 1
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\091.Mockingbird\\Mockingbird_0096_79878.jpg",
+      "mean_similarity": 0.9213663339614868,
+      "rank": 2
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\091.Mockingbird\\Mockingbird_0056_81986.jpg",
+      "mean_similarity": 0.9190655946731567,
+      "rank": 3
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\091.Mockingbird\\Mockingbird_0038_81299.jpg",
+      "mean_similarity": 0.9183521270751953,
+      "rank": 4
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\091.Mockingbird\\Mockingbird_0103_79659.jpg",
+      "mean_similarity": 0.9181868433952332,
+      "rank": 5
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\091.Mockingbird\\Mockingbird_0059_82126.jpg",
+      "mean_similarity": 0.9153378009796143,
+      "rank": 6
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\091.Mockingbird\\Mockingbird_0046_81086.jpg",
+      "mean_similarity": 0.9138655662536621,
+      "rank": 7
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\091.Mockingbird\\Mockingbird_0069_79760.jpg",
+      "mean_similarity": 0.9135797619819641,
+      "rank": 8
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\091.Mockingbird\\Mockingbird_0109_79682.jpg",
+      "mean_similarity": 0.9129113554954529,
+      "rank": 9
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\091.Mockingbird\\Mockingbird_0035_79635.jpg",
+      "mean_similarity": 0.9120411276817322,
+      "rank": 10
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\091.Mockingbird\\Mockingbird_0094_80232.jpg",
+      "mean_similarity": 0.910791277885437,
+      "rank": 11
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\091.Mockingbird\\Mockingbird_0019_81296.jpg",
+      "mean_similarity": 0.910762369632721,
+      "rank": 12
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\091.Mockingbird\\Mockingbird_0072_80789.jpg",
+      "mean_similarity": 0.9104098677635193,
+      "rank": 13
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\091.Mockingbird\\Mockingbird_0097_79951.jpg",
+      "mean_similarity": 0.9102755784988403,
+      "rank": 14
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\091.Mockingbird\\Mockingbird_0024_79623.jpg",
+      "mean_similarity": 0.909826934337616,
+      "rank": 15
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\091.Mockingbird\\Mockingbird_0077_81470.jpg",
+      "mean_similarity": 0.9028990268707275,
+      "rank": 16
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\091.Mockingbird\\Mockingbird_0108_81908.jpg",
+      "mean_similarity": 0.8988490104675293,
+      "rank": 17
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\091.Mockingbird\\Mockingbird_0010_79955.jpg",
+      "mean_similarity": 0.898392915725708,
+      "rank": 18
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\091.Mockingbird\\Mockingbird_0057_79643.jpg",
+      "mean_similarity": 0.8979564309120178,
+      "rank": 19
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\091.Mockingbird\\Mockingbird_0047_80819.jpg",
+      "mean_similarity": 0.8978912830352783,
+      "rank": 20
+    }
+  ]
+}

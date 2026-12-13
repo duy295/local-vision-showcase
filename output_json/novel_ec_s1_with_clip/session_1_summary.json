@@ -1,0 +1,101 @@
+{
+  "session": 1,
+  "hybrid_lambda": 0.6,
+  "construction_clip": true,
+  "donor_cap": 30,
+  "n_classes": 10,
+  "classes": [
+    "101.White_Pelican",
+    "102.Western_Wood_Pewee",
+    "103.Sayornis",
+    "104.American_Pipit",
+    "105.Whip_poor_Will",
+    "106.Horned_Puffin",
+    "107.Common_Raven",
+    "108.White_necked_Raven",
+    "109.American_Redstart",
+    "110.Geococcyx"
+  ],
+  "results": {
+    "101.White_Pelican": {
+      "class_name": "White Pelican",
+      "class_idx": 101,
+      "num_fewshot": 10,
+      "num_synthesized": 30,
+      "ec_size_actual": 40,
+      "output_file": "101.white_pelican_ec.json"
+    },
+    "102.Western_Wood_Pewee": {
+      "class_name": "Western Wood Pewee",
+      "class_idx": 102,
+      "num_fewshot": 10,
+      "num_synthesized": 30,
+      "ec_size_actual": 40,
+      "output_file": "102.western_wood_pewee_ec.json"
+    },
+    "103.Sayornis": {
+      "class_name": "Sayornis",
+      "class_idx": 103,
+      "num_fewshot": 10,
+      "num_synthesized": 30,
+      "ec_size_actual": 40,
+      "output_file": "103.sayornis_ec.json"
+    },
+    "104.American_Pipit": {
+      "class_name": "American Pipit",
+      "class_idx": 104,
+      "num_fewshot": 10,
+      "num_synthesized": 30,
+      "ec_size_actual": 40,
+      "output_file": "104.american_pipit_ec.json"
+    },
+    "105.Whip_poor_Will": {
+      "class_name": "Whip poor Will",
+      "class_idx": 105,
+      "num_fewshot": 10,
+      "num_synthesized": 30,
+      "ec_size_actual": 40,
+      "output_file": "105.whip_poor_will_ec.json"
+    },
+    "106.Horned_Puffin": {
+      "class_name": "Horned Puffin",
+      "class_idx": 106,
+      "num_fewshot": 10,
+      "num_synthesized": 30,
+      "ec_size_actual": 40,
+      "output_file": "106.horned_puffin_ec.json"
+    },
+    "107.Common_Raven": {
+      "class_name": "Common Raven",
+      "class_idx": 107,
+      "num_fewshot": 10,
+      "num_synthesized": 30,
+      "ec_size_actual": 40,
+      "output_file": "107.common_raven_ec.json"
+    },
+    "108.White_necked_Raven": {
+      "class_name": "White necked Raven",
+      "class_idx": 108,
+      "num_fewshot": 10,
+      "num_synthesized": 30,
+      "ec_size_actual": 40,
+      "output_file": "108.white_necked_raven_ec.json"
+    },
+    "109.American_Redstart": {
+      "class_name": "American Redstart",
+      "class_idx": 109,
+      "num_fewshot": 10,
+      "num_synthesized": 30,
+      "ec_size_actual": 40,
+      "output_file": "109.american_redstart_ec.json"
+    },
+    "110.Geococcyx": {
+      "class_name": "Geococcyx",
+      "class_idx": 110,
+      "num_fewshot": 10,
+      "num_synthesized": 30,
+      "ec_size_actual": 40,
+      "output_file": "110.geococcyx_ec.json"
+    }
+  }
+}

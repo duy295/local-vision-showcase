@@ -1,0 +1,109 @@
+{
+  "class_name": "004.Groove_billed_Ani",
+  "class_idx": 3,
+  "num_images_in_class": 30,
+  "ec_size_requested": 20,
+  "ec_size_actual": 20,
+  "Ec": [
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\004.Groove_billed_Ani\\Groove_Billed_Ani_0036_1604.jpg",
+      "mean_similarity": 0.9406498670578003,
+      "rank": 1
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\004.Groove_billed_Ani\\Groove_Billed_Ani_0077_1724.jpg",
+      "mean_similarity": 0.9381046891212463,
+      "rank": 2
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\004.Groove_billed_Ani\\Groove_Billed_Ani_0018_1613.jpg",
+      "mean_similarity": 0.9363374710083008,
+      "rank": 3
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\004.Groove_billed_Ani\\Groove_Billed_Ani_0105_1562.jpg",
+      "mean_similarity": 0.9359997510910034,
+      "rank": 4
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\004.Groove_billed_Ani\\Groove_Billed_Ani_0002_1670.jpg",
+      "mean_similarity": 0.9345409870147705,
+      "rank": 5
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\004.Groove_billed_Ani\\Groove_Billed_Ani_0032_1776.jpg",
+      "mean_similarity": 0.9343998432159424,
+      "rank": 6
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\004.Groove_billed_Ani\\Groove_Billed_Ani_0091_1728.jpg",
+      "mean_similarity": 0.9343021512031555,
+      "rank": 7
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\004.Groove_billed_Ani\\Groove_Billed_Ani_0044_1731.jpg",
+      "mean_similarity": 0.9322909712791443,
+      "rank": 8
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\004.Groove_billed_Ani\\Groove_Billed_Ani_0071_1559.jpg",
+      "mean_similarity": 0.9312185049057007,
+      "rank": 9
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\004.Groove_billed_Ani\\Groove_Billed_Ani_0085_1612.jpg",
+      "mean_similarity": 0.9309428334236145,
+      "rank": 10
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\004.Groove_billed_Ani\\Groove_Billed_Ani_0061_1510.jpg",
+      "mean_similarity": 0.9300855398178101,
+      "rank": 11
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\004.Groove_billed_Ani\\Groove_Billed_Ani_0027_1754.jpg",
+      "mean_similarity": 0.9299079775810242,
+      "rank": 12
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\004.Groove_billed_Ani\\Groove_Billed_Ani_0069_1546.jpg",
+      "mean_similarity": 0.9290650486946106,
+      "rank": 13
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\004.Groove_billed_Ani\\Groove_Billed_Ani_0058_1751.jpg",
+      "mean_similarity": 0.9290288686752319,
+      "rank": 14
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\004.Groove_billed_Ani\\Groove_Billed_Ani_0056_1493.jpg",
+      "mean_similarity": 0.9271756410598755,
+      "rank": 15
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\004.Groove_billed_Ani\\Groove_Billed_Ani_0019_1585.jpg",
+      "mean_similarity": 0.9246529936790466,
+      "rank": 16
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\004.Groove_billed_Ani\\Groove_Billed_Ani_0023_1485.jpg",
+      "mean_similarity": 0.9240458011627197,
+      "rank": 17
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\004.Groove_billed_Ani\\Groove_Billed_Ani_0047_1706.jpg",
+      "mean_similarity": 0.923210620880127,
+      "rank": 18
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\004.Groove_billed_Ani\\Groove_Billed_Ani_0006_1763.jpg",
+      "mean_similarity": 0.9231000542640686,
+      "rank": 19
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\004.Groove_billed_Ani\\Groove_Billed_Ani_0076_1661.jpg",
+      "mean_similarity": 0.9228672385215759,
+      "rank": 20
+    }
+  ]
+}

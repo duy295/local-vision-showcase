@@ -1,0 +1,22 @@
+{
+  "session": 9,
+  "seen_classes": 190,
+  "total_images": 5494,
+  "base_images": 2864,
+  "novel_images": 2630,
+  "candidate_misses": 806,
+  "results": {
+    "kan": {
+      "correct": 2354,
+      "accuracy": 42.84674190025483,
+      "base_top1": 61.1731843575419,
+      "novel_top1": 22.88973384030418
+    },
+    "mlp": {
+      "correct": 2594,
+      "accuracy": 47.215143793228975,
+      "base_top1": 58.9036312849162,
+      "novel_top1": 34.48669201520912
+    }
+  }
+}

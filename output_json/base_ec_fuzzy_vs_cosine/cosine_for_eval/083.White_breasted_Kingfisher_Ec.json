@@ -1,0 +1,109 @@
+{
+  "class_name": "083.White_breasted_Kingfisher",
+  "class_idx": 82,
+  "num_images_in_class": 30,
+  "ec_size_requested": 20,
+  "ec_size_actual": 20,
+  "Ec": [
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\083.White_breasted_Kingfisher\\White_Breasted_Kingfisher_0115_73252.jpg",
+      "mean_similarity": 0.9509928226470947,
+      "rank": 1
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\083.White_breasted_Kingfisher\\White_Breasted_Kingfisher_0024_73736.jpg",
+      "mean_similarity": 0.9470903277397156,
+      "rank": 2
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\083.White_breasted_Kingfisher\\White_Breasted_Kingfisher_0036_73403.jpg",
+      "mean_similarity": 0.946870744228363,
+      "rank": 3
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\083.White_breasted_Kingfisher\\White_Breasted_Kingfisher_0084_73247.jpg",
+      "mean_similarity": 0.9465651512145996,
+      "rank": 4
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\083.White_breasted_Kingfisher\\White_Breasted_Kingfisher_0088_73386.jpg",
+      "mean_similarity": 0.9464879631996155,
+      "rank": 5
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\083.White_breasted_Kingfisher\\White_Breasted_Kingfisher_0054_73587.jpg",
+      "mean_similarity": 0.9460285902023315,
+      "rank": 6
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\083.White_breasted_Kingfisher\\White_Breasted_Kingfisher_0053_73476.jpg",
+      "mean_similarity": 0.9450682997703552,
+      "rank": 7
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\083.White_breasted_Kingfisher\\White_Breasted_Kingfisher_0018_71137.jpg",
+      "mean_similarity": 0.9449899792671204,
+      "rank": 8
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\083.White_breasted_Kingfisher\\White_Breasted_Kingfisher_0107_73265.jpg",
+      "mean_similarity": 0.9447385668754578,
+      "rank": 9
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\083.White_breasted_Kingfisher\\White_Breasted_Kingfisher_0035_73290.jpg",
+      "mean_similarity": 0.942187488079071,
+      "rank": 10
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\083.White_breasted_Kingfisher\\White_Breasted_Kingfisher_0032_73248.jpg",
+      "mean_similarity": 0.9414665699005127,
+      "rank": 11
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\083.White_breasted_Kingfisher\\White_Breasted_Kingfisher_0022_73459.jpg",
+      "mean_similarity": 0.9410049319267273,
+      "rank": 12
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\083.White_breasted_Kingfisher\\White_Breasted_Kingfisher_0011_73267.jpg",
+      "mean_similarity": 0.9409853219985962,
+      "rank": 13
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\083.White_breasted_Kingfisher\\White_Breasted_Kingfisher_0109_73683.jpg",
+      "mean_similarity": 0.9408857822418213,
+      "rank": 14
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\083.White_breasted_Kingfisher\\White_Breasted_Kingfisher_0087_73264.jpg",
+      "mean_similarity": 0.9407163262367249,
+      "rank": 15
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\083.White_breasted_Kingfisher\\White_Breasted_Kingfisher_0120_73439.jpg",
+      "mean_similarity": 0.9402598738670349,
+      "rank": 16
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\083.White_breasted_Kingfisher\\White_Breasted_Kingfisher_0122_73199.jpg",
+      "mean_similarity": 0.9394402503967285,
+      "rank": 17
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\083.White_breasted_Kingfisher\\White_Breasted_Kingfisher_0121_73258.jpg",
+      "mean_similarity": 0.9390960931777954,
+      "rank": 18
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\083.White_breasted_Kingfisher\\White_Breasted_Kingfisher_0026_73201.jpg",
+      "mean_similarity": 0.9390450716018677,
+      "rank": 19
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\083.White_breasted_Kingfisher\\White_Breasted_Kingfisher_0117_73283.jpg",
+      "mean_similarity": 0.9381299614906311,
+      "rank": 20
+    }
+  ]
+}

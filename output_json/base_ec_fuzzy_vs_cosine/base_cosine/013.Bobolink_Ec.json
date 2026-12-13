@@ -1,0 +1,109 @@
+{
+  "class_name": "013.Bobolink",
+  "class_idx": 12,
+  "num_images_in_class": 30,
+  "ec_size_requested": 20,
+  "ec_size_actual": 20,
+  "Ec": [
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\013.Bobolink\\Bobolink_0047_9204.jpg",
+      "mean_similarity": 0.9462087154388428,
+      "rank": 1
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\013.Bobolink\\Bobolink_0019_10552.jpg",
+      "mean_similarity": 0.9461716413497925,
+      "rank": 2
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\013.Bobolink\\Bobolink_0033_10809.jpg",
+      "mean_similarity": 0.9445261359214783,
+      "rank": 3
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\013.Bobolink\\Bobolink_0002_11085.jpg",
+      "mean_similarity": 0.9444544315338135,
+      "rank": 4
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\013.Bobolink\\Bobolink_0032_10217.jpg",
+      "mean_similarity": 0.9440062046051025,
+      "rank": 5
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\013.Bobolink\\Bobolink_0133_9618.jpg",
+      "mean_similarity": 0.9436792135238647,
+      "rank": 6
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\013.Bobolink\\Bobolink_0104_10273.jpg",
+      "mean_similarity": 0.9431748390197754,
+      "rank": 7
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\013.Bobolink\\Bobolink_0050_9821.jpg",
+      "mean_similarity": 0.9427798390388489,
+      "rank": 8
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\013.Bobolink\\Bobolink_0119_10430.jpg",
+      "mean_similarity": 0.9412240386009216,
+      "rank": 9
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\013.Bobolink\\Bobolink_0107_10252.jpg",
+      "mean_similarity": 0.9405500292778015,
+      "rank": 10
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\013.Bobolink\\Bobolink_0101_9811.jpg",
+      "mean_similarity": 0.9399200677871704,
+      "rank": 11
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\013.Bobolink\\Bobolink_0059_10041.jpg",
+      "mean_similarity": 0.9397992491722107,
+      "rank": 12
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\013.Bobolink\\Bobolink_0065_9375.jpg",
+      "mean_similarity": 0.9394470453262329,
+      "rank": 13
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\013.Bobolink\\Bobolink_0092_10026.jpg",
+      "mean_similarity": 0.9382238388061523,
+      "rank": 14
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\013.Bobolink\\Bobolink_0094_9823.jpg",
+      "mean_similarity": 0.938015878200531,
+      "rank": 15
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\013.Bobolink\\Bobolink_0001_9261.jpg",
+      "mean_similarity": 0.9358664751052856,
+      "rank": 16
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\013.Bobolink\\Bobolink_0008_9289.jpg",
+      "mean_similarity": 0.9353702068328857,
+      "rank": 17
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\013.Bobolink\\Bobolink_0020_9194.jpg",
+      "mean_similarity": 0.9353191256523132,
+      "rank": 18
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\013.Bobolink\\Bobolink_0014_11055.jpg",
+      "mean_similarity": 0.9351293444633484,
+      "rank": 19
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\013.Bobolink\\Bobolink_0013_9367.jpg",
+      "mean_similarity": 0.9341922402381897,
+      "rank": 20
+    }
+  ]
+}

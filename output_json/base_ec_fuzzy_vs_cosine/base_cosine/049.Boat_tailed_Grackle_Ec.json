@@ -1,0 +1,109 @@
+{
+  "class_name": "049.Boat_tailed_Grackle",
+  "class_idx": 48,
+  "num_images_in_class": 30,
+  "ec_size_requested": 20,
+  "ec_size_actual": 20,
+  "Ec": [
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\049.Boat_tailed_Grackle\\Boat_Tailed_Grackle_0050_33501.jpg",
+      "mean_similarity": 0.9474714994430542,
+      "rank": 1
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\049.Boat_tailed_Grackle\\Boat_Tailed_Grackle_0067_34032.jpg",
+      "mean_similarity": 0.9415487051010132,
+      "rank": 2
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\049.Boat_tailed_Grackle\\Boat_Tailed_Grackle_0086_33818.jpg",
+      "mean_similarity": 0.9407486319541931,
+      "rank": 3
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\049.Boat_tailed_Grackle\\Boat_Tailed_Grackle_0047_33500.jpg",
+      "mean_similarity": 0.9407426118850708,
+      "rank": 4
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\049.Boat_tailed_Grackle\\Boat_Tailed_Grackle_0073_33723.jpg",
+      "mean_similarity": 0.9400583505630493,
+      "rank": 5
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\049.Boat_tailed_Grackle\\Boat_Tailed_Grackle_0123_33695.jpg",
+      "mean_similarity": 0.9389625191688538,
+      "rank": 6
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\049.Boat_tailed_Grackle\\Boat_Tailed_Grackle_0126_33593.jpg",
+      "mean_similarity": 0.938958466053009,
+      "rank": 7
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\049.Boat_tailed_Grackle\\Boat_Tailed_Grackle_0030_33615.jpg",
+      "mean_similarity": 0.9379007816314697,
+      "rank": 8
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\049.Boat_tailed_Grackle\\Boat_Tailed_Grackle_0070_33612.jpg",
+      "mean_similarity": 0.9371315240859985,
+      "rank": 9
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\049.Boat_tailed_Grackle\\Boat_Tailed_Grackle_0085_33384.jpg",
+      "mean_similarity": 0.9369343519210815,
+      "rank": 10
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\049.Boat_tailed_Grackle\\Boat_Tailed_Grackle_0016_33770.jpg",
+      "mean_similarity": 0.9349358081817627,
+      "rank": 11
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\049.Boat_tailed_Grackle\\Boat_Tailed_Grackle_0117_33576.jpg",
+      "mean_similarity": 0.9345386624336243,
+      "rank": 12
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\049.Boat_tailed_Grackle\\Boat_Tailed_Grackle_0063_33492.jpg",
+      "mean_similarity": 0.9344388842582703,
+      "rank": 13
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\049.Boat_tailed_Grackle\\Boat_Tailed_Grackle_0062_33650.jpg",
+      "mean_similarity": 0.9326992034912109,
+      "rank": 14
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\049.Boat_tailed_Grackle\\Boat_Tailed_Grackle_0040_33417.jpg",
+      "mean_similarity": 0.9318109154701233,
+      "rank": 15
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\049.Boat_tailed_Grackle\\Boat_Tailed_Grackle_0017_33480.jpg",
+      "mean_similarity": 0.9312742948532104,
+      "rank": 16
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\049.Boat_tailed_Grackle\\Boat_Tailed_Grackle_0033_33524.jpg",
+      "mean_similarity": 0.9305460453033447,
+      "rank": 17
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\049.Boat_tailed_Grackle\\Boat_Tailed_Grackle_0097_33759.jpg",
+      "mean_similarity": 0.9280721545219421,
+      "rank": 18
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\049.Boat_tailed_Grackle\\Boat_Tailed_Grackle_0112_33841.jpg",
+      "mean_similarity": 0.9271906018257141,
+      "rank": 19
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\049.Boat_tailed_Grackle\\Boat_Tailed_Grackle_0100_33985.jpg",
+      "mean_similarity": 0.9247059226036072,
+      "rank": 20
+    }
+  ]
+}

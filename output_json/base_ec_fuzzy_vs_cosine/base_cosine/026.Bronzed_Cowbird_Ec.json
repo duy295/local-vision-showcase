@@ -1,0 +1,109 @@
+{
+  "class_name": "026.Bronzed_Cowbird",
+  "class_idx": 25,
+  "num_images_in_class": 30,
+  "ec_size_requested": 20,
+  "ec_size_actual": 20,
+  "Ec": [
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\026.Bronzed_Cowbird\\Bronzed_Cowbird_0001_796219.jpg",
+      "mean_similarity": 0.9503600597381592,
+      "rank": 1
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\026.Bronzed_Cowbird\\Bronzed_Cowbird_0055_24076.jpg",
+      "mean_similarity": 0.9491996169090271,
+      "rank": 2
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\026.Bronzed_Cowbird\\Bronzed_Cowbird_0018_24140.jpg",
+      "mean_similarity": 0.9477909207344055,
+      "rank": 3
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\026.Bronzed_Cowbird\\Bronzed_Cowbird_0027_24022.jpg",
+      "mean_similarity": 0.947759211063385,
+      "rank": 4
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\026.Bronzed_Cowbird\\Bronzed_Cowbird_0074_24045.jpg",
+      "mean_similarity": 0.9475305080413818,
+      "rank": 5
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\026.Bronzed_Cowbird\\Bronzed_Cowbird_0090_24179.jpg",
+      "mean_similarity": 0.9471269845962524,
+      "rank": 6
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\026.Bronzed_Cowbird\\Bronzed_Cowbird_0009_24033.jpg",
+      "mean_similarity": 0.9471102952957153,
+      "rank": 7
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\026.Bronzed_Cowbird\\Bronzed_Cowbird_0023_24058.jpg",
+      "mean_similarity": 0.9462761878967285,
+      "rank": 8
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\026.Bronzed_Cowbird\\Bronzed_Cowbird_0029_796256.jpg",
+      "mean_similarity": 0.9442703723907471,
+      "rank": 9
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\026.Bronzed_Cowbird\\Bronzed_Cowbird_0053_24170.jpg",
+      "mean_similarity": 0.9437060952186584,
+      "rank": 10
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\026.Bronzed_Cowbird\\Bronzed_Cowbird_0086_796259.jpg",
+      "mean_similarity": 0.9422252178192139,
+      "rank": 11
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\026.Bronzed_Cowbird\\Bronzed_Cowbird_0056_796222.jpg",
+      "mean_similarity": 0.9421744346618652,
+      "rank": 12
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\026.Bronzed_Cowbird\\Bronzed_Cowbird_0017_24019.jpg",
+      "mean_similarity": 0.9413019418716431,
+      "rank": 13
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\026.Bronzed_Cowbird\\Bronzed_Cowbird_0002_796244.jpg",
+      "mean_similarity": 0.9408816695213318,
+      "rank": 14
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\026.Bronzed_Cowbird\\Bronzed_Cowbird_0085_24152.jpg",
+      "mean_similarity": 0.9404682517051697,
+      "rank": 15
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\026.Bronzed_Cowbird\\Bronzed_Cowbird_0014_24030.jpg",
+      "mean_similarity": 0.9357938766479492,
+      "rank": 16
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\026.Bronzed_Cowbird\\Bronzed_Cowbird_0008_796250.jpg",
+      "mean_similarity": 0.9349772930145264,
+      "rank": 17
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\026.Bronzed_Cowbird\\Bronzed_Cowbird_0011_24138.jpg",
+      "mean_similarity": 0.934674084186554,
+      "rank": 18
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\026.Bronzed_Cowbird\\Bronzed_Cowbird_0012_796247.jpg",
+      "mean_similarity": 0.9345462322235107,
+      "rank": 19
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\026.Bronzed_Cowbird\\Bronzed_Cowbird_0089_796220.jpg",
+      "mean_similarity": 0.9321813583374023,
+      "rank": 20
+    }
+  ]
+}

@@ -1,0 +1,118 @@
+{
+  "class_name": "Geococcyx",
+  "class_idx": 110,
+  "class_folder": "110.Geococcyx",
+  "num_images_in_class": 10,
+  "ec_size_requested": 30,
+  "ec_size_actual": 10,
+  "num_fewshot": 10,
+  "num_synthesized": 0,
+  "fewshot_emphasis_weight": 3.0,
+  "hybrid_lambda": 0.6,
+  "related_base_classes": [],
+  "Ec": [
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\110.Geococcyx\\Geococcyx_0005_104187.jpg",
+      "mean_similarity": 0.30000000000000004,
+      "rank": 1,
+      "source": "fewshot",
+      "weight": 3.0,
+      "source_class_id": 110,
+      "owner_class_id": 110,
+      "is_transferred": false
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\110.Geococcyx\\Geococcyx_0006_104523.jpg",
+      "mean_similarity": 0.30000000000000004,
+      "rank": 2,
+      "source": "fewshot",
+      "weight": 3.0,
+      "source_class_id": 110,
+      "owner_class_id": 110,
+      "is_transferred": false
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\110.Geococcyx\\Geococcyx_0009_104372.jpg",
+      "mean_similarity": 0.30000000000000004,
+      "rank": 3,
+      "source": "fewshot",
+      "weight": 3.0,
+      "source_class_id": 110,
+      "owner_class_id": 110,
+      "is_transferred": false
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\110.Geococcyx\\Geococcyx_0010_104197.jpg",
+      "mean_similarity": 0.30000000000000004,
+      "rank": 4,
+      "source": "fewshot",
+      "weight": 3.0,
+      "source_class_id": 110,
+      "owner_class_id": 110,
+      "is_transferred": false
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\110.Geococcyx\\Geococcyx_0022_104157.jpg",
+      "mean_similarity": 0.30000000000000004,
+      "rank": 5,
+      "source": "fewshot",
+      "weight": 3.0,
+      "source_class_id": 110,
+      "owner_class_id": 110,
+      "is_transferred": false
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\110.Geococcyx\\Geococcyx_0028_104751.jpg",
+      "mean_similarity": 0.30000000000000004,
+      "rank": 6,
+      "source": "fewshot",
+      "weight": 3.0,
+      "source_class_id": 110,
+      "owner_class_id": 110,
+      "is_transferred": false
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\110.Geococcyx\\Geococcyx_0030_104525.jpg",
+      "mean_similarity": 0.30000000000000004,
+      "rank": 7,
+      "source": "fewshot",
+      "weight": 3.0,
+      "source_class_id": 110,
+      "owner_class_id": 110,
+      "is_transferred": false
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\110.Geococcyx\\Geococcyx_0036_104173.jpg",
+      "mean_similarity": 0.30000000000000004,
+      "rank": 8,
+      "source": "fewshot",
+      "weight": 3.0,
+      "source_class_id": 110,
+      "owner_class_id": 110,
+      "is_transferred": false
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\110.Geococcyx\\Geococcyx_0038_104266.jpg",
+      "mean_similarity": 0.30000000000000004,
+      "rank": 9,
+      "source": "fewshot",
+      "weight": 3.0,
+      "source_class_id": 110,
+      "owner_class_id": 110,
+      "is_transferred": false
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\110.Geococcyx\\Geococcyx_0041_104273.jpg",
+      "mean_similarity": 0.30000000000000004,
+      "rank": 10,
+      "source": "fewshot",
+      "weight": 3.0,
+      "source_class_id": 110,
+      "owner_class_id": 110,
+      "is_transferred": false
+    }
+  ],
+  "debug": {
+    "transfer_enabled": false
+  }
+}

@@ -1,0 +1,109 @@
+{
+  "class_name": "079.Belted_Kingfisher",
+  "class_idx": 78,
+  "num_images_in_class": 30,
+  "ec_size_requested": 20,
+  "ec_size_actual": 20,
+  "Ec": [
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\079.Belted_Kingfisher\\Belted_Kingfisher_0085_70503.jpg",
+      "mean_similarity": 0.9524399042129517,
+      "rank": 1
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\079.Belted_Kingfisher\\Belted_Kingfisher_0016_70495.jpg",
+      "mean_similarity": 0.9509620666503906,
+      "rank": 2
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\079.Belted_Kingfisher\\Belted_Kingfisher_0053_70899.jpg",
+      "mean_similarity": 0.9505439400672913,
+      "rank": 3
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\079.Belted_Kingfisher\\Belted_Kingfisher_0040_70432.jpg",
+      "mean_similarity": 0.9462672472000122,
+      "rank": 4
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\079.Belted_Kingfisher\\Belted_Kingfisher_0073_70326.jpg",
+      "mean_similarity": 0.9453848004341125,
+      "rank": 5
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\079.Belted_Kingfisher\\Belted_Kingfisher_0111_70375.jpg",
+      "mean_similarity": 0.9453632831573486,
+      "rank": 6
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\079.Belted_Kingfisher\\Belted_Kingfisher_0054_70424.jpg",
+      "mean_similarity": 0.9446620941162109,
+      "rank": 7
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\079.Belted_Kingfisher\\Belted_Kingfisher_0055_70517.jpg",
+      "mean_similarity": 0.9432768821716309,
+      "rank": 8
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\079.Belted_Kingfisher\\Belted_Kingfisher_0047_70705.jpg",
+      "mean_similarity": 0.9430903792381287,
+      "rank": 9
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\079.Belted_Kingfisher\\Belted_Kingfisher_0013_70753.jpg",
+      "mean_similarity": 0.9429258704185486,
+      "rank": 10
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\079.Belted_Kingfisher\\Belted_Kingfisher_0072_70924.jpg",
+      "mean_similarity": 0.9427391290664673,
+      "rank": 11
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\079.Belted_Kingfisher\\Belted_Kingfisher_0099_70449.jpg",
+      "mean_similarity": 0.9425687789916992,
+      "rank": 12
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\079.Belted_Kingfisher\\Belted_Kingfisher_0011_70923.jpg",
+      "mean_similarity": 0.9422721862792969,
+      "rank": 13
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\079.Belted_Kingfisher\\Belted_Kingfisher_0020_70922.jpg",
+      "mean_similarity": 0.9404082298278809,
+      "rank": 14
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\079.Belted_Kingfisher\\Belted_Kingfisher_0084_70399.jpg",
+      "mean_similarity": 0.9398133754730225,
+      "rank": 15
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\079.Belted_Kingfisher\\Belted_Kingfisher_0043_70492.jpg",
+      "mean_similarity": 0.9397030472755432,
+      "rank": 16
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\079.Belted_Kingfisher\\Belted_Kingfisher_0044_70494.jpg",
+      "mean_similarity": 0.938951313495636,
+      "rank": 17
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\079.Belted_Kingfisher\\Belted_Kingfisher_0024_70538.jpg",
+      "mean_similarity": 0.9385069608688354,
+      "rank": 18
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\079.Belted_Kingfisher\\Belted_Kingfisher_0105_70550.jpg",
+      "mean_similarity": 0.9378122687339783,
+      "rank": 19
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\079.Belted_Kingfisher\\Belted_Kingfisher_0061_70363.jpg",
+      "mean_similarity": 0.9353387355804443,
+      "rank": 20
+    }
+  ]
+}

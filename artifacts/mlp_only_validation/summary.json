@@ -1,0 +1,102 @@
+{
+  "status": "PASS",
+  "date": "2026-11-20",
+  "device": "cuda",
+  "kan_trained_in_validation": false,
+  "mlp_only": true,
+  "smoke_only": true,
+  "full_benchmark": false,
+  "original_source_hashes_and_mtimes_unchanged": true,
+  "prior_artifacts_unchanged": 49,
+  "results": {
+    "legacy": {
+      "status": "PASS",
+      "source": "C:\\Users\\FPT SHOP\\CODING PROBLEM\\LLM via FSCIL\\weights\\kan_fusion_ranker.pth",
+      "source_sha256": "a81511a3aed40cd6bed34e87526045fd7533bad5f8321e8fc793d4c035abd6b0",
+      "source_and_copy_byte_identical": true,
+      "state_tensors_exact": true,
+      "frozen_kan_eval": true,
+      "kan_state_sha256": "09826d1bc7193755e2a05b7dfd9d762c6c1b37bb9940e96016afa61c0bce2eba",
+      "normalization_reused_exact": true,
+      "mlp_new_changed_state_tensors": 57,
+      "mlp_epochs": 1,
+      "mlp_seed": 29,
+      "train_indices": [
+        7,
+        0,
+        2,
+        6,
+        4,
+        5,
+        1,
+        8
+      ],
+      "val_indices": [
+        3,
+        9
+      ],
+      "source_vs_copy_prediction_max_abs_diff": 0.0,
+      "source_cpu_vs_cli_cuda_prediction_max_abs_diff": 1.1920928955078125e-07,
+      "label_invariance": true,
+      "shared_inputs_verified": true,
+      "shared_protocol_verified": false,
+      "kan_training_provenance_verified": false,
+      "parameters": {
+        "kan": 29441,
+        "mlp": 31297
+      },
+      "accuracy_smoke_only": {
+        "kan": 100.0,
+        "mlp": 75.0
+      }
+    },
+    "model": {
+      "status": "PASS",
+      "source": "C:\\Users\\FPT SHOP\\CODING PROBLEM\\LLM via FSCIL\\artifacts\\model_modul_validation\\kan\\kan.pth",
+      "source_sha256": "91bb32d166d5f54795e0b29186ebd970087a2d98edd6415398c760eb8afd1fc4",
+      "source_and_copy_byte_identical": true,
+      "state_tensors_exact": true,
+      "frozen_kan_eval": true,
+      "kan_state_sha256": "a7bbe375ef600518a8095e9d6b5c18e434996677b2012fa584bd255c12395a4a",
+      "normalization_reused_exact": true,
+      "mlp_new_changed_state_tensors": 57,
+      "mlp_epochs": 1,
+      "mlp_seed": 42,
+      "train_indices": [
+        2,
+        8,
+        5,
+        6,
+        9,
+        4,
+        0,
+        1
+      ],
+      "val_indices": [
+        7,
+        3
+      ],
+      "source_vs_copy_prediction_max_abs_diff": 0.0,
+      "source_cpu_vs_cli_cuda_prediction_max_abs_diff": 2.9802322387695312e-08,
+      "label_invariance": true,
+      "shared_inputs_verified": true,
+      "shared_protocol_verified": true,
+      "kan_training_provenance_verified": true,
+      "parameters": {
+        "kan": 19225,
+        "mlp": 19201
+      },
+      "accuracy_smoke_only": {
+        "kan": 50.0,
+        "mlp": 50.0
+      }
+    }
+  },
+  "commands": 7,
+  "negative_test": {
+    "name": "expected_reject_training_query",
+    "exit_code": 1,
+    "expected": true,
+    "output_created": false
+  }
+}

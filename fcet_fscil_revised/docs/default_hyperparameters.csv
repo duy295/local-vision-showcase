@@ -1,0 +1,25 @@
+component,parameter,value,source,status,notes
+scorer_train,epochs,80,train/main.py:get_args,verified_cli_default,
+scorer_train,batch_size,1024,train/main.py:get_args,verified_cli_default,
+scorer_train,lr,0.0001,train/main.py:get_args,verified_cli_default,
+scorer_train,alpha,0.05,train/main.py:get_args,verified_cli_default,negative target floor
+scorer_train,alpha_soft,0.2,train/main.py:get_args,verified_cli_default,negative target similarity scale
+scorer_train,beta,0.9,train/main.py:get_args,verified_cli_default,positive target floor
+scorer_train,max_rank_diff,60,train/main.py:get_args,verified_cli_default,
+sampler_phase2,pos_fraction,0.65,train/main.py:main,verified_hardcoded,
+sampler_phase2,hard_neg_fraction,0.7,train/main.py:main,verified_hardcoded,
+sampler_phase3,pos_fraction,0.5,train/main.py:main,verified_hardcoded,
+sampler_phase3,hard_neg_fraction,0.5,train/main.py:main,verified_hardcoded,
+sampler_phase2_3,num_batches,200,train/main.py:main,verified_hardcoded,
+base_memory,M_c,unknown,train/Ec_generate.py:parse_args,required_cli,no universal default
+novel_memory,novel_total_cap,30,train/Ec_synthesizer.py:CLI,verified_cli_default,original capped transferred only; revised caps total
+novel_memory,K_rel,10,train/Ec_synthesizer.py:CLI,verified_cli_default,top_n_classes
+novel_memory,consensus_threshold,3,train/Ec_synthesizer.py:CLI,verified_cli_default,
+novel_memory,n_shots,10,train/Ec_synthesizer.py:CLI,verified_cli_default,protocol still needs validation
+refiner,K_cls,12,train/kan_fusion_ranker.py:CLI,verified_cli_default,candidate_pool_k
+refiner,epochs,150,train/kan_fusion_ranker.py:CLI,verified_cli_default,
+refiner,hidden_dim,64,train/kan_fusion_ranker.py:CLI,verified_cli_default,
+refiner,grid_size,16,train/kan_fusion_ranker.py:CLI,verified_cli_default,
+refiner,dropout,0.1,train/kan_fusion_ranker.py:CLI,verified_cli_default,
+refiner,seed,42,train/kan_fusion_ranker.py:CLI,verified_cli_default,
+refiner,loss_gamma,0.25,train/kan_fusion_ranker.py:CLI,verified_cli_default,not FRL gamma

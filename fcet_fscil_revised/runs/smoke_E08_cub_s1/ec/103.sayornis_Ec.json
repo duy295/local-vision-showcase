@@ -1,0 +1,118 @@
+{
+  "class_name": "Sayornis",
+  "class_idx": 103,
+  "class_folder": "103.Sayornis",
+  "num_images_in_class": 10,
+  "ec_size_requested": 30,
+  "ec_size_actual": 10,
+  "num_fewshot": 10,
+  "num_synthesized": 0,
+  "fewshot_emphasis_weight": 3.0,
+  "hybrid_lambda": 0.6,
+  "related_base_classes": [],
+  "Ec": [
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\103.Sayornis\\Sayornis_0002_98596.jpg",
+      "mean_similarity": 0.30000000000000004,
+      "rank": 1,
+      "source": "fewshot",
+      "weight": 3.0,
+      "source_class_id": 103,
+      "owner_class_id": 103,
+      "is_transferred": false
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\103.Sayornis\\Sayornis_0003_98618.jpg",
+      "mean_similarity": 0.30000000000000004,
+      "rank": 2,
+      "source": "fewshot",
+      "weight": 3.0,
+      "source_class_id": 103,
+      "owner_class_id": 103,
+      "is_transferred": false
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\103.Sayornis\\Sayornis_0005_98958.jpg",
+      "mean_similarity": 0.30000000000000004,
+      "rank": 3,
+      "source": "fewshot",
+      "weight": 3.0,
+      "source_class_id": 103,
+      "owner_class_id": 103,
+      "is_transferred": false
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\103.Sayornis\\Sayornis_0010_98611.jpg",
+      "mean_similarity": 0.30000000000000004,
+      "rank": 4,
+      "source": "fewshot",
+      "weight": 3.0,
+      "source_class_id": 103,
+      "owner_class_id": 103,
+      "is_transferred": false
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\103.Sayornis\\Sayornis_0011_98610.jpg",
+      "mean_similarity": 0.30000000000000004,
+      "rank": 5,
+      "source": "fewshot",
+      "weight": 3.0,
+      "source_class_id": 103,
+      "owner_class_id": 103,
+      "is_transferred": false
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\103.Sayornis\\Sayornis_0012_98881.jpg",
+      "mean_similarity": 0.30000000000000004,
+      "rank": 6,
+      "source": "fewshot",
+      "weight": 3.0,
+      "source_class_id": 103,
+      "owner_class_id": 103,
+      "is_transferred": false
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\103.Sayornis\\Sayornis_0019_98636.jpg",
+      "mean_similarity": 0.30000000000000004,
+      "rank": 7,
+      "source": "fewshot",
+      "weight": 3.0,
+      "source_class_id": 103,
+      "owner_class_id": 103,
+      "is_transferred": false
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\103.Sayornis\\Sayornis_0020_98727.jpg",
+      "mean_similarity": 0.30000000000000004,
+      "rank": 8,
+      "source": "fewshot",
+      "weight": 3.0,
+      "source_class_id": 103,
+      "owner_class_id": 103,
+      "is_transferred": false
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\103.Sayornis\\Sayornis_0025_98620.jpg",
+      "mean_similarity": 0.30000000000000004,
+      "rank": 9,
+      "source": "fewshot",
+      "weight": 3.0,
+      "source_class_id": 103,
+      "owner_class_id": 103,
+      "is_transferred": false
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\103.Sayornis\\Sayornis_0036_98323.jpg",
+      "mean_similarity": 0.30000000000000004,
+      "rank": 10,
+      "source": "fewshot",
+      "weight": 3.0,
+      "source_class_id": 103,
+      "owner_class_id": 103,
+      "is_transferred": false
+    }
+  ],
+  "debug": {
+    "transfer_enabled": false
+  }
+}

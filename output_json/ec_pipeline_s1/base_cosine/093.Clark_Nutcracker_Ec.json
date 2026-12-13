@@ -1,0 +1,159 @@
+{
+  "class_name": "093.Clark_Nutcracker",
+  "class_idx": 92,
+  "num_images_in_class": 30,
+  "ec_size_requested": 30,
+  "ec_size_actual": 30,
+  "Ec": [
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\093.Clark_Nutcracker\\Clark_Nutcracker_0073_85343.jpg",
+      "mean_similarity": 0.9489389657974243,
+      "rank": 1
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\093.Clark_Nutcracker\\Clark_Nutcracker_0071_85125.jpg",
+      "mean_similarity": 0.9489348530769348,
+      "rank": 2
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\093.Clark_Nutcracker\\Clark_Nutcracker_0062_85464.jpg",
+      "mean_similarity": 0.948547899723053,
+      "rank": 3
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\093.Clark_Nutcracker\\Clark_Nutcracker_0124_85128.jpg",
+      "mean_similarity": 0.9465504288673401,
+      "rank": 4
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\093.Clark_Nutcracker\\Clark_Nutcracker_0017_84777.jpg",
+      "mean_similarity": 0.9458756446838379,
+      "rank": 5
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\093.Clark_Nutcracker\\Clark_Nutcracker_0137_85172.jpg",
+      "mean_similarity": 0.9453200697898865,
+      "rank": 6
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\093.Clark_Nutcracker\\Clark_Nutcracker_0087_84898.jpg",
+      "mean_similarity": 0.9452707767486572,
+      "rank": 7
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\093.Clark_Nutcracker\\Clark_Nutcracker_0117_84912.jpg",
+      "mean_similarity": 0.9435642957687378,
+      "rank": 8
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\093.Clark_Nutcracker\\Clark_Nutcracker_0067_85302.jpg",
+      "mean_similarity": 0.943284273147583,
+      "rank": 9
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\093.Clark_Nutcracker\\Clark_Nutcracker_0105_85097.jpg",
+      "mean_similarity": 0.9432512521743774,
+      "rank": 10
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\093.Clark_Nutcracker\\Clark_Nutcracker_0011_85698.jpg",
+      "mean_similarity": 0.9407697916030884,
+      "rank": 11
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\093.Clark_Nutcracker\\Clark_Nutcracker_0112_85350.jpg",
+      "mean_similarity": 0.9406547546386719,
+      "rank": 12
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\093.Clark_Nutcracker\\Clark_Nutcracker_0003_85296.jpg",
+      "mean_similarity": 0.9393102526664734,
+      "rank": 13
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\093.Clark_Nutcracker\\Clark_Nutcracker_0130_85304.jpg",
+      "mean_similarity": 0.9386521577835083,
+      "rank": 14
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\093.Clark_Nutcracker\\Clark_Nutcracker_0026_84945.jpg",
+      "mean_similarity": 0.9382254481315613,
+      "rank": 15
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\093.Clark_Nutcracker\\Clark_Nutcracker_0101_85656.jpg",
+      "mean_similarity": 0.9347840547561646,
+      "rank": 16
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\093.Clark_Nutcracker\\Clark_Nutcracker_0013_84791.jpg",
+      "mean_similarity": 0.933379054069519,
+      "rank": 17
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\093.Clark_Nutcracker\\Clark_Nutcracker_0138_85633.jpg",
+      "mean_similarity": 0.9330896735191345,
+      "rank": 18
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\093.Clark_Nutcracker\\Clark_Nutcracker_0082_85477.jpg",
+      "mean_similarity": 0.9287440776824951,
+      "rank": 19
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\093.Clark_Nutcracker\\Clark_Nutcracker_0020_85099.jpg",
+      "mean_similarity": 0.9283515810966492,
+      "rank": 20
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\093.Clark_Nutcracker\\Clark_Nutcracker_0084_85149.jpg",
+      "mean_similarity": 0.9282439351081848,
+      "rank": 21
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\093.Clark_Nutcracker\\Clark_Nutcracker_0136_85490.jpg",
+      "mean_similarity": 0.926689624786377,
+      "rank": 22
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\093.Clark_Nutcracker\\Clark_Nutcracker_0083_85480.jpg",
+      "mean_similarity": 0.9260408282279968,
+      "rank": 23
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\093.Clark_Nutcracker\\Clark_Nutcracker_0063_84869.jpg",
+      "mean_similarity": 0.9234923124313354,
+      "rank": 24
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\093.Clark_Nutcracker\\Clark_Nutcracker_0060_84862.jpg",
+      "mean_similarity": 0.9234517812728882,
+      "rank": 25
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\093.Clark_Nutcracker\\Clark_Nutcracker_0069_84767.jpg",
+      "mean_similarity": 0.9194461703300476,
+      "rank": 26
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\093.Clark_Nutcracker\\Clark_Nutcracker_0058_85384.jpg",
+      "mean_similarity": 0.9187718033790588,
+      "rank": 27
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\093.Clark_Nutcracker\\Clark_Nutcracker_0066_85390.jpg",
+      "mean_similarity": 0.9124416708946228,
+      "rank": 28
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\093.Clark_Nutcracker\\Clark_Nutcracker_0098_85105.jpg",
+      "mean_similarity": 0.9115246534347534,
+      "rank": 29
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\093.Clark_Nutcracker\\Clark_Nutcracker_0075_85715.jpg",
+      "mean_similarity": 0.9098114967346191,
+      "rank": 30
+    }
+  ]
+}

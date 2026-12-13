@@ -1,0 +1,4005 @@
+--- a/backbone/calculate_score.py
++++ b/fcet_fscil_revised/code/backbone/calculate_score.py
+@@ -1,11 +1,4 @@
+ import torch
+-from torch.nn.functional import cosine_similarity
+-
+-
+-def cosine_triplet(first, second):
+-    """Average cosine across final, global, and patch features on a [0, 1] scale."""
+-    scores = [cosine_similarity(a, b, dim=1) for a, b in zip(first, second)]
+-    return (torch.stack(scores).mean(dim=0) + 1) / 2
+ 
+ def calculate_exemplar_priority(memory_bank, dataset_indices, labels):
+     """
+@@ -45,4 +38,4 @@
+         for local_i, global_i in enumerate(c_idxs):
+             priorities[global_i] = norm_scores[local_i].item()
+             
+-    return priorities
++    return priorities--- a/backbone/feature_extract.py
++++ b/fcet_fscil_revised/code/backbone/feature_extract.py
+@@ -8,8 +8,8 @@
+         super(HybridResNetBackbone, self).__init__()
+         
+         # Load ResNet50
+-        resnet = models.resnet50(
+-            weights=models.ResNet50_Weights.IMAGENET1K_V1 if pretrained else None)
++        resnet = models.resnet50(weights=(models.ResNet50_Weights.IMAGENET1K_V1
++                                          if pretrained else None))
+         # Bỏ lớp FC cuối, giữ lại đến Average Pool -> ra vector 2048
+         self.backbone = nn.Sequential(*list(resnet.children())[:-1])
+          # ❄️ FREEZE toàn bộ ResNet
+--- a/backbone/loss.py
++++ b/fcet_fscil_revised/code/backbone/loss.py
+@@ -7,16 +7,25 @@
+ class StructureAwareClipLoss(nn.Module):
+     def __init__(self, output_json_path, dataset_name='cifar100', label_to_classname=None, 
+                  alpha=0.2, alpha_soft=0.2, beta=0.8, max_rank_diff=50, device='cpu',
+-                 target_mode='soft', use_margin=True, negative_margin='alpha'):
++                 target_mode='soft', use_margin=True, balance_mode='original',
++                 positive_weight=0.5, negative_weight=0.5, margin_weight=1.0):
+         super(StructureAwareClipLoss, self).__init__()
+         self.alpha = alpha
+         self.alpha_soft = alpha_soft
+         self.beta = beta
+         self.max_rank_diff = float(max_rank_diff)
+         self.device = device
++        if target_mode not in ('soft', 'hard') or balance_mode not in ('original', 'group_mean'):
++            raise ValueError('Invalid target or balance mode')
++        if not (0 <= alpha <= 1 and 0 <= alpha_soft <= 1 and 0 <= beta <= 1):
++            raise ValueError('Target parameters must be in [0, 1]')
+         self.target_mode = target_mode
+         self.use_margin = use_margin
+-        self.negative_threshold = alpha + alpha_soft if negative_margin == 'alpha_max' else alpha
++        self.balance_mode = balance_mode
++        self.positive_weight = positive_weight
++        self.negative_weight = negative_weight
++        self.margin_weight = margin_weight
++        self.last_terms = {}
+         
+         # 1. Setup path & mapping
+         dataset_map = {'cub200': 'CUB200', 'imagenetr': 'ImageNetR', 'cifar100': 'cifar100'}
+@@ -38,7 +47,7 @@
+         json_path = os.path.join(self.dataset_path, f"{class_name}_final.json")
+         
+         if not os.path.exists(json_path):
+-            return torch.zeros(512, device=self.device)
++            raise FileNotFoundError(f"CLIP target embedding missing: {json_path}")
+ 
+         with open(json_path, 'r') as f:
+             embedding = torch.tensor(json.load(f), dtype=torch.float32, device=self.device)
+@@ -65,35 +74,47 @@
+         rank_sim = torch.clamp(1.0 - (rank_diff / self.max_rank_diff), 0.0, 1.0)
+         
+         hybrid_sim_same = 0.5 * rank_sim + 0.5 * feat_sim
+-        target_same = self.beta + (0.987 - self.beta) * hybrid_sim_same
+-        if self.target_mode == 'hard':
+-            target_same = torch.ones_like(fuzzy_scores)
++        target_same = (self.beta + (0.987 - self.beta) * hybrid_sim_same
++                       if self.target_mode == 'soft' else torch.ones_like(fuzzy_scores))
+         
+         # Loss MSE chính
+         loss_same_mse = F.mse_loss(fuzzy_scores, target_same, reduction='none')
+         loss_penalty_same = torch.pow(F.relu(self.beta - fuzzy_scores), 2)
+         
+-        loss_same_total = (loss_same_mse + 0.5 * self.use_margin * loss_penalty_same) * is_same
++        loss_same_total = (loss_same_mse +
++                           (0.5 * loss_penalty_same if self.use_margin else 0)) * is_same
+ 
+         # ====================================================
+         # PHẦN 2: KHÁC CLASS (CLIP + FEATURE)
+         # ====================================================
+         loss_diff_total = torch.zeros_like(fuzzy_scores)
++        loss_diff_mse = torch.zeros_like(fuzzy_scores)
++        loss_penalty_diff = torch.zeros_like(fuzzy_scores)
+         
+         if is_diff.sum() > 0:
+-            target_diff = torch.zeros_like(fuzzy_scores)
++            batch_size = label1.shape[0]
+             if self.target_mode == 'soft':
+-                neg = is_diff.bool()
+-                emb1 = torch.stack([self._load_embedding(i) for i in label1[neg].tolist()])
+-                emb2 = torch.stack([self._load_embedding(i) for i in label2[neg].tolist()])
+-                clip_sim = (emb1 * emb2).sum(dim=1).clamp(0.0, 1.0)
+-                target_diff[neg] = self.alpha + self.alpha_soft * (clip_sim + feat_sim[neg]) / 2
++                emb1, emb2 = [], []
++                for i in range(batch_size):
++                    if is_diff[i] > 0:
++                        emb1.append(self._load_embedding(label1[i].item()))
++                        emb2.append(self._load_embedding(label2[i].item()))
++                    else:
++                        emb1.append(torch.zeros(512, device=self.device))
++                        emb2.append(torch.zeros(512, device=self.device))
++                clip_sim = torch.sum(torch.stack(emb1) * torch.stack(emb2), dim=1)
++                clip_sim = torch.clamp(clip_sim, 0.0, 1.0)
++                hybrid_sim_diff = 0.5 * clip_sim + 0.5 * feat_sim
++                target_diff = self.alpha + (self.alpha_soft * hybrid_sim_diff)
++            else:
++                target_diff = torch.zeros_like(fuzzy_scores)
+             
+             # Loss MSE chính cho Diff class
+             loss_diff_mse = F.mse_loss(fuzzy_scores, target_diff, reduction='none')
+-            loss_penalty_diff = torch.pow(F.relu(fuzzy_scores - self.negative_threshold), 2)
++            loss_penalty_diff = torch.pow(F.relu(fuzzy_scores - self.alpha), 2)
+             
+-            loss_diff_total = (loss_diff_mse + 0.5 * self.use_margin * loss_penalty_diff) * is_diff
++            loss_diff_total = (loss_diff_mse +
++                               (0.5 * loss_penalty_diff if self.use_margin else 0)) * is_diff
+ 
+         # ====================================================
+         # PHẦN 3: CÂN BẰNG GRADIENT
+@@ -104,4 +125,22 @@
+         l_same = loss_same_total.sum() / n_same
+         l_diff = loss_diff_total.sum() / n_diff
+ 
+-        return l_same + l_diff
++        same_raw = (loss_same_mse * is_same).sum() / n_same
++        diff_raw = (loss_diff_mse * is_diff).sum() / n_diff
++        same_margin = (0.5 * loss_penalty_same * is_same).sum() / n_same
++        diff_margin = ((0.5 * loss_penalty_diff * is_diff).sum() / n_diff
++                       if is_diff.sum() > 0 else fuzzy_scores.sum() * 0)
++        if self.balance_mode == 'original':
++            total = l_same + l_diff
++        else:
++            total = (self.positive_weight * same_raw + self.negative_weight * diff_raw +
++                     self.margin_weight * (same_margin + diff_margin) * int(self.use_margin))
++        self.last_terms = {
++            'n_same': int(is_same.sum().item()), 'n_diff': int(is_diff.sum().item()),
++            'same_mse': float(same_raw.detach()), 'diff_mse': float(diff_raw.detach()),
++            'same_margin': float(same_margin.detach()) if self.use_margin else 0.0,
++            'diff_margin': float(diff_margin.detach()) if self.use_margin else 0.0,
++            'total': float(total.detach()), 'target_mode': self.target_mode,
++            'balance_mode': self.balance_mode,
++        }
++        return total
+--- /dev/null
++++ b/fcet_fscil_revised/code/backbone/scorer_adapter.py
+@@ -0,0 +1,27 @@
++"""One score domain for learned and non-learned pair comparison.
++
++Cosine is mapped from [-1, 1] to [0, 1] and averaged across the three
++backbone streams. Learned mode preserves the original relation/combiner path.
++"""
++import torch
++from torch.nn import functional as F
++
++
++def score_triplet(q_feat, q_global, q_patch, s_feat, s_global, s_patch,
++                  scorer_type="learned_pairwise", relation=None, combiner=None):
++    inputs = ((q_feat, s_feat), (q_global, s_global), (q_patch, s_patch))
++    if scorer_type == "learned_pairwise":
++        if relation is None:
++            raise ValueError("Learned scorer requires relation checkpoint")
++        scores = [relation(q, s) for q, s in inputs]
++        return (combiner(*scores) if combiner is not None
++                else torch.clamp(sum(scores) / 3.0, 0, 1))
++    if scorer_type == "cosine":
++        scores = [(F.cosine_similarity(q, s, dim=1) + 1.0) / 2.0 for q, s in inputs]
++        return sum(scores) / 3.0
++    if scorer_type == "squared_euclidean":
++        scores = [torch.exp(-torch.sum((F.normalize(q, dim=1) -
++                                        F.normalize(s, dim=1)) ** 2, dim=1))
++                  for q, s in inputs]
++        return sum(scores) / 3.0
++    raise ValueError(f"Unsupported scorer: {scorer_type}")
+--- /dev/null
++++ b/fcet_fscil_revised/code/build_cub_protocol_map.py
+@@ -0,0 +1,28 @@
++"""Resolve this repository's CUB class-session map from numbered EC files."""
++import json
++import re
++from pathlib import Path
++
++from fcet_runner import CODE, REPO, legacy
++
++
++def main():
++    folder = REPO / "Ec_result"
++    mapping = {}
++    for path in folder.glob("*_Ec.json"):
++        match = re.match(r"^(\d+)\.(.*)_Ec\.json$", path.name, re.I)
++        if not match:
++            continue
++        class_id = int(match.group(1))
++        session = 0 if class_id <= 100 else (class_id - 101) // 10 + 1
++        mapping[legacy.normalize_name(match.group(2))] = session
++    if len(mapping) != 200:
++        raise ValueError(f"Expected 200 numbered CUB EC files; found {len(mapping)}")
++    output = CODE / "protocols" / "cub200_repo_class_sessions.json"
++    output.parent.mkdir(exist_ok=True)
++    output.write_text(json.dumps(mapping, ensure_ascii=False, indent=2, sort_keys=True), encoding="utf-8")
++    print(output)
++
++
++if __name__ == "__main__":
++    main()
+--- /dev/null
++++ b/fcet_fscil_revised/code/build_manifest.py
+@@ -0,0 +1,69 @@
++"""Rebuild source hashes, changes_manifest.csv and patches/changes.diff."""
++import csv
++import difflib
++import hashlib
++from pathlib import Path
++
++
++CODE = Path(__file__).resolve().parent
++BUNDLE = CODE.parent
++REPO = BUNDLE.parent
++FIELDS = ("source_relative_path", "revised_relative_path", "action", "task_ids",
++          "reason", "source_sha256", "revised_sha256", "verification_status")
++TASKS = {
++    "train/kan_fusion_ranker.py": "T01,T07",
++    "backbone/loss.py": "T03",
++    "train/main.py": "T03,T09",
++    "utils/data_loader.py": "T03,T09",
++    "backbone/scorer_adapter.py": "T02",
++    "train/Ec_generate.py": "T02,T04",
++    "train/Ec_synthesizer.py": "T02,T04",
++    "train/predict_all.py": "T02,T07",
++    "backbone/feature_extract.py": "T02,T09",
++    "fcet_runner.py": "T01,T07,T10",
++    "fcet_analysis.py": "T06,T07",
++    "config/config.yaml": "T09",
++}
++
++
++def digest(path):
++    return hashlib.sha256(path.read_bytes()).hexdigest()
++
++
++def main():
++    rows = []
++    patches = []
++    for path in sorted(CODE.rglob("*")):
++        if not path.is_file() or "__pycache__" in path.parts or path.suffix == ".pyc":
++            continue
++        relative = path.relative_to(CODE).as_posix()
++        original = REPO / relative
++        source_hash = digest(original) if original.is_file() else ""
++        revised_hash = digest(path)
++        action = ("added" if not original.is_file() else
++                  "copied_unchanged" if source_hash == revised_hash else "modified")
++        task_ids = TASKS.get(relative, "T09" if relative.startswith("configs/") else "")
++        reason = ("Required internal dependency" if action == "copied_unchanged" else
++                  "Experiment implementation, configuration or verification")
++        rows.append({"source_relative_path": relative if original.is_file() else "",
++                     "revised_relative_path": relative, "action": action,
++                     "task_ids": task_ids, "reason": reason,
++                     "source_sha256": source_hash, "revised_sha256": revised_hash,
++                     "verification_status": "hash_verified"})
++        if action != "copied_unchanged":
++            old = original.read_text(encoding="utf-8", errors="replace").splitlines(keepends=True) if original.is_file() else []
++            new = path.read_text(encoding="utf-8", errors="replace").splitlines(keepends=True)
++            patches.extend(difflib.unified_diff(old, new,
++                fromfile=f"a/{relative}" if original.is_file() else "/dev/null",
++                tofile=f"b/fcet_fscil_revised/code/{relative}"))
++    with (BUNDLE / "changes_manifest.csv").open("w", newline="", encoding="utf-8") as stream:
++        writer = csv.DictWriter(stream, fieldnames=FIELDS)
++        writer.writeheader()
++        writer.writerows(rows)
++    (BUNDLE / "patches" / "changes.diff").write_text("".join(patches), encoding="utf-8")
++    print(f"{len(rows)} files; {sum(row['action']=='modified' for row in rows)} modified; "
++          f"{sum(row['action']=='added' for row in rows)} added")
++
++
++if __name__ == "__main__":
++    main()
+--- a/config/config.yaml
++++ b/fcet_fscil_revised/code/config/config.yaml
+@@ -8,4 +8,4 @@
+ 
+ # ================= PATHS =================
+ paths:
+-  output_base_dir: 'C:/Users/FPT SHOP/CODING PROBLEM/LLM via FSCIL/LLM-description'+  output_base_dir: '../runs/descriptions_manual'
+--- /dev/null
++++ b/fcet_fscil_revised/code/configs/E00.json
+@@ -0,0 +1,13 @@
++{
++  "experiment_id": "E00",
++  "dataset": "cub200",
++  "refiner": "kan",
++  "candidate_pool_k": 12,
++  "scorer": "learned_pairwise",
++  "target_mode": "soft",
++  "use_margin": true,
++  "transfer_enabled": true,
++  "clip_in_construction": true,
++  "base_selection": "original",
++  "notes": "Strict candidate evaluation; historical baseline forced the true class into candidates."
++}
+--- /dev/null
++++ b/fcet_fscil_revised/code/configs/E01.json
+@@ -0,0 +1,12 @@
++{
++  "experiment_id": "E01",
++  "dataset": "cub200",
++  "refiner": "none",
++  "candidate_pool_k": 12,
++  "scorer": "learned_pairwise",
++  "target_mode": "soft",
++  "use_margin": true,
++  "transfer_enabled": true,
++  "clip_in_construction": true,
++  "base_selection": "original"
++}
+--- /dev/null
++++ b/fcet_fscil_revised/code/configs/E02.json
+@@ -0,0 +1,12 @@
++{
++  "experiment_id": "E02",
++  "dataset": "cub200",
++  "refiner": "mlp",
++  "candidate_pool_k": 12,
++  "scorer": "learned_pairwise",
++  "target_mode": "soft",
++  "use_margin": true,
++  "transfer_enabled": true,
++  "clip_in_construction": true,
++  "base_selection": "original"
++}
+--- /dev/null
++++ b/fcet_fscil_revised/code/configs/E03.json
+@@ -0,0 +1,12 @@
++{
++  "experiment_id": "E03",
++  "dataset": "cub200",
++  "refiner": "linear",
++  "candidate_pool_k": 12,
++  "scorer": "learned_pairwise",
++  "target_mode": "soft",
++  "use_margin": true,
++  "transfer_enabled": true,
++  "clip_in_construction": true,
++  "base_selection": "original"
++}
+--- /dev/null
++++ b/fcet_fscil_revised/code/configs/E04.json
+@@ -0,0 +1 @@
++{"experiment_id":"E04","dataset":"cub200","scorer":"cosine","loss_active":false,"refiner":"kan","transfer_enabled":true,"implementation_status":"not_end_to_end","rebuild":["memory","matching","candidate_inputs","refiner"]}
+--- /dev/null
++++ b/fcet_fscil_revised/code/configs/E05.json
+@@ -0,0 +1 @@
++{"experiment_id":"E05","dataset":"cub200","scorer":"learned_pairwise","target_mode":"hard","use_margin":false,"balance_mode":"original","refiner":"kan","implementation_status":"loss_toggle_only","rebuild":["scorer","memory","matching","candidate_inputs","refiner"]}
+--- /dev/null
++++ b/fcet_fscil_revised/code/configs/E06.json
+@@ -0,0 +1 @@
++{"experiment_id":"E06","dataset":"cub200","scorer":"learned_pairwise","target_mode":"soft","use_margin":false,"balance_mode":"original","refiner":"kan","implementation_status":"loss_toggle_only","rebuild":["scorer","memory","matching","candidate_inputs","refiner"]}
+--- /dev/null
++++ b/fcet_fscil_revised/code/configs/E07.json
+@@ -0,0 +1 @@
++{"experiment_id":"E07","dataset":"cub200","scorer":"learned_pairwise","target_mode":"hard","use_margin":true,"balance_mode":"original","refiner":"kan","implementation_status":"loss_toggle_only","rebuild":["scorer","memory","matching","candidate_inputs","refiner"]}
+--- /dev/null
++++ b/fcet_fscil_revised/code/configs/E10.json
+@@ -0,0 +1 @@
++{"experiment_id":"E10","dataset":"cub200","base_selection":"random","seed":42,"implementation_status":"base_selection_only","rebuild":["base_memory","novel_memory","matching","candidate_inputs","refiner"]}
+--- /dev/null
++++ b/fcet_fscil_revised/code/configs/E11.json
+@@ -0,0 +1 @@
++{"experiment_id":"E11","dataset":"cub200","prompt_mode":"class_name","implementation_status":"not_implemented","rebuild":["novel_memory","matching","candidate_inputs","refiner"]}
+--- /dev/null
++++ b/fcet_fscil_revised/code/configs/full_resolved_cifar100.json
+@@ -0,0 +1,11 @@
++{
++  "status": "partial_audit_not_benchmark_ready",
++  "dataset": "cifar100",
++  "source_defaults": {"scorer_train_epochs": 80, "scorer_train_batch_size": 1024, "alpha": 0.05, "alpha_soft": 0.2, "beta": 0.9, "candidate_pool_k": 12},
++  "checkpoints_found": ["weights/cifar100/backbone_full.pth", "weights/cifar100/relation_full.pth", "weights/cifar100/score_combiner_full.pth", "weights/cifar100/kan_fusion_cifar100.pth"],
++  "official_protocol_file": null,
++  "fixed_support_manifest": null,
++  "base_ec_size": null,
++  "session_class_map": null,
++  "checkpoint_run_provenance": null
++}
+--- /dev/null
++++ b/fcet_fscil_revised/code/configs/full_resolved_cub200.json
+@@ -0,0 +1,12 @@
++{
++  "status": "partial_audit_not_benchmark_ready",
++  "dataset": "cub200",
++  "protocol": {"base_classes_in_synthesizer": 100, "new_classes_per_session_in_synthesizer": 10, "shots_in_synthesizer": 10, "official_protocol_file": null, "fixed_support_manifest": null},
++  "features": {"architecture": "HybridResNetBackbone/ResNet50", "dimension": 512, "image_size": 224, "pretrained_initialization": "torchvision ResNet50 ImageNet", "trainable_during_scorer_train": "projector and ResNet layers 3/4", "inference_checkpoint": "weights/backbone_full.pth"},
++  "scorer": {"type": "learned_pairwise", "relation_checkpoint": "weights/relation_full.pth", "combiner_checkpoint": "weights/score_combiner_full.pth", "combiner_definition_consistency": "unverified"},
++  "loss": {"target_mode": "soft", "use_margin": true, "balance_mode": "original", "alpha": 0.05, "alpha_soft": 0.2, "beta": 0.9, "max_rank_diff": 60},
++  "memory": {"base_ec_size": null, "observed_Ec_result_requested": 30, "novel_total_cap_cli": 30, "base_selection": "mean_intra_class_score"},
++  "transfer": {"enabled": true, "retrieval": "clip", "top_n_classes": 10, "top_k_per_image": 20, "consensus_threshold": 3, "description_prior_active": null, "description_prior_audit": "Precomputed final/global banks may encode LLM descriptions; synthesizer also has a class-name text branch. Active paths depend on the actual run."},
++  "refiner": {"type": "kan", "candidate_pool_k": 12, "hidden_dim": 64, "grid_size": 16, "dropout": 0.1, "epochs": 150, "seed": 42},
++  "delivery": {"runs_dir": "fcet_fscil_revised/runs", "results_dir": "fcet_fscil_revised/results"}
++}
+--- /dev/null
++++ b/fcet_fscil_revised/code/configs/full_resolved_imagenetr.json
+@@ -0,0 +1,13 @@
++{
++  "status": "blocked_protocol_checkpoint",
++  "dataset": "imagenetr",
++  "source_defaults": {"scorer_train_epochs": 80, "scorer_train_batch_size": 1024, "alpha": 0.05, "alpha_soft": 0.2, "beta": 0.9, "candidate_pool_k": 12},
++  "clip_embedding_folder_found": "my_fscil_data/output_json/output_json/ImageNetR",
++  "official_protocol_file": null,
++  "fixed_support_manifest": null,
++  "backbone_checkpoint": null,
++  "relation_checkpoint": null,
++  "combiner_checkpoint": null,
++  "refiner_checkpoint": null,
++  "session_class_map": null
++}
+--- /dev/null
++++ b/fcet_fscil_revised/code/fcet_analysis.py
+@@ -0,0 +1,121 @@
++"""Aggregate accuracy from historical FSCIL runs."""
++import argparse
++import csv
++import json
++from collections import defaultdict
++from pathlib import Path
++from statistics import mean, stdev
++
++from fcet_runner import BUNDLE, write_csv
++
++
++def read_run(run_id):
++    folder = BUNDLE / "runs" / run_id
++    meta = json.loads((folder / "run.json").read_text(encoding="utf-8"))
++    with (folder / "predictions.jsonl").open(encoding="utf-8") as stream:
++        rows = [json.loads(line) for line in stream]
++    if len(rows) != meta["n_predictions"]:
++        raise ValueError(f"Prediction count mismatch: {run_id}")
++    return meta, rows
++
++
++def summarize(ids, output, allow_smoke=False):
++    loaded = [read_run(run_id) for run_id in ids]
++    if not allow_smoke and any(meta["purpose"] != "benchmark" or meta["status"] != "measured"
++                               for meta, _ in loaded):
++        raise ValueError("Summary accepts measured benchmark runs only")
++    by_seed = defaultdict(list)
++    for meta, rows in loaded:
++        by_seed[(meta["dataset"], meta["experiment_id"], meta["seed"],
++                 meta.get("protocol_hash"))].append((meta, rows))
++    per_seed = []
++    per_seed_fscil = []
++    for key, runs in by_seed.items():
++        sessions = [meta["session_id"] for meta, _ in runs]
++        if None in sessions or len(sessions) != len(set(sessions)):
++            raise ValueError(f"Missing or duplicate session in {key}")
++        runs.sort(key=lambda pair: pair[0]["session_id"])
++        if not allow_smoke and sorted(sessions) != list(range(max(sessions) + 1)):
++            raise ValueError(f"Missing intermediate session in {key}")
++        values = []
++        base_values = []
++        for meta, rows in runs:
++            correct = sum(row["correct"] for row in rows)
++            value = 100 * correct / len(rows)
++            values.append(value)
++            with (BUNDLE / "runs" / meta["run_id"] / "metrics_session.csv").open(
++                    newline="", encoding="utf-8") as stream:
++                metric_row = next(csv.DictReader(stream))
++            base_values.append(float(metric_row["accuracy_base_pct"])
++                               if metric_row["accuracy_base_pct"] else None)
++            per_seed.append({"dataset": key[0], "experiment_id": key[1],
++                             "seed": key[2], "protocol_hash": key[3],
++                             "session_id": meta["session_id"], "run_id": meta["run_id"],
++                             "query_count": len(rows), "correct_count": correct,
++                             "accuracy_all_pct": value})
++        per_seed.append({"dataset": key[0], "experiment_id": key[1],
++                         "seed": key[2], "protocol_hash": key[3], "session_id": "summary",
++                         "run_id": ";".join(meta["run_id"] for meta, _ in runs),
++                         "query_count": "", "correct_count": "",
++                         "accuracy_all_pct": mean(values)})
++        complete = sorted(sessions) == list(range(max(sessions) + 1))
++        per_seed_fscil.append({"dataset": key[0], "experiment_id": key[1],
++                               "seed": key[2], "protocol_hash": key[3],
++                               "n_sessions": len(sessions),
++                               "average_session_accuracy_pct": mean(values) if complete else None,
++                               "final_accuracy_pct": values[-1],
++                               "PD_pp": values[0] - values[-1] if complete else None,
++                               "base_decline_pp": (base_values[0] - base_values[-1]
++                                                   if complete and base_values[0] is not None and
++                                                   base_values[-1] is not None else None),
++                               "parent_run_ids": ";".join(meta["run_id"] for meta, _ in runs)})
++    output.mkdir(parents=True, exist_ok=True)
++    write_csv(output / "metrics_by_seed.csv", per_seed, list(per_seed[0]))
++    grouped = defaultdict(list)
++    for row in per_seed:
++        grouped[(row["dataset"], row["experiment_id"], row["protocol_hash"],
++                 row["session_id"])].append(row)
++    summary = []
++    for key, rows in sorted(grouped.items(), key=lambda item: str(item[0])):
++        scores = [row["accuracy_all_pct"] for row in rows]
++        summary.append({"dataset": key[0], "experiment_id": key[1],
++                        "protocol_hash": key[2], "session_id": key[3],
++                        "n_seeds": len(scores), "mean_accuracy_pct": mean(scores),
++                        "std_accuracy_pct": stdev(scores) if len(scores) > 1 else None,
++                        "parent_run_ids": ";".join(row["run_id"] for row in rows)})
++    write_csv(output / "metrics_summary.csv", summary, list(summary[0]))
++    write_csv(output / "fscil_summary_by_seed.csv", per_seed_fscil, list(per_seed_fscil[0]))
++    pooled = defaultdict(list)
++    for row in per_seed_fscil:
++        pooled[(row["dataset"], row["experiment_id"], row["protocol_hash"])].append(row)
++    fscil_summary = []
++    for key, rows in sorted(pooled.items(), key=lambda item: str(item[0])):
++        if len({row["n_sessions"] for row in rows}) != 1:
++            raise ValueError(f"Seed session counts differ in {key}")
++        result = {"dataset": key[0], "experiment_id": key[1],
++                  "protocol_hash": key[2], "n_seeds": len(rows),
++                  "parent_run_ids": ";".join(row["parent_run_ids"] for row in rows)}
++        for field in ("average_session_accuracy_pct", "final_accuracy_pct",
++                      "PD_pp", "base_decline_pp"):
++            values = [row[field] for row in rows if row[field] is not None]
++            result[f"mean_{field}"] = mean(values) if len(values) == len(rows) else None
++            result[f"std_{field}"] = (stdev(values) if len(values) == len(rows) and
++                                     len(values) > 1 else None)
++        fscil_summary.append(result)
++    write_csv(output / "fscil_summary.csv", fscil_summary, list(fscil_summary[0]))
++    print(output / "metrics_summary.csv")
++
++
++def main():
++    parser = argparse.ArgumentParser(description=__doc__)
++    subs = parser.add_subparsers(dest="command", required=True)
++    agg = subs.add_parser("summarize")
++    agg.add_argument("--run-id", action="append", required=True)
++    agg.add_argument("--output", type=Path, default=BUNDLE / "results")
++    agg.add_argument("--allow-smoke", action="store_true")
++    args = parser.parse_args()
++    summarize(args.run_id, args.output, args.allow_smoke)
++
++
++if __name__ == "__main__":
++    main()
+--- /dev/null
++++ b/fcet_fscil_revised/code/fcet_lineage.py
+@@ -0,0 +1,39 @@
++"""Hash stage artifacts into a candidate upstream lineage manifest."""
++import argparse
++import json
++from pathlib import Path
++
++from fcet_runner import resolve, sha256
++
++
++def main():
++    parser = argparse.ArgumentParser(description=__doc__)
++    parser.add_argument("--dataset", required=True)
++    parser.add_argument("--protocol-file", required=True)
++    parser.add_argument("--support-manifest", required=True)
++    parser.add_argument("--eval-json", required=True)
++    parser.add_argument("--backbone-checkpoint", required=True)
++    parser.add_argument("--scorer-checkpoint", required=True)
++    parser.add_argument("--combiner-checkpoint", required=True)
++    parser.add_argument("--memory-manifest", required=True)
++    parser.add_argument("--output", type=Path, required=True)
++    args = parser.parse_args()
++    value = {"dataset": args.dataset,
++             "protocol_hash": sha256(resolve(args.protocol_file)),
++             "support_hash": sha256(resolve(args.support_manifest)),
++             "eval_json_hash": sha256(resolve(args.eval_json)),
++             "backbone_checkpoint_hash": sha256(resolve(args.backbone_checkpoint)),
++             "scorer_checkpoint_hash": sha256(resolve(args.scorer_checkpoint)),
++             "combiner_checkpoint_hash": sha256(resolve(args.combiner_checkpoint)),
++             "memory_hash": sha256(resolve(args.memory_manifest)),
++             "status": "hashed_not_protocol_verified"}
++    output = args.output if args.output.is_absolute() else resolve(args.output)
++    output.parent.mkdir(parents=True, exist_ok=True)
++    if output.exists():
++        raise FileExistsError(output)
++    output.write_text(json.dumps(value, indent=2), encoding="utf-8")
++    print(output)
++
++
++if __name__ == "__main__":
++    main()
+--- /dev/null
++++ b/fcet_fscil_revised/code/fcet_provenance.py
+@@ -0,0 +1,41 @@
++"""Check that literature and controlled comparison tables have attributable rows."""
++import csv
++from pathlib import Path
++
++from fcet_runner import BUNDLE
++
++
++def read(path):
++    with path.open(newline="", encoding="utf-8") as stream:
++        return list(csv.DictReader(stream))
++
++
++def main():
++    results = BUNDLE / "results"
++    literature = read(results / "literature_comparison.csv")
++    controlled = read(results / "controlled_comparison.csv")
++    issues = []
++    for row in literature:
++        if not all(row.get(field) for field in ("method", "dataset", "accuracy_pct",
++                                                 "source_url_or_file", "source_table",
++                                                 "reported_or_reproduced")):
++            issues.append(f"Incomplete literature row: {row.get('method')}")
++    for row in controlled:
++        if not all(row.get(field) for field in ("run_id", "dataset", "seed",
++                                                 "protocol_hash", "accuracy_all_pct",
++                                                 "actual_image_memory_bytes",
++                                                 "actual_feature_memory_bytes")):
++            issues.append(f"Incomplete controlled row: {row.get('run_id')}")
++    if not literature:
++        issues.append("No attributable literature measurements supplied")
++    if not controlled:
++        issues.append("No controlled measured runs supplied")
++    for issue in issues:
++        print(issue)
++    print(f"Checked {len(literature)} literature and {len(controlled)} controlled rows")
++    if issues:
++        raise SystemExit(1)
++
++
++if __name__ == "__main__":
++    main()
+--- /dev/null
++++ b/fcet_fscil_revised/code/fcet_runner.py
+@@ -0,0 +1,454 @@
++"""Reproducible refiner ablations on the repository's EC/CLIP JSON format.
++
++This entrypoint never reads test labels while constructing candidate lists or
++training a refiner. Run outputs are isolated beneath ../runs/<run_id>/.
++"""
++import argparse
++import csv
++import hashlib
++import json
++import random
++import re
++import subprocess
++import sys
++import time
++from collections import defaultdict
++from datetime import datetime, timezone
++from pathlib import Path
++
++import numpy as np
++import torch
++from torch import nn
++from torch.nn import functional as F
++
++from train import kan_fusion_ranker as legacy
++
++
++CODE = Path(__file__).resolve().parent
++BUNDLE = CODE.parent
++REPO = BUNDLE.parent
++
++
++def resolve(value):
++    path = Path(value)
++    return path.resolve() if path.is_absolute() else (REPO / path).resolve()
++
++
++def sha256(path):
++    h = hashlib.sha256()
++    with open(path, "rb") as stream:
++        for block in iter(lambda: stream.read(1024 * 1024), b""):
++            h.update(block)
++    return h.hexdigest()
++
++
++def code_hash():
++    digest = hashlib.sha256()
++    for path in sorted(CODE.rglob("*.py")):
++        digest.update(path.relative_to(CODE).as_posix().encode())
++        digest.update(bytes.fromhex(sha256(path)))
++    return digest.hexdigest()
++
++
++def write_json(path, value):
++    path.write_text(json.dumps(value, ensure_ascii=False, indent=2), encoding="utf-8")
++
++
++def rows_from_json(path):
++    payload = json.loads(path.read_text(encoding="utf-8"))
++    rows = legacy._extract_results(payload)
++    if not rows:
++        raise ValueError(f"No results in {path}")
++    return rows
++
++
++def sample_id(item):
++    return str(item.get("sample_id") or item.get("image_path") or "")
++
++
++def build_groups(rows, k):
++    groups = []
++    for item in rows:
++        group = legacy._build_group_sample(item, k, force_include_true=False)
++        if group is None:
++            continue
++        if not sample_id(item):
++            raise ValueError("Each sample requires sample_id or image_path")
++        groups.append((item, group))
++    return groups
++
++
++class LinearRanker(nn.Module):
++    def __init__(self, in_dim):
++        super().__init__()
++        self.net = nn.Linear(in_dim, 1)
++
++    def forward(self, x):
++        return self.net(x).squeeze(-1)
++
++
++class MLPRanker(nn.Module):
++    def __init__(self, in_dim, hidden_dim=64, dropout=0.1):
++        super().__init__()
++        self.net = nn.Sequential(nn.Linear(in_dim, hidden_dim), nn.SiLU(),
++                                 nn.Dropout(dropout), nn.Linear(hidden_dim, hidden_dim // 2),
++                                 nn.SiLU(), nn.Linear(hidden_dim // 2, 1))
++
++    def forward(self, x):
++        return self.net(x).squeeze(-1)
++
++
++def train_refiner(kind, groups, output, seed, epochs, lr, hidden_dim):
++    eligible = [g for _, g in groups if g.y_idx >= 0]
++    if len(eligible) < 5:
++        raise ValueError("Need at least five training samples with true class in candidate list")
++    random.seed(seed)
++    np.random.seed(seed)
++    torch.manual_seed(seed)
++    indices = list(range(len(eligible)))
++    random.Random(seed).shuffle(indices)
++    n_val = max(1, min(round(len(indices) * 0.2), len(indices) - 1))
++    train_indices, val_indices = indices[n_val:], indices[:n_val]
++    mean, std = legacy._compute_norm_stats(eligible, train_indices)
++    in_dim = eligible[0].X.shape[1]
++    model = (LinearRanker(in_dim) if kind == "linear"
++             else MLPRanker(in_dim, hidden_dim)).to("cpu")
++    optimizer = torch.optim.AdamW(model.parameters(), lr=lr, weight_decay=3e-4)
++    best, best_state = float("inf"), None
++    history = []
++    for epoch in range(epochs):
++        model.train()
++        random.Random(seed + epoch).shuffle(train_indices)
++        losses = []
++        for index in train_indices:
++            group = eligible[index]
++            x = torch.from_numpy((group.X - mean) / std).float()
++            logits = model(x).unsqueeze(0)
++            target = torch.tensor([group.y_idx], dtype=torch.long)
++            loss = F.cross_entropy(logits, target)
++            optimizer.zero_grad()
++            loss.backward()
++            optimizer.step()
++            losses.append(float(loss.detach()))
++        model.eval()
++        with torch.no_grad():
++            val_losses = []
++            for index in val_indices:
++                group = eligible[index]
++                x = torch.from_numpy((group.X - mean) / std).float()
++                val_losses.append(float(F.cross_entropy(
++                    model(x).unsqueeze(0), torch.tensor([group.y_idx]))))
++        value = float(np.mean(val_losses))
++        history.append({"epoch": epoch + 1, "train_loss": float(np.mean(losses)),
++                        "val_loss": value})
++        if value < best:
++            best = value
++            best_state = {key: tensor.detach().clone() for key, tensor in model.state_dict().items()}
++    model.load_state_dict(best_state)
++    torch.save({"kind": kind, "model_state": model.state_dict(), "X_mean": mean,
++                "X_std": std, "in_dim": in_dim, "hidden_dim": hidden_dim,
++                "seed": seed, "epochs": epochs, "lr": lr,
++                "train_count": len(train_indices), "val_count": len(val_indices),
++                "missing_true_candidate": len(groups) - len(eligible),
++                "history": history}, output)
++    return model, mean, std
++
++
++def load_refiner(kind, checkpoint):
++    if kind == "kan":
++        model, mean, std, _ = legacy._load_checkpoint(str(checkpoint), torch.device("cpu"))
++    else:
++        saved = torch.load(checkpoint, map_location="cpu", weights_only=False)
++        if saved["kind"] != kind:
++            raise ValueError("Checkpoint refiner type differs from experiment")
++        model = (LinearRanker(saved["in_dim"]) if kind == "linear"
++                 else MLPRanker(saved["in_dim"], saved["hidden_dim"]))
++        model.load_state_dict(saved["model_state"])
++        mean, std = saved["X_mean"], saved["X_std"]
++    model.eval()
++    return model, mean, std
++
++
++def raw_scores(item, group):
++    ec_final = legacy._extract_ec_topk_from_section(item.get("final_topk", {}))
++    by_key = {row["class_key"]: row["score"] for row in ec_final}
++    return [by_key.get(key) for key in group.candidate_keys]
++
++
++def make_prediction(item, group, kind, model, mean, std):
++    raw = raw_scores(item, group)
++    if kind == "none":
++        # Original EC final top-1 score is the unrefined matching decision.
++        scores = [float("-inf") if value is None else float(value) for value in raw]
++        position = max(range(len(scores)), key=lambda i: scores[i])
++        if not np.isfinite(scores[position]):
++            position = 0
++        refined = None
++    else:
++        with torch.no_grad():
++            x = torch.from_numpy((group.X - mean) / std).float()
++            logits = model(x)
++            refined = [float(x) for x in logits.tolist()]
++            position = int(torch.argmax(logits).item())
++    predicted = group.candidate_keys[position]
++    truth = group.true_key
++    return {"session_id": int(item.get("session_id", 0)),
++            "sample_id": sample_id(item), "true_class_id": truth,
++            "predicted_class_id": predicted, "candidate_class_ids": group.candidate_keys,
++            "raw_candidate_scores": raw, "refined_candidate_scores": refined,
++            "candidate_count": len(group.candidate_keys),
++            "correct": predicted == truth,
++            "true_class_in_candidates": group.y_idx >= 0,
++            "true_candidate_position": group.y_idx,
++            "refiner_inputs": group.X.tolist()}
++
++
++def metrics(predictions, session_map):
++    grouped = defaultdict(list)
++    for row in predictions:
++        grouped[row["session_id"]].append(row)
++    output = []
++    matrix = []
++    for session, rows in sorted(grouped.items()):
++        if session_map:
++            unknown = {row["true_class_id"] for row in rows} - session_map.keys()
++            if unknown:
++                raise ValueError(f"Missing class train session for {sorted(unknown)[:5]}")
++        base = [row for row in rows if session_map.get(row["true_class_id"]) == 0]
++        novel = [row for row in rows if session_map.get(row["true_class_id"], 0) > 0]
++        correct = sum(row["correct"] for row in rows)
++        value = {"session_id": session, "seen_query_count": len(rows), "correct_all": correct,
++                 "accuracy_all_pct": 100 * correct / len(rows),
++                 "base_query_count": len(base), "correct_base": sum(row["correct"] for row in base),
++                 "accuracy_base_pct": 100 * sum(row["correct"] for row in base) / len(base) if base else None,
++                 "novel_query_count": len(novel), "correct_novel": sum(row["correct"] for row in novel),
++                 "accuracy_novel_pct": 100 * sum(row["correct"] for row in novel) / len(novel) if novel else None,
++                 "candidate_recall_at_k_pct": 100 * sum(row["true_class_in_candidates"] for row in rows) / len(rows)}
++        output.append(value)
++        if session_map:
++            for train_session in sorted(set(session_map.values())):
++                cell = [row for row in rows if session_map[row["true_class_id"]] == train_session]
++                if cell:
++                    matrix.append({"session_id": session, "class_train_session": train_session,
++                                   "query_count": len(cell), "correct_count": sum(row["correct"] for row in cell),
++                                   "R_pct": 100 * sum(row["correct"] for row in cell) / len(cell)})
++    summary = {"average_session_accuracy_pct": float(np.mean([x["accuracy_all_pct"] for x in output])),
++               "final_accuracy_pct": output[-1]["accuracy_all_pct"],
++               "PD_pp": output[0]["accuracy_all_pct"] - output[-1]["accuracy_all_pct"] if len(output) > 1 else None,
++               "base_decline_pp": None, "n_sessions": len(output)}
++    if len(output) > 1 and output[0]["accuracy_base_pct"] is not None and output[-1]["accuracy_base_pct"] is not None:
++        summary["base_decline_pp"] = output[0]["accuracy_base_pct"] - output[-1]["accuracy_base_pct"]
++    return output, matrix, summary
++
++
++def write_csv(path, rows, fields):
++    with path.open("w", newline="", encoding="utf-8") as stream:
++        writer = csv.DictWriter(stream, fieldnames=fields)
++        writer.writeheader()
++        writer.writerows(rows)
++
++
++def run(args):
++    config_path = resolve(args.config)
++    config = json.loads(config_path.read_text(encoding="utf-8"))
++    experiment = config["experiment_id"]
++    kind = config["refiner"]
++    if experiment not in {"E00", "E01", "E02", "E03"}:
++        raise ValueError("This runner implements E00-E03 only; see status table")
++    if args.limit and args.purpose != "smoke":
++        raise ValueError("Limited runs must have purpose=smoke")
++    if args.purpose == "benchmark" and not (args.protocol_file and args.support_manifest and
++                                                args.class_session_map and args.session_id is not None and
++                                                args.upstream_manifest):
++        raise ValueError("Benchmark requires protocol, support, class map, session ID and upstream manifest")
++    eval_path = resolve(args.eval_json)
++    protocol_hash = sha256(resolve(args.protocol_file)) if args.protocol_file else None
++    support_hash = sha256(resolve(args.support_manifest)) if args.support_manifest else None
++    upstream = None
++    if args.purpose == "benchmark":
++        upstream = json.loads(resolve(args.upstream_manifest).read_text(encoding="utf-8"))
++        expected = {"dataset": config["dataset"], "protocol_hash": protocol_hash,
++                    "support_hash": support_hash, "eval_json_hash": sha256(eval_path)}
++        if upstream.get("status") != "protocol_verified" or any(
++            upstream.get(key) != value for key, value in expected.items()) or any(
++            not upstream.get(key) for key in ("backbone_checkpoint_hash",
++                                                   "scorer_checkpoint_hash",
++                                                   "combiner_checkpoint_hash", "memory_hash")):
++            raise ValueError("Upstream lineage manifest is incomplete or mismatched")
++    eval_rows = rows_from_json(eval_path)
++    if args.limit:
++        eval_rows = eval_rows[:args.limit]
++    groups = build_groups(eval_rows, int(config["candidate_pool_k"]))
++    if not groups:
++        raise ValueError("No valid candidate groups")
++    run_id = args.run_id or f"{experiment}_{config['dataset']}_s{args.seed}_{datetime.now(timezone.utc):%Y%m%dT%H%M%SZ}"
++    if not re.fullmatch(r"[A-Za-z0-9][A-Za-z0-9_.-]{0,127}", run_id):
++        raise ValueError("run_id must be a simple name without path separators")
++    out = BUNDLE / "runs" / run_id
++    if out.exists() and args.resume and (out / "run.json").is_file():
++        old = json.loads((out / "run.json").read_text(encoding="utf-8"))
++        if old.get("status") in ("smoke_passed", "measured"):
++            expected = {"experiment_id": experiment, "dataset": config["dataset"],
++                        "purpose": args.purpose, "seed": args.seed,
++                        "session_id": args.session_id, "eval_hash": sha256(eval_path),
++                        "resolved_config_hash": sha256(config_path),
++                        "bundle_code_hash": code_hash(),
++                        "protocol_hash": protocol_hash, "support_hash": support_hash,
++                        "class_session_map_hash": (sha256(resolve(args.class_session_map))
++                                                   if args.class_session_map else None),
++                        "train_json_hash": (sha256(resolve(args.train_json))
++                                            if args.train_json else None),
++                        "refiner_checkpoint_hash": (sha256(resolve(args.checkpoint))
++                                                    if args.checkpoint else old.get("refiner_checkpoint_hash"))}
++            if any(old.get(key) != value for key, value in expected.items()):
++                raise ValueError("Completed run has different config, inputs or code; choose a new run ID")
++            print(json.dumps({"run_dir": str(out), "status": old["status"], "resumed": True}))
++            return
++    out.mkdir(parents=True, exist_ok=False)
++    cache_path = out / "candidate_cache.jsonl"
++    with cache_path.open("w", encoding="utf-8") as stream:
++        for item, group in groups:
++            stream.write(json.dumps({"sample_id": sample_id(item),
++                                     "candidate_class_ids": group.candidate_keys,
++                                     "raw_matching_scores": raw_scores(item, group),
++                                     "refiner_inputs": group.X.tolist()},
++                                    ensure_ascii=False) + "\n")
++    candidate_hash = sha256(cache_path)
++    started = datetime.now(timezone.utc).isoformat()
++    checkpoint = resolve(args.checkpoint) if args.checkpoint else None
++    train_hash = None
++    if args.purpose == "benchmark" and checkpoint is not None and kind != "none":
++        if not args.checkpoint_provenance:
++            raise ValueError("Benchmark checkpoint requires provenance manifest")
++        provenance = json.loads(resolve(args.checkpoint_provenance).read_text(encoding="utf-8"))
++        expected = {"checkpoint_hash": sha256(checkpoint), "dataset": config["dataset"],
++                    "protocol_hash": protocol_hash, "support_hash": support_hash,
++                    "candidate_cache_hash": candidate_hash}
++        if provenance.get("status") != "verified" or any(
++                provenance.get(key) != value for key, value in expected.items()):
++            raise ValueError("Refiner checkpoint provenance does not match benchmark inputs")
++    if kind != "none":
++        if checkpoint is None and kind == "kan":
++            raise ValueError("KAN requires --checkpoint")
++        if checkpoint is None:
++            if not args.train_json:
++                raise ValueError("Linear/MLP training requires --train-json")
++            train_path = resolve(args.train_json)
++            if args.purpose == "benchmark":
++                if not args.train_provenance:
++                    raise ValueError("Benchmark refiner training requires train provenance")
++                provenance = json.loads(resolve(args.train_provenance).read_text(encoding="utf-8"))
++                if (provenance.get("status") != "verified" or
++                    provenance.get("train_json_hash") != sha256(train_path) or
++                    provenance.get("protocol_hash") != protocol_hash or
++                    provenance.get("support_hash") != support_hash or
++                    provenance.get("source_split") not in
++                        ("base_train", "base_validation", "pseudo_novel")):
++                    raise ValueError("Train provenance does not match allowed source split")
++            train_rows = rows_from_json(train_path)
++            train_ids = {sample_id(row) for row in train_rows}
++            eval_ids = {sample_id(row) for row in eval_rows}
++            if train_path == eval_path or train_ids & eval_ids:
++                raise ValueError("Train and evaluation samples overlap")
++            train_groups = build_groups(train_rows, int(config["candidate_pool_k"]))
++            checkpoint = out / "refiner.pth"
++            train_refiner(kind, train_groups, checkpoint, args.seed, args.epochs,
++                          args.lr, args.hidden_dim)
++            train_hash = sha256(train_path)
++        model, mean, std = load_refiner(kind, checkpoint)
++    else:
++        model = mean = std = None
++    session_map = {}
++    if args.class_session_map:
++        raw_map = json.loads(resolve(args.class_session_map).read_text(encoding="utf-8"))
++        session_map = {legacy.normalize_name(k): int(v) for k, v in raw_map.items()}
++    start = time.perf_counter()
++    predictions = [make_prediction(item, group, kind, model, mean, std) for item, group in groups]
++    if args.session_id is not None:
++        for row in predictions:
++            row["session_id"] = args.session_id
++    if args.purpose == "benchmark":
++        allowed = {key for key, session in session_map.items() if session <= args.session_id}
++        if any(row["true_class_id"] not in allowed or
++               not set(row["candidate_class_ids"]).issubset(allowed) for row in predictions):
++            raise ValueError("Prediction contains an unseen or unmapped class")
++    elapsed = time.perf_counter() - start
++    for row in predictions:
++        row["run_id"] = run_id
++    with (out / "predictions.jsonl").open("w", encoding="utf-8") as stream:
++        for row in predictions:
++            stream.write(json.dumps(row, ensure_ascii=False) + "\n")
++    session_rows, matrix, summary = metrics(predictions, session_map)
++    for row in session_rows:
++        row["seen_class_count"] = (sum(v <= row["session_id"] for v in session_map.values())
++                                   if session_map else len({p["true_class_id"] for p in predictions
++                                                            if p["session_id"] == row["session_id"]}))
++        row["realized_K_cls"] = max(p["candidate_count"] for p in predictions
++                                     if p["session_id"] == row["session_id"])
++    write_csv(out / "metrics_session.csv", session_rows, list(session_rows[0]))
++    if matrix:
++        write_csv(out / "accuracy_matrix.csv", matrix, list(matrix[0]))
++    write_json(out / "metrics_summary.json", summary)
++    cache_hash = candidate_hash
++    revision = subprocess.run(["git", "rev-parse", "HEAD"], cwd=REPO,
++                              text=True, capture_output=True, check=False)
++    metadata = {"run_id": run_id, "experiment_id": experiment, "purpose": args.purpose,
++                "dataset": config["dataset"], "seed": args.seed, "session_id": args.session_id,
++                "protocol_hash": protocol_hash,
++                "support_hash": support_hash,
++                "backbone_checkpoint_hash": upstream.get("backbone_checkpoint_hash") if upstream else None,
++                "scorer_checkpoint_hash": upstream.get("scorer_checkpoint_hash") if upstream else None,
++                "combiner_checkpoint_hash": upstream.get("combiner_checkpoint_hash") if upstream else None,
++                "memory_hash": upstream.get("memory_hash") if upstream else None,
++                "resolved_config_hash": sha256(config_path),
++                "class_session_map_hash": (sha256(resolve(args.class_session_map))
++                                           if args.class_session_map else None),
++                "bundle_code_hash": code_hash(),
++                "eval_json": str(eval_path), "eval_hash": sha256(eval_path),
++                "train_json_hash": train_hash, "refiner_checkpoint": str(checkpoint) if checkpoint else None,
++                "refiner_checkpoint_hash": sha256(checkpoint) if checkpoint else None,
++                "candidate_cache_hash": cache_hash, "source_module": str(Path(legacy.__file__).resolve()),
++                "predictions_hash": sha256(out / "predictions.jsonl"),
++                "change_manifest_hash": (sha256(BUNDLE / "changes_manifest.csv")
++                                         if (BUNDLE / "changes_manifest.csv").is_file() else None),
++                "code_revision": revision.stdout.strip() if revision.returncode == 0 else None,
++                "parent_run_id": args.parent_run_id,
++                "cwd": str(Path.cwd()), "entrypoint": str(Path(__file__).resolve()),
++                "started_at": started, "completed_at": datetime.now(timezone.utc).isoformat(),
++                "status": "smoke_passed" if args.purpose == "smoke" else "measured",
++                "n_predictions": len(predictions), "latency_ms_per_sample": 1000 * elapsed / len(predictions),
++                "candidate_misses": sum(not row["true_class_in_candidates"] for row in predictions),
++                "parameters": sum(p.numel() for p in model.parameters()) if model else 0}
++    write_json(out / "run.json", metadata)
++    print(json.dumps({"run_dir": str(out), "summary": summary,
++                      "candidate_misses": metadata["candidate_misses"]}, ensure_ascii=False))
++
++
++def main():
++    parser = argparse.ArgumentParser(description=__doc__)
++    parser.add_argument("--config", required=True, help="JSON config, relative to repository root or absolute")
++    parser.add_argument("--eval-json", required=True)
++    parser.add_argument("--train-json")
++    parser.add_argument("--checkpoint")
++    parser.add_argument("--class-session-map", help="JSON mapping class ID/name to train session")
++    parser.add_argument("--protocol-file")
++    parser.add_argument("--support-manifest")
++    parser.add_argument("--upstream-manifest", help="Hash lineage for benchmark EC candidate JSON")
++    parser.add_argument("--checkpoint-provenance", help="KAN checkpoint lineage for benchmark")
++    parser.add_argument("--train-provenance", help="Train JSON split lineage for benchmark MLP/Linear")
++    parser.add_argument("--session-id", type=int)
++    parser.add_argument("--run-id")
++    parser.add_argument("--parent-run-id")
++    parser.add_argument("--resume", action="store_true")
++    parser.add_argument("--purpose", choices=["smoke", "benchmark"], default="smoke")
++    parser.add_argument("--limit", type=int, default=0)
++    parser.add_argument("--seed", type=int, default=42)
++    parser.add_argument("--epochs", type=int, default=30)
++    parser.add_argument("--lr", type=float, default=3e-4)
++    parser.add_argument("--hidden-dim", type=int, default=64)
++    args = parser.parse_args()
++    run(args)
++
++
++if __name__ == "__main__":
++    main()
+--- /dev/null
++++ b/fcet_fscil_revised/code/fcet_sweep.py
+@@ -0,0 +1,98 @@
++"""Create a one-parameter-at-a-time sweep manifest without launching training."""
++import argparse
++import csv
++import hashlib
++import json
++from pathlib import Path
++
++from fcet_runner import BUNDLE
++
++
++DEPENDENCIES = {
++    "base_ec_size": "base_memory,novel_memory,matching,candidate_inputs,refiner",
++    "novel_total_cap": "novel_memory,matching,candidate_inputs,refiner",
++    "related_k": "novel_memory,matching,candidate_inputs,refiner",
++    "candidate_k": "candidate_inputs,refiner",
++    "consensus_threshold": "novel_memory,matching,candidate_inputs,refiner",
++    "alpha": "scorer,memory,matching,candidate_inputs,refiner",
++    "alpha_soft": "scorer,memory,matching,candidate_inputs,refiner",
++    "beta": "scorer,memory,matching,candidate_inputs,refiner",
++}
++
++
++def build(defaults, dataset, seed, parent_run):
++    variants = {
++        "base_ec_size": [1, max(1, defaults["base_ec_size"] // 2), defaults["base_ec_size"],
++                         defaults["base_ec_size"] * 2],
++        "novel_total_cap": [defaults["novel_total_cap"] // 2,
++                            defaults["novel_total_cap"], defaults["novel_total_cap"] * 2],
++        "related_k": [max(1, defaults["related_k"] // 2), defaults["related_k"],
++                      defaults["related_k"] * 2],
++        "candidate_k": [1, defaults["candidate_k"], defaults["candidate_k"] * 2],
++        "consensus_threshold": [max(1, defaults["consensus_threshold"] - 1),
++                                defaults["consensus_threshold"], defaults["consensus_threshold"] + 1],
++        "alpha": [max(0, defaults["alpha"] / 2), defaults["alpha"],
++                  min(1, defaults["alpha"] * 2)],
++        "alpha_soft": [max(0, defaults["alpha_soft"] / 2), defaults["alpha_soft"],
++                       min(1, defaults["alpha_soft"] * 2)],
++        "beta": [max(0, defaults["beta"] - 0.1), defaults["beta"],
++                 min(1, defaults["beta"] + 0.1)],
++    }
++    seen = set()
++    rows = []
++    for parameter, values in variants.items():
++        for value in values:
++            if value == defaults[parameter]:
++                continue
++            resolved = dict(defaults)
++            resolved[parameter] = value
++            key = json.dumps(resolved, sort_keys=True)
++            if key in seen:
++                continue
++            seen.add(key)
++            tag = hashlib.sha256(key.encode()).hexdigest()[:10]
++            rows.append({"dataset": dataset, "seed": seed, "parent_full_run_id": parent_run,
++                         "parameter": parameter, "value": value,
++                         "resolved_config_json": key,
++                         "rebuild_stages": DEPENDENCIES[parameter],
++                         "output_directory": str(BUNDLE / "runs" / f"sweep_{tag}"),
++                         "status": "todo"})
++    return rows
++
++
++def main():
++    parser = argparse.ArgumentParser(description=__doc__)
++    parser.add_argument("--dataset", required=True, choices=["cifar100", "cub200", "imagenetr"])
++    parser.add_argument("--seed", type=int, required=True)
++    parser.add_argument("--parent-full-run", required=True)
++    parser.add_argument("--base-ec-size", type=int, required=True,
++                        help="Actual M_c used in the parent Full run; no repository default exists")
++    parser.add_argument("--novel-total-cap", type=int, default=30)
++    parser.add_argument("--related-k", type=int, default=10)
++    parser.add_argument("--candidate-k", type=int, default=12)
++    parser.add_argument("--consensus-threshold", type=int, default=3)
++    parser.add_argument("--alpha", type=float, default=0.05)
++    parser.add_argument("--alpha-soft", type=float, default=0.2)
++    parser.add_argument("--beta", type=float, default=0.9)
++    parser.add_argument("--output", type=Path, default=BUNDLE / "results" / "sweep_manifest.csv")
++    args = parser.parse_args()
++    defaults = {"base_ec_size": args.base_ec_size, "novel_total_cap": args.novel_total_cap,
++                "related_k": args.related_k, "candidate_k": args.candidate_k,
++                "consensus_threshold": args.consensus_threshold,
++                "alpha": args.alpha, "alpha_soft": args.alpha_soft, "beta": args.beta}
++    if min(defaults[key] for key in ("base_ec_size", "novel_total_cap", "related_k",
++                                     "candidate_k", "consensus_threshold")) < 1:
++        raise ValueError("Memory and K defaults must be positive")
++    if not (0 <= args.alpha <= 1 and 0 <= args.alpha_soft <= 1 and 0 <= args.beta <= 1):
++        raise ValueError("Target parameters must be in [0,1]")
++    rows = build(defaults, args.dataset, args.seed, args.parent_full_run)
++    args.output.parent.mkdir(parents=True, exist_ok=True)
++    with args.output.open("w", newline="", encoding="utf-8") as stream:
++        writer = csv.DictWriter(stream, fieldnames=list(rows[0]))
++        writer.writeheader()
++        writer.writerows(rows)
++    print(f"Dry run: {len(rows)} unique rows; manifest {args.output}; no training launched")
++
++
++if __name__ == "__main__":
++    main()
+--- /dev/null
++++ b/fcet_fscil_revised/code/protocols/cub200_repo_class_sessions.json
+@@ -0,0 +1,202 @@
++{
++  "acadian_flycatcher": 0,
++  "american_crow": 0,
++  "american_goldfinch": 0,
++  "american_pipit": 1,
++  "american_redstart": 1,
++  "american_three_toed_woodpecker": 9,
++  "anna_hummingbird": 0,
++  "artic_tern": 5,
++  "baird_sparrow": 2,
++  "baltimore_oriole": 0,
++  "bank_swallow": 4,
++  "barn_swallow": 4,
++  "bay_breasted_warbler": 6,
++  "belted_kingfisher": 0,
++  "bewick_wren": 10,
++  "black_and_white_warbler": 6,
++  "black_billed_cuckoo": 0,
++  "black_capped_vireo": 6,
++  "black_footed_albatross": 0,
++  "black_tern": 5,
++  "black_throated_blue_warbler": 6,
++  "black_throated_sparrow": 2,
++  "blue_grosbeak": 0,
++  "blue_headed_vireo": 6,
++  "blue_jay": 0,
++  "blue_winged_warbler": 7,
++  "boat_tailed_grackle": 0,
++  "bobolink": 0,
++  "bohemian_waxwing": 9,
++  "brandt_cormorant": 0,
++  "brewer_blackbird": 0,
++  "brewer_sparrow": 2,
++  "bronzed_cowbird": 0,
++  "brown_creeper": 0,
++  "brown_pelican": 0,
++  "brown_thrasher": 5,
++  "cactus_wren": 10,
++  "california_gull": 0,
++  "canada_warbler": 7,
++  "cape_glossy_starling": 4,
++  "cape_may_warbler": 7,
++  "cardinal": 0,
++  "carolina_wren": 10,
++  "caspian_tern": 5,
++  "cedar_waxwing": 9,
++  "cerulean_warbler": 7,
++  "chestnut_sided_warbler": 7,
++  "chipping_sparrow": 2,
++  "chuck_will_widow": 0,
++  "clark_nutcracker": 0,
++  "clay_colored_sparrow": 2,
++  "cliff_swallow": 4,
++  "common_raven": 1,
++  "common_tern": 5,
++  "common_yellowthroat": 10,
++  "crested_auklet": 0,
++  "dark_eyed_junco": 0,
++  "downy_woodpecker": 10,
++  "eared_grebe": 0,
++  "eastern_towhee": 0,
++  "elegant_tern": 5,
++  "european_goldfinch": 0,
++  "evening_grosbeak": 0,
++  "field_sparrow": 2,
++  "fish_crow": 0,
++  "florida_jay": 0,
++  "forsters_tern": 5,
++  "fox_sparrow": 2,
++  "frigatebird": 0,
++  "gadwall": 0,
++  "geococcyx": 1,
++  "glaucous_winged_gull": 0,
++  "golden_winged_warbler": 7,
++  "grasshopper_sparrow": 3,
++  "gray_catbird": 0,
++  "gray_crowned_rosy_finch": 0,
++  "gray_kingbird": 0,
++  "great_crested_flycatcher": 0,
++  "great_grey_shrike": 2,
++  "green_jay": 0,
++  "green_kingfisher": 0,
++  "green_tailed_towhee": 5,
++  "green_violetear": 0,
++  "groove_billed_ani": 0,
++  "harris_sparrow": 3,
++  "heermann_gull": 0,
++  "henslow_sparrow": 3,
++  "herring_gull": 0,
++  "hooded_merganser": 0,
++  "hooded_oriole": 0,
++  "hooded_warbler": 7,
++  "horned_grebe": 0,
++  "horned_lark": 0,
++  "horned_puffin": 1,
++  "house_sparrow": 2,
++  "house_wren": 10,
++  "indigo_bunting": 0,
++  "ivory_gull": 0,
++  "kentucky_warbler": 7,
++  "laysan_albatross": 0,
++  "lazuli_bunting": 0,
++  "le_conte_sparrow": 3,
++  "least_auklet": 0,
++  "least_flycatcher": 0,
++  "least_tern": 5,
++  "lincoln_sparrow": 3,
++  "loggerhead_shrike": 2,
++  "long_tailed_jaeger": 0,
++  "louisiana_waterthrush": 9,
++  "magnolia_warbler": 7,
++  "mallard": 0,
++  "mangrove_cuckoo": 0,
++  "marsh_wren": 10,
++  "mockingbird": 0,
++  "mourning_warbler": 7,
++  "myrtle_warbler": 8,
++  "nashville_warbler": 8,
++  "nelson_sharp_tailed_sparrow": 3,
++  "nighthawk": 0,
++  "northern_flicker": 0,
++  "northern_fulmar": 0,
++  "northern_waterthrush": 9,
++  "olive_sided_flycatcher": 0,
++  "orange_crowned_warbler": 8,
++  "orchard_oriole": 0,
++  "ovenbird": 0,
++  "pacific_loon": 0,
++  "painted_bunting": 0,
++  "palm_warbler": 8,
++  "parakeet_auklet": 0,
++  "pelagic_cormorant": 0,
++  "philadelphia_vireo": 6,
++  "pied_billed_grebe": 0,
++  "pied_kingfisher": 0,
++  "pigeon_guillemot": 0,
++  "pileated_woodpecker": 9,
++  "pine_grosbeak": 0,
++  "pine_warbler": 8,
++  "pomarine_jaeger": 0,
++  "prairie_warbler": 8,
++  "prothonotary_warbler": 8,
++  "purple_finch": 0,
++  "red_bellied_woodpecker": 9,
++  "red_breasted_merganser": 0,
++  "red_cockaded_woodpecker": 9,
++  "red_eyed_vireo": 6,
++  "red_faced_cormorant": 0,
++  "red_headed_woodpecker": 10,
++  "red_legged_kittiwake": 0,
++  "red_winged_blackbird": 0,
++  "rhinoceros_auklet": 0,
++  "ring_billed_gull": 0,
++  "ringed_kingfisher": 0,
++  "rock_wren": 10,
++  "rose_breasted_grosbeak": 0,
++  "ruby_throated_hummingbird": 0,
++  "rufous_hummingbird": 0,
++  "rusty_blackbird": 0,
++  "sage_thrasher": 5,
++  "savannah_sparrow": 3,
++  "sayornis": 1,
++  "scarlet_tanager": 4,
++  "scissor_tailed_flycatcher": 0,
++  "scott_oriole": 0,
++  "seaside_sparrow": 3,
++  "shiny_cowbird": 0,
++  "slaty_backed_gull": 0,
++  "song_sparrow": 3,
++  "sooty_albatross": 0,
++  "spotted_catbird": 0,
++  "summer_tanager": 4,
++  "swainson_warbler": 8,
++  "tennessee_warbler": 8,
++  "tree_sparrow": 3,
++  "tree_swallow": 4,
++  "tropical_kingbird": 0,
++  "vermilion_flycatcher": 0,
++  "vesper_sparrow": 4,
++  "warbling_vireo": 6,
++  "western_grebe": 0,
++  "western_gull": 0,
++  "western_meadowlark": 0,
++  "western_wood_pewee": 1,
++  "whip_poor_will": 1,
++  "white_breasted_kingfisher": 0,
++  "white_breasted_nuthatch": 0,
++  "white_crowned_sparrow": 4,
++  "white_eyed_vireo": 6,
++  "white_necked_raven": 1,
++  "white_pelican": 1,
++  "white_throated_sparrow": 4,
++  "wilson_warbler": 8,
++  "winter_wren": 10,
++  "worm_eating_warbler": 9,
++  "yellow_bellied_flycatcher": 0,
++  "yellow_billed_cuckoo": 0,
++  "yellow_breasted_chat": 0,
++  "yellow_headed_blackbird": 0,
++  "yellow_throated_vireo": 6,
++  "yellow_warbler": 9
++}--- /dev/null
++++ b/fcet_fscil_revised/code/tests/fixtures/eval_synthetic.json
+@@ -0,0 +1,256 @@
++{
++  "results": [
++    {
++      "image_path": "synthetic_sample_12.jpg",
++      "true_class_raw": "101.Class_A",
++      "final_topk": {
++        "top_k": [
++          {
++            "class_raw": "101.Class_A",
++            "mean_score": 0.8240000000000001,
++            "rank": 1
++          },
++          {
++            "class_raw": "902.Class_C",
++            "mean_score": 0.4,
++            "rank": 2
++          },
++          {
++            "class_raw": "203.Class_B",
++            "mean_score": 0.3,
++            "rank": 3
++          }
++        ]
++      },
++      "global_topk": {
++        "top_k": [
++          {
++            "class_raw": "101.Class_A",
++            "mean_score": 0.8240000000000001,
++            "rank": 1
++          },
++          {
++            "class_raw": "902.Class_C",
++            "mean_score": 0.4,
++            "rank": 2
++          },
++          {
++            "class_raw": "203.Class_B",
++            "mean_score": 0.3,
++            "rank": 3
++          }
++        ]
++      }
++    },
++    {
++      "image_path": "synthetic_sample_13.jpg",
++      "true_class_raw": "203.Class_B",
++      "final_topk": {
++        "top_k": [
++          {
++            "class_raw": "203.Class_B",
++            "mean_score": 0.8260000000000001,
++            "rank": 1
++          },
++          {
++            "class_raw": "902.Class_C",
++            "mean_score": 0.4,
++            "rank": 2
++          },
++          {
++            "class_raw": "101.Class_A",
++            "mean_score": 0.2,
++            "rank": 3
++          }
++        ]
++      },
++      "global_topk": {
++        "top_k": [
++          {
++            "class_raw": "203.Class_B",
++            "mean_score": 0.8260000000000001,
++            "rank": 1
++          },
++          {
++            "class_raw": "902.Class_C",
++            "mean_score": 0.4,
++            "rank": 2
++          },
++          {
++            "class_raw": "101.Class_A",
++            "mean_score": 0.2,
++            "rank": 3
++          }
++        ]
++      }
++    },
++    {
++      "image_path": "synthetic_sample_14.jpg",
++      "true_class_raw": "902.Class_C",
++      "final_topk": {
++        "top_k": [
++          {
++            "class_raw": "902.Class_C",
++            "mean_score": 0.8280000000000001,
++            "rank": 1
++          },
++          {
++            "class_raw": "203.Class_B",
++            "mean_score": 0.3,
++            "rank": 2
++          },
++          {
++            "class_raw": "101.Class_A",
++            "mean_score": 0.2,
++            "rank": 3
++          }
++        ]
++      },
++      "global_topk": {
++        "top_k": [
++          {
++            "class_raw": "902.Class_C",
++            "mean_score": 0.8280000000000001,
++            "rank": 1
++          },
++          {
++            "class_raw": "203.Class_B",
++            "mean_score": 0.3,
++            "rank": 2
++          },
++          {
++            "class_raw": "101.Class_A",
++            "mean_score": 0.2,
++            "rank": 3
++          }
++        ]
++      }
++    },
++    {
++      "image_path": "synthetic_sample_15.jpg",
++      "true_class_raw": "101.Class_A",
++      "final_topk": {
++        "top_k": [
++          {
++            "class_raw": "101.Class_A",
++            "mean_score": 0.8300000000000001,
++            "rank": 1
++          },
++          {
++            "class_raw": "902.Class_C",
++            "mean_score": 0.4,
++            "rank": 2
++          },
++          {
++            "class_raw": "203.Class_B",
++            "mean_score": 0.3,
++            "rank": 3
++          }
++        ]
++      },
++      "global_topk": {
++        "top_k": [
++          {
++            "class_raw": "101.Class_A",
++            "mean_score": 0.8300000000000001,
++            "rank": 1
++          },
++          {
++            "class_raw": "902.Class_C",
++            "mean_score": 0.4,
++            "rank": 2
++          },
++          {
++            "class_raw": "203.Class_B",
++            "mean_score": 0.3,
++            "rank": 3
++          }
++        ]
++      }
++    },
++    {
++      "image_path": "synthetic_sample_16.jpg",
++      "true_class_raw": "203.Class_B",
++      "final_topk": {
++        "top_k": [
++          {
++            "class_raw": "203.Class_B",
++            "mean_score": 0.8320000000000001,
++            "rank": 1
++          },
++          {
++            "class_raw": "902.Class_C",
++            "mean_score": 0.4,
++            "rank": 2
++          },
++          {
++            "class_raw": "101.Class_A",
++            "mean_score": 0.2,
++            "rank": 3
++          }
++        ]
++      },
++      "global_topk": {
++        "top_k": [
++          {
++            "class_raw": "203.Class_B",
++            "mean_score": 0.8320000000000001,
++            "rank": 1
++          },
++          {
++            "class_raw": "902.Class_C",
++            "mean_score": 0.4,
++            "rank": 2
++          },
++          {
++            "class_raw": "101.Class_A",
++            "mean_score": 0.2,
++            "rank": 3
++          }
++        ]
++      }
++    },
++    {
++      "image_path": "synthetic_sample_17.jpg",
++      "true_class_raw": "902.Class_C",
++      "final_topk": {
++        "top_k": [
++          {
++            "class_raw": "902.Class_C",
++            "mean_score": 0.8340000000000001,
++            "rank": 1
++          },
++          {
++            "class_raw": "203.Class_B",
++            "mean_score": 0.3,
++            "rank": 2
++          },
++          {
++            "class_raw": "101.Class_A",
++            "mean_score": 0.2,
++            "rank": 3
++          }
++        ]
++      },
++      "global_topk": {
++        "top_k": [
++          {
++            "class_raw": "902.Class_C",
++            "mean_score": 0.8340000000000001,
++            "rank": 1
++          },
++          {
++            "class_raw": "203.Class_B",
++            "mean_score": 0.3,
++            "rank": 2
++          },
++          {
++            "class_raw": "101.Class_A",
++            "mean_score": 0.2,
++            "rank": 3
++          }
++        ]
++      }
++    }
++  ]
++}--- /dev/null
++++ b/fcet_fscil_revised/code/tests/fixtures/train_synthetic.json
+@@ -0,0 +1,508 @@
++{
++  "results": [
++    {
++      "image_path": "synthetic_sample_0.jpg",
++      "true_class_raw": "101.Class_A",
++      "final_topk": {
++        "top_k": [
++          {
++            "class_raw": "101.Class_A",
++            "mean_score": 0.8,
++            "rank": 1
++          },
++          {
++            "class_raw": "902.Class_C",
++            "mean_score": 0.4,
++            "rank": 2
++          },
++          {
++            "class_raw": "203.Class_B",
++            "mean_score": 0.3,
++            "rank": 3
++          }
++        ]
++      },
++      "global_topk": {
++        "top_k": [
++          {
++            "class_raw": "101.Class_A",
++            "mean_score": 0.8,
++            "rank": 1
++          },
++          {
++            "class_raw": "902.Class_C",
++            "mean_score": 0.4,
++            "rank": 2
++          },
++          {
++            "class_raw": "203.Class_B",
++            "mean_score": 0.3,
++            "rank": 3
++          }
++        ]
++      }
++    },
++    {
++      "image_path": "synthetic_sample_1.jpg",
++      "true_class_raw": "203.Class_B",
++      "final_topk": {
++        "top_k": [
++          {
++            "class_raw": "203.Class_B",
++            "mean_score": 0.802,
++            "rank": 1
++          },
++          {
++            "class_raw": "902.Class_C",
++            "mean_score": 0.4,
++            "rank": 2
++          },
++          {
++            "class_raw": "101.Class_A",
++            "mean_score": 0.2,
++            "rank": 3
++          }
++        ]
++      },
++      "global_topk": {
++        "top_k": [
++          {
++            "class_raw": "203.Class_B",
++            "mean_score": 0.802,
++            "rank": 1
++          },
++          {
++            "class_raw": "902.Class_C",
++            "mean_score": 0.4,
++            "rank": 2
++          },
++          {
++            "class_raw": "101.Class_A",
++            "mean_score": 0.2,
++            "rank": 3
++          }
++        ]
++      }
++    },
++    {
++      "image_path": "synthetic_sample_2.jpg",
++      "true_class_raw": "902.Class_C",
++      "final_topk": {
++        "top_k": [
++          {
++            "class_raw": "902.Class_C",
++            "mean_score": 0.804,
++            "rank": 1
++          },
++          {
++            "class_raw": "203.Class_B",
++            "mean_score": 0.3,
++            "rank": 2
++          },
++          {
++            "class_raw": "101.Class_A",
++            "mean_score": 0.2,
++            "rank": 3
++          }
++        ]
++      },
++      "global_topk": {
++        "top_k": [
++          {
++            "class_raw": "902.Class_C",
++            "mean_score": 0.804,
++            "rank": 1
++          },
++          {
++            "class_raw": "203.Class_B",
++            "mean_score": 0.3,
++            "rank": 2
++          },
++          {
++            "class_raw": "101.Class_A",
++            "mean_score": 0.2,
++            "rank": 3
++          }
++        ]
++      }
++    },
++    {
++      "image_path": "synthetic_sample_3.jpg",
++      "true_class_raw": "101.Class_A",
++      "final_topk": {
++        "top_k": [
++          {
++            "class_raw": "101.Class_A",
++            "mean_score": 0.806,
++            "rank": 1
++          },
++          {
++            "class_raw": "902.Class_C",
++            "mean_score": 0.4,
++            "rank": 2
++          },
++          {
++            "class_raw": "203.Class_B",
++            "mean_score": 0.3,
++            "rank": 3
++          }
++        ]
++      },
++      "global_topk": {
++        "top_k": [
++          {
++            "class_raw": "101.Class_A",
++            "mean_score": 0.806,
++            "rank": 1
++          },
++          {
++            "class_raw": "902.Class_C",
++            "mean_score": 0.4,
++            "rank": 2
++          },
++          {
++            "class_raw": "203.Class_B",
++            "mean_score": 0.3,
++            "rank": 3
++          }
++        ]
++      }
++    },
++    {
++      "image_path": "synthetic_sample_4.jpg",
++      "true_class_raw": "203.Class_B",
++      "final_topk": {
++        "top_k": [
++          {
++            "class_raw": "203.Class_B",
++            "mean_score": 0.808,
++            "rank": 1
++          },
++          {
++            "class_raw": "902.Class_C",
++            "mean_score": 0.4,
++            "rank": 2
++          },
++          {
++            "class_raw": "101.Class_A",
++            "mean_score": 0.2,
++            "rank": 3
++          }
++        ]
++      },
++      "global_topk": {
++        "top_k": [
++          {
++            "class_raw": "203.Class_B",
++            "mean_score": 0.808,
++            "rank": 1
++          },
++          {
++            "class_raw": "902.Class_C",
++            "mean_score": 0.4,
++            "rank": 2
++          },
++          {
++            "class_raw": "101.Class_A",
++            "mean_score": 0.2,
++            "rank": 3
++          }
++        ]
++      }
++    },
++    {
++      "image_path": "synthetic_sample_5.jpg",
++      "true_class_raw": "902.Class_C",
++      "final_topk": {
++        "top_k": [
++          {
++            "class_raw": "902.Class_C",
++            "mean_score": 0.81,
++            "rank": 1
++          },
++          {
++            "class_raw": "203.Class_B",
++            "mean_score": 0.3,
++            "rank": 2
++          },
++          {
++            "class_raw": "101.Class_A",
++            "mean_score": 0.2,
++            "rank": 3
++          }
++        ]
++      },
++      "global_topk": {
++        "top_k": [
++          {
++            "class_raw": "902.Class_C",
++            "mean_score": 0.81,
++            "rank": 1
++          },
++          {
++            "class_raw": "203.Class_B",
++            "mean_score": 0.3,
++            "rank": 2
++          },
++          {
++            "class_raw": "101.Class_A",
++            "mean_score": 0.2,
++            "rank": 3
++          }
++        ]
++      }
++    },
++    {
++      "image_path": "synthetic_sample_6.jpg",
++      "true_class_raw": "101.Class_A",
++      "final_topk": {
++        "top_k": [
++          {
++            "class_raw": "101.Class_A",
++            "mean_score": 0.812,
++            "rank": 1
++          },
++          {
++            "class_raw": "902.Class_C",
++            "mean_score": 0.4,
++            "rank": 2
++          },
++          {
++            "class_raw": "203.Class_B",
++            "mean_score": 0.3,
++            "rank": 3
++          }
++        ]
++      },
++      "global_topk": {
++        "top_k": [
++          {
++            "class_raw": "101.Class_A",
++            "mean_score": 0.812,
++            "rank": 1
++          },
++          {
++            "class_raw": "902.Class_C",
++            "mean_score": 0.4,
++            "rank": 2
++          },
++          {
++            "class_raw": "203.Class_B",
++            "mean_score": 0.3,
++            "rank": 3
++          }
++        ]
++      }
++    },
++    {
++      "image_path": "synthetic_sample_7.jpg",
++      "true_class_raw": "203.Class_B",
++      "final_topk": {
++        "top_k": [
++          {
++            "class_raw": "203.Class_B",
++            "mean_score": 0.8140000000000001,
++            "rank": 1
++          },
++          {
++            "class_raw": "902.Class_C",
++            "mean_score": 0.4,
++            "rank": 2
++          },
++          {
++            "class_raw": "101.Class_A",
++            "mean_score": 0.2,
++            "rank": 3
++          }
++        ]
++      },
++      "global_topk": {
++        "top_k": [
++          {
++            "class_raw": "203.Class_B",
++            "mean_score": 0.8140000000000001,
++            "rank": 1
++          },
++          {
++            "class_raw": "902.Class_C",
++            "mean_score": 0.4,
++            "rank": 2
++          },
++          {
++            "class_raw": "101.Class_A",
++            "mean_score": 0.2,
++            "rank": 3
++          }
++        ]
++      }
++    },
++    {
++      "image_path": "synthetic_sample_8.jpg",
++      "true_class_raw": "902.Class_C",
++      "final_topk": {
++        "top_k": [
++          {
++            "class_raw": "902.Class_C",
++            "mean_score": 0.8160000000000001,
++            "rank": 1
++          },
++          {
++            "class_raw": "203.Class_B",
++            "mean_score": 0.3,
++            "rank": 2
++          },
++          {
++            "class_raw": "101.Class_A",
++            "mean_score": 0.2,
++            "rank": 3
++          }
++        ]
++      },
++      "global_topk": {
++        "top_k": [
++          {
++            "class_raw": "902.Class_C",
++            "mean_score": 0.8160000000000001,
++            "rank": 1
++          },
++          {
++            "class_raw": "203.Class_B",
++            "mean_score": 0.3,
++            "rank": 2
++          },
++          {
++            "class_raw": "101.Class_A",
++            "mean_score": 0.2,
++            "rank": 3
++          }
++        ]
++      }
++    },
++    {
++      "image_path": "synthetic_sample_9.jpg",
++      "true_class_raw": "101.Class_A",
++      "final_topk": {
++        "top_k": [
++          {
++            "class_raw": "101.Class_A",
++            "mean_score": 0.8180000000000001,
++            "rank": 1
++          },
++          {
++            "class_raw": "902.Class_C",
++            "mean_score": 0.4,
++            "rank": 2
++          },
++          {
++            "class_raw": "203.Class_B",
++            "mean_score": 0.3,
++            "rank": 3
++          }
++        ]
++      },
++      "global_topk": {
++        "top_k": [
++          {
++            "class_raw": "101.Class_A",
++            "mean_score": 0.8180000000000001,
++            "rank": 1
++          },
++          {
++            "class_raw": "902.Class_C",
++            "mean_score": 0.4,
++            "rank": 2
++          },
++          {
++            "class_raw": "203.Class_B",
++            "mean_score": 0.3,
++            "rank": 3
++          }
++        ]
++      }
++    },
++    {
++      "image_path": "synthetic_sample_10.jpg",
++      "true_class_raw": "203.Class_B",
++      "final_topk": {
++        "top_k": [
++          {
++            "class_raw": "203.Class_B",
++            "mean_score": 0.8200000000000001,
++            "rank": 1
++          },
++          {
++            "class_raw": "902.Class_C",
++            "mean_score": 0.4,
++            "rank": 2
++          },
++          {
++            "class_raw": "101.Class_A",
++            "mean_score": 0.2,
++            "rank": 3
++          }
++        ]
++      },
++      "global_topk": {
++        "top_k": [
++          {
++            "class_raw": "203.Class_B",
++            "mean_score": 0.8200000000000001,
++            "rank": 1
++          },
++          {
++            "class_raw": "902.Class_C",
++            "mean_score": 0.4,
++            "rank": 2
++          },
++          {
++            "class_raw": "101.Class_A",
++            "mean_score": 0.2,
++            "rank": 3
++          }
++        ]
++      }
++    },
++    {
++      "image_path": "synthetic_sample_11.jpg",
++      "true_class_raw": "902.Class_C",
++      "final_topk": {
++        "top_k": [
++          {
++            "class_raw": "902.Class_C",
++            "mean_score": 0.8220000000000001,
++            "rank": 1
++          },
++          {
++            "class_raw": "203.Class_B",
++            "mean_score": 0.3,
++            "rank": 2
++          },
++          {
++            "class_raw": "101.Class_A",
++            "mean_score": 0.2,
++            "rank": 3
++          }
++        ]
++      },
++      "global_topk": {
++        "top_k": [
++          {
++            "class_raw": "902.Class_C",
++            "mean_score": 0.8220000000000001,
++            "rank": 1
++          },
++          {
++            "class_raw": "203.Class_B",
++            "mean_score": 0.3,
++            "rank": 2
++          },
++          {
++            "class_raw": "101.Class_A",
++            "mean_score": 0.2,
++            "rank": 3
++          }
++        ]
++      }
++    }
++  ]
++}--- /dev/null
++++ b/fcet_fscil_revised/code/tests/make_synthetic_fixture.py
+@@ -0,0 +1,28 @@
++"""Create tiny synthetic JSON files for runner smoke tests only."""
++import json
++from pathlib import Path
++
++
++def make_item(index, label):
++    names = ["101.Class_A", "203.Class_B", "902.Class_C"]
++    scores = [0.2, 0.3, 0.4]
++    scores[label] = 0.8 + index * 0.002
++    ranked = sorted(range(3), key=lambda i: -scores[i])
++    rows = [{"class_raw": names[i], "mean_score": scores[i], "rank": rank}
++            for rank, i in enumerate(ranked, 1)]
++    return {"image_path": f"synthetic_sample_{index}.jpg", "true_class_raw": names[label],
++            "final_topk": {"top_k": rows}, "global_topk": {"top_k": rows}}
++
++
++def main():
++    folder = Path(__file__).resolve().parent / "fixtures"
++    folder.mkdir(exist_ok=True)
++    train = [make_item(i, i % 3) for i in range(12)]
++    evaluation = [make_item(i, i % 3) for i in range(12, 18)]
++    (folder / "train_synthetic.json").write_text(json.dumps({"results": train}, indent=2), encoding="utf-8")
++    (folder / "eval_synthetic.json").write_text(json.dumps({"results": evaluation}, indent=2), encoding="utf-8")
++    print(folder)
++
++
++if __name__ == "__main__":
++    main()
+--- /dev/null
++++ b/fcet_fscil_revised/code/tests/test_baseline_regression.py
+@@ -0,0 +1,43 @@
++"""Fixed real JSON regression against the untouched repository implementation."""
++import importlib.util
++import json
++import sys
++import unittest
++
++import numpy as np
++import torch
++
++from fcet_runner import BUNDLE
++from train import kan_fusion_ranker as revised
++
++
++class BaselineRegression(unittest.TestCase):
++    def test_legacy_candidate_and_prediction_match(self):
++        source = BUNDLE.parent / "train" / "kan_fusion_ranker.py"
++        fixture = BUNDLE.parent / "output_json" / "session" / "test" / "test_s9_10_3.json"
++        checkpoint = BUNDLE.parent / "weights" / "kan_fusion_ranker_real_s9_all.pth"
++        if not all(path.exists() for path in (source, fixture, checkpoint)):
++            self.skipTest("Historical JSON or checkpoint unavailable")
++        spec = importlib.util.spec_from_file_location("original_ranker", source)
++        original = importlib.util.module_from_spec(spec)
++        sys.modules[spec.name] = original
++        spec.loader.exec_module(original)
++        model, mean, std, cfg = revised._load_checkpoint(str(checkpoint), torch.device("cpu"))
++        model.eval()
++        payload = json.loads(fixture.read_text(encoding="utf-8"))
++        rows = original._extract_results(payload)[:3]
++        for item in rows:
++            before = original._build_group_sample(item, cfg["candidate_pool_k"])
++            after = revised._build_group_sample(item, cfg["candidate_pool_k"],
++                                                 force_include_true=True)
++            self.assertEqual(before.candidate_keys, after.candidate_keys)
++            self.assertEqual(before.y_idx, after.y_idx)
++            self.assertTrue(np.array_equal(before.X, after.X))
++            with torch.no_grad():
++                x1 = torch.from_numpy((before.X - mean) / std).float()
++                x2 = torch.from_numpy((after.X - mean) / std).float()
++                self.assertTrue(torch.equal(model(x1), model(x2)))
++
++
++if __name__ == "__main__":
++    unittest.main()
+--- /dev/null
++++ b/fcet_fscil_revised/code/tests/test_invariants.py
+@@ -0,0 +1,108 @@
++import importlib.util
++import json
++import tempfile
++import unittest
++from pathlib import Path
++
++import numpy as np
++import torch
++
++from backbone.loss import StructureAwareClipLoss
++from backbone.scorer_adapter import score_triplet
++from fcet_runner import BUNDLE, make_prediction, metrics
++from train.Ec_generate import select_random_paths
++from train.kan_fusion_ranker import _build_group_sample
++
++
++class InvariantTests(unittest.TestCase):
++    def test_candidate_does_not_use_truth(self):
++        item = {"image_path": "query_1.jpg", "true_class_raw": "902.Novel",
++                "final_topk": {"top_k": [
++                    {"class_raw": "101.Base", "mean_score": 0.8, "rank": 1},
++                    {"class_raw": "207.Other", "mean_score": 0.6, "rank": 2}]}}
++        strict = _build_group_sample(item, 2)
++        legacy = _build_group_sample(item, 2, force_include_true=True)
++        self.assertEqual(strict.y_idx, -1)
++        self.assertNotIn("novel", strict.candidate_keys)
++        self.assertIn("novel", legacy.candidate_keys)
++        output = make_prediction(item, strict, "none", None, None, None)
++        self.assertEqual(output["predicted_class_id"], "base")
++        self.assertFalse(output["true_class_in_candidates"])
++
++    def test_none_uses_raw_ec_argmax(self):
++        item = {"image_path": "query_2.jpg", "true_class_raw": "305.Novel",
++                "final_topk": {"top_k": [
++                    {"class_raw": "207.Other", "mean_score": 0.3, "rank": 2},
++                    {"class_raw": "305.Novel", "mean_score": 0.9, "rank": 1}]}}
++        group = _build_group_sample(item, 2)
++        self.assertEqual(make_prediction(item, group, "none", None, None, None)
++                         ["predicted_class_id"], "novel")
++
++    def test_metrics_counts_and_na(self):
++        rows = [{"session_id": 0, "true_class_id": "base", "correct": True,
++                 "true_class_in_candidates": True, "candidate_count": 2},
++                {"session_id": 0, "true_class_id": "base", "correct": False,
++                 "true_class_in_candidates": False, "candidate_count": 2},
++                {"session_id": 1, "true_class_id": "base", "correct": False,
++                 "true_class_in_candidates": True, "candidate_count": 2},
++                {"session_id": 1, "true_class_id": "novel", "correct": True,
++                 "true_class_in_candidates": True, "candidate_count": 2}]
++        sessions, matrix, summary = metrics(rows, {"base": 0, "novel": 1})
++        self.assertIsNone(sessions[0]["accuracy_novel_pct"])
++        self.assertEqual(sessions[0]["accuracy_all_pct"], 50)
++        self.assertEqual(sessions[1]["accuracy_base_pct"], 0)
++        self.assertEqual(sessions[1]["accuracy_novel_pct"], 100)
++        self.assertEqual(summary["PD_pp"], 0)
++        self.assertEqual(summary["base_decline_pp"], 50)
++        self.assertEqual(len(matrix), 3)
++
++    def test_cosine_scorer_needs_no_learned_weights(self):
++        q = torch.tensor([[1.0, 0.0], [1.0, 0.0]])
++        s = torch.tensor([[1.0, 0.0], [-1.0, 0.0]])
++        cosine = score_triplet(q, q, q, s, s, s, "cosine")
++        euclidean = score_triplet(q, q, q, s, s, s, "squared_euclidean")
++        self.assertTrue(torch.allclose(cosine, torch.tensor([1.0, 0.0])))
++        self.assertTrue(torch.isfinite(euclidean).all())
++        self.assertTrue(((euclidean >= 0) & (euclidean <= 1)).all())
++
++    def test_random_selection_cap_and_seed(self):
++        paths = [f"allowed_{i}.jpg" for i in range(10)]
++        first = select_random_paths(paths, 3, 42, 203)
++        self.assertEqual(first, select_random_paths(paths, 3, 42, 203))
++        self.assertEqual(len(first), 3)
++        self.assertEqual(len(set(first)), 3)
++        self.assertTrue(set(first).issubset(paths))
++
++    def test_loss_original_and_toggles(self):
++        source = BUNDLE.parent / "backbone" / "loss.py"
++        spec = importlib.util.spec_from_file_location("original_loss", source)
++        module = importlib.util.module_from_spec(spec)
++        spec.loader.exec_module(module)
++        with tempfile.TemporaryDirectory() as tmp:
++            root = Path(tmp) / "cifar100"
++            root.mkdir()
++            (root / "a_final.json").write_text(json.dumps([1] + [0] * 511), encoding="utf-8")
++            (root / "b_final.json").write_text(json.dumps([0, 1] + [0] * 510), encoding="utf-8")
++            kw = {"output_json_path": tmp, "dataset_name": "cifar100",
++                  "label_to_classname": ["a", "b"]}
++            old = module.StructureAwareClipLoss(**kw)
++            new = StructureAwareClipLoss(**kw)
++            score = torch.tensor([0.8, 0.2], requires_grad=True)
++            f1 = torch.tensor([[1.0, 0.0], [1.0, 0.0]])
++            f2 = torch.tensor([[0.9, 0.1], [0.0, 1.0]])
++            rank = torch.tensor([1.0, 2.0])
++            labels1 = torch.tensor([0, 0])
++            labels2 = torch.tensor([0, 1])
++            inputs = (score, f1, f2, rank, rank, labels1, labels2)
++            self.assertTrue(torch.allclose(old(*inputs), new(*inputs), atol=1e-7))
++            hard = StructureAwareClipLoss(**kw, target_mode="hard", use_margin=False)
++            hard_loss = hard(*inputs)
++            self.assertEqual(hard.last_terms["same_margin"], 0)
++            self.assertEqual(hard.last_terms["diff_margin"], 0)
++            self.assertTrue(torch.isfinite(hard_loss))
++            hard_loss.backward()
++            self.assertTrue(torch.isfinite(score.grad).all())
++
++
++if __name__ == "__main__":
++    unittest.main()
+--- a/train/Ec_generate.py
++++ b/fcet_fscil_revised/code/train/Ec_generate.py
+@@ -1,7 +1,6 @@
+ import argparse
+ import json
+ import os
+-import random
+ import sys # Phải import
+ from collections import defaultdict
+ 
+@@ -19,7 +18,7 @@
+ # Bây giờ mới import các module từ thư mục backbone
+ from backbone.feature_extract import HybridResNetBackbone
+ from backbone.relation_net import BilinearRelationNet
+-from backbone.calculate_score import cosine_triplet
++from backbone.scorer_adapter import score_triplet
+ 
+ 
+ class ScoreCombinerNet(torch.nn.Module):
+@@ -59,6 +58,13 @@
+         return image, label, path
+ 
+ 
++def select_random_paths(paths, cap, seed, class_id):
++    import random
++    if cap < 1 or len(paths) != len(set(paths)):
++        raise ValueError("Positive cap and unique paths required")
++    return random.Random(seed + int(class_id)).sample(paths, min(cap, len(paths)))
++
++
+ def parse_args():
+     parser = argparse.ArgumentParser(
+         description="Generate Ec set for each class by mean intra-class similarity."
+@@ -72,12 +78,14 @@
+     parser.add_argument(
+         "--backbone_pth",
+         type=str,
+-        help="Trained backbone checkpoint for fuzzy or cosine selection.",
++        default="",
++        help="Path to trained backbone .pth",
+     )
+     parser.add_argument(
+         "--relation_pth",
+         type=str,
+-        help="Trained relation checkpoint for fuzzy selection.",
++        default="",
++        help="Path to trained relation .pth",
+     )
+     parser.add_argument(
+         "--score_combiner_pth",
+@@ -94,14 +102,18 @@
+     parser.add_argument(
+         "--output_dir",
+         type=str,
+-        default="Ec_output",
++        default="../runs/ec_base_manual",
+         help="Directory to save per-class Ec files.",
+     )
+     parser.add_argument("--batch_size", type=int, default=64)
+-    parser.add_argument("--selection", choices=["fuzzy", "cosine", "random"], default="fuzzy")
+-    parser.add_argument("--base_class_limit", type=int, default=0,
+-                        help="Use only the first N class folders, ordered by class ID for CUB.")
+-    parser.add_argument("--seed", type=int, default=42, help="Seed for random selection.")
++    parser.add_argument("--selection", choices=["original", "random"], default="original")
++    parser.add_argument("--train_sample_manifest", type=str, default=None,
++                        help="JSON array of allowed base training image paths")
++    parser.add_argument("--allow_sampling_smoke", action="store_true",
++                        help="Use all ImageFolder images only for a labeled smoke test")
++    parser.add_argument("--scorer", choices=["learned_pairwise", "cosine", "squared_euclidean"],
++                        default="learned_pairwise")
++    parser.add_argument("--seed", type=int, default=42)
+     parser.add_argument("--num_workers", type=int, default=0)
+     parser.add_argument(
+         "--device",
+@@ -124,7 +136,7 @@
+     return os.path.join(root, "train")
+ 
+ 
+-def load_state_dict_flexible(model, ckpt_path, model_name, allow_partial=True):
++def load_state_dict_flexible(model, ckpt_path, model_name):
+     if not os.path.exists(ckpt_path):
+         raise FileNotFoundError(f"{model_name} checkpoint not found: {ckpt_path}")
+ 
+@@ -144,8 +156,6 @@
+     try:
+         model.load_state_dict(state, strict=True)
+     except RuntimeError:
+-        if not allow_partial:
+-            raise
+         model.load_state_dict(state, strict=False)
+ 
+ 
+@@ -184,6 +194,7 @@
+     relation,
+     score_combiner,
+     device,
++    scorer_type="learned_pairwise",
+ ):
+     class_feat = feat_all[class_indices].to(device)
+     class_global = global_all[class_indices].to(device)
+@@ -195,14 +206,11 @@
+         a_feat = class_feat[i].unsqueeze(0).expand(n, -1)
+         a_global = class_global[i].unsqueeze(0).expand(n, -1)
+         a_patch = class_patch[i].unsqueeze(0).expand(n, -1)
+-        left = (a_feat, a_global, a_patch)
+-        right = (class_feat, class_global, class_patch)
+-        if relation is None:
+-            final_scores = cosine_triplet(left, right)
+-        else:
+-            scores = [relation(a, b) for a, b in zip(left, right)]
+-            final_scores = (score_combiner(*scores) if score_combiner is not None
+-                            else torch.clamp(sum(scores) / 3.0, 0.0, 1.0))
++        def flatten(t):
++            return t.view(t.size(0), -1)
++        final_scores = score_triplet(flatten(a_feat), flatten(a_global), flatten(a_patch),
++                                     flatten(class_feat), flatten(class_global), flatten(class_patch),
++                                     scorer_type, relation, score_combiner)
+ 
+         if n > 1:
+             mask = torch.ones(n, dtype=torch.bool, device=device)
+@@ -231,12 +239,6 @@
+         raise RuntimeError("CUDA selected but not available.")
+     if args.ec_size <= 0:
+         raise ValueError("--ec_size must be > 0")
+-    if args.base_class_limit < 0:
+-        raise ValueError("--base_class_limit must be >= 0")
+-    if args.selection != "random" and not args.backbone_pth:
+-        raise ValueError("Fuzzy and cosine selection require --backbone_pth")
+-    if args.selection == "fuzzy" and not args.relation_pth:
+-        raise ValueError("Fuzzy selection requires --relation_pth")
+ 
+     device = torch.device(args.device)
+     images_dir = resolve_images_dir(args.root)
+@@ -252,50 +254,97 @@
+     )
+ 
+     dataset = ImageFolderWithPath(images_dir, transform=transform)
+-    if args.base_class_limit:
+-        if len(dataset.classes) < args.base_class_limit:
+-            raise ValueError("The train directory has fewer classes than --base_class_limit")
++    if args.train_sample_manifest:
++        with open(args.train_sample_manifest, "r", encoding="utf-8") as stream:
++            allowed_paths = json.load(stream)
++        if not isinstance(allowed_paths, list) or not allowed_paths:
++            raise ValueError("Train sample manifest must be a nonempty JSON array")
++        allowed = {os.path.normcase(os.path.abspath(path)) for path in allowed_paths}
++        if len(allowed) != len(allowed_paths):
++            raise ValueError("Duplicate image paths in train sample manifest")
+         dataset.samples = [(path, label) for path, label in dataset.samples
+-                           if label < args.base_class_limit]
++                           if os.path.normcase(os.path.abspath(path)) in allowed]
++        if len(dataset.samples) != len(allowed):
++            raise ValueError("Train manifest contains images absent from ImageFolder")
++    elif not args.allow_sampling_smoke:
++        raise ValueError("Provide --train_sample_manifest or --allow_sampling_smoke")
++    if os.path.isdir(args.output_dir) and any(name.lower().endswith('.json')
++                                              for name in os.listdir(args.output_dir)):
++        raise FileExistsError(f"Base EC output already contains JSON: {args.output_dir}")
++    if args.selection == "random":
++        by_class = defaultdict(list)
++        for path, label in dataset.samples:
++            by_class[label].append(path)
++        os.makedirs(args.output_dir, exist_ok=True)
++        merged = {}
++        for label, paths in by_class.items():
++            selected = select_random_paths(paths, args.ec_size, args.seed, label)
++            entries = [{"path": path, "rank": rank, "source": "base_random",
++                        "selection_method": "random", "seed": args.seed}
++                       for rank, path in enumerate(selected, 1)]
++            name = dataset.classes[label]
++            payload = {"class_name": name, "class_idx": int(label),
++                       "num_images_in_class": len(paths), "ec_size_requested": args.ec_size,
++                       "ec_size_actual": len(entries), "Ec": entries}
++            with open(os.path.join(args.output_dir, f"{name}_Ec.json"), "w", encoding="utf-8") as stream:
++                json.dump(payload, stream, ensure_ascii=False, indent=2)
++            merged[name] = entries
++        with open(os.path.join(args.output_dir, "Ec_all_classes.json"), "w", encoding="utf-8") as stream:
++            json.dump(merged, stream, ensure_ascii=False, indent=2)
++        print(f"Random base EC saved to {args.output_dir}")
++        return
++    if not args.backbone_pth or (args.scorer == "learned_pairwise" and not args.relation_pth):
++        raise ValueError("Selection requires backbone; learned scorer also requires relation checkpoint")
++    loader = DataLoader(
++        dataset,
++        batch_size=args.batch_size,
++        shuffle=False,
++        num_workers=args.num_workers,
++        pin_memory=(device.type == "cuda"),
++    )
++
++    backbone = HybridResNetBackbone(pretrained=False).to(device)
++    relation = BilinearRelationNet().to(device) if args.scorer == "learned_pairwise" else None
++    score_combiner = None
++
++    load_state_dict_flexible(backbone, args.backbone_pth, "Backbone")
++    if relation is not None:
++        load_state_dict_flexible(relation, args.relation_pth, "Relation")
++
++    if args.score_combiner_pth and relation is not None:
++        score_combiner = ScoreCombinerNet(hidden_dim=64).to(device)
++        load_state_dict_flexible(score_combiner, args.score_combiner_pth, "ScoreCombiner")
++        score_combiner.eval()
++
++    backbone.eval()
++    if relation is not None:
++        relation.eval()
++
++    feat_all, global_all, patch_all, labels_all, paths_all = extract_all_features(
++        backbone, loader, device
++    )
+ 
+     class_to_indices = defaultdict(list)
+-    paths_all = []
+-    for idx, (path, label) in enumerate(dataset.samples):
++    for idx, label in enumerate(labels_all.tolist()):
+         class_to_indices[label].append(idx)
+-        paths_all.append(path)
+-
+-    relation = score_combiner = None
+-    if args.selection != "random":
+-        loader = DataLoader(dataset, batch_size=args.batch_size, shuffle=False,
+-                            num_workers=args.num_workers, pin_memory=device.type == "cuda")
+-        fuzzy = args.selection == "fuzzy"
+-        backbone = HybridResNetBackbone(pretrained=fuzzy).to(device)
+-        load_state_dict_flexible(backbone, args.backbone_pth, "Backbone", allow_partial=fuzzy)
+-        if args.selection == "fuzzy":
+-            relation = BilinearRelationNet().to(device)
+-            load_state_dict_flexible(relation, args.relation_pth, "Relation")
+-            relation.eval()
+-            if args.score_combiner_pth:
+-                score_combiner = ScoreCombinerNet().to(device)
+-                load_state_dict_flexible(score_combiner, args.score_combiner_pth, "ScoreCombiner")
+-                score_combiner.eval()
+-        feat_all, global_all, patch_all, _, _ = extract_all_features(backbone.eval(), loader, device)
+ 
+     os.makedirs(args.output_dir, exist_ok=True)
+     merged_output = {}
+-    rng = random.Random(args.seed)
+ 
+     for class_idx, indices in class_to_indices.items():
+         class_name = dataset.classes[class_idx]
+-        cap = min(args.ec_size, len(indices))
+-        if args.selection == "random":
+-            ec_items = [{"path": paths_all[i], "rank": rank}
+-                        for rank, i in enumerate(rng.sample(indices, cap), 1)]
+-        else:
+-            ec_items = compute_class_rankings(
+-                indices, feat_all, global_all, patch_all, paths_all,
+-                relation, score_combiner, device,
+-            )[:cap]
++        ranked_items = compute_class_rankings(
++            indices,
++            feat_all,
++            global_all,
++            patch_all,
++            paths_all,
++            relation,
++            score_combiner,
++            device,
++            args.scorer,
++        )
++        ec_items = ranked_items[: min(args.ec_size, len(ranked_items))]
+         payload = {
+             "class_name": class_name,
+             "class_idx": int(class_idx),
+@@ -315,12 +364,6 @@
+     with open(merged_path, "w", encoding="utf-8") as f:
+         json.dump(merged_output, f, ensure_ascii=False, indent=2)
+ 
+-    config = {"selection": args.selection}
+-    if args.selection == "cosine":
+-        config["backbone"] = os.path.abspath(args.backbone_pth)
+-    with open(os.path.join(args.output_dir, "ec_config.json"), "w", encoding="utf-8") as f:
+-        json.dump(config, f)
+-
+     print(f"Done. Saved Ec files to: {args.output_dir}")
+     print(f"Merged file: {merged_path}")
+ 
+--- a/train/Ec_synthesizer.py
++++ b/fcet_fscil_revised/code/train/Ec_synthesizer.py
+@@ -23,6 +23,7 @@
+ import sys
+ import re
+ import random
++import hashlib
+ from dataclasses import dataclass
+ from pathlib import Path
+ from typing import Dict, List, Optional, Tuple
+@@ -34,6 +35,7 @@
+ sys.path.append(os.path.dirname(os.path.dirname(__file__)))
+ from backbone.feature_extract import HybridResNetBackbone
+ from backbone.relation_net import BilinearRelationNet
++from backbone.scorer_adapter import score_triplet
+ class ScoreCombinerNet(torch.nn.Module):
+     def __init__(self, hidden_dim=64):
+         super().__init__()
+@@ -164,7 +166,7 @@
+     def get_text_feat(self, text: str) -> torch.Tensor:
+         """FIX-1: preprocess trước khi encode."""
+         clean  = preprocess_for_clip(text)
+-        c_key  = normalize_name(text)
++        c_key = hashlib.sha256(f"{self.model_name}|{self.pretrained}|a photo of a {clean}".encode()).hexdigest()
+         c_path = os.path.join(self.cache_dir, f"text_{c_key}.pt") \
+             if self.cache_dir else None
+         if c_path and os.path.exists(c_path):
+@@ -182,8 +184,11 @@
+         return feat
+ 
+     def get_image_feat(self, image_path: str) -> torch.Tensor:
++        c_key = hashlib.sha256(
++            f"{self.model_name}|{self.pretrained}|{os.path.abspath(image_path)}".encode()
++        ).hexdigest()
+         c_path = os.path.join(
+-            self.cache_dir, normalize_name(Path(image_path).stem) + ".pt"
++            self.cache_dir, f"image_{c_key}.pt"
+         ) if self.cache_dir else None
+         if c_path and os.path.exists(c_path):
+             return torch.load(c_path, map_location=self.device, weights_only=True)
+@@ -215,10 +220,23 @@
+ 
+ class ECScorer:
+     def __init__(self, weights_dir: str, device: str = "cpu",
+-                 feat_cache_dir: Optional[str] = None):
++                 feat_cache_dir: Optional[str] = None,
++                 scorer_type: str = "learned_pairwise"):
+         self.device         = device
+         self.weights_dir    = weights_dir
+         self.feat_cache_dir = feat_cache_dir
++        self.scorer_type = scorer_type
++        digest = hashlib.sha256()
++        digest.update(scorer_type.encode())
++        digest.update(b"resize224_imagenet_normalize_v1")
++        for name in (["backbone_full.pth", "relation_full.pth", "score_combiner_full.pth"]
++                     if scorer_type == "learned_pairwise" else ["backbone_full.pth"]):
++            path = os.path.join(weights_dir, name)
++            if os.path.isfile(path):
++                with open(path, "rb") as stream:
++                    for block in iter(lambda: stream.read(1024 * 1024), b""):
++                        digest.update(block)
++        self.cache_namespace = digest.hexdigest()[:16]
+         self.backbone  = None
+         self.relation  = None
+         self.combiner  = None
+@@ -228,11 +246,15 @@
+         if self._loaded:
+             return
+         self.backbone = HybridResNetBackbone(pretrained=False).to(self.device)
+-        self.relation = BilinearRelationNet().to(self.device)
+-        self.combiner = ScoreCombinerNet().to(self.device)
+-        for name, attr in [("backbone_full.pth", "backbone"),
+-                            ("relation_full.pth", "relation"),
+-                            ("score_combiner_full.pth", "combiner")]:
++        self.relation = (BilinearRelationNet().to(self.device)
++                         if self.scorer_type == "learned_pairwise" else None)
++        self.combiner = (ScoreCombinerNet().to(self.device)
++                         if self.scorer_type == "learned_pairwise" else None)
++        checkpoints = [("backbone_full.pth", "backbone")]
++        if self.relation is not None:
++            checkpoints.extend([("relation_full.pth", "relation"),
++                                ("score_combiner_full.pth", "combiner")])
++        for name, attr in checkpoints:
+             getattr(self, attr).load_state_dict(torch.load(
+                 os.path.join(self.weights_dir, name),
+                 map_location=self.device, weights_only=False))
+@@ -243,8 +265,9 @@
+     def _feat_cache_path(self, img_path: str) -> Optional[str]:
+         if not self.feat_cache_dir:
+             return None
+-        return os.path.join(self.feat_cache_dir,
+-                            f"ec_{normalize_name(Path(img_path).stem)}.pt")
++        key = hashlib.sha256(os.path.abspath(img_path).encode()).hexdigest()[:20]
++        return os.path.join(self.feat_cache_dir, self.cache_namespace,
++                            f"ec_{key}.pt")
+ 
+     def extract_features(self, img_path: str
+                          ) -> Tuple[torch.Tensor, torch.Tensor, torch.Tensor]:
+@@ -290,10 +313,8 @@
+         q_f = q_feat.repeat(k, 1)
+         q_g = q_global.repeat(k, 1)
+         q_p = q_patch.repeat(k, 1)
+-        s1  = self.relation(q_f, s_feat)
+-        s2  = self.relation(q_g, s_global)
+-        s3  = self.relation(q_p, s_patch)
+-        out = self.combiner(s1, s2, s3)
++        out = score_triplet(q_f, q_g, q_p, s_feat, s_global, s_patch,
++                            self.scorer_type, self.relation, self.combiner)
+         return float(out.mean()), float(out.sum()), out
+ 
+ 
+@@ -338,7 +359,7 @@
+     class_key:   str
+     image_paths: List[str]
+     image_feats: torch.Tensor
+-    text_feat:   Optional[torch.Tensor]
++    text_feat:   torch.Tensor
+     ec_feat:     Optional[torch.Tensor] = None
+     ec_global:   Optional[torch.Tensor] = None
+     ec_patch:    Optional[torch.Tensor] = None
+@@ -347,7 +368,7 @@
+ def load_base_ec(
+     base_ec_dir: str,
+     base_classes: List[str],
+-    clip_extractor: Optional[CLIPExtractor],
++    clip_extractor: CLIPExtractor,
+     ec_scorer: Optional[ECScorer] = None,
+ ) -> Dict[str, BaseClassEC]:
+     """
+@@ -426,12 +447,8 @@
+         ec_feat = ec_global = ec_patch = None
+         if ec_scorer is not None:
+             ec_feat, ec_global, ec_patch = ec_scorer.extract_batch(img_paths)
+-
+-        if clip_extractor is None:
+-            img_feats, text_feat = ec_feat, None
+-        else:
+-            img_feats = clip_extractor.get_batch_image_feats(img_paths)
+-            text_feat = clip_extractor.get_text_feat(class_name_for_text)
++        img_feats = clip_extractor.get_batch_image_feats(img_paths)
++        text_feat = clip_extractor.get_text_feat(class_name_for_text)
+ 
+         ec_dict[cls_key] = BaseClassEC(
+             class_name=class_name_for_text,
+@@ -445,11 +462,11 @@
+     print(f"Loaded {len(ec_dict)} base classes EC")
+     return ec_dict
+ 
+-def find_related_classes(
++def find_related_full_clip(
+     novel_class_name: str,
+     few_shot_feats: torch.Tensor,
+     ec_dict: Dict[str, BaseClassEC],
+-    clip_extractor: Optional[CLIPExtractor],
++    clip_extractor: CLIPExtractor,
+     top_n: int = 10,
+     top_k_per_img: int = 20,
+     consensus_threshold: int = 3,
+@@ -462,22 +479,23 @@
+     N       = few_shot_feats.shape[0]
+     cls_keys = list(ec_dict.keys())
+ 
++    # Ensure everything on same device
++    text_feats = torch.cat([ec_dict[k].text_feat for k in cls_keys], dim=0).to(device)
+     mean_feats = torch.stack([ec_dict[k].image_feats.mean(0) for k in cls_keys], dim=0).to(device)
+     mean_feats = F.normalize(mean_feats, p=2, dim=1)
+ 
+-    scores = cosine_sim(few_shot_feats, mean_feats)
+-    if clip_extractor is not None:
+-        text_feats = torch.cat([ec_dict[k].text_feat for k in cls_keys], dim=0).to(device)
+-        novel_feat = clip_extractor.get_text_feat(novel_class_name).to(device)
+-        text_sim = cosine_sim(novel_feat, text_feats)
+-        scores = 0.4 * text_sim + 0.6 * scores
+-    _, topk = torch.topk(scores, k=min(top_k_per_img, len(cls_keys)), dim=1)
++    novel_feat = clip_extractor.get_text_feat(novel_class_name).to(device)
++    text_sim   = cosine_sim(novel_feat, text_feats).squeeze(0)     # (C,)
++    img_sim    = cosine_sim(few_shot_feats, mean_feats)            # (N, C)
++
++    fuzzy   = 0.4 * text_sim.unsqueeze(0) + 0.6 * img_sim          # (N, C)
++    _, topk = torch.topk(fuzzy, k=min(top_k_per_img, len(cls_keys)), dim=1)
+ 
+     votes = torch.zeros(len(cls_keys), device=device)
+     for i in range(N):
+         votes.scatter_add_(0, topk[i], torch.ones_like(topk[i], dtype=votes.dtype, device=device))
+ 
+-    total = scores.sum(dim=0)  # (C,)
++    total = fuzzy.sum(dim=0)  # (C,)
+ 
+     mask = votes >= consensus_threshold
+     if mask.sum() == 0:
+@@ -491,7 +509,7 @@
+     top_i = fi[order][:top_n].detach().cpu().tolist()   # <-- avoid cuda->list issue
+     result = [(cls_keys[i], float(total[i].item())) for i in top_i]
+ 
+-    print(f"Step 1+2: {len(result)} related (T={consensus_threshold})")
++    print(f"Step 1+2 (FULL): {len(result)} related (T={consensus_threshold})")
+     for k, s in result[:5]:
+         print(f"  {ec_dict[k].class_name:<30} score={s:.4f}")
+     return result
+@@ -889,7 +907,7 @@
+         ec_feat_cache_dir:      Optional[str]   = None,
+         clip_topk_map:          Optional[Dict[str, dict]] = None,
+         clip_topk_field:        str = "final_topk",
+-        no_clip:                bool = False,
++        scorer_type:           str = "learned_pairwise",
+     ):
+         self.top_n_classes           = top_n_classes
+         self.top_k_per_img           = top_k_per_img
+@@ -902,21 +920,15 @@
+         self.device                  = device
+         self.clip_topk_map           = clip_topk_map
+         self.clip_topk_field         = clip_topk_field
+-
+-        if no_clip and (clip_topk_map is not None or not ec_weights_dir
+-                        or not os.path.isdir(ec_weights_dir)):
+-            raise ValueError("No-CLIP construction requires EC weights and no CLIP top-k input")
+-        self.clip = None if no_clip else CLIPExtractor(clip_model, clip_pretrained, device, cache_dir)
++        self.clip = CLIPExtractor(clip_model, clip_pretrained, device, cache_dir)
+ 
+         self.ec_scorer: Optional[ECScorer] = None
+         if ec_weights_dir and os.path.isdir(ec_weights_dir):
+-            self.ec_scorer = ECScorer(ec_weights_dir, device, ec_feat_cache_dir)
++            self.ec_scorer = ECScorer(ec_weights_dir, device, ec_feat_cache_dir, scorer_type)
+             print(f"ECScorer ready: {ec_weights_dir}")
+         else:
+             print("ECScorer không có → fallback cosine CLIP")
+-
+-        self.ec_dict = load_base_ec(
+-            base_ec_dir, base_classes, self.clip, self.ec_scorer)
++        self.ec_dict = load_base_ec(base_ec_dir, base_classes, self.clip, self.ec_scorer)
+ 
+         print("Pre-segmenting base class EC...")
+         self.segments: Dict[str, List[Segment]] = {}
+@@ -954,9 +966,9 @@
+                 self.top_n_classes, self.top_k_per_img, self.consensus_threshold)
+ 
+         if not related:
+-            fsf = (few_shot_ec_feats[0] if self.clip is None
+-                   else self.clip.get_batch_image_feats(few_shot_paths).to(self.device))
+-            related = find_related_classes(
++            print("  → fallback FULL CLIP")
++            fsf = self.clip.get_batch_image_feats(few_shot_paths).to(self.device)
++            related = find_related_full_clip(
+                 novel_class_name, fsf, self.ec_dict, self.clip,
+                 self.top_n_classes, self.top_k_per_img, self.consensus_threshold)
+ 
+@@ -1002,7 +1014,8 @@
+         selected_paths, selected_scores, debug = select_exemplars(
+             seg_scores, self.ec_dict, self.ec_scorer, syn_backbone_cache,
+             max(1, self.consensus_threshold - 1),
+-            self.visual_dedup_thresh, self.max_exemplars)
++            self.visual_dedup_thresh,
++            min(self.max_exemplars, max(0, ec_size_requested - N)))
+ 
+         # ── Step 6: Build Ec ───────────────────────────────────
+         emphasis     = self.fewshot_emphasis_weight
+@@ -1030,6 +1043,10 @@
+                 "rank":            rank,
+                 "source":          "fewshot",
+                 "weight":          emphasis,
++                "owner_class_id": class_idx,
++                "source_class_id": class_idx,
++                "is_transferred": False,
++                "selection_method": "fewshot_support",
+             }
+             # FIX-3: score thực — few-shot[i] làm query, few-shot làm support
+             if self.ec_scorer is not None and fs_triplet is not None:
+@@ -1043,12 +1060,21 @@
+ 
+         # Synthesized entries
+         for p, s in zip(selected_paths, selected_scores):
++            source_key = next((key for key, ec in self.ec_dict.items()
++                               if p in ec.image_paths), None)
+             entry = {
+                 "path":            p,
+                 "mean_similarity": round(float(s), 6)*0.1,
+                 "rank":            rank,
+                 "source":          "synthesized",
+                 "weight":          1.0,
++                "owner_class_id": class_idx,
++                "source_class_id": source_key,
++                "is_transferred": True,
++                "selection_method": "segment_vote_dedup",
++                "retrieval_source": "clip_related_class",
++                "retrieval_score": next((float(value) for key, value in related
++                                          if key == source_key), None),
+             }
+             # FIX-3: score thực
+             if (self.ec_scorer is not None
+@@ -1070,8 +1096,6 @@
+             "ec_size_actual":      len(ec_list),
+             "num_fewshot":         N,
+             "num_synthesized":     len(selected_paths),
+-            "donor_cap":           self.max_exemplars,
+-            "construction_clip":   self.clip is not None,
+             "fewshot_emphasis_weight": emphasis,
+             "hybrid_lambda":       self.hybrid_lambda,
+             "related_base_classes": [
+@@ -1204,10 +1228,9 @@
+ 
+ 
+ def main(args):
+-    if args.no_clip and args.clip_topk_json:
+-        raise ValueError("--no_clip cannot be combined with --clip_topk_json")
+-    if args.n_shots <= 0 or args.max_exemplars < 0:
+-        raise ValueError("Require positive --n_shots and nonnegative --max_exemplars")
++    if os.path.isdir(args.output_dir) and any(name.lower().endswith('.json')
++                                              for name in os.listdir(args.output_dir)):
++        raise FileExistsError(f"Novel EC output already contains JSON: {args.output_dir}")
+     device = "cuda" if torch.cuda.is_available() and not args.cpu else "cpu"
+     print(f"Device: {device} | Session: {args.session}")
+ 
+@@ -1240,7 +1263,7 @@
+         ec_feat_cache_dir=args.ec_feat_cache_dir,
+         clip_topk_map=clip_topk_map,
+         clip_topk_field=args.clip_topk_field,
+-        no_clip=args.no_clip,
++        scorer_type=args.scorer,
+     )
+ 
+     session_classes = auto_detect_incremental_classes(
+@@ -1248,6 +1271,14 @@
+     if not session_classes:
+         raise RuntimeError(f"Không tìm thấy class nào cho session {args.session}")
+ 
++    support_manifest = None
++    if args.support_manifest:
++        support_manifest = load_json(args.support_manifest)
++        if not isinstance(support_manifest, dict):
++            raise ValueError("Support manifest must map class folder to image path list")
++    elif not args.allow_sampling_smoke:
++        raise ValueError("Provide --support_manifest for fixed support IDs, or --allow_sampling_smoke")
++
+     sampling_mode = args.fewshot_sampling
+     if sampling_mode == "auto":
+         sampling_mode = "first" if args.clip_topk_json else "random"
+@@ -1255,11 +1286,23 @@
+ 
+     all_results = {}
+     for cls_folder, cls_dir, cls_idx in session_classes:
+-        few_shot_paths = sample_fewshot_images(
+-            cls_dir, args.n_shots, seed=args.seed, sampling=sampling_mode
+-        )
+-        if len(few_shot_paths) != args.n_shots:
+-            raise ValueError(f"{cls_folder} needs {args.n_shots} support images")
++        if support_manifest is not None:
++            few_shot_paths = support_manifest.get(cls_folder)
++            if not isinstance(few_shot_paths, list) or len(few_shot_paths) != args.n_shots:
++                raise ValueError(f"Expected {args.n_shots} fixed support IDs for {cls_folder}")
++            class_root = os.path.normcase(os.path.abspath(cls_dir)) + os.sep
++            if len(set(few_shot_paths)) != len(few_shot_paths) or any(
++                not os.path.isfile(path) or
++                not os.path.normcase(os.path.abspath(path)).startswith(class_root)
++                    for path in few_shot_paths):
++                raise ValueError(f"Invalid or duplicate support path for {cls_folder}")
++        else:
++            few_shot_paths = sample_fewshot_images(
++                cls_dir, args.n_shots, seed=args.seed, sampling=sampling_mode
++            )
++        if not few_shot_paths:
++            print(f"  Bỏ qua {cls_folder}: không có ảnh")
++            continue
+         print(f"\n[{cls_folder}]  few-shot: {len(few_shot_paths)} ảnh")
+         for fp in few_shot_paths:
+             print(f"    {os.path.basename(fp)}")
+@@ -1268,7 +1311,7 @@
+             class_folder_name=cls_folder,
+             class_idx=cls_idx,
+             few_shot_paths=few_shot_paths,
+-            ec_size_requested=len(few_shot_paths) + args.max_exemplars,
++            ec_size_requested=args.max_exemplars,
+             output_dir=args.output_dir,
+         )
+         res["session"] = args.session
+@@ -1285,8 +1328,6 @@
+     save_json({
+         "session":       args.session,
+         "hybrid_lambda": args.hybrid_lambda,
+-        "construction_clip": not args.no_clip,
+-        "donor_cap": args.max_exemplars,
+         "n_classes":     len(all_results),
+         "classes":       list(all_results.keys()),
+         "results": {k: {
+@@ -1309,13 +1350,13 @@
+     )
+     p.add_argument("--base_ec_dir",       type=str, required=True)
+     p.add_argument("--inc_root_dir",      type=str, required=True)
+-    p.add_argument("--output_dir",        type=str, default="output_json/incremental_ec")
++    p.add_argument("--output_dir",        type=str, default="../runs/ec_novel_manual")
+     p.add_argument("--cache_dir",         type=str, default=None)
+     p.add_argument("--ec_weights_dir",    type=str, default=None)
+     p.add_argument("--ec_feat_cache_dir", type=str, default=None)
+     p.add_argument("--clip_topk_json",    type=str, default=None)
+-    p.add_argument("--no_clip", action="store_true",
+-                   help="Use backbone features instead of CLIP during novel EC construction.")
++    p.add_argument("--scorer", choices=["learned_pairwise", "cosine", "squared_euclidean"],
++                   default="learned_pairwise")
+     p.add_argument("--clip_topk_field",   type=str, default="final_topk",
+                    choices=["final_topk", "global_topk"])
+     p.add_argument("--clip_model",        type=str, default="ViT-B-32")
+@@ -1324,6 +1365,10 @@
+     p.add_argument("--n_base",            type=int, default=100)
+     p.add_argument("--n_per_session",     type=int, default=10)
+     p.add_argument("--n_shots",           type=int, default=10)
++    p.add_argument("--support_manifest", type=str, default=None,
++                   help="JSON mapping each session class folder to fixed train support image paths")
++    p.add_argument("--allow_sampling_smoke", action="store_true",
++                   help="Allow on-the-fly few-shot sampling for smoke tests only")
+     p.add_argument("--seed",              type=int, default=42)
+     p.add_argument("--fewshot_sampling",  type=str, default="auto",
+                    choices=["auto", "first", "random"],
+@@ -1335,8 +1380,7 @@
+     p.add_argument("--top_k_per_img",     type=int,   default=20)
+     p.add_argument("--consensus_t",       type=int,   default=3)
+     p.add_argument("--dedup_thresh",      type=float, default=0.90)
+-    p.add_argument("--max_exemplars", type=int, default=30,
+-                   help="Maximum number of transferred exemplars, excluding support.")
++    p.add_argument("--max_exemplars",     type=int,   default=30)
+     p.add_argument("--top_per_seg",       type=int,   default=5)
+     p.add_argument("--emphasis",          type=float, default=3.0)
+     p.add_argument("--hybrid_lambda",     type=float, default=0.6,
+--- a/train/kan_fusion_ranker.py
++++ b/fcet_fscil_revised/code/train/kan_fusion_ranker.py
+@@ -190,7 +190,8 @@
+     final_global_disagree: bool = False
+ 
+ 
+-def _build_group_sample(item: dict, candidate_pool_k: int) -> Optional[GroupSample]:
++def _build_group_sample(item: dict, candidate_pool_k: int,
++                        force_include_true: bool = False) -> Optional[GroupSample]:
+     ec_f, ec_g, clip_f, clip_g = _extract_all_sources(item)
+ 
+     if not ec_f and not ec_g and not clip_f and not clip_g:
+@@ -209,7 +210,7 @@
+     candidate_keys = _build_candidate_keys(
+         ec_f, ec_g, clip_f, clip_g,
+         candidate_pool_k=candidate_pool_k,
+-        force_include_key=true_key,
++        force_include_key=true_key if force_include_true else "",
+     )
+     if not candidate_keys:
+         return None
+@@ -310,7 +311,7 @@
+         )
+ 
+     X     = np.asarray(feats, dtype=np.float32)
+-    y_idx = candidate_keys.index(true_key)
++    y_idx = candidate_keys.index(true_key) if true_key in candidate_keys else -1
+ 
+     true_ecf_rank, _ = _find_rank_score(ec_f,   true_key)
+     true_ecg_rank, _ = _find_rank_score(ec_g,   true_key)
+@@ -610,8 +611,9 @@
+ # ─────────────────────────────────────────────
+ 
+ def predict_with_kan(model, item, X_mean, X_std, candidate_pool_k=20,
+-                     top_k_out=5, device=torch.device("cpu")):
+-    g = _build_group_sample(item, candidate_pool_k)
++                     top_k_out=5, device=torch.device("cpu"),
++                     force_include_true=False):
++    g = _build_group_sample(item, candidate_pool_k, force_include_true)
+     if g is None: return "", torch.empty(0), []
+     model.eval()
+     with torch.no_grad():
+@@ -626,13 +628,15 @@
+ 
+ 
+ def run_evaluation(model, data_list, X_mean, X_std, candidate_pool_k=20,
+-                   top_k_out=5, device=torch.device("cpu"), flip_log_limit=30):
++                   top_k_out=5, device=torch.device("cpu"), flip_log_limit=30,
++                   force_include_true=False):
+     correct, total, flips = 0, 0, 0
+     outputs = []
+     print(f"Evaluating on {len(data_list)} items ...")
+     for item in tqdm(data_list, desc="KAN eval"):
+         pred, probs, cands = predict_with_kan(model, item, X_mean, X_std,
+-                                               candidate_pool_k, top_k_out, device)
++                                               candidate_pool_k, top_k_out, device,
++                                               force_include_true)
+         if not cands: continue
+         true_raw  = item.get("true_class_raw") or item.get("true_class") or ""
+         is_correct = normalize_name(pred) == normalize_name(true_raw)
+@@ -691,7 +695,8 @@
+     print(f"Loaded {len(ec_results)} items")
+ 
+     groups = [g for item in ec_results
+-              if (g := _build_group_sample(item, args.candidate_pool_k)) is not None]
++              if (g := _build_group_sample(item, args.candidate_pool_k,
++                    args.legacy_force_true_candidate)) is not None]
+     print(f"Groups built: {len(groups)}")
+     if len(groups) < 5:
+         raise RuntimeError("Too few valid groups.")
+@@ -711,6 +716,16 @@
+         model, X_mean, X_std, cfg = _load_checkpoint(args.model_path, device)
+         train_info = {"loaded": cfg}
+     else:
++        if not args.eval_json:
++            raise ValueError("Training requires a separate --eval_json; never evaluate on train JSON")
++        eval_check = _extract_results(_load_json(args.eval_json))
++        train_ids = {item.get("image_path") for item in ec_results}
++        eval_ids = {item.get("image_path") for item in eval_check}
++        if os.path.abspath(args.eval_json) == os.path.abspath(args.ec_json) or train_ids & eval_ids:
++            raise ValueError("Training and evaluation samples overlap")
++        missing = sum(g.y_idx < 0 for g in groups)
++        print(f"Training samples without true candidate: {missing}/{len(groups)}; skipped")
++        groups = [g for g in groups if g.y_idx >= 0]
+         model, X_mean, X_std, train_info = train_kan_ranker(
+             groups, args.epochs, args.val_ratio, args.lr, args.weight_decay,
+             args.hidden_dim, args.grid_size, args.dropout, args.patience,
+@@ -727,8 +742,10 @@
+         _save_checkpoint(args.model_path, model, X_mean, X_std, cfg)
+         print(f"Saved: {args.model_path}")
+ 
+-    eval_out = run_evaluation(model, ec_results, X_mean, X_std,
+-                               args.candidate_pool_k, args.top_k_out, device, args.flip_log_limit)
++    eval_results = _extract_results(_load_json(args.eval_json)) if args.eval_json else ec_results
++    eval_out = run_evaluation(model, eval_results, X_mean, X_std,
++                               args.candidate_pool_k, args.top_k_out, device,
++                               args.flip_log_limit, args.legacy_force_true_candidate)
+ 
+     os.makedirs(os.path.dirname(args.output_json) or ".", exist_ok=True)
+     with open(args.output_json, "w", encoding="utf-8") as f:
+@@ -741,8 +758,10 @@
+     p = argparse.ArgumentParser()
+     p.add_argument("--ec_json",     type=str, required=True,
+                    help="EC JSON file (contains EC + CLIP scores for final & global)")
+-    p.add_argument("--model_path",  type=str, default="weights/kan_fusion_ranker.pth")
+-    p.add_argument("--output_json", type=str, default="output_json/kan_fusion_eval.json")
++    p.add_argument("--eval_json", type=str, default=None,
++                   help="Separate evaluation JSON; required when training")
++    p.add_argument("--model_path",  type=str, default="../runs/kan_manual/refiner.pth")
++    p.add_argument("--output_json", type=str, default="../runs/kan_manual/eval.json")
+     p.add_argument("--candidate_pool_k", type=int,   default=12)
+     p.add_argument("--top_k_out",        type=int,   default=5)
+     p.add_argument("--epochs",           type=int,   default=150)
+@@ -757,6 +776,8 @@
+     p.add_argument("--seed",             type=int,   default=42)
+     p.add_argument("--cpu",              action="store_true")
+     p.add_argument("--eval_only",        action="store_true")
++    p.add_argument("--legacy_force_true_candidate", action="store_true",
++                   help="Reproduce the original label-leaking candidate list for regression only")
+     p.add_argument("--loss_alpha",       type=float, default=0.15)
+     p.add_argument("--loss_beta",        type=float, default=0.15)
+     p.add_argument("--loss_gamma",       type=float, default=0.25)
+@@ -765,4 +786,4 @@
+     p.add_argument("--no_feature_encoder",  dest="use_feature_encoder", action="store_false")
+     p.add_argument("--lambda_aux",       type=float, default=0.1)
+     args = p.parse_args()
+-    main(args)+    main(args)
+--- a/train/main.py
++++ b/fcet_fscil_revised/code/train/main.py
+@@ -47,7 +47,8 @@
+ # --- DATASET IMPORT HOẶC FALLBACK ---
+ try:
+     from utils.data_loader import CUB200_First10, CUB200_Full
+-except ImportError:
++except ImportError as exc:
++    raise ImportError('Required utils.data_loader is unavailable; refusing dummy training data') from exc
+     print("Cảnh báo: Không tìm thấy utils.data_loader. Đang dùng Dummy Dataset để test luồng...")
+     from torch.utils.data import Dataset
+     class CUB200_First10(Dataset):
+@@ -171,8 +172,7 @@
+     parser.add_argument('--lr', type=float, default=1e-4, help='Learning rate')
+     
+     # Chọn số lượng classes
+-    parser.add_argument('--num_classes', type=int, default=200,
+-                        help='Số lớp train, dùng 100 để train trên CUB base classes.')
++    parser.add_argument('--num_classes', type=int, default=200, help='Số lượng classes: 10 hoặc 200 (default: 200)')
+     parser.add_argument('--test_10_classes', action='store_true', help='[DEPRECATED] Dùng --num_classes 10 thay vào đó')
+     
+     # Loss params
+@@ -180,15 +180,20 @@
+     parser.add_argument('--alpha_soft', type=float, default=0.2)
+     parser.add_argument('--beta', type=float, default=0.9)
+     parser.add_argument('--dataset', choices=['cifar100', 'cub200', 'imagenetr'], default='cifar100')
+-    parser.add_argument('--seed', type=int)
++    parser.add_argument('--train_sample_manifest', type=str, default=None,
++                        help='JSON array of permitted training image paths; required for protocol-safe training')
+     parser.add_argument('--target_mode', choices=['soft', 'hard'], default='soft')
+     parser.add_argument('--no_margin', action='store_true')
+-    parser.add_argument('--negative_margin', choices=['alpha', 'alpha_max'], default='alpha')
+-    parser.add_argument('--freeze_backbone', action='store_true')
++    parser.add_argument('--balance_mode', choices=['original', 'group_mean'], default='original')
++    parser.add_argument('--positive_weight', type=float, default=0.5)
++    parser.add_argument('--negative_weight', type=float, default=0.5)
++    parser.add_argument('--margin_weight', type=float, default=1.0)
++    parser.add_argument('--allow_dummy_clip', action='store_true',
++                        help='Legacy diagnostic only; synthetic embeddings invalidate benchmark runs')
+     
+     parser.add_argument('--p1_epochs', type=int, default=5, help='Phase 1 epochs (default: 20)')
+     parser.add_argument('--p2_epochs', type=int, default=20, help='Phase 2 epochs (default: 40)')
+-    parser.add_argument('--ckpt_dir', type=str, default='weights',
++    parser.add_argument('--ckpt_dir', type=str, default='../runs/scorer_manual',
+                     help='Folder để lưu checkpoint .pth')
+     # Max rank difference for normalization
+     parser.add_argument('--max_rank_diff', type=float, default=60.0, help='Max rank difference cho normalization (estimate: ~số ảnh/class)')
+@@ -197,10 +202,8 @@
+ 
+ def main():
+     args = get_args()
+-    if args.seed is not None:
+-        random.seed(args.seed)
+-        np.random.seed(args.seed)
+-        torch.manual_seed(args.seed)
++    if os.path.isdir(args.ckpt_dir) and os.listdir(args.ckpt_dir):
++        raise FileExistsError(f"Scorer output directory is not empty: {args.ckpt_dir}")
+     
+     # Handle deprecated --test_10_classes flag
+     if args.test_10_classes:
+@@ -218,6 +221,7 @@
+         except Exception:
+             pass
+     
++    #dataset_name = 'CUB200' # Tên dataset chuẩn
+     dataset_name = args.dataset
+     # 1. Data Setup
+     transform = transforms.Compose([
+@@ -239,16 +243,22 @@
+         else:
+             print(f"    Mode: Training tất cả {args.num_classes} classes")
+             train_set = CUB200_Full(args.root, train=True, transform=transform)
+-
+-        if dataset_name == 'cub200':
+-            if train_set.use_fake:
+-                raise FileNotFoundError(train_set.image_folder)
+-            if not 1 <= args.num_classes <= len(train_set.classes):
+-                raise ValueError("--num_classes exceeds the available CUB class range")
+-            train_set.samples = [(path, label) for path, label in train_set.samples
+-                                 if label < args.num_classes]
+-            train_set.img_paths, train_set.targets = map(list, zip(*train_set.samples))
+-            train_set.data = {'label': train_set.targets}
++        if not args.train_sample_manifest:
++            raise ValueError('Provide --train_sample_manifest to avoid using validation/test images as training data')
++        with open(args.train_sample_manifest, 'r', encoding='utf-8') as stream:
++            allowed_paths = json.load(stream)
++        if not isinstance(allowed_paths, list) or not allowed_paths:
++            raise ValueError('Train sample manifest must be a nonempty JSON array')
++        allowed = {os.path.normcase(os.path.abspath(path)) for path in allowed_paths}
++        if len(allowed) != len(allowed_paths):
++            raise ValueError('Duplicate train sample IDs in manifest')
++        train_set.samples = [(path, label) for path, label in train_set.samples
++                             if os.path.normcase(os.path.abspath(path)) in allowed]
++        if len(train_set.samples) != len(allowed):
++            raise ValueError('Manifest contains images absent from dataset')
++        train_set.img_paths = [path for path, _ in train_set.samples]
++        train_set.targets = [label for _, label in train_set.samples]
++        train_set.data = {'label': train_set.targets}
+         
+         # --- LẤY DANH SÁCH CLASS NAMES (Bắt buộc cho Loss mới) ---
+         if hasattr(train_set, 'classes'):
+@@ -267,16 +277,8 @@
+         
+         # Cố gắng extract class names từ files trong output_json nếu tồn tại
+         # (để match với tên file thực tế nếu khác với dataset.classes)
+-        extracted_class_names = (extract_class_names_from_files(args.output_json_path, dataset_name)
+-                                 if dataset_name != 'cub200' else None)
+-        if extracted_class_names:
+-            print(f" Found {len(extracted_class_names)} classes từ output_json folder")
+-            class_names = extracted_class_names  # Use extracted names
+-        else:
+-            # Fallback: normalize class names từ dataset (strip số, convert to lowercase)
+-            print(f"Normalizing class names (removing leading numbers, converting to lowercase)...")
+-            class_names = [normalize_class_name(cls) for cls in class_names]
+-            print(f"   Sample normalized names: {class_names[:3] if len(class_names) >= 3 else class_names}")
++        class_names = [normalize_class_name(cls) for cls in class_names]
++        print(f"Mapped class names: {class_names[:3]}")
+ 
+         # Lấy label list cho Sampler
+         if hasattr(train_set, 'data') and isinstance(train_set.data, dict):
+@@ -287,11 +289,9 @@
+             train_labels = [y for _, y, _ in train_set]
+             
+         print(f"Đã load {len(train_set)} ảnh training.")
+-        print(f"Số lượng class đang train: {len(set(train_labels))}")
++        print(f"Số lượng Class: {len(class_names)}")
+         
+     except Exception as e:
+-        if dataset_name == 'cub200':
+-            raise
+         print(f"Lỗi load data: {e}")
+         return
+ 
+@@ -330,8 +330,6 @@
+     for name, param in backbone.backbone.named_parameters():
+         if "layer4" in name: # Mở khóa layer cuối cùng của ResNet
+             param.requires_grad = True
+-    if args.freeze_backbone:
+-        backbone.requires_grad_(False)
+ 
+ # Cập nhật lại Optimizer (thêm linear_combiner vào)
+     trainable_params = [
+@@ -378,13 +376,8 @@
+     
+     # --- KHỞI TẠO LOSS và TẠO DUMMY CLIPS NẾU THIẾU ---
+     # Auto-generate dummy CLIP embeddings nếu files bị thiếu
+-    if dataset_name != 'cub200' and args.target_mode == 'soft':
++    if args.allow_dummy_clip:
+         gen_dummy_clip_structure(args.output_json_path, dataset_name, class_names)
+-    if dataset_name == 'cub200' and args.target_mode == 'soft':
+-        for label in sorted(set(train_labels)):
+-            embedding = os.path.join(args.output_json_path, 'CUB200', f"{class_names[label]}_final.json")
+-            if not os.path.isfile(embedding):
+-                raise FileNotFoundError(embedding)
+     loss_fn = StructureAwareClipLoss(
+         output_json_path=args.output_json_path, # Đường dẫn thư mục gốc
+         dataset_name=dataset_name,              # 'CUB200'
+@@ -396,7 +389,10 @@
+         device=device,
+         target_mode=args.target_mode,
+         use_margin=not args.no_margin,
+-        negative_margin=args.negative_margin,
++        balance_mode=args.balance_mode,
++        positive_weight=args.positive_weight,
++        negative_weight=args.negative_weight,
++        margin_weight=args.margin_weight,
+     )
+     # loss = loss_fn(scores, feat1, feat2, rank1, rank2, lbl1, lbl2
+     #optimizer = optim.Adam(list(backbone.parameters()) + list(relation.parameters()), lr=args.lr)
+@@ -429,17 +425,14 @@
+     total_start_time = time.time()
+ 
+     best_loss = float('inf')
++    loss_curve_rows = []
+     epochs_no_improve = 0
+     patience = args.patience
+     min_delta = args.min_delta
+     sim_matrix = load_hard_negatives_from_json(json_path, train_set)
+-    if dataset_name == 'cub200':
+-        seen_labels = set(train_labels)
+-        sim_matrix = {label: [other for other in related if other in seen_labels and other != label]
+-                      for label, related in sim_matrix.items()}
+     for epoch in range(args.epochs):
+         epoch_start = time.time()
+-        backbone.train(not args.freeze_backbone)
++        backbone.train()
+         relation.train()
+         score_combiner.train()  # ← Set score_combiner to training mode
+         '''
+@@ -550,6 +543,8 @@
+ 
+             # Call loss with rank inputs
+             loss = loss_fn(scores, feat1, feat2, rank1, rank2, lbl1, lbl2)
++            loss_curve_rows.append({'epoch': epoch + 1, 'step': batch_idx + 1,
++                                    **loss_fn.last_terms})
+             '''# --- ĐOẠN CHÈN THÊM ĐỂ SOI CA KHÓ ---
+             if loss.item() > 0.4:
+                 with torch.no_grad():
+@@ -609,9 +604,14 @@
+     # 5. Save Model
+     print("\n" + "="*50)
+     print(" lưu model weights...")
+-    os.makedirs('weights', exist_ok=True)
+     ckpt_dir = args.ckpt_dir
+     os.makedirs(ckpt_dir, exist_ok=True)
++    import csv
++    if loss_curve_rows:
++        with open(os.path.join(ckpt_dir, 'loss_training_curves.csv'), 'w', newline='', encoding='utf-8') as stream:
++            writer = csv.DictWriter(stream, fieldnames=list(loss_curve_rows[0]))
++            writer.writeheader()
++            writer.writerows(loss_curve_rows)
+ 
+     suffix = "_10class" if args.test_10_classes else "_full"
+     torch.save(backbone.state_dict(), os.path.join(ckpt_dir, f'backbone{suffix}.pth'))
+--- a/train/new_train.py
++++ b/fcet_fscil_revised/code/train/new_train.py
+@@ -111,7 +111,7 @@
+ 
+ def _extract_all_sources(item: dict) -> Tuple[List, List, List, List]:
+     """Trả về (ec_final, ec_global, clip_final, clip_global) từ 1 item"""
+-    final_sec  = item.get("final_topk") or {"top_k": item.get("top_k", [])}
++    final_sec  = item.get("final_topk",  {}) or {}
+     global_sec = item.get("global_topk", {}) or {}
+     return (
+         _extract_ec_topk_from_section(final_sec),
+@@ -142,7 +142,7 @@
+ 
+ def _build_candidate_keys(
+     ec_f_rows, ec_g_rows, clip_f_rows, clip_g_rows,
+-    candidate_pool_k: int,
++    candidate_pool_k: int, force_include_key: str = "",
+ ) -> List[str]:
+     buckets = {}
+ 
+@@ -156,10 +156,15 @@
+ 
+     _acc(ec_f_rows); _acc(ec_g_rows); _acc(clip_f_rows); _acc(clip_g_rows)
+ 
++    if force_include_key and force_include_key not in buckets:
++        buckets[force_include_key] = {"best_rank": 10**6, "best_score": -1e9, "class_raw": force_include_key}
++
+     sorted_keys = sorted(buckets, key=lambda k: (buckets[k]["best_rank"], -buckets[k]["best_score"], k))
+ 
+     if candidate_pool_k > 0:
+         sorted_keys = sorted_keys[:candidate_pool_k]
++        if force_include_key and force_include_key not in sorted_keys:
++            sorted_keys[-1] = force_include_key
+ 
+     return sorted_keys
+ 
+@@ -204,6 +209,7 @@
+     candidate_keys = _build_candidate_keys(
+         ec_f, ec_g, clip_f, clip_g,
+         candidate_pool_k=candidate_pool_k,
++        force_include_key=true_key,
+     )
+     if not candidate_keys:
+         return None
+@@ -304,7 +310,7 @@
+         )
+ 
+     X     = np.asarray(feats, dtype=np.float32)
+-    y_idx = candidate_keys.index(true_key) if true_key in candidate_keys else -1
++    y_idx = candidate_keys.index(true_key)
+ 
+     true_ecf_rank, _ = _find_rank_score(ec_f,   true_key)
+     true_ecg_rank, _ = _find_rank_score(ec_g,   true_key)
+@@ -519,10 +525,8 @@
+     elif model_type == "mlp":
+         return MLPRanker(in_dim, hidden_dim, dropout,
+                          use_feature_encoder, modality_embed_dim, attention_heads)
+-    elif model_type == "linear":
+-        return nn.Sequential(nn.Linear(in_dim, 1), nn.Flatten(start_dim=0))
+     else:
+-        raise ValueError(f"Unknown model_type: {model_type!r}")
++        raise ValueError(f"Unknown model_type: {model_type!r} (expected 'kan' or 'mlp')")
+ 
+ 
+ # ─────────────────────────────────────────────
+@@ -597,10 +601,8 @@
+                      loss_alpha=0.15, loss_beta=0.15, loss_gamma=0.25,
+                      loss_rank_power=1.0, use_feature_encoder=True, lambda_aux=0.1,
+                      model_type="kan"):
+-    groups = [g for g in groups if g.y_idx >= 0]
+-    use_feature_encoder = use_feature_encoder and model_type != "linear"
+     if len(groups) < 5:
+-        raise ValueError("Need at least five samples with the correct class among the candidates.")
++        raise ValueError("Need >= 5 samples.")
+ 
+     train_idx, val_idx = _split_train_val(len(groups), val_ratio, seed)
+     X_mean, X_std = _compute_norm_stats(groups, train_idx)
+@@ -706,8 +708,9 @@
+     for item in tqdm(data_list, desc="Eval"):
+         pred, probs, cands = predict_with_kan(model, item, X_mean, X_std,
+                                                candidate_pool_k, top_k_out, device)
++        if not cands: continue
+         true_raw  = item.get("true_class_raw") or item.get("true_class") or ""
+-        is_correct = bool(cands) and normalize_name(pred) == normalize_name(true_raw)
++        is_correct = normalize_name(pred) == normalize_name(true_raw)
+         if is_correct: correct += 1
+         total += 1
+ 
+@@ -767,8 +770,8 @@
+     groups = [g for item in ec_results
+               if (g := _build_group_sample(item, args.candidate_pool_k)) is not None]
+     print(f"Groups built: {len(groups)}")
+-    if not groups:
+-        raise RuntimeError("No valid candidate groups.")
++    if len(groups) < 5:
++        raise RuntimeError("Too few valid groups.")
+ 
+     # Debug check
+     g0 = groups[0]
+@@ -797,7 +800,7 @@
+                "candidate_pool_k": int(args.candidate_pool_k),
+                "loss_alpha": float(args.loss_alpha), "loss_beta": float(args.loss_beta),
+                "loss_gamma": float(args.loss_gamma), "loss_rank_power": float(args.loss_rank_power),
+-               "use_feature_encoder": args.use_feature_encoder and args.model_type != "linear",
++               "use_feature_encoder": bool(args.use_feature_encoder),
+                "lambda_aux": float(args.lambda_aux),
+                "model_type": args.model_type}
+         _save_checkpoint(args.model_path, model, X_mean, X_std, cfg)
+@@ -805,14 +808,11 @@
+ 
+     eval_out = run_evaluation(model, ec_results, X_mean, X_std,
+                                args.candidate_pool_k, args.top_k_out, device, args.flip_log_limit)
+-    covered = sum(g.y_idx >= 0 for g in groups)
+-    eval_out["candidate_recall"] = 100 * covered / len(ec_results)
+-    eval_out["accuracy_given_candidate"] = 100 * eval_out["correct"] / covered if covered else None
+ 
+     os.makedirs(os.path.dirname(args.output_json) or ".", exist_ok=True)
+     with open(args.output_json, "w", encoding="utf-8") as f:
+         json.dump({"ec_json": os.path.abspath(args.ec_json), "num_groups": len(groups),
+-                   "model_type": cfg.get("model_type", args.model_type),
++                   "model_type": args.model_type,
+                    "train_info": train_info, "evaluation": eval_out}, f, ensure_ascii=False, indent=2)
+     print(f"Saved eval: {args.output_json}")
+ 
+@@ -823,7 +823,8 @@
+                    help="EC JSON file (contains EC + CLIP scores for final & global)")
+     p.add_argument("--model_path",  type=str, default="weights/fusion_ranker.pth")
+     p.add_argument("--output_json", type=str, default="output_json/fusion_eval.json")
+-    p.add_argument("--model_type", type=str, default="kan", choices=["kan", "mlp", "linear"])
++    p.add_argument("--model_type",  type=str, default="kan", choices=["kan", "mlp"],
++                   help="Which ranker head to train/eval: 'kan' (spline-based) or 'mlp' (plain MLP).")
+     p.add_argument("--candidate_pool_k", type=int,   default=12)
+     p.add_argument("--top_k_out",        type=int,   default=5)
+     p.add_argument("--epochs",           type=int,   default=150)
+@@ -846,4 +847,4 @@
+     p.add_argument("--no_feature_encoder",  dest="use_feature_encoder", action="store_false")
+     p.add_argument("--lambda_aux",       type=float, default=0.1)
+     args = p.parse_args()
+-    main(args)
++    main(args)--- a/train/predict_all.py
++++ b/fcet_fscil_revised/code/train/predict_all.py
+@@ -18,8 +18,7 @@
+ 
+ from backbone.feature_extract import HybridResNetBackbone
+ from backbone.relation_net import BilinearRelationNet
+-from backbone.calculate_score import cosine_triplet
+-from train.Ec_generate import load_state_dict_flexible
++from backbone.scorer_adapter import score_triplet
+ 
+ 
+ SUPPORTED_IMAGE_EXTS = {".jpg", ".jpeg", ".png", ".bmp", ".webp"}
+@@ -45,6 +44,7 @@
+ 
+ 
+ device = torch.device("cuda" if torch.cuda.is_available() else "cpu")
++SCORER_TYPE = "learned_pairwise"
+ transform = transforms.Compose(
+     [
+         transforms.Resize((224, 224)),
+@@ -143,8 +143,6 @@
+     """
+     if not paths:
+         return []
+-    if num_segments == 0:
+-        return paths
+ 
+     segment_count = max(1, int(num_segments))
+     segment_count = min(segment_count, len(paths))
+@@ -169,28 +167,27 @@
+     return reps
+ 
+ 
+-def load_models(weights_dir, cosine_backbone=None):
++def load_models(weights_dir, scorer_type="learned_pairwise"):
++    print(f"Loading weights from: {weights_dir}")
+     backbone = HybridResNetBackbone(pretrained=False).to(device)
+-    if cosine_backbone is not None:
+-        load_state_dict_flexible(backbone, cosine_backbone, "Backbone", allow_partial=False)
+-        return backbone.eval(), None, None
+-    print(f"Loading weights from: {weights_dir}")
+-    relation = BilinearRelationNet().to(device)
+-    combiner = ScoreCombinerNet().to(device)
++    relation = BilinearRelationNet().to(device) if scorer_type == "learned_pairwise" else None
++    combiner = ScoreCombinerNet().to(device) if scorer_type == "learned_pairwise" else None
+ 
+     backbone.load_state_dict(
+         torch.load(os.path.join(weights_dir, "backbone_full.pth"), map_location=device)
+     )
+-    relation.load_state_dict(
+-        torch.load(os.path.join(weights_dir, "relation_full.pth"), map_location=device)
+-    )
+-    combiner.load_state_dict(
+-        torch.load(os.path.join(weights_dir, "score_combiner_full.pth"), map_location=device)
+-    )
++    if relation is not None:
++        relation.load_state_dict(
++            torch.load(os.path.join(weights_dir, "relation_full.pth"), map_location=device)
++        )
++        combiner.load_state_dict(
++            torch.load(os.path.join(weights_dir, "score_combiner_full.pth"), map_location=device)
++        )
+ 
+     backbone.eval()
+-    relation.eval()
+-    combiner.eval()
++    if relation is not None:
++        relation.eval()
++        combiner.eval()
+     return backbone, relation, combiner
+ 
+ 
+@@ -222,7 +219,7 @@
+     return class_exemplars
+ 
+ 
+-def _extract_paths_from_ec_items(ec_items, image_per_ec=0, strict=False):
++def _extract_paths_from_ec_items(ec_items, image_per_ec=0):
+     """
+     Read valid image paths from Ec items.
+     Supports dict item {'path': ..., 'rank': ...} or string path.
+@@ -239,13 +236,10 @@
+             p = str(item)
+         if p and os.path.exists(p):
+             paths.append(p)
+-        elif strict:
+-            raise FileNotFoundError(f"Selected EC image not found: {p}")
+     return _apply_image_per_ec_limit(paths, image_per_ec=image_per_ec)
+ 
+ 
+-def get_class_exemplars_from_ec_json(ec_json_dir, num_segments=5, image_per_ec=0,
+-                                    novel=False, strict=False):
++def get_class_exemplars_from_ec_json(ec_json_dir, num_segments=5, image_per_ec=0):
+     """
+     Load exemplars from Ec JSON, then pick representative images by segments.
+     Supports:
+@@ -255,12 +249,12 @@
+     class_exemplars = {}
+     merged_path = os.path.join(ec_json_dir, "Ec_all_classes.json")
+ 
+-    if not novel and os.path.isfile(merged_path):
++    if os.path.isfile(merged_path):
+         with open(merged_path, "r", encoding="utf-8") as f:
+             merged = json.load(f)
+ 
+         for class_name, ec_items in merged.items():
+-            paths = _extract_paths_from_ec_items(ec_items, image_per_ec, strict)
++            paths = _extract_paths_from_ec_items(ec_items, image_per_ec=image_per_ec)
+             class_exemplars[class_name] = _select_segment_representatives(paths, num_segments)
+         return class_exemplars
+ 
+@@ -272,27 +266,25 @@
+         class_name = payload.get("class_name") or os.path.basename(jf).replace(
+             "_Ec.json", ""
+         )
+-        if novel:
+-            class_name = payload.get("class_folder") or class_name
+-            if class_name in class_exemplars:
+-                raise ValueError(f"Duplicate novel EC class: {class_name}")
+         ec_items = payload.get("Ec", [])
+-        paths = _extract_paths_from_ec_items(ec_items, image_per_ec, strict)
++        paths = _extract_paths_from_ec_items(ec_items, image_per_ec=image_per_ec)
+         class_exemplars[class_name] = _select_segment_representatives(paths, num_segments)
+ 
+     return class_exemplars
+ 
+ 
+-def _load_exemplars(args, cosine=False):
++def _load_exemplars(args):
+     if args.ec_json_dir:
+         if not os.path.isdir(args.ec_json_dir):
+             print(f"Ec json dir not found: {args.ec_json_dir}")
+             return {}
+         exemplars = get_class_exemplars_from_ec_json(
+-            args.ec_json_dir, num_segments=0 if cosine else args.num_segments,
+-            image_per_ec=args.image_per_ec, strict=cosine
+-        )
+-        print(f"Using EC JSON from: {args.ec_json_dir}")
++            args.ec_json_dir, num_segments=args.num_segments, image_per_ec=args.image_per_ec
++        )
++        print(
++            f"Using Ec json from: {args.ec_json_dir} "
++            f"(image_per_ec={args.image_per_ec}, segment reps/class: up to {args.num_segments * 3})"
++        )
+     elif args.support_dir:
+         if not os.path.isdir(args.support_dir):
+             print(f"Support dir not found: {args.support_dir}")
+@@ -307,17 +299,6 @@
+     else:
+         print("Please provide --ec_json_dir (preferred) or --support_dir")
+         return {}
+-
+-    novel_dir = getattr(args, "novel_ec_dir", "")
+-    if novel_dir:
+-        novel = get_class_exemplars_from_ec_json(
+-            novel_dir, args.num_segments, args.image_per_ec, novel=True, strict=cosine)
+-        if not novel:
+-            raise ValueError(f"No novel EC JSON found in {novel_dir}")
+-        base_keys = {_canonical_class_key(name) for name in exemplars}
+-        if base_keys.intersection(_canonical_class_key(name) for name in novel):
+-            raise ValueError("Base and novel EC contain overlapping classes")
+-        exemplars.update(novel)
+ 
+     exemplars = _filter_classes(exemplars, args.ec_classes)
+     if args.ec_classes:
+@@ -328,7 +309,7 @@
+     return exemplars
+ 
+ 
+-def _build_support_cache(exemplars, backbone, strict=False):
++def _build_support_cache(exemplars, backbone):
+     support_cache = {}
+     print(f"Preparing support features for {len(exemplars)} classes...")
+ 
+@@ -338,12 +319,12 @@
+ 
+         support_imgs = []
+         for p in img_paths:
++            if not os.path.exists(p):
++                continue
+             try:
+-                with Image.open(p) as img:
+-                    support_imgs.append(transform(img.convert("RGB")))
++                img = transform(Image.open(p).convert("RGB"))
++                support_imgs.append(img)
+             except Exception as exc:
+-                if strict:
+-                    raise RuntimeError(f"Cannot read selected EC image: {p}") from exc
+                 print(f"[WARN] Skip support image {p}: {exc}")
+ 
+         if not support_imgs:
+@@ -364,9 +345,31 @@
+ 
+ 
+ def _score_query_features(q_feat, q_global, q_patch, support_cache, relation, combiner):
+-    return _score_query_features_subset(
+-        q_feat, q_global, q_patch, support_cache, relation, combiner, list(support_cache)
+-    )
++    results = []
++    all_scores_sum = 0.0
++    all_scores_count = 0
++
++    for class_name, cache_item in support_cache.items():
++        s_feat = cache_item["s_feat"]
++        s_global = cache_item["s_global"]
++        s_patch = cache_item["s_patch"]
++        k = cache_item["k"]
++
++        curr_q_feat = q_feat.repeat(k, 1)
++        curr_q_global = q_global.repeat(k, 1)
++        curr_q_patch = q_patch.repeat(k, 1)
++
++        final_scores = score_triplet(curr_q_feat, curr_q_global, curr_q_patch,
++                                     s_feat, s_global, s_patch, SCORER_TYPE, relation, combiner)
++        class_total_score = torch.sum(final_scores).item()
++        class_mean_score = torch.mean(final_scores).item()
++        results.append((class_name, class_mean_score, class_total_score, k))
++
++        all_scores_sum += class_total_score
++        all_scores_count += k
++
++    results.sort(key=lambda x: x[1], reverse=True)
++    return results, all_scores_sum, all_scores_count
+ 
+ 
+ def _score_query_features_subset(
+@@ -396,12 +399,8 @@
+         curr_q_global = q_global.repeat(k, 1)
+         curr_q_patch = q_patch.repeat(k, 1)
+ 
+-        query = (curr_q_feat, curr_q_global, curr_q_patch)
+-        support = (s_feat, s_global, s_patch)
+-        if relation is None:
+-            final_scores = cosine_triplet(query, support)
+-        else:
+-            final_scores = combiner(*(relation(q, s) for q, s in zip(query, support)))
++        final_scores = score_triplet(curr_q_feat, curr_q_global, curr_q_patch,
++                                     s_feat, s_global, s_patch, SCORER_TYPE, relation, combiner)
+         class_total_score = torch.sum(final_scores).item()
+         class_mean_score = torch.mean(final_scores).item()
+         results.append((class_name, class_mean_score, class_total_score, k))
+@@ -739,8 +738,6 @@
+         "weights_dir": os.path.abspath(args.weights),
+         "ec_json_dir": args.ec_json_dir or None,
+         "support_dir": args.support_dir or None,
+-        "novel_ec_dir": getattr(args, "novel_ec_dir", "") or None,
+-        "matching_scorer": "cosine" if relation is None else "fuzzy",
+         "clip_topk_json": os.path.abspath(args.clip_topk_json) if args.clip_topk_json else None,
+         "image_per_ec": args.image_per_ec,
+         "ec_class_limit": args.ec_class_limit,
+@@ -764,6 +761,8 @@
+         output_payload["top1_accuracy_global"] = top1_accuracy_global
+ 
+     output_path = args.output_json
++    if os.path.exists(output_path):
++        raise FileExistsError(f"Prediction output already exists: {output_path}")
+     os.makedirs(os.path.dirname(output_path) or ".", exist_ok=True)
+     with open(output_path, "w", encoding="utf-8") as f:
+         json.dump(output_payload, f, ensure_ascii=False, indent=2)
+@@ -783,6 +782,8 @@
+ 
+ 
+ def predict(args):
++    global SCORER_TYPE
++    SCORER_TYPE = args.scorer
+     if args.k_shot is not None:
+         if args.image_per_ec == 0:
+             args.image_per_ec = args.k_shot
+@@ -793,25 +794,25 @@
+         else:
+             print("[INFO] --k_shot is deprecated and ignored because --image_per_ec is set.")
+ 
+-    cosine_backbone = None
+-    if args.ec_json_dir:
+-        config_path = os.path.join(args.ec_json_dir, "ec_config.json")
+-        if os.path.isfile(config_path):
+-            with open(config_path, encoding="utf-8") as stream:
+-                config = json.load(stream)
+-            if config.get("selection") == "cosine":
+-                cosine_backbone = config["backbone"]
+-                if args.image_per_ec:
+-                    raise ValueError("Cosine matching uses the full selected base EC; omit --image_per_ec")
+-                print(f"Cosine matching with the selected base EC and backbone {cosine_backbone}")
+-
+-    exemplars = _load_exemplars(args, cosine=cosine_backbone is not None)
++    backbone, relation, combiner = load_models(args.weights, args.scorer)
++
++    exemplars = _load_exemplars(args)
+     if not exemplars:
+         print("No class exemplars loaded.")
+         return
+-
+-    backbone, relation, combiner = load_models(args.weights, cosine_backbone)
+-    support_cache = _build_support_cache(exemplars, backbone, strict=cosine_backbone is not None)
++    if args.test_dir:
++        query_root = os.path.normcase(os.path.abspath(args.test_dir))
++        for class_name, paths in exemplars.items():
++            for path in paths:
++                try:
++                    inside_query = (os.path.commonpath([query_root,
++                        os.path.normcase(os.path.abspath(path))]) == query_root)
++                except ValueError:
++                    inside_query = False
++                if inside_query:
++                    raise ValueError(f"Test query image used as exemplar: {class_name}: {path}")
++
++    support_cache = _build_support_cache(exemplars, backbone)
+     if not support_cache:
+         print("No valid support features were prepared.")
+         return
+@@ -854,7 +855,7 @@
+     parser.add_argument(
+         "--output_json",
+         type=str,
+-        default="output_json/test_predictions_top1.json",
++        default="../runs/prediction_manual.json",
+         help="Output json path for --test_dir mode",
+     )
+     parser.add_argument(
+@@ -870,13 +871,13 @@
+         help="Fallback directory containing class folders",
+     )
+     parser.add_argument("--weights", type=str, default="weights", help="Directory containing .pth")
+-    parser.add_argument("--novel_ec_dir", default="",
+-                        help="Directory containing cumulative per-class novel EC JSON files.")
++    parser.add_argument("--scorer", choices=["learned_pairwise", "cosine", "squared_euclidean"],
++                        default="learned_pairwise")
+     parser.add_argument(
+         "--num_segments",
+         type=int,
+         default=5,
+-        help="Ordered segments per class, or 0 to use every stored exemplar.",
++        help="Number of ordered segments per class; each segment uses head/middle/tail reps",
+     )
+     parser.add_argument(
+         "--image_per_ec",
+@@ -938,8 +939,8 @@
+         parser.error("Please provide one of --test_image or --test_dir")
+     if args.test_image and args.test_dir:
+         parser.error("Please provide only one of --test_image or --test_dir")
+-    if args.num_segments < 0:
+-        parser.error("--num_segments must be >= 0")
++    if args.num_segments <= 0:
++        parser.error("--num_segments must be > 0")
+     if args.image_per_ec < 0:
+         parser.error("--image_per_ec must be >= 0")
+     if args.ec_class_limit < 0:
+--- a/utils/data_loader.py
++++ b/fcet_fscil_revised/code/utils/data_loader.py
+@@ -12,8 +12,7 @@
+         
+         # --- FIX 1: Xử lý đường dẫn thông minh ---
+         # Nếu đường dẫn nhập vào đã kết thúc bằng 'images', thì không cộng thêm nữa
+-        folder = os.path.basename(os.path.normpath(root))
+-        if folder == 'train' or folder.endswith('images'):
++        if root.replace('\\', '/').endswith('images'):
+             self.image_folder = root
+         else:
+             self.image_folder = os.path.join(root, 'images')
+@@ -44,17 +43,7 @@
+             print(f"📊 Đã load: {len(self.samples)} ảnh (10 Class đầu).")
+             
+         else:
+-            # Chế độ Fake Data (Fallback)
+-            self.use_fake = True
+-            print(f"⚠️ Không tìm thấy '{self.image_folder}'. Đang dùng DỮ LIỆU GIẢ.")
+-            
+-            # Tạo 200 ảnh giả, label 0-9
+-            self.num_fake = 200
+-            fake_labels = torch.randint(0, 10, (self.num_fake,)).tolist()
+-            
+-            # Gán trực tiếp
+-            self.data = {'label': fake_labels}
+-            self.classes = [f"class_{i}" for i in range(10)]
++            raise FileNotFoundError(f"Training images not found: {self.image_folder}")
+ 
+     def __len__(self):
+         if self.use_fake:
+@@ -75,9 +64,8 @@
+             
+             try:
+                 img = Image.open(path).convert('RGB')
+-            except:
+-                # Fallback nếu ảnh lỗi
+-                img = Image.new('RGB', (224, 224))
++            except Exception as exc:
++                raise OSError(f"Cannot read training image: {path}") from exc
+             
+             if self.transform:
+                 img = self.transform(img)
+@@ -93,8 +81,7 @@
+         self.train = train
+         
+         # --- Xử lý đường dẫn thông minh ---
+-        folder = os.path.basename(os.path.normpath(root))
+-        if folder == 'train' or folder.endswith('images'):
++        if root.replace('\\', '/').endswith('images'):
+             self.image_folder = root
+         else:
+             self.image_folder = os.path.join(root, 'images')
+@@ -124,16 +111,7 @@
+             print(f"📊 Đã load: {len(self.samples)} ảnh ({len(self.classes)} Classes).")
+             
+         else:
+-            # Chế độ Fake Data (Fallback)
+-            self.use_fake = True
+-            print(f"⚠️ Không tìm thấy '{self.image_folder}'. Đang dùng DỮ LIỆU GIẢ (200 Classes).")
+-            
+-            # Tạo 2000 ảnh giả, label 0-199
+-            self.num_fake = 2000
+-            fake_labels = torch.randint(0, 200, (self.num_fake,)).tolist()
+-            
+-            self.data = {'label': fake_labels}
+-            self.classes = [f"class_{i}" for i in range(200)]
++            raise FileNotFoundError(f"Training images not found: {self.image_folder}")
+ 
+     def __len__(self):
+         if self.use_fake:
+@@ -153,9 +131,8 @@
+             
+             try:
+                 img = Image.open(path).convert('RGB')
+-            except:
+-                # Fallback nếu ảnh lỗi
+-                img = Image.new('RGB', (224, 224))
++            except Exception as exc:
++                raise OSError(f"Cannot read training image: {path}") from exc
+             
+             if self.transform:
+                 img = self.transform(img)
+--- /dev/null
++++ b/fcet_fscil_revised/code/verify_bundle.py
+@@ -0,0 +1,40 @@
++"""Verify source/revised hashes and that FCET modules import from the bundle."""
++import csv
++import hashlib
++from pathlib import Path
++
++import backbone.feature_extract
++import backbone.loss
++import train.kan_fusion_ranker
++
++
++CODE = Path(__file__).resolve().parent
++BUNDLE = CODE.parent
++REPO = BUNDLE.parent
++
++
++def sha(path):
++    return hashlib.sha256(path.read_bytes()).hexdigest()
++
++
++def main():
++    with (BUNDLE / "changes_manifest.csv").open(newline="", encoding="utf-8") as stream:
++        rows = list(csv.DictReader(stream))
++    for row in rows:
++        revised = CODE / row["revised_relative_path"]
++        if not revised.is_file() or sha(revised) != row["revised_sha256"]:
++            raise ValueError(f"Revised file changed since manifest: {revised}")
++        if row["source_relative_path"]:
++            source = REPO / row["source_relative_path"]
++            if not source.is_file() or sha(source) != row["source_sha256"]:
++                raise ValueError(f"Original source changed since manifest: {source}")
++        elif row["action"] != "added":
++            raise ValueError(f"Missing source path for non-added file: {revised}")
++    for module in (backbone.feature_extract, backbone.loss, train.kan_fusion_ranker):
++        if not Path(module.__file__).resolve().is_relative_to(CODE):
++            raise ValueError(f"Module imported outside bundle: {module.__file__}")
++    print(f"Verified {len(rows)} file hashes and 3 bundle module paths")
++
++
++if __name__ == "__main__":
++    main()

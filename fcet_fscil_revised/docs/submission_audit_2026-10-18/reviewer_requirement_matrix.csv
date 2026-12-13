@@ -1,0 +1,47 @@
+﻿reviewer_item,origin,work_type,task_ids,required_action,paper_evidence,current_status
+R1.1,original reviewer English text,experiment_and_edit,T04,Full vs no transfer; CLIP-off construction; repair Table 4,E00/E08/E09 predictions and corrected Table 4,submission_evidence_missing_or_blocked
+R1.2,original reviewer English text,experiment,T01,KAN vs none and MLP with identical candidate inputs,refiner comparison and candidate hashes,submission_evidence_missing_or_blocked
+R1.3,original reviewer English text,analysis_and_edit,T07,Distinguish absolute accuracy from retention,A0 AT Aavg PD base/novel trajectories,submission_evidence_missing_or_blocked
+R1.4,original reviewer English text,documentation,T09,Specify scorer architecture targets sampling and hyperparameters,Method and implementation appendix,submission_evidence_missing_or_blocked
+R1.5,original reviewer English text,experiment,T05,Memory size and transferred exemplar sensitivity,accuracy memory latency curves,submission_evidence_missing_or_blocked
+R2.1,original reviewer English text,provenance_and_edit,T08,Clarify reported vs reproduced methods and their settings,baseline provenance table,submission_evidence_missing_or_blocked
+R2.2,original reviewer English text,analysis,T06,Measure failure when base and novel semantics are weakly related,paired per-class effects relevance and gallery,submission_evidence_missing_or_blocked
+R2.3,original reviewer English text,manuscript,T09,Expand abstract with verified method and results,revised abstract,requires_final_manuscript_check_or_edit
+R2.4,original reviewer English text,manuscript,T09,Explain Figures 1 and 2 in captions,captions with stages and transfer path,requires_final_manuscript_check_or_edit
+R2.5,original reviewer English text,literature_review,"T08,T09",Assess proposed adaptation literature for actual relevance,related work and future-work discussion,relevance_and_sources_not_yet_verified
+R2.6,original reviewer English text,manuscript,T09,Proofread manuscript,clean final manuscript,requires_final_manuscript_check_or_edit
+R3.1,original reviewer English text,experiment_and_documentation,"T03,T05",Map alpha alpha_max beta gamma to code then analyze sensitivity,exact equations valid grids and score distributions,submission_evidence_missing_or_blocked
+R3.2,original reviewer English text,experiment,T05,Analyze M_c K_rel and K_cls,one-at-a-time curves and realized budgets,submission_evidence_missing_or_blocked
+R3.3,original reviewer English text,literature_review,T08,Audit 2024/2025 methods already in tables and update relevant coverage,sources and corrected baseline table,2024_and_2025_methods_present_verify_coverage_and_sources
+R3.4,original reviewer English text,experiment,T03,Separate soft target from margin contribution,E00 E05 E06 and optionally E07,submission_evidence_missing_or_blocked
+R3.5,original reviewer English text,analysis_and_optional_robustness,T06,Weak semantics and noisy supports failure cases,paired effects and declared support-corruption test if claimed,submission_evidence_missing_or_blocked
+R3.6,original reviewer English text,literature_review,"T08,T09",Verify suggested image-processing references and justify relevance,related-work assessment; no new task benchmark implied,relevance_and_sources_not_yet_verified
+R3.7,original reviewer English text,analysis_and_experiment,T03,Explain group reduction pair imbalance and weights,pair sampling logs loss decomposition and optional balance ablation,submission_evidence_missing_or_blocked
+R3.8,original reviewer English text,analysis_and_edit,"T06,T09",Support or soften global-CLIP/local-feature causal explanation,error decomposition or explicitly stated limitation,submission_evidence_missing_or_blocked
+R4.1,original reviewer English text,manuscript,T09,Add paper organization if appropriate for target venue,Introduction closing paragraph,requires_final_manuscript_check_or_edit
+R4.2,original reviewer English text,literature_review,"T08,T09",Evaluate suggested related methods,verified relevance rationale,relevance_and_sources_not_yet_verified
+R4.3,original reviewer English text,manuscript,T09,Improve Figure 1 explanation,caption with data/model stages,requires_final_manuscript_check_or_edit
+R4.4,original reviewer English text,manuscript,T09,Repair formatting after Eq 13 and Eq 24,checked PDF equations and surrounding text,requires_final_manuscript_check_or_edit
+R4.5,original reviewer English text,experiment,T05,Add parameter sensitivity analysis,valid controlled sensitivity curves,submission_evidence_missing_or_blocked
+R5.novelty,original reviewer English text,analysis_and_edit,"T01,T02,T03,T04,T08",Isolate contribution beyond composing existing modules,controlled contribution tables and focused novelty statement,submission_evidence_missing_or_blocked
+R5.memory,original reviewer English text,experiment_and_provenance,"T08,T10",Report actual memory and internal matched-budget comparisons,prototype/random/fuzzy resources and protocol labels,submission_evidence_missing_or_blocked
+R5.references,original reviewer English text,literature_review,"T08,T09",Assess suggested cross-task references for relevance,related-work discussion; no unrelated training required,relevance_and_sources_not_yet_verified
+R5.scorer,original reviewer English text,experiment,T02,Compare fuzzy scorer with simple metric and ordinary learned comparator,cosine and same-architecture target/loss controls,submission_evidence_missing_or_blocked
+R5.components,original reviewer English text,experiment,"T01,T02,T03,T04",Separate scorer FRL prior transfer and KAN,P0 ablation table,submission_evidence_missing_or_blocked
+R6.1,original reviewer English text,experiment,"T01,T02,T04",Remove each main component independently,E01 E04 E08 E09 with valid dependencies,submission_evidence_missing_or_blocked
+R6.2,original reviewer English text,analysis,T06,Measure negative transfer and preserve donor identities,memory manifests paired confusion and class effects,submission_evidence_missing_or_blocked
+R6.3,original reviewer English text,documentation_and_experiment,"T03,T05,T09",Define rho phi kappa and target hyperparameters,exact implementation mapping and sensitivity,submission_evidence_missing_or_blocked
+R6.4,original reviewer English text,analysis,T07,Separate base-model weakness from forgetting,fixed-base test accuracy across sessions and R matrix,submission_evidence_missing_or_blocked
+R7.1,original reviewer English text,experiment_and_claim_check,"T02,T03",Same-condition learned comparator; reconcile BCE statement and calibration claim,same-input comparator; calibration only if probability claim retained,submission_evidence_missing_or_blocked
+R7.2,original reviewer English text,literature_review,"T08,T09",Assess proposed Re-ID alignment literature contextually,related work with task boundaries,relevance_and_sources_not_yet_verified
+R7.3,original reviewer English text,experiment_and_documentation,"T01,T10",KAN vs linear MLP none; declare training/update policy,refiner accuracy cost and novel-class generalization,submission_evidence_missing_or_blocked
+R8.1,original reviewer English text,analysis_and_edit,T07,Objectively compare absolute accuracy and stability,A0 AT Aavg PD and bounded claims,submission_evidence_missing_or_blocked
+R8.2,original reviewer English text,experiment,"T04,T05",Prior/prompt robustness and K_rel M_tr tau sensitivity,construction prior ablation and sensitivity,submission_evidence_missing_or_blocked
+R8.3,original reviewer English text,documentation_and_diagnostics,"T03,T09",Explain targets pair sampling and class imbalance,implementation details pair logs and loss stability,submission_evidence_missing_or_blocked
+R8.4,original reviewer English text,provenance_and_control,T08,Expose backbone pretraining resolution priors protocol and tuning differences,reported table plus internal controlled comparisons,submission_evidence_missing_or_blocked
+R8.5,original reviewer English text,profiling,T10,Measure inference storage and accuracy cost tradeoffs,full-stage timing storage and prototype comparison,submission_evidence_missing_or_blocked
+R9.1,original reviewer English text,documentation,T09,Define structural visual and semantic target quantities,code-backed equations and ranges,submission_evidence_missing_or_blocked
+R9.2,original reviewer English text,experiment_and_documentation,T01,Explain base-trained refiner generalization to novel classes,position mapping held-out base episodes novel metrics,submission_evidence_missing_or_blocked
+R9.3,original reviewer English text,literature_review,"T08,T09",Assess robust-adaptation references for actual relevance,related work rationale without unrelated training,relevance_and_sources_not_yet_verified
+R9.4,original reviewer English text,experiment,"T01,T02,T04",Isolate selection scorer CLIP transfer and KAN,component ablation table,submission_evidence_missing_or_blocked
+R9.5,original reviewer English text,profiling,T10,Support efficiency and scalability claims quantitatively,memory latency pair counts by classes/budget,submission_evidence_missing_or_blocked

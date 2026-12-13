@@ -1,0 +1,782 @@
+{
+  "synth_ec_source": "C:\\Users\\FPT SHOP\\CODING PROBLEM\\LLM via FSCIL\\Ec_result\\cifar100\\098.wolf_Ec.json",
+  "average_ec_source": "C:\\Users\\FPT SHOP\\CODING PROBLEM\\LLM via FSCIL\\Ec_result\\cifar100\\098.wolf_Ec.json",
+  "average_input_kind": "all source='fewshot' entries from the input EC before plot limits",
+  "average_unavailable_classes": [],
+  "plotted_ec_images_per_class_limit": 0,
+  "ec_sizes": [
+    5,
+    10,
+    15,
+    20
+  ],
+  "plot_files": [
+    "exemplars_tsne_top5.png",
+    "exemplars_tsne_top10.png",
+    "exemplars_tsne_top15.png",
+    "exemplars_tsne_top20.png"
+  ],
+  "ec_image_counts_by_size": {
+    "5": {
+      "wolf": 5
+    },
+    "10": {
+      "wolf": 10
+    },
+    "15": {
+      "wolf": 15
+    },
+    "20": {
+      "wolf": 20
+    }
+  },
+  "average_fewshot_counts": {
+    "wolf": 10
+  },
+  "average_uses_same_selected_images": false,
+  "extractor": "FuzzyModel.backbone (unchanged HybridResNetBackbone)",
+  "weights": "C:\\Users\\FPT SHOP\\CODING PROBLEM\\LLM via FSCIL\\weights",
+  "profile": "predict",
+  "feature": "final",
+  "feature_dimension": 512,
+  "normalization": "Each image feature is L2-normalized along feature dimension before projection/averaging.",
+  "average_formula": "arithmetic_mean(L2(feature(fewshot_image)) for fewshot_image in source_paths) without renormalizing the mean",
+  "top5_ec_mean_formula": "arithmetic_mean(L2(feature(image)) for the first five ranked EC entries)",
+  "distance_to_top5_mean": "Euclidean distance to the class top-5 mean before t-SNE",
+  "projection": "One TSNE.fit_transform on the largest ranked EC selection and available top-5 EC and few-shot means; each size reuses those coordinates",
+  "distance": "euclidean",
+  "seed": 42,
+  "perplexity_requested": 30.0,
+  "perplexity_effective": 21.0,
+  "max_iter": 1000,
+  "class_indices": {
+    "0": "wolf"
+  },
+  "counts": {
+    "synthesizer_ec": 20,
+    "top5_ec_mean": 1,
+    "average": 1
+  },
+  "points": [
+    {
+      "method": "synthesizer_ec",
+      "class_key": "wolf",
+      "class_name": "098.wolf",
+      "source": "fewshot",
+      "rank": 1,
+      "ec_position": 1,
+      "image_path": "E:\\DATASET-FSCIL\\CIFAR 100\\images\\098.wolf\\canis_lupus_s_000002.png",
+      "source_paths": [
+        "E:\\DATASET-FSCIL\\CIFAR 100\\images\\098.wolf\\canis_lupus_s_000002.png"
+      ],
+      "ec_entry": {
+        "path": "E:\\DATASET-FSCIL\\CIFAR 100\\images\\098.wolf\\canis_lupus_s_000002.png",
+        "mean_similarity": 0.30000000000000004,
+        "rank": 1,
+        "source": "fewshot",
+        "weight": 3.0,
+        "mean_similarity_to_fewshot_backbone": 0.979724,
+        "source_json": "C:\\Users\\FPT SHOP\\CODING PROBLEM\\LLM via FSCIL\\Ec_result\\cifar100\\098.wolf_Ec.json"
+      },
+      "distance_to_top5_mean": 0.37481024861335754,
+      "ec_sizes": [
+        5,
+        10,
+        15,
+        20
+      ]
+    },
+    {
+      "method": "synthesizer_ec",
+      "class_key": "wolf",
+      "class_name": "098.wolf",
+      "source": "fewshot",
+      "rank": 2,
+      "ec_position": 2,
+      "image_path": "E:\\DATASET-FSCIL\\CIFAR 100\\images\\098.wolf\\canis_lupus_s_000042.png",
+      "source_paths": [
+        "E:\\DATASET-FSCIL\\CIFAR 100\\images\\098.wolf\\canis_lupus_s_000042.png"
+      ],
+      "ec_entry": {
+        "path": "E:\\DATASET-FSCIL\\CIFAR 100\\images\\098.wolf\\canis_lupus_s_000042.png",
+        "mean_similarity": 0.30000000000000004,
+        "rank": 2,
+        "source": "fewshot",
+        "weight": 3.0,
+        "mean_similarity_to_fewshot_backbone": 0.979724,
+        "source_json": "C:\\Users\\FPT SHOP\\CODING PROBLEM\\LLM via FSCIL\\Ec_result\\cifar100\\098.wolf_Ec.json"
+      },
+      "distance_to_top5_mean": 0.4145682752132416,
+      "ec_sizes": [
+        5,
+        10,
+        15,
+        20
+      ]
+    },
+    {
+      "method": "synthesizer_ec",
+      "class_key": "wolf",
+      "class_name": "098.wolf",
+      "source": "fewshot",
+      "rank": 3,
+      "ec_position": 3,
+      "image_path": "E:\\DATASET-FSCIL\\CIFAR 100\\images\\098.wolf\\canis_lupus_s_000043.png",
+      "source_paths": [
+        "E:\\DATASET-FSCIL\\CIFAR 100\\images\\098.wolf\\canis_lupus_s_000043.png"
+      ],
+      "ec_entry": {
+        "path": "E:\\DATASET-FSCIL\\CIFAR 100\\images\\098.wolf\\canis_lupus_s_000043.png",
+        "mean_similarity": 0.30000000000000004,
+        "rank": 3,
+        "source": "fewshot",
+        "weight": 3.0,
+        "mean_similarity_to_fewshot_backbone": 0.979724,
+        "source_json": "C:\\Users\\FPT SHOP\\CODING PROBLEM\\LLM via FSCIL\\Ec_result\\cifar100\\098.wolf_Ec.json"
+      },
+      "distance_to_top5_mean": 0.4464777708053589,
+      "ec_sizes": [
+        5,
+        10,
+        15,
+        20
+      ]
+    },
+    {
+      "method": "synthesizer_ec",
+      "class_key": "wolf",
+      "class_name": "098.wolf",
+      "source": "fewshot",
+      "rank": 4,
+      "ec_position": 4,
+      "image_path": "E:\\DATASET-FSCIL\\CIFAR 100\\images\\098.wolf\\canis_lupus_s_000085.png",
+      "source_paths": [
+        "E:\\DATASET-FSCIL\\CIFAR 100\\images\\098.wolf\\canis_lupus_s_000085.png"
+      ],
+      "ec_entry": {
+        "path": "E:\\DATASET-FSCIL\\CIFAR 100\\images\\098.wolf\\canis_lupus_s_000085.png",
+        "mean_similarity": 0.30000000000000004,
+        "rank": 4,
+        "source": "fewshot",
+        "weight": 3.0,
+        "mean_similarity_to_fewshot_backbone": 0.979724,
+        "source_json": "C:\\Users\\FPT SHOP\\CODING PROBLEM\\LLM via FSCIL\\Ec_result\\cifar100\\098.wolf_Ec.json"
+      },
+      "distance_to_top5_mean": 0.3478018045425415,
+      "ec_sizes": [
+        5,
+        10,
+        15,
+        20
+      ]
+    },
+    {
+      "method": "synthesizer_ec",
+      "class_key": "wolf",
+      "class_name": "098.wolf",
+      "source": "fewshot",
+      "rank": 5,
+      "ec_position": 5,
+      "image_path": "E:\\DATASET-FSCIL\\CIFAR 100\\images\\098.wolf\\canis_lupus_s_000089.png",
+      "source_paths": [
+        "E:\\DATASET-FSCIL\\CIFAR 100\\images\\098.wolf\\canis_lupus_s_000089.png"
+      ],
+      "ec_entry": {
+        "path": "E:\\DATASET-FSCIL\\CIFAR 100\\images\\098.wolf\\canis_lupus_s_000089.png",
+        "mean_similarity": 0.30000000000000004,
+        "rank": 5,
+        "source": "fewshot",
+        "weight": 3.0,
+        "mean_similarity_to_fewshot_backbone": 0.979724,
+        "source_json": "C:\\Users\\FPT SHOP\\CODING PROBLEM\\LLM via FSCIL\\Ec_result\\cifar100\\098.wolf_Ec.json"
+      },
+      "distance_to_top5_mean": 0.3492949306964874,
+      "ec_sizes": [
+        5,
+        10,
+        15,
+        20
+      ]
+    },
+    {
+      "method": "synthesizer_ec",
+      "class_key": "wolf",
+      "class_name": "098.wolf",
+      "source": "fewshot",
+      "rank": 6,
+      "ec_position": 6,
+      "image_path": "E:\\DATASET-FSCIL\\CIFAR 100\\images\\098.wolf\\canis_lupus_s_000114.png",
+      "source_paths": [
+        "E:\\DATASET-FSCIL\\CIFAR 100\\images\\098.wolf\\canis_lupus_s_000114.png"
+      ],
+      "ec_entry": {
+        "path": "E:\\DATASET-FSCIL\\CIFAR 100\\images\\098.wolf\\canis_lupus_s_000114.png",
+        "mean_similarity": 0.30000000000000004,
+        "rank": 6,
+        "source": "fewshot",
+        "weight": 3.0,
+        "mean_similarity_to_fewshot_backbone": 0.979724,
+        "source_json": "C:\\Users\\FPT SHOP\\CODING PROBLEM\\LLM via FSCIL\\Ec_result\\cifar100\\098.wolf_Ec.json"
+      },
+      "distance_to_top5_mean": 0.5745852589607239,
+      "ec_sizes": [
+        10,
+        15,
+        20
+      ]
+    },
+    {
+      "method": "synthesizer_ec",
+      "class_key": "wolf",
+      "class_name": "098.wolf",
+      "source": "fewshot",
+      "rank": 7,
+      "ec_position": 7,
+      "image_path": "E:\\DATASET-FSCIL\\CIFAR 100\\images\\098.wolf\\canis_lupus_s_000127.png",
+      "source_paths": [
+        "E:\\DATASET-FSCIL\\CIFAR 100\\images\\098.wolf\\canis_lupus_s_000127.png"
+      ],
+      "ec_entry": {
+        "path": "E:\\DATASET-FSCIL\\CIFAR 100\\images\\098.wolf\\canis_lupus_s_000127.png",
+        "mean_similarity": 0.30000000000000004,
+        "rank": 7,
+        "source": "fewshot",
+        "weight": 3.0,
+        "mean_similarity_to_fewshot_backbone": 0.979724,
+        "source_json": "C:\\Users\\FPT SHOP\\CODING PROBLEM\\LLM via FSCIL\\Ec_result\\cifar100\\098.wolf_Ec.json"
+      },
+      "distance_to_top5_mean": 0.4590569734573364,
+      "ec_sizes": [
+        10,
+        15,
+        20
+      ]
+    },
+    {
+      "method": "synthesizer_ec",
+      "class_key": "wolf",
+      "class_name": "098.wolf",
+      "source": "fewshot",
+      "rank": 8,
+      "ec_position": 8,
+      "image_path": "E:\\DATASET-FSCIL\\CIFAR 100\\images\\098.wolf\\canis_lupus_s_000165.png",
+      "source_paths": [
+        "E:\\DATASET-FSCIL\\CIFAR 100\\images\\098.wolf\\canis_lupus_s_000165.png"
+      ],
+      "ec_entry": {
+        "path": "E:\\DATASET-FSCIL\\CIFAR 100\\images\\098.wolf\\canis_lupus_s_000165.png",
+        "mean_similarity": 0.30000000000000004,
+        "rank": 8,
+        "source": "fewshot",
+        "weight": 3.0,
+        "mean_similarity_to_fewshot_backbone": 0.979724,
+        "source_json": "C:\\Users\\FPT SHOP\\CODING PROBLEM\\LLM via FSCIL\\Ec_result\\cifar100\\098.wolf_Ec.json"
+      },
+      "distance_to_top5_mean": 0.4495312571525574,
+      "ec_sizes": [
+        10,
+        15,
+        20
+      ]
+    },
+    {
+      "method": "synthesizer_ec",
+      "class_key": "wolf",
+      "class_name": "098.wolf",
+      "source": "fewshot",
+      "rank": 9,
+      "ec_position": 9,
+      "image_path": "E:\\DATASET-FSCIL\\CIFAR 100\\images\\098.wolf\\canis_lupus_s_000167.png",
+      "source_paths": [
+        "E:\\DATASET-FSCIL\\CIFAR 100\\images\\098.wolf\\canis_lupus_s_000167.png"
+      ],
+      "ec_entry": {
+        "path": "E:\\DATASET-FSCIL\\CIFAR 100\\images\\098.wolf\\canis_lupus_s_000167.png",
+        "mean_similarity": 0.30000000000000004,
+        "rank": 9,
+        "source": "fewshot",
+        "weight": 3.0,
+        "mean_similarity_to_fewshot_backbone": 0.979724,
+        "source_json": "C:\\Users\\FPT SHOP\\CODING PROBLEM\\LLM via FSCIL\\Ec_result\\cifar100\\098.wolf_Ec.json"
+      },
+      "distance_to_top5_mean": 0.4759962260723114,
+      "ec_sizes": [
+        10,
+        15,
+        20
+      ]
+    },
+    {
+      "method": "synthesizer_ec",
+      "class_key": "wolf",
+      "class_name": "098.wolf",
+      "source": "fewshot",
+      "rank": 10,
+      "ec_position": 10,
+      "image_path": "E:\\DATASET-FSCIL\\CIFAR 100\\images\\098.wolf\\canis_lupus_s_000233.png",
+      "source_paths": [
+        "E:\\DATASET-FSCIL\\CIFAR 100\\images\\098.wolf\\canis_lupus_s_000233.png"
+      ],
+      "ec_entry": {
+        "path": "E:\\DATASET-FSCIL\\CIFAR 100\\images\\098.wolf\\canis_lupus_s_000233.png",
+        "mean_similarity": 0.30000000000000004,
+        "rank": 10,
+        "source": "fewshot",
+        "weight": 3.0,
+        "mean_similarity_to_fewshot_backbone": 0.979724,
+        "source_json": "C:\\Users\\FPT SHOP\\CODING PROBLEM\\LLM via FSCIL\\Ec_result\\cifar100\\098.wolf_Ec.json"
+      },
+      "distance_to_top5_mean": 0.46633079648017883,
+      "ec_sizes": [
+        10,
+        15,
+        20
+      ]
+    },
+    {
+      "method": "synthesizer_ec",
+      "class_key": "wolf",
+      "class_name": "098.wolf",
+      "source": "synthesized",
+      "rank": 11,
+      "ec_position": 11,
+      "image_path": "E:\\DATASET-FSCIL\\CIFAR 100\\train\\030.dinosaur\\ankylosaurus_s_000430.png",
+      "source_paths": [
+        "E:\\DATASET-FSCIL\\CIFAR 100\\train\\030.dinosaur\\ankylosaurus_s_000430.png"
+      ],
+      "ec_entry": {
+        "path": "E:\\DATASET-FSCIL\\CIFAR 100\\train\\030.dinosaur\\ankylosaurus_s_000430.png",
+        "mean_similarity": 0.9797247000000001,
+        "rank": 11,
+        "source": "synthesized",
+        "weight": 1.0,
+        "mean_similarity_to_fewshot_backbone": 0.979725,
+        "source_json": "C:\\Users\\FPT SHOP\\CODING PROBLEM\\LLM via FSCIL\\Ec_result\\cifar100\\098.wolf_Ec.json"
+      },
+      "distance_to_top5_mean": 0.5061901807785034,
+      "ec_sizes": [
+        15,
+        20
+      ]
+    },
+    {
+      "method": "synthesizer_ec",
+      "class_key": "wolf",
+      "class_name": "098.wolf",
+      "source": "synthesized",
+      "rank": 12,
+      "ec_position": 12,
+      "image_path": "E:\\DATASET-FSCIL\\CIFAR 100\\train\\035.fox\\red_fox_s_001150.png",
+      "source_paths": [
+        "E:\\DATASET-FSCIL\\CIFAR 100\\train\\035.fox\\red_fox_s_001150.png"
+      ],
+      "ec_entry": {
+        "path": "E:\\DATASET-FSCIL\\CIFAR 100\\train\\035.fox\\red_fox_s_001150.png",
+        "mean_similarity": 0.9797243999999999,
+        "rank": 12,
+        "source": "synthesized",
+        "weight": 1.0,
+        "mean_similarity_to_fewshot_backbone": 0.979724,
+        "source_json": "C:\\Users\\FPT SHOP\\CODING PROBLEM\\LLM via FSCIL\\Ec_result\\cifar100\\098.wolf_Ec.json"
+      },
+      "distance_to_top5_mean": 0.5192748308181763,
+      "ec_sizes": [
+        15,
+        20
+      ]
+    },
+    {
+      "method": "synthesizer_ec",
+      "class_key": "wolf",
+      "class_name": "098.wolf",
+      "source": "synthesized",
+      "rank": 13,
+      "ec_position": 13,
+      "image_path": "E:\\DATASET-FSCIL\\CIFAR 100\\train\\030.dinosaur\\ankylosaur_s_000065.png",
+      "source_paths": [
+        "E:\\DATASET-FSCIL\\CIFAR 100\\train\\030.dinosaur\\ankylosaur_s_000065.png"
+      ],
+      "ec_entry": {
+        "path": "E:\\DATASET-FSCIL\\CIFAR 100\\train\\030.dinosaur\\ankylosaur_s_000065.png",
+        "mean_similarity": 0.9797243999999999,
+        "rank": 13,
+        "source": "synthesized",
+        "weight": 1.0,
+        "mean_similarity_to_fewshot_backbone": 0.979724,
+        "source_json": "C:\\Users\\FPT SHOP\\CODING PROBLEM\\LLM via FSCIL\\Ec_result\\cifar100\\098.wolf_Ec.json"
+      },
+      "distance_to_top5_mean": 0.5420882105827332,
+      "ec_sizes": [
+        15,
+        20
+      ]
+    },
+    {
+      "method": "synthesizer_ec",
+      "class_key": "wolf",
+      "class_name": "098.wolf",
+      "source": "synthesized",
+      "rank": 14,
+      "ec_position": 14,
+      "image_path": "E:\\DATASET-FSCIL\\CIFAR 100\\train\\035.fox\\red_fox_s_002313.png",
+      "source_paths": [
+        "E:\\DATASET-FSCIL\\CIFAR 100\\train\\035.fox\\red_fox_s_002313.png"
+      ],
+      "ec_entry": {
+        "path": "E:\\DATASET-FSCIL\\CIFAR 100\\train\\035.fox\\red_fox_s_002313.png",
+        "mean_similarity": 0.9797243,
+        "rank": 14,
+        "source": "synthesized",
+        "weight": 1.0,
+        "mean_similarity_to_fewshot_backbone": 0.979724,
+        "source_json": "C:\\Users\\FPT SHOP\\CODING PROBLEM\\LLM via FSCIL\\Ec_result\\cifar100\\098.wolf_Ec.json"
+      },
+      "distance_to_top5_mean": 0.499332070350647,
+      "ec_sizes": [
+        15,
+        20
+      ]
+    },
+    {
+      "method": "synthesizer_ec",
+      "class_key": "wolf",
+      "class_name": "098.wolf",
+      "source": "synthesized",
+      "rank": 15,
+      "ec_position": 15,
+      "image_path": "E:\\DATASET-FSCIL\\CIFAR 100\\train\\056.otter\\river_otter_s_001527.png",
+      "source_paths": [
+        "E:\\DATASET-FSCIL\\CIFAR 100\\train\\056.otter\\river_otter_s_001527.png"
+      ],
+      "ec_entry": {
+        "path": "E:\\DATASET-FSCIL\\CIFAR 100\\train\\056.otter\\river_otter_s_001527.png",
+        "mean_similarity": 0.9797243,
+        "rank": 15,
+        "source": "synthesized",
+        "weight": 1.0,
+        "mean_similarity_to_fewshot_backbone": 0.979724,
+        "source_json": "C:\\Users\\FPT SHOP\\CODING PROBLEM\\LLM via FSCIL\\Ec_result\\cifar100\\098.wolf_Ec.json"
+      },
+      "distance_to_top5_mean": 0.46731024980545044,
+      "ec_sizes": [
+        15,
+        20
+      ]
+    },
+    {
+      "method": "synthesizer_ec",
+      "class_key": "wolf",
+      "class_name": "098.wolf",
+      "source": "synthesized",
+      "rank": 16,
+      "ec_position": 16,
+      "image_path": "E:\\DATASET-FSCIL\\CIFAR 100\\train\\020.cattle\\cattle_s_000759.png",
+      "source_paths": [
+        "E:\\DATASET-FSCIL\\CIFAR 100\\train\\020.cattle\\cattle_s_000759.png"
+      ],
+      "ec_entry": {
+        "path": "E:\\DATASET-FSCIL\\CIFAR 100\\train\\020.cattle\\cattle_s_000759.png",
+        "mean_similarity": 0.9797243,
+        "rank": 16,
+        "source": "synthesized",
+        "weight": 1.0,
+        "mean_similarity_to_fewshot_backbone": 0.979724,
+        "source_json": "C:\\Users\\FPT SHOP\\CODING PROBLEM\\LLM via FSCIL\\Ec_result\\cifar100\\098.wolf_Ec.json"
+      },
+      "distance_to_top5_mean": 0.5442172288894653,
+      "ec_sizes": [
+        20
+      ]
+    },
+    {
+      "method": "synthesizer_ec",
+      "class_key": "wolf",
+      "class_name": "098.wolf",
+      "source": "synthesized",
+      "rank": 17,
+      "ec_position": 17,
+      "image_path": "E:\\DATASET-FSCIL\\CIFAR 100\\train\\035.fox\\fox_s_002124.png",
+      "source_paths": [
+        "E:\\DATASET-FSCIL\\CIFAR 100\\train\\035.fox\\fox_s_002124.png"
+      ],
+      "ec_entry": {
+        "path": "E:\\DATASET-FSCIL\\CIFAR 100\\train\\035.fox\\fox_s_002124.png",
+        "mean_similarity": 0.9797242000000002,
+        "rank": 17,
+        "source": "synthesized",
+        "weight": 1.0,
+        "mean_similarity_to_fewshot_backbone": 0.979724,
+        "source_json": "C:\\Users\\FPT SHOP\\CODING PROBLEM\\LLM via FSCIL\\Ec_result\\cifar100\\098.wolf_Ec.json"
+      },
+      "distance_to_top5_mean": 0.6211274862289429,
+      "ec_sizes": [
+        20
+      ]
+    },
+    {
+      "method": "synthesizer_ec",
+      "class_key": "wolf",
+      "class_name": "098.wolf",
+      "source": "synthesized",
+      "rank": 18,
+      "ec_position": 18,
+      "image_path": "E:\\DATASET-FSCIL\\CIFAR 100\\train\\030.dinosaur\\ankylosaurus_s_000352.png",
+      "source_paths": [
+        "E:\\DATASET-FSCIL\\CIFAR 100\\train\\030.dinosaur\\ankylosaurus_s_000352.png"
+      ],
+      "ec_entry": {
+        "path": "E:\\DATASET-FSCIL\\CIFAR 100\\train\\030.dinosaur\\ankylosaurus_s_000352.png",
+        "mean_similarity": 0.9797242000000002,
+        "rank": 18,
+        "source": "synthesized",
+        "weight": 1.0,
+        "mean_similarity_to_fewshot_backbone": 0.979724,
+        "source_json": "C:\\Users\\FPT SHOP\\CODING PROBLEM\\LLM via FSCIL\\Ec_result\\cifar100\\098.wolf_Ec.json"
+      },
+      "distance_to_top5_mean": 0.4903481900691986,
+      "ec_sizes": [
+        20
+      ]
+    },
+    {
+      "method": "synthesizer_ec",
+      "class_key": "wolf",
+      "class_name": "098.wolf",
+      "source": "synthesized",
+      "rank": 19,
+      "ec_position": 19,
+      "image_path": "E:\\DATASET-FSCIL\\CIFAR 100\\train\\035.fox\\red_fox_s_001637.png",
+      "source_paths": [
+        "E:\\DATASET-FSCIL\\CIFAR 100\\train\\035.fox\\red_fox_s_001637.png"
+      ],
+      "ec_entry": {
+        "path": "E:\\DATASET-FSCIL\\CIFAR 100\\train\\035.fox\\red_fox_s_001637.png",
+        "mean_similarity": 0.9797241,
+        "rank": 19,
+        "source": "synthesized",
+        "weight": 1.0,
+        "mean_similarity_to_fewshot_backbone": 0.979724,
+        "source_json": "C:\\Users\\FPT SHOP\\CODING PROBLEM\\LLM via FSCIL\\Ec_result\\cifar100\\098.wolf_Ec.json"
+      },
+      "distance_to_top5_mean": 0.520621120929718,
+      "ec_sizes": [
+        20
+      ]
+    },
+    {
+      "method": "synthesizer_ec",
+      "class_key": "wolf",
+      "class_name": "098.wolf",
+      "source": "synthesized",
+      "rank": 20,
+      "ec_position": 20,
+      "image_path": "E:\\DATASET-FSCIL\\CIFAR 100\\train\\030.dinosaur\\dinosaur_s_000919.png",
+      "source_paths": [
+        "E:\\DATASET-FSCIL\\CIFAR 100\\train\\030.dinosaur\\dinosaur_s_000919.png"
+      ],
+      "ec_entry": {
+        "path": "E:\\DATASET-FSCIL\\CIFAR 100\\train\\030.dinosaur\\dinosaur_s_000919.png",
+        "mean_similarity": 0.9797241,
+        "rank": 20,
+        "source": "synthesized",
+        "weight": 1.0,
+        "mean_similarity_to_fewshot_backbone": 0.979724,
+        "source_json": "C:\\Users\\FPT SHOP\\CODING PROBLEM\\LLM via FSCIL\\Ec_result\\cifar100\\098.wolf_Ec.json"
+      },
+      "distance_to_top5_mean": 0.46562090516090393,
+      "ec_sizes": [
+        20
+      ]
+    },
+    {
+      "method": "top5_ec_mean",
+      "class_key": "wolf",
+      "class_name": "098.wolf",
+      "source": "top5_ec_arithmetic_mean",
+      "rank": null,
+      "ec_position": null,
+      "image_path": "",
+      "source_paths": [
+        "E:\\DATASET-FSCIL\\CIFAR 100\\images\\098.wolf\\canis_lupus_s_000002.png",
+        "E:\\DATASET-FSCIL\\CIFAR 100\\images\\098.wolf\\canis_lupus_s_000042.png",
+        "E:\\DATASET-FSCIL\\CIFAR 100\\images\\098.wolf\\canis_lupus_s_000043.png",
+        "E:\\DATASET-FSCIL\\CIFAR 100\\images\\098.wolf\\canis_lupus_s_000085.png",
+        "E:\\DATASET-FSCIL\\CIFAR 100\\images\\098.wolf\\canis_lupus_s_000089.png"
+      ],
+      "ec_entries": [
+        {
+          "path": "E:\\DATASET-FSCIL\\CIFAR 100\\images\\098.wolf\\canis_lupus_s_000002.png",
+          "mean_similarity": 0.30000000000000004,
+          "rank": 1,
+          "source": "fewshot",
+          "weight": 3.0,
+          "mean_similarity_to_fewshot_backbone": 0.979724,
+          "source_json": "C:\\Users\\FPT SHOP\\CODING PROBLEM\\LLM via FSCIL\\Ec_result\\cifar100\\098.wolf_Ec.json"
+        },
+        {
+          "path": "E:\\DATASET-FSCIL\\CIFAR 100\\images\\098.wolf\\canis_lupus_s_000042.png",
+          "mean_similarity": 0.30000000000000004,
+          "rank": 2,
+          "source": "fewshot",
+          "weight": 3.0,
+          "mean_similarity_to_fewshot_backbone": 0.979724,
+          "source_json": "C:\\Users\\FPT SHOP\\CODING PROBLEM\\LLM via FSCIL\\Ec_result\\cifar100\\098.wolf_Ec.json"
+        },
+        {
+          "path": "E:\\DATASET-FSCIL\\CIFAR 100\\images\\098.wolf\\canis_lupus_s_000043.png",
+          "mean_similarity": 0.30000000000000004,
+          "rank": 3,
+          "source": "fewshot",
+          "weight": 3.0,
+          "mean_similarity_to_fewshot_backbone": 0.979724,
+          "source_json": "C:\\Users\\FPT SHOP\\CODING PROBLEM\\LLM via FSCIL\\Ec_result\\cifar100\\098.wolf_Ec.json"
+        },
+        {
+          "path": "E:\\DATASET-FSCIL\\CIFAR 100\\images\\098.wolf\\canis_lupus_s_000085.png",
+          "mean_similarity": 0.30000000000000004,
+          "rank": 4,
+          "source": "fewshot",
+          "weight": 3.0,
+          "mean_similarity_to_fewshot_backbone": 0.979724,
+          "source_json": "C:\\Users\\FPT SHOP\\CODING PROBLEM\\LLM via FSCIL\\Ec_result\\cifar100\\098.wolf_Ec.json"
+        },
+        {
+          "path": "E:\\DATASET-FSCIL\\CIFAR 100\\images\\098.wolf\\canis_lupus_s_000089.png",
+          "mean_similarity": 0.30000000000000004,
+          "rank": 5,
+          "source": "fewshot",
+          "weight": 3.0,
+          "mean_similarity_to_fewshot_backbone": 0.979724,
+          "source_json": "C:\\Users\\FPT SHOP\\CODING PROBLEM\\LLM via FSCIL\\Ec_result\\cifar100\\098.wolf_Ec.json"
+        }
+      ],
+      "distance_to_top5_mean": null,
+      "ec_sizes": [
+        5,
+        10,
+        15,
+        20
+      ]
+    },
+    {
+      "method": "average",
+      "class_key": "wolf",
+      "class_name": "098.wolf",
+      "source": "fewshot_arithmetic_mean",
+      "rank": null,
+      "ec_position": null,
+      "image_path": "",
+      "source_paths": [
+        "E:\\DATASET-FSCIL\\CIFAR 100\\images\\098.wolf\\canis_lupus_s_000002.png",
+        "E:\\DATASET-FSCIL\\CIFAR 100\\images\\098.wolf\\canis_lupus_s_000042.png",
+        "E:\\DATASET-FSCIL\\CIFAR 100\\images\\098.wolf\\canis_lupus_s_000043.png",
+        "E:\\DATASET-FSCIL\\CIFAR 100\\images\\098.wolf\\canis_lupus_s_000085.png",
+        "E:\\DATASET-FSCIL\\CIFAR 100\\images\\098.wolf\\canis_lupus_s_000089.png",
+        "E:\\DATASET-FSCIL\\CIFAR 100\\images\\098.wolf\\canis_lupus_s_000114.png",
+        "E:\\DATASET-FSCIL\\CIFAR 100\\images\\098.wolf\\canis_lupus_s_000127.png",
+        "E:\\DATASET-FSCIL\\CIFAR 100\\images\\098.wolf\\canis_lupus_s_000165.png",
+        "E:\\DATASET-FSCIL\\CIFAR 100\\images\\098.wolf\\canis_lupus_s_000167.png",
+        "E:\\DATASET-FSCIL\\CIFAR 100\\images\\098.wolf\\canis_lupus_s_000233.png"
+      ],
+      "ec_entries": [
+        {
+          "path": "E:\\DATASET-FSCIL\\CIFAR 100\\images\\098.wolf\\canis_lupus_s_000002.png",
+          "mean_similarity": 0.30000000000000004,
+          "rank": 1,
+          "source": "fewshot",
+          "weight": 3.0,
+          "mean_similarity_to_fewshot_backbone": 0.979724,
+          "source_json": "C:\\Users\\FPT SHOP\\CODING PROBLEM\\LLM via FSCIL\\Ec_result\\cifar100\\098.wolf_Ec.json"
+        },
+        {
+          "path": "E:\\DATASET-FSCIL\\CIFAR 100\\images\\098.wolf\\canis_lupus_s_000042.png",
+          "mean_similarity": 0.30000000000000004,
+          "rank": 2,
+          "source": "fewshot",
+          "weight": 3.0,
+          "mean_similarity_to_fewshot_backbone": 0.979724,
+          "source_json": "C:\\Users\\FPT SHOP\\CODING PROBLEM\\LLM via FSCIL\\Ec_result\\cifar100\\098.wolf_Ec.json"
+        },
+        {
+          "path": "E:\\DATASET-FSCIL\\CIFAR 100\\images\\098.wolf\\canis_lupus_s_000043.png",
+          "mean_similarity": 0.30000000000000004,
+          "rank": 3,
+          "source": "fewshot",
+          "weight": 3.0,
+          "mean_similarity_to_fewshot_backbone": 0.979724,
+          "source_json": "C:\\Users\\FPT SHOP\\CODING PROBLEM\\LLM via FSCIL\\Ec_result\\cifar100\\098.wolf_Ec.json"
+        },
+        {
+          "path": "E:\\DATASET-FSCIL\\CIFAR 100\\images\\098.wolf\\canis_lupus_s_000085.png",
+          "mean_similarity": 0.30000000000000004,
+          "rank": 4,
+          "source": "fewshot",
+          "weight": 3.0,
+          "mean_similarity_to_fewshot_backbone": 0.979724,
+          "source_json": "C:\\Users\\FPT SHOP\\CODING PROBLEM\\LLM via FSCIL\\Ec_result\\cifar100\\098.wolf_Ec.json"
+        },
+        {
+          "path": "E:\\DATASET-FSCIL\\CIFAR 100\\images\\098.wolf\\canis_lupus_s_000089.png",
+          "mean_similarity": 0.30000000000000004,
+          "rank": 5,
+          "source": "fewshot",
+          "weight": 3.0,
+          "mean_similarity_to_fewshot_backbone": 0.979724,
+          "source_json": "C:\\Users\\FPT SHOP\\CODING PROBLEM\\LLM via FSCIL\\Ec_result\\cifar100\\098.wolf_Ec.json"
+        },
+        {
+          "path": "E:\\DATASET-FSCIL\\CIFAR 100\\images\\098.wolf\\canis_lupus_s_000114.png",
+          "mean_similarity": 0.30000000000000004,
+          "rank": 6,
+          "source": "fewshot",
+          "weight": 3.0,
+          "mean_similarity_to_fewshot_backbone": 0.979724,
+          "source_json": "C:\\Users\\FPT SHOP\\CODING PROBLEM\\LLM via FSCIL\\Ec_result\\cifar100\\098.wolf_Ec.json"
+        },
+        {
+          "path": "E:\\DATASET-FSCIL\\CIFAR 100\\images\\098.wolf\\canis_lupus_s_000127.png",
+          "mean_similarity": 0.30000000000000004,
+          "rank": 7,
+          "source": "fewshot",
+          "weight": 3.0,
+          "mean_similarity_to_fewshot_backbone": 0.979724,
+          "source_json": "C:\\Users\\FPT SHOP\\CODING PROBLEM\\LLM via FSCIL\\Ec_result\\cifar100\\098.wolf_Ec.json"
+        },
+        {
+          "path": "E:\\DATASET-FSCIL\\CIFAR 100\\images\\098.wolf\\canis_lupus_s_000165.png",
+          "mean_similarity": 0.30000000000000004,
+          "rank": 8,
+          "source": "fewshot",
+          "weight": 3.0,
+          "mean_similarity_to_fewshot_backbone": 0.979724,
+          "source_json": "C:\\Users\\FPT SHOP\\CODING PROBLEM\\LLM via FSCIL\\Ec_result\\cifar100\\098.wolf_Ec.json"
+        },
+        {
+          "path": "E:\\DATASET-FSCIL\\CIFAR 100\\images\\098.wolf\\canis_lupus_s_000167.png",
+          "mean_similarity": 0.30000000000000004,
+          "rank": 9,
+          "source": "fewshot",
+          "weight": 3.0,
+          "mean_similarity_to_fewshot_backbone": 0.979724,
+          "source_json": "C:\\Users\\FPT SHOP\\CODING PROBLEM\\LLM via FSCIL\\Ec_result\\cifar100\\098.wolf_Ec.json"
+        },
+        {
+          "path": "E:\\DATASET-FSCIL\\CIFAR 100\\images\\098.wolf\\canis_lupus_s_000233.png",
+          "mean_similarity": 0.30000000000000004,
+          "rank": 10,
+          "source": "fewshot",
+          "weight": 3.0,
+          "mean_similarity_to_fewshot_backbone": 0.979724,
+          "source_json": "C:\\Users\\FPT SHOP\\CODING PROBLEM\\LLM via FSCIL\\Ec_result\\cifar100\\098.wolf_Ec.json"
+        }
+      ],
+      "distance_to_top5_mean": null,
+      "ec_sizes": [
+        5,
+        10,
+        15,
+        20
+      ]
+    }
+  ]
+}

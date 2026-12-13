@@ -1,0 +1,11 @@
+{
+  "status": "partial_audit_not_benchmark_ready",
+  "dataset": "cifar100",
+  "source_defaults": {"scorer_train_epochs": 80, "scorer_train_batch_size": 1024, "alpha": 0.05, "alpha_soft": 0.2, "beta": 0.9, "candidate_pool_k": 12},
+  "checkpoints_found": ["weights/cifar100/backbone_full.pth", "weights/cifar100/relation_full.pth", "weights/cifar100/score_combiner_full.pth", "weights/cifar100/kan_fusion_cifar100.pth"],
+  "official_protocol_file": null,
+  "fixed_support_manifest": null,
+  "base_ec_size": null,
+  "session_class_map": null,
+  "checkpoint_run_provenance": null
+}

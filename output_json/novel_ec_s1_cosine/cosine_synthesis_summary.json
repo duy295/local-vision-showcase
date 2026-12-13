@@ -1,0 +1,57 @@
+{
+  "selection": "cosine",
+  "score_formula": "(mean(cos(final_q,final_s), cos(global_q,global_s), cos(patch_q,patch_s)) + 1) / 2",
+  "backbone": "c:\\users\\fpt shop\\coding problem\\llm via fscil\\weights\\backbone_full.pth",
+  "classes": {
+    "101.White_Pelican": {
+      "num_fewshot": 10,
+      "num_synthesized": 30,
+      "ec_size_actual": 40
+    },
+    "102.Western_Wood_Pewee": {
+      "num_fewshot": 10,
+      "num_synthesized": 30,
+      "ec_size_actual": 40
+    },
+    "103.Sayornis": {
+      "num_fewshot": 10,
+      "num_synthesized": 30,
+      "ec_size_actual": 40
+    },
+    "104.American_Pipit": {
+      "num_fewshot": 10,
+      "num_synthesized": 30,
+      "ec_size_actual": 40
+    },
+    "105.Whip_poor_Will": {
+      "num_fewshot": 10,
+      "num_synthesized": 30,
+      "ec_size_actual": 40
+    },
+    "106.Horned_Puffin": {
+      "num_fewshot": 10,
+      "num_synthesized": 30,
+      "ec_size_actual": 40
+    },
+    "107.Common_Raven": {
+      "num_fewshot": 10,
+      "num_synthesized": 30,
+      "ec_size_actual": 40
+    },
+    "108.White_necked_Raven": {
+      "num_fewshot": 10,
+      "num_synthesized": 30,
+      "ec_size_actual": 40
+    },
+    "109.American_Redstart": {
+      "num_fewshot": 10,
+      "num_synthesized": 30,
+      "ec_size_actual": 40
+    },
+    "110.Geococcyx": {
+      "num_fewshot": 10,
+      "num_synthesized": 30,
+      "ec_size_actual": 40
+    }
+  }
+}

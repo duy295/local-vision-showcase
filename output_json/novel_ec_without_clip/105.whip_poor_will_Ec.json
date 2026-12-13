@@ -1,0 +1,456 @@
+{
+  "class_name": "Whip poor Will",
+  "class_idx": 105,
+  "class_folder": "105.Whip_poor_Will",
+  "num_images_in_class": 10,
+  "ec_size_requested": 40,
+  "ec_size_actual": 40,
+  "num_fewshot": 10,
+  "num_synthesized": 30,
+  "donor_cap": 30,
+  "construction_clip": false,
+  "fewshot_emphasis_weight": 3.0,
+  "hybrid_lambda": 0.6,
+  "related_base_classes": [
+    {
+      "class_key": "chuck_will_widow",
+      "relevance_score": 9.235
+    },
+    {
+      "class_key": "nighthawk",
+      "relevance_score": 9.1076
+    },
+    {
+      "class_key": "brown_creeper",
+      "relevance_score": 8.8236
+    },
+    {
+      "class_key": "spotted_catbird",
+      "relevance_score": 8.1776
+    },
+    {
+      "class_key": "least_auklet",
+      "relevance_score": 8.0428
+    },
+    {
+      "class_key": "northern_flicker",
+      "relevance_score": 7.6881
+    },
+    {
+      "class_key": "gray_crowned_rosy_finch",
+      "relevance_score": 7.6072
+    },
+    {
+      "class_key": "bobolink",
+      "relevance_score": 7.3878
+    },
+    {
+      "class_key": "pied_kingfisher",
+      "relevance_score": 7.3875
+    },
+    {
+      "class_key": "rusty_blackbird",
+      "relevance_score": 7.3362
+    }
+  ],
+  "Ec": [
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\105.Whip_poor_Will\\Whip_Poor_Will_0037_796405.jpg",
+      "mean_similarity": 0.30000000000000004,
+      "rank": 1,
+      "source": "fewshot",
+      "weight": 3.0,
+      "mean_similarity_to_fewshot_backbone": 0.979215
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\105.Whip_poor_Will\\Whip_Poor_Will_0006_22800.jpg",
+      "mean_similarity": 0.30000000000000004,
+      "rank": 2,
+      "source": "fewshot",
+      "weight": 3.0,
+      "mean_similarity_to_fewshot_backbone": 0.979215
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\105.Whip_poor_Will\\Whip_Poor_Will_0001_796411.jpg",
+      "mean_similarity": 0.30000000000000004,
+      "rank": 3,
+      "source": "fewshot",
+      "weight": 3.0,
+      "mean_similarity_to_fewshot_backbone": 0.979215
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\105.Whip_poor_Will\\Whip_Poor_Will_0043_796442.jpg",
+      "mean_similarity": 0.30000000000000004,
+      "rank": 4,
+      "source": "fewshot",
+      "weight": 3.0,
+      "mean_similarity_to_fewshot_backbone": 0.979215
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\105.Whip_poor_Will\\Whip_Poor_Will_0011_796416.jpg",
+      "mean_similarity": 0.30000000000000004,
+      "rank": 5,
+      "source": "fewshot",
+      "weight": 3.0,
+      "mean_similarity_to_fewshot_backbone": 0.979215
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\105.Whip_poor_Will\\Whip_Poor_Will_0010_100464.jpg",
+      "mean_similarity": 0.30000000000000004,
+      "rank": 6,
+      "source": "fewshot",
+      "weight": 3.0,
+      "mean_similarity_to_fewshot_backbone": 0.979215
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\105.Whip_poor_Will\\Whip_Poor_Will_0044_796407.jpg",
+      "mean_similarity": 0.30000000000000004,
+      "rank": 7,
+      "source": "fewshot",
+      "weight": 3.0,
+      "mean_similarity_to_fewshot_backbone": 0.979215
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\105.Whip_poor_Will\\Whip_Poor_Will_0007_796431.jpg",
+      "mean_similarity": 0.30000000000000004,
+      "rank": 8,
+      "source": "fewshot",
+      "weight": 3.0,
+      "mean_similarity_to_fewshot_backbone": 0.979215
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\105.Whip_poor_Will\\Whip_Poor_Will_0049_83621.jpg",
+      "mean_similarity": 0.30000000000000004,
+      "rank": 9,
+      "source": "fewshot",
+      "weight": 3.0,
+      "mean_similarity_to_fewshot_backbone": 0.979215
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\105.Whip_poor_Will\\Whip_Poor_Will_0031_100397.jpg",
+      "mean_similarity": 0.30000000000000004,
+      "rank": 10,
+      "source": "fewshot",
+      "weight": 3.0,
+      "mean_similarity_to_fewshot_backbone": 0.979215
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\092.Nighthawk\\Nighthawk_0043_84039.jpg",
+      "mean_similarity": 0.9792154000000001,
+      "rank": 11,
+      "source": "synthesized",
+      "weight": 1.0,
+      "mean_similarity_to_fewshot_backbone": 0.979215
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\022.Chuck_will_Widow\\Chuck_Will_Widow_0046_796966.jpg",
+      "mean_similarity": 0.9792154000000001,
+      "rank": 12,
+      "source": "synthesized",
+      "weight": 1.0,
+      "mean_similarity_to_fewshot_backbone": 0.979215
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\018.Spotted_Catbird\\Spotted_Catbird_0028_796813.jpg",
+      "mean_similarity": 0.9792154000000001,
+      "rank": 13,
+      "source": "synthesized",
+      "weight": 1.0,
+      "mean_similarity_to_fewshot_backbone": 0.979215
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\092.Nighthawk\\Nighthawk_0027_84697.jpg",
+      "mean_similarity": 0.9792154000000001,
+      "rank": 14,
+      "source": "synthesized",
+      "weight": 1.0,
+      "mean_similarity_to_fewshot_backbone": 0.979215
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\018.Spotted_Catbird\\Spotted_Catbird_0012_796802.jpg",
+      "mean_similarity": 0.9792154000000001,
+      "rank": 15,
+      "source": "synthesized",
+      "weight": 1.0,
+      "mean_similarity_to_fewshot_backbone": 0.979215
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\018.Spotted_Catbird\\Spotted_Catbird_0010_19436.jpg",
+      "mean_similarity": 0.9792153000000001,
+      "rank": 16,
+      "source": "synthesized",
+      "weight": 1.0,
+      "mean_similarity_to_fewshot_backbone": 0.979215
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\022.Chuck_will_Widow\\Chuck_Will_Widow_0056_796996.jpg",
+      "mean_similarity": 0.9792152000000001,
+      "rank": 17,
+      "source": "synthesized",
+      "weight": 1.0,
+      "mean_similarity_to_fewshot_backbone": 0.979215
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\022.Chuck_will_Widow\\Chuck_Will_Widow_0003_796977.jpg",
+      "mean_similarity": 0.9792152000000001,
+      "rank": 18,
+      "source": "synthesized",
+      "weight": 1.0,
+      "mean_similarity_to_fewshot_backbone": 0.979215
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\022.Chuck_will_Widow\\Chuck_Will_Widow_0053_796953.jpg",
+      "mean_similarity": 0.9792152000000001,
+      "rank": 19,
+      "source": "synthesized",
+      "weight": 1.0,
+      "mean_similarity_to_fewshot_backbone": 0.979215
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\022.Chuck_will_Widow\\Chuck_Will_Widow_0001_796975.jpg",
+      "mean_similarity": 0.9792152000000001,
+      "rank": 20,
+      "source": "synthesized",
+      "weight": 1.0,
+      "mean_similarity_to_fewshot_backbone": 0.979215
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\018.Spotted_Catbird\\Spotted_Catbird_0011_796815.jpg",
+      "mean_similarity": 0.9792151000000001,
+      "rank": 21,
+      "source": "synthesized",
+      "weight": 1.0,
+      "mean_similarity_to_fewshot_backbone": 0.979215
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\022.Chuck_will_Widow\\Chuck_Will_Widow_0055_796973.jpg",
+      "mean_similarity": 0.9792151000000001,
+      "rank": 22,
+      "source": "synthesized",
+      "weight": 1.0,
+      "mean_similarity_to_fewshot_backbone": 0.979215
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\028.Brown_Creeper\\Brown_Creeper_0127_24656.jpg",
+      "mean_similarity": 0.9792151000000001,
+      "rank": 23,
+      "source": "synthesized",
+      "weight": 1.0,
+      "mean_similarity_to_fewshot_backbone": 0.979215
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\092.Nighthawk\\Nighthawk_0058_83270.jpg",
+      "mean_similarity": 0.979215,
+      "rank": 24,
+      "source": "synthesized",
+      "weight": 1.0,
+      "mean_similarity_to_fewshot_backbone": 0.979215
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\092.Nighthawk\\Nighthawk_0034_82578.jpg",
+      "mean_similarity": 0.979215,
+      "rank": 25,
+      "source": "synthesized",
+      "weight": 1.0,
+      "mean_similarity_to_fewshot_backbone": 0.979215
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\092.Nighthawk\\Nighthawk_0022_84183.jpg",
+      "mean_similarity": 0.979215,
+      "rank": 26,
+      "source": "synthesized",
+      "weight": 1.0,
+      "mean_similarity_to_fewshot_backbone": 0.979215
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\028.Brown_Creeper\\Brown_Creeper_0023_24940.jpg",
+      "mean_similarity": 0.979215,
+      "rank": 27,
+      "source": "synthesized",
+      "weight": 1.0,
+      "mean_similarity_to_fewshot_backbone": 0.979215
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\036.Northern_Flicker\\Northern_Flicker_0132_28313.jpg",
+      "mean_similarity": 0.979215,
+      "rank": 28,
+      "source": "synthesized",
+      "weight": 1.0,
+      "mean_similarity_to_fewshot_backbone": 0.979215
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\028.Brown_Creeper\\Brown_Creeper_0048_24976.jpg",
+      "mean_similarity": 0.979215,
+      "rank": 29,
+      "source": "synthesized",
+      "weight": 1.0,
+      "mean_similarity_to_fewshot_backbone": 0.979215
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\022.Chuck_will_Widow\\Chuck_Will_Widow_0040_796976.jpg",
+      "mean_similarity": 0.9792149000000001,
+      "rank": 30,
+      "source": "synthesized",
+      "weight": 1.0,
+      "mean_similarity_to_fewshot_backbone": 0.979215
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\092.Nighthawk\\Nighthawk_0018_83639.jpg",
+      "mean_similarity": 0.9792149000000001,
+      "rank": 31,
+      "source": "synthesized",
+      "weight": 1.0,
+      "mean_similarity_to_fewshot_backbone": 0.979215
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\028.Brown_Creeper\\Brown_Creeper_0114_24649.jpg",
+      "mean_similarity": 0.9792147999999999,
+      "rank": 32,
+      "source": "synthesized",
+      "weight": 1.0,
+      "mean_similarity_to_fewshot_backbone": 0.979215
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\028.Brown_Creeper\\Brown_Creeper_0002_24838.jpg",
+      "mean_similarity": 0.9792147999999999,
+      "rank": 33,
+      "source": "synthesized",
+      "weight": 1.0,
+      "mean_similarity_to_fewshot_backbone": 0.979215
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\036.Northern_Flicker\\Northern_Flicker_0050_28284.jpg",
+      "mean_similarity": 0.9792147999999999,
+      "rank": 34,
+      "source": "synthesized",
+      "weight": 1.0,
+      "mean_similarity_to_fewshot_backbone": 0.979215
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\028.Brown_Creeper\\Brown_Creeper_0113_24560.jpg",
+      "mean_similarity": 0.9792147,
+      "rank": 35,
+      "source": "synthesized",
+      "weight": 1.0,
+      "mean_similarity_to_fewshot_backbone": 0.979215
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\028.Brown_Creeper\\Brown_Creeper_0120_24955.jpg",
+      "mean_similarity": 0.9792147,
+      "rank": 36,
+      "source": "synthesized",
+      "weight": 1.0,
+      "mean_similarity_to_fewshot_backbone": 0.979215
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\018.Spotted_Catbird\\Spotted_Catbird_0007_19424.jpg",
+      "mean_similarity": 0.9792147,
+      "rank": 37,
+      "source": "synthesized",
+      "weight": 1.0,
+      "mean_similarity_to_fewshot_backbone": 0.979215
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\006.Least_Auklet\\Least_Auklet_0054_795130.jpg",
+      "mean_similarity": 0.9792147,
+      "rank": 38,
+      "source": "synthesized",
+      "weight": 1.0,
+      "mean_similarity_to_fewshot_backbone": 0.979215
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\018.Spotted_Catbird\\Spotted_Catbird_0042_19430.jpg",
+      "mean_similarity": 0.9792146000000002,
+      "rank": 39,
+      "source": "synthesized",
+      "weight": 1.0,
+      "mean_similarity_to_fewshot_backbone": 0.979215
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\034.Gray_crowned_Rosy_Finch\\Gray_Crowned_Rosy_Finch_0001_27211.jpg",
+      "mean_similarity": 0.9792146000000002,
+      "rank": 40,
+      "source": "synthesized",
+      "weight": 1.0,
+      "mean_similarity_to_fewshot_backbone": 0.979215
+    }
+  ],
+  "debug": {
+    "total_candidates": 159,
+    "after_voting": 159,
+    "after_dedup": 30,
+    "dedup_mode": "backbone",
+    "top_segments": [
+      {
+        "class": "092.Nighthawk",
+        "seg": 3,
+        "hybrid": 1.5705,
+        "magnitude": 9.7922,
+        "borda": 483.0
+      },
+      {
+        "class": "022.Chuck_will_Widow",
+        "seg": 4,
+        "hybrid": 1.4008,
+        "magnitude": 9.7922,
+        "borda": 453.0
+      },
+      {
+        "class": "022.Chuck_will_Widow",
+        "seg": 2,
+        "hybrid": 1.3863,
+        "magnitude": 9.7922,
+        "borda": 448.0
+      },
+      {
+        "class": "018.Spotted_Catbird",
+        "seg": 4,
+        "hybrid": 1.3747,
+        "magnitude": 9.7922,
+        "borda": 444.0
+      },
+      {
+        "class": "022.Chuck_will_Widow",
+        "seg": 0,
+        "hybrid": 1.321,
+        "magnitude": 9.7922,
+        "borda": 454.0
+      },
+      {
+        "class": "022.Chuck_will_Widow",
+        "seg": 3,
+        "hybrid": 1.295,
+        "magnitude": 9.7922,
+        "borda": 445.0
+      },
+      {
+        "class": "092.Nighthawk",
+        "seg": 1,
+        "hybrid": 1.2689,
+        "magnitude": 9.7922,
+        "borda": 436.0
+      },
+      {
+        "class": "092.Nighthawk",
+        "seg": 0,
+        "hybrid": 1.2573,
+        "magnitude": 9.7922,
+        "borda": 432.0
+      },
+      {
+        "class": "022.Chuck_will_Widow",
+        "seg": 1,
+        "hybrid": 1.2544,
+        "magnitude": 9.7922,
+        "borda": 431.0
+      },
+      {
+        "class": "018.Spotted_Catbird",
+        "seg": 2,
+        "hybrid": 1.208,
+        "magnitude": 9.7922,
+        "borda": 415.0
+      }
+    ]
+  }
+}

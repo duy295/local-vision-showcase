@@ -1,0 +1,159 @@
+{
+  "class_name": "010.Red_winged_Blackbird",
+  "class_idx": 9,
+  "num_images_in_class": 30,
+  "ec_size_requested": 30,
+  "ec_size_actual": 30,
+  "Ec": [
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\010.Red_winged_Blackbird\\Red_Winged_Blackbird_0052_5575.jpg",
+      "mean_similarity": 0.9633199572563171,
+      "rank": 1
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\010.Red_winged_Blackbird\\Red_Winged_Blackbird_0023_5257.jpg",
+      "mean_similarity": 0.9628902673721313,
+      "rank": 2
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\010.Red_winged_Blackbird\\Red_Winged_Blackbird_0079_4527.jpg",
+      "mean_similarity": 0.9622660875320435,
+      "rank": 3
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\010.Red_winged_Blackbird\\Red_Winged_Blackbird_0101_6244.jpg",
+      "mean_similarity": 0.9621120095252991,
+      "rank": 4
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\010.Red_winged_Blackbird\\Red_Winged_Blackbird_0059_4612.jpg",
+      "mean_similarity": 0.9607168436050415,
+      "rank": 5
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\010.Red_winged_Blackbird\\Red_Winged_Blackbird_0096_5019.jpg",
+      "mean_similarity": 0.9604678750038147,
+      "rank": 6
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\010.Red_winged_Blackbird\\Red_Winged_Blackbird_0040_4522.jpg",
+      "mean_similarity": 0.9602662920951843,
+      "rank": 7
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\010.Red_winged_Blackbird\\Red_Winged_Blackbird_0001_3695.jpg",
+      "mean_similarity": 0.960211992263794,
+      "rank": 8
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\010.Red_winged_Blackbird\\Red_Winged_Blackbird_0081_6081.jpg",
+      "mean_similarity": 0.9589884281158447,
+      "rank": 9
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\010.Red_winged_Blackbird\\Red_Winged_Blackbird_0021_3767.jpg",
+      "mean_similarity": 0.9588514566421509,
+      "rank": 10
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\010.Red_winged_Blackbird\\Red_Winged_Blackbird_0028_4709.jpg",
+      "mean_similarity": 0.9585869908332825,
+      "rank": 11
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\010.Red_winged_Blackbird\\Red_Winged_Blackbird_0105_4842.jpg",
+      "mean_similarity": 0.9574382305145264,
+      "rank": 12
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\010.Red_winged_Blackbird\\Red_Winged_Blackbird_0014_3761.jpg",
+      "mean_similarity": 0.9566663503646851,
+      "rank": 13
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\010.Red_winged_Blackbird\\Red_Winged_Blackbird_0061_4196.jpg",
+      "mean_similarity": 0.9550980925559998,
+      "rank": 14
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\010.Red_winged_Blackbird\\Red_Winged_Blackbird_0055_4345.jpg",
+      "mean_similarity": 0.9540518522262573,
+      "rank": 15
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\010.Red_winged_Blackbird\\Red_Winged_Blackbird_0054_4625.jpg",
+      "mean_similarity": 0.9539176821708679,
+      "rank": 16
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\010.Red_winged_Blackbird\\Red_Winged_Blackbird_0044_5621.jpg",
+      "mean_similarity": 0.9526886940002441,
+      "rank": 17
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\010.Red_winged_Blackbird\\Red_Winged_Blackbird_0032_4004.jpg",
+      "mean_similarity": 0.9525483250617981,
+      "rank": 18
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\010.Red_winged_Blackbird\\Red_Winged_Blackbird_0091_4096.jpg",
+      "mean_similarity": 0.9513199329376221,
+      "rank": 19
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\010.Red_winged_Blackbird\\Red_Winged_Blackbird_0046_4242.jpg",
+      "mean_similarity": 0.9487678408622742,
+      "rank": 20
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\010.Red_winged_Blackbird\\Red_Winged_Blackbird_0085_5846.jpg",
+      "mean_similarity": 0.9485529661178589,
+      "rank": 21
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\010.Red_winged_Blackbird\\Red_Winged_Blackbird_0012_6015.jpg",
+      "mean_similarity": 0.9478898048400879,
+      "rank": 22
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\010.Red_winged_Blackbird\\Red_Winged_Blackbird_0020_4050.jpg",
+      "mean_similarity": 0.9478318691253662,
+      "rank": 23
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\010.Red_winged_Blackbird\\Red_Winged_Blackbird_0093_5948.jpg",
+      "mean_similarity": 0.9470243453979492,
+      "rank": 24
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\010.Red_winged_Blackbird\\Red_Winged_Blackbird_0025_5342.jpg",
+      "mean_similarity": 0.946570098400116,
+      "rank": 25
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\010.Red_winged_Blackbird\\Red_Winged_Blackbird_0005_5636.jpg",
+      "mean_similarity": 0.9442259669303894,
+      "rank": 26
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\010.Red_winged_Blackbird\\Red_Winged_Blackbird_0049_5598.jpg",
+      "mean_similarity": 0.9415910840034485,
+      "rank": 27
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\010.Red_winged_Blackbird\\Red_Winged_Blackbird_0060_4688.jpg",
+      "mean_similarity": 0.9372584223747253,
+      "rank": 28
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\010.Red_winged_Blackbird\\Red_Winged_Blackbird_0066_5070.jpg",
+      "mean_similarity": 0.9272799491882324,
+      "rank": 29
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\010.Red_winged_Blackbird\\Red_Winged_Blackbird_0075_4953.jpg",
+      "mean_similarity": 0.9218862056732178,
+      "rank": 30
+    }
+  ]
+}

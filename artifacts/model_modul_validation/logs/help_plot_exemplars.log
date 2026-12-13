@@ -1,0 +1,28 @@
+usage: plot_exemplars.py [-h] --synth_ec_dir SYNTH_EC_DIR
+                         [--average_ec_dir AVERAGE_EC_DIR] [--weights WEIGHTS]
+                         [--feature {final,global,patch}]
+                         [--class_limit CLASS_LIMIT]
+                         [--images_per_class IMAGES_PER_CLASS]
+                         [--perplexity PERPLEXITY] [--max_iter MAX_ITER]
+                         [--seed SEED] [--device {cpu,cuda}]
+                         [--cpu_threads CPU_THREADS] [--output_dir OUTPUT_DIR]
+
+Joint t-SNE of synthesizer-selected images and per-class average features.
+
+options:
+  -h, --help            show this help message and exit
+  --synth_ec_dir SYNTH_EC_DIR
+                        Ec_synthesizer output directory or EC JSON
+  --average_ec_dir AVERAGE_EC_DIR
+                        Optional explicit baseline EC source; default is same
+                        selected EC images
+  --weights WEIGHTS
+  --feature {final,global,patch}
+  --class_limit CLASS_LIMIT
+  --images_per_class IMAGES_PER_CLASS
+  --perplexity PERPLEXITY
+  --max_iter MAX_ITER
+  --seed SEED
+  --device {cpu,cuda}
+  --cpu_threads CPU_THREADS
+  --output_dir OUTPUT_DIR

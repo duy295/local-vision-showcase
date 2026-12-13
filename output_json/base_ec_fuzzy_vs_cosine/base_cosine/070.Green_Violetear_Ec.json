@@ -1,0 +1,109 @@
+{
+  "class_name": "070.Green_Violetear",
+  "class_idx": 69,
+  "num_images_in_class": 30,
+  "ec_size_requested": 20,
+  "ec_size_actual": 20,
+  "Ec": [
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\070.Green_Violetear\\Green_Violetear_0027_60841.jpg",
+      "mean_similarity": 0.9623895883560181,
+      "rank": 1
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\070.Green_Violetear\\Green_Violetear_0021_795632.jpg",
+      "mean_similarity": 0.9612740278244019,
+      "rank": 2
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\070.Green_Violetear\\Green_Violetear_0030_795736.jpg",
+      "mean_similarity": 0.9608332514762878,
+      "rank": 3
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\070.Green_Violetear\\Green_Violetear_0086_795639.jpg",
+      "mean_similarity": 0.9605708122253418,
+      "rank": 4
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\070.Green_Violetear\\Green_Violetear_0105_795694.jpg",
+      "mean_similarity": 0.9604572653770447,
+      "rank": 5
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\070.Green_Violetear\\Green_Violetear_0036_795635.jpg",
+      "mean_similarity": 0.9603692889213562,
+      "rank": 6
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\070.Green_Violetear\\Green_Violetear_0047_795677.jpg",
+      "mean_similarity": 0.9602659344673157,
+      "rank": 7
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\070.Green_Violetear\\Green_Violetear_0060_795657.jpg",
+      "mean_similarity": 0.9599448442459106,
+      "rank": 8
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\070.Green_Violetear\\Green_Violetear_0095_795646.jpg",
+      "mean_similarity": 0.9588739275932312,
+      "rank": 9
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\070.Green_Violetear\\Green_Violetear_0089_795698.jpg",
+      "mean_similarity": 0.9588586091995239,
+      "rank": 10
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\070.Green_Violetear\\Green_Violetear_0017_795652.jpg",
+      "mean_similarity": 0.9577676057815552,
+      "rank": 11
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\070.Green_Violetear\\Green_Violetear_0080_795716.jpg",
+      "mean_similarity": 0.9577405452728271,
+      "rank": 12
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\070.Green_Violetear\\Green_Violetear_0050_795633.jpg",
+      "mean_similarity": 0.957231342792511,
+      "rank": 13
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\070.Green_Violetear\\Green_Violetear_0005_795666.jpg",
+      "mean_similarity": 0.9570657014846802,
+      "rank": 14
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\070.Green_Violetear\\Green_Violetear_0009_795647.jpg",
+      "mean_similarity": 0.9560937285423279,
+      "rank": 15
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\070.Green_Violetear\\Green_Violetear_0043_60813.jpg",
+      "mean_similarity": 0.9560781121253967,
+      "rank": 16
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\070.Green_Violetear\\Green_Violetear_0028_60800.jpg",
+      "mean_similarity": 0.955640435218811,
+      "rank": 17
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\070.Green_Violetear\\Green_Violetear_0067_795674.jpg",
+      "mean_similarity": 0.9550095796585083,
+      "rank": 18
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\070.Green_Violetear\\Green_Violetear_0084_795641.jpg",
+      "mean_similarity": 0.9545361995697021,
+      "rank": 19
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\070.Green_Violetear\\Green_Violetear_0103_795644.jpg",
+      "mean_similarity": 0.9538934826850891,
+      "rank": 20
+    }
+  ]
+}

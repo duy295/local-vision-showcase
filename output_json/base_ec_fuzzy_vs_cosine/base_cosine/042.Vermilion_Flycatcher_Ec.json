@@ -1,0 +1,109 @@
+{
+  "class_name": "042.Vermilion_Flycatcher",
+  "class_idx": 41,
+  "num_images_in_class": 30,
+  "ec_size_requested": 20,
+  "ec_size_actual": 20,
+  "Ec": [
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\042.Vermilion_Flycatcher\\Vermilion_Flycatcher_0036_42389.jpg",
+      "mean_similarity": 0.9710643291473389,
+      "rank": 1
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\042.Vermilion_Flycatcher\\Vermilion_Flycatcher_0012_42253.jpg",
+      "mean_similarity": 0.970641016960144,
+      "rank": 2
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\042.Vermilion_Flycatcher\\Vermilion_Flycatcher_0045_42219.jpg",
+      "mean_similarity": 0.9693294167518616,
+      "rank": 3
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\042.Vermilion_Flycatcher\\Vermilion_Flycatcher_0060_42293.jpg",
+      "mean_similarity": 0.9681246876716614,
+      "rank": 4
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\042.Vermilion_Flycatcher\\Vermilion_Flycatcher_0006_42564.jpg",
+      "mean_similarity": 0.9679970741271973,
+      "rank": 5
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\042.Vermilion_Flycatcher\\Vermilion_Flycatcher_0020_42498.jpg",
+      "mean_similarity": 0.9668464064598083,
+      "rank": 6
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\042.Vermilion_Flycatcher\\Vermilion_Flycatcher_0002_42390.jpg",
+      "mean_similarity": 0.9667390584945679,
+      "rank": 7
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\042.Vermilion_Flycatcher\\Vermilion_Flycatcher_0034_42356.jpg",
+      "mean_similarity": 0.9663637280464172,
+      "rank": 8
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\042.Vermilion_Flycatcher\\Vermilion_Flycatcher_0071_42429.jpg",
+      "mean_similarity": 0.9655738472938538,
+      "rank": 9
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\042.Vermilion_Flycatcher\\Vermilion_Flycatcher_0022_42559.jpg",
+      "mean_similarity": 0.9651411175727844,
+      "rank": 10
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\042.Vermilion_Flycatcher\\Vermilion_Flycatcher_0067_42185.jpg",
+      "mean_similarity": 0.965111255645752,
+      "rank": 11
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\042.Vermilion_Flycatcher\\Vermilion_Flycatcher_0007_42214.jpg",
+      "mean_similarity": 0.9648383259773254,
+      "rank": 12
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\042.Vermilion_Flycatcher\\Vermilion_Flycatcher_0023_42565.jpg",
+      "mean_similarity": 0.9645112156867981,
+      "rank": 13
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\042.Vermilion_Flycatcher\\Vermilion_Flycatcher_0065_42467.jpg",
+      "mean_similarity": 0.9641330242156982,
+      "rank": 14
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\042.Vermilion_Flycatcher\\Vermilion_Flycatcher_0016_42196.jpg",
+      "mean_similarity": 0.9632551074028015,
+      "rank": 15
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\042.Vermilion_Flycatcher\\Vermilion_Flycatcher_0033_42522.jpg",
+      "mean_similarity": 0.962336003780365,
+      "rank": 16
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\042.Vermilion_Flycatcher\\Vermilion_Flycatcher_0004_42395.jpg",
+      "mean_similarity": 0.9623261094093323,
+      "rank": 17
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\042.Vermilion_Flycatcher\\Vermilion_Flycatcher_0054_42210.jpg",
+      "mean_similarity": 0.9618147611618042,
+      "rank": 18
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\042.Vermilion_Flycatcher\\Vermilion_Flycatcher_0055_42442.jpg",
+      "mean_similarity": 0.9617831707000732,
+      "rank": 19
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\042.Vermilion_Flycatcher\\Vermilion_Flycatcher_0027_42388.jpg",
+      "mean_similarity": 0.9610249996185303,
+      "rank": 20
+    }
+  ]
+}

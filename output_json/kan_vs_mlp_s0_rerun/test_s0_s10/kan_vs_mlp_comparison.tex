@@ -1,0 +1,53 @@
+% The parent document must load booktabs when including this table.
+\makeatletter
+\ifx\documentclass\@notprerr
+  \let\KanMlpPreviewBegin\relax
+  \let\KanMlpPreviewEnd\relax
+\else
+  \def\KanMlpPreviewBegin{%
+    \documentclass[twocolumn]{article}%
+    \usepackage{booktabs}%
+    \begin{document}}
+  \def\KanMlpPreviewEnd{\end{document}}
+\fi
+\makeatother
+\KanMlpPreviewBegin
+
+\begin{table}[t]
+\centering
+\caption{KAN and MLP rankers on CUB-200-2011. Both use the same EC and Fuzzy+CLIP candidate pipeline at evaluation. KAN uses a frozen legacy checkpoint with unverified training provenance. MLP was trained on base classes.}
+\label{tab:kan_vs_mlp}
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lrr@{}}
+\toprule
+Metric & KAN & MLP \\
+\midrule
+\multicolumn{3}{@{}l}{\textit{Overall Top-1 accuracy (\%)}} \\
+Session 0 & \textbf{65.19} & 63.41 \\
+Session 1 & \textbf{60.36} & 59.53 \\
+Session 2 & \textbf{58.02} & 57.55 \\
+Session 3 & \textbf{54.21} & 54.18 \\
+Session 4 & 51.66 & \textbf{52.14} \\
+Session 5 & 48.98 & \textbf{50.28} \\
+Session 6 & 46.79 & \textbf{48.33} \\
+Session 7 & 45.57 & \textbf{48.36} \\
+Session 8 & 43.83 & \textbf{47.69} \\
+Session 9 & 42.85 & \textbf{47.22} \\
+Session 10 & 41.85 & \textbf{46.43} \\
+\addlinespace
+Mean (S0--S10) & 50.85 & \textbf{52.28} \\
+Drop from S0 to S10 (pp) & 23.33 & \textbf{16.98} \\
+S10 base Top-1 (\%) & \textbf{60.89} & 58.80 \\
+S10 novel Top-1 (\%) & 23.24 & \textbf{34.33} \\
+\midrule
+\multicolumn{3}{@{}l}{\textit{Storage and inference}} \\
+Ranker parameters & \textbf{29,441} & 31,297 \\
+Ranker files (MiB) & 0.633 & \textbf{0.618} \\
+Total S10 disk (MiB) & 981.89 & \textbf{981.87} \\
+CPU ranker median (ms) & 1.211 & \textbf{0.941} \\
+\bottomrule
+\end{tabular*}
+\par\smallskip
+\parbox{\linewidth}{\footnotesize Mean gives equal weight to all 11 sessions. The drop is computed before rounding. S10 novel Top-1 covers all 100 novel classes. Ranker files include the context file for KAN. Total disk includes EC image assets. CPU ranker latency is the forward pass for 12 candidates per query in FP32 on a Ryzen 7 5800H with two PyTorch threads.}
+\end{table}
+
+\KanMlpPreviewEnd

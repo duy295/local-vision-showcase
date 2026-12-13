@@ -1,0 +1,12 @@
+{
+  "status": "partial_audit_not_benchmark_ready",
+  "dataset": "cub200",
+  "protocol": {"base_classes_in_synthesizer": 100, "new_classes_per_session_in_synthesizer": 10, "shots_in_synthesizer": 10, "official_protocol_file": null, "fixed_support_manifest": null},
+  "features": {"architecture": "HybridResNetBackbone/ResNet50", "dimension": 512, "image_size": 224, "pretrained_initialization": "torchvision ResNet50 ImageNet", "trainable_during_scorer_train": "projector and ResNet layers 3/4", "inference_checkpoint": "weights/backbone_full.pth"},
+  "scorer": {"type": "learned_pairwise", "relation_checkpoint": "weights/relation_full.pth", "combiner_checkpoint": "weights/score_combiner_full.pth", "combiner_definition_consistency": "unverified"},
+  "loss": {"target_mode": "soft", "use_margin": true, "balance_mode": "original", "alpha": 0.05, "alpha_soft": 0.2, "beta": 0.9, "max_rank_diff": 60},
+  "memory": {"base_ec_size": null, "observed_Ec_result_requested": 30, "novel_total_cap_cli": 30, "base_selection": "mean_intra_class_score"},
+  "transfer": {"enabled": true, "retrieval": "clip", "top_n_classes": 10, "top_k_per_image": 20, "consensus_threshold": 3, "description_prior_active": null, "description_prior_audit": "Precomputed final/global banks may encode LLM descriptions; synthesizer also has a class-name text branch. Active paths depend on the actual run."},
+  "refiner": {"type": "kan", "candidate_pool_k": 12, "hidden_dim": 64, "grid_size": 16, "dropout": 0.1, "epochs": 150, "seed": 42},
+  "delivery": {"runs_dir": "fcet_fscil_revised/runs", "results_dir": "fcet_fscil_revised/results"}
+}

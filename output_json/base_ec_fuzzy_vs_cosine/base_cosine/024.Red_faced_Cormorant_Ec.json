@@ -1,0 +1,109 @@
+{
+  "class_name": "024.Red_faced_Cormorant",
+  "class_idx": 23,
+  "num_images_in_class": 30,
+  "ec_size_requested": 20,
+  "ec_size_actual": 20,
+  "Ec": [
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\024.Red_faced_Cormorant\\Red_Faced_Cormorant_0073_796332.jpg",
+      "mean_similarity": 0.9536633491516113,
+      "rank": 1
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\024.Red_faced_Cormorant\\Red_Faced_Cormorant_0056_796297.jpg",
+      "mean_similarity": 0.9525539875030518,
+      "rank": 2
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\024.Red_faced_Cormorant\\Red_Faced_Cormorant_0046_23446.jpg",
+      "mean_similarity": 0.9508681297302246,
+      "rank": 3
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\024.Red_faced_Cormorant\\Red_Faced_Cormorant_0040_796272.jpg",
+      "mean_similarity": 0.9487302303314209,
+      "rank": 4
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\024.Red_faced_Cormorant\\Red_Faced_Cormorant_0050_796276.jpg",
+      "mean_similarity": 0.948535680770874,
+      "rank": 5
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\024.Red_faced_Cormorant\\Red_Faced_Cormorant_0048_796296.jpg",
+      "mean_similarity": 0.9471777677536011,
+      "rank": 6
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\024.Red_faced_Cormorant\\Red_Faced_Cormorant_0036_796329.jpg",
+      "mean_similarity": 0.9468319416046143,
+      "rank": 7
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\024.Red_faced_Cormorant\\Red_Faced_Cormorant_0032_796334.jpg",
+      "mean_similarity": 0.9461646676063538,
+      "rank": 8
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\024.Red_faced_Cormorant\\Red_Faced_Cormorant_0062_796336.jpg",
+      "mean_similarity": 0.9460178017616272,
+      "rank": 9
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\024.Red_faced_Cormorant\\Red_Faced_Cormorant_0042_796277.jpg",
+      "mean_similarity": 0.943543553352356,
+      "rank": 10
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\024.Red_faced_Cormorant\\Red_Faced_Cormorant_0028_796322.jpg",
+      "mean_similarity": 0.9433660507202148,
+      "rank": 11
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\024.Red_faced_Cormorant\\Red_Faced_Cormorant_0033_796337.jpg",
+      "mean_similarity": 0.9417968988418579,
+      "rank": 12
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\024.Red_faced_Cormorant\\Red_Faced_Cormorant_0034_23425.jpg",
+      "mean_similarity": 0.9395627379417419,
+      "rank": 13
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\024.Red_faced_Cormorant\\Red_Faced_Cormorant_0007_796280.jpg",
+      "mean_similarity": 0.9391292929649353,
+      "rank": 14
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\024.Red_faced_Cormorant\\Red_Faced_Cormorant_0061_796300.jpg",
+      "mean_similarity": 0.9368167519569397,
+      "rank": 15
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\024.Red_faced_Cormorant\\Red_Faced_Cormorant_0060_23416.jpg",
+      "mean_similarity": 0.936281681060791,
+      "rank": 16
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\024.Red_faced_Cormorant\\Red_Faced_Cormorant_0030_796325.jpg",
+      "mean_similarity": 0.935690701007843,
+      "rank": 17
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\024.Red_faced_Cormorant\\Red_Faced_Cormorant_0002_796275.jpg",
+      "mean_similarity": 0.9352833032608032,
+      "rank": 18
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\024.Red_faced_Cormorant\\Red_Faced_Cormorant_0017_796323.jpg",
+      "mean_similarity": 0.9352102279663086,
+      "rank": 19
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\024.Red_faced_Cormorant\\Red_Faced_Cormorant_0052_796316.jpg",
+      "mean_similarity": 0.9351783990859985,
+      "rank": 20
+    }
+  ]
+}

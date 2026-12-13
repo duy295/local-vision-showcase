@@ -1,0 +1,18 @@
+test_legacy_candidate_and_prediction_match (test_baseline_regression.BaselineRegression.test_legacy_candidate_and_prediction_match) ... ok
+test_candidate_does_not_use_truth (test_invariants.InvariantTests.test_candidate_does_not_use_truth) ... ok
+test_cosine_scorer_needs_no_learned_weights (test_invariants.InvariantTests.test_cosine_scorer_needs_no_learned_weights) ... ok
+test_loss_original_and_toggles (test_invariants.InvariantTests.test_loss_original_and_toggles) ... ok
+test_metrics_counts_and_na (test_invariants.InvariantTests.test_metrics_counts_and_na) ... ok
+test_no_transfer_uses_only_support (test_invariants.InvariantTests.test_no_transfer_uses_only_support) ... ok
+test_none_uses_raw_ec_argmax (test_invariants.InvariantTests.test_none_uses_raw_ec_argmax) ... ok
+test_random_selection_cap_and_seed (test_invariants.InvariantTests.test_random_selection_cap_and_seed) ... ok
+test_visual_retrieval_uses_memory_features (test_invariants.InvariantTests.test_visual_retrieval_uses_memory_features) ... ok
+
+----------------------------------------------------------------------
+Ran 9 tests in 1.341s
+
+OK
+
+============================================================
+Synthesizing: 902.Novel  (idx=902, 2 few-shot)
+============================================================

@@ -1,0 +1,3 @@
+Using EC JSON from: c:\users\fpt shop\coding problem\llm via fscil\artifacts\model_modul_validation\fixtures\kan_ec
+{"epoch": 1, "train_loss": 0.7297241762280464, "train_acc": 0.375, "val_loss": 0.7969190895557403, "val_acc": 0.5}
+{'kan': {'parameters': 29441, 'best_val_acc': None}, 'mlp': {'parameters': 31297, 'best_val_acc': 0.5}}

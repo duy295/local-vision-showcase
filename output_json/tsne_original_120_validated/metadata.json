@@ -1,0 +1,782 @@
+{
+  "synth_ec_source": "C:\\Users\\FPT SHOP\\CODING PROBLEM\\LLM via FSCIL\\Ec_result\\120.fox_sparrow_Ec.json",
+  "average_ec_source": "C:\\Users\\FPT SHOP\\CODING PROBLEM\\LLM via FSCIL\\Ec_result\\120.fox_sparrow_Ec.json",
+  "average_input_kind": "all source='fewshot' entries from the input EC before plot limits",
+  "average_unavailable_classes": [],
+  "plotted_ec_images_per_class_limit": 0,
+  "ec_sizes": [
+    5,
+    10,
+    15,
+    20
+  ],
+  "plot_files": [
+    "exemplars_tsne_top5.png",
+    "exemplars_tsne_top10.png",
+    "exemplars_tsne_top15.png",
+    "exemplars_tsne_top20.png"
+  ],
+  "ec_image_counts_by_size": {
+    "5": {
+      "fox_sparrow": 5
+    },
+    "10": {
+      "fox_sparrow": 10
+    },
+    "15": {
+      "fox_sparrow": 15
+    },
+    "20": {
+      "fox_sparrow": 20
+    }
+  },
+  "average_fewshot_counts": {
+    "fox_sparrow": 10
+  },
+  "average_uses_same_selected_images": false,
+  "extractor": "FuzzyModel.backbone (unchanged HybridResNetBackbone)",
+  "weights": "C:\\Users\\FPT SHOP\\CODING PROBLEM\\LLM via FSCIL\\weights",
+  "profile": "predict",
+  "feature": "final",
+  "feature_dimension": 512,
+  "normalization": "Each image feature is L2-normalized along feature dimension before projection/averaging.",
+  "average_formula": "arithmetic_mean(L2(feature(fewshot_image)) for fewshot_image in source_paths) without renormalizing the mean",
+  "top5_ec_mean_formula": "arithmetic_mean(L2(feature(image)) for the first five ranked EC entries)",
+  "distance_to_top5_mean": "Euclidean distance to the class top-5 mean before t-SNE",
+  "projection": "One TSNE.fit_transform on the largest ranked EC selection and available top-5 EC and few-shot means; each size reuses those coordinates",
+  "distance": "euclidean",
+  "seed": 42,
+  "perplexity_requested": 30.0,
+  "perplexity_effective": 21.0,
+  "max_iter": 1000,
+  "class_indices": {
+    "0": "fox_sparrow"
+  },
+  "counts": {
+    "synthesizer_ec": 20,
+    "top5_ec_mean": 1,
+    "average": 1
+  },
+  "points": [
+    {
+      "method": "synthesizer_ec",
+      "class_key": "fox_sparrow",
+      "class_name": "120.Fox_Sparrow",
+      "source": "fewshot",
+      "rank": 1,
+      "ec_position": 1,
+      "image_path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\120.Fox_Sparrow\\Fox_Sparrow_0104_114908.jpg",
+      "source_paths": [
+        "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\120.Fox_Sparrow\\Fox_Sparrow_0104_114908.jpg"
+      ],
+      "ec_entry": {
+        "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\120.Fox_Sparrow\\Fox_Sparrow_0104_114908.jpg",
+        "mean_similarity": 0.30000000000000004,
+        "rank": 1,
+        "source": "fewshot",
+        "weight": 3.0,
+        "mean_similarity_to_fewshot_backbone": 0.979216,
+        "source_json": "C:\\Users\\FPT SHOP\\CODING PROBLEM\\LLM via FSCIL\\Ec_result\\120.fox_sparrow_Ec.json"
+      },
+      "distance_to_top5_mean": 0.3470880687236786,
+      "ec_sizes": [
+        5,
+        10,
+        15,
+        20
+      ]
+    },
+    {
+      "method": "synthesizer_ec",
+      "class_key": "fox_sparrow",
+      "class_name": "120.Fox_Sparrow",
+      "source": "fewshot",
+      "rank": 2,
+      "ec_position": 2,
+      "image_path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\120.Fox_Sparrow\\Fox_Sparrow_0025_114555.jpg",
+      "source_paths": [
+        "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\120.Fox_Sparrow\\Fox_Sparrow_0025_114555.jpg"
+      ],
+      "ec_entry": {
+        "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\120.Fox_Sparrow\\Fox_Sparrow_0025_114555.jpg",
+        "mean_similarity": 0.30000000000000004,
+        "rank": 2,
+        "source": "fewshot",
+        "weight": 3.0,
+        "mean_similarity_to_fewshot_backbone": 0.979216,
+        "source_json": "C:\\Users\\FPT SHOP\\CODING PROBLEM\\LLM via FSCIL\\Ec_result\\120.fox_sparrow_Ec.json"
+      },
+      "distance_to_top5_mean": 0.3441735506057739,
+      "ec_sizes": [
+        5,
+        10,
+        15,
+        20
+      ]
+    },
+    {
+      "method": "synthesizer_ec",
+      "class_key": "fox_sparrow",
+      "class_name": "120.Fox_Sparrow",
+      "source": "fewshot",
+      "rank": 3,
+      "ec_position": 3,
+      "image_path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\120.Fox_Sparrow\\Fox_Sparrow_0009_114796.jpg",
+      "source_paths": [
+        "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\120.Fox_Sparrow\\Fox_Sparrow_0009_114796.jpg"
+      ],
+      "ec_entry": {
+        "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\120.Fox_Sparrow\\Fox_Sparrow_0009_114796.jpg",
+        "mean_similarity": 0.30000000000000004,
+        "rank": 3,
+        "source": "fewshot",
+        "weight": 3.0,
+        "mean_similarity_to_fewshot_backbone": 0.979215,
+        "source_json": "C:\\Users\\FPT SHOP\\CODING PROBLEM\\LLM via FSCIL\\Ec_result\\120.fox_sparrow_Ec.json"
+      },
+      "distance_to_top5_mean": 0.41400912404060364,
+      "ec_sizes": [
+        5,
+        10,
+        15,
+        20
+      ]
+    },
+    {
+      "method": "synthesizer_ec",
+      "class_key": "fox_sparrow",
+      "class_name": "120.Fox_Sparrow",
+      "source": "fewshot",
+      "rank": 4,
+      "ec_position": 4,
+      "image_path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\120.Fox_Sparrow\\Fox_Sparrow_0113_114389.jpg",
+      "source_paths": [
+        "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\120.Fox_Sparrow\\Fox_Sparrow_0113_114389.jpg"
+      ],
+      "ec_entry": {
+        "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\120.Fox_Sparrow\\Fox_Sparrow_0113_114389.jpg",
+        "mean_similarity": 0.30000000000000004,
+        "rank": 4,
+        "source": "fewshot",
+        "weight": 3.0,
+        "mean_similarity_to_fewshot_backbone": 0.979216,
+        "source_json": "C:\\Users\\FPT SHOP\\CODING PROBLEM\\LLM via FSCIL\\Ec_result\\120.fox_sparrow_Ec.json"
+      },
+      "distance_to_top5_mean": 0.2932206690311432,
+      "ec_sizes": [
+        5,
+        10,
+        15,
+        20
+      ]
+    },
+    {
+      "method": "synthesizer_ec",
+      "class_key": "fox_sparrow",
+      "class_name": "120.Fox_Sparrow",
+      "source": "fewshot",
+      "rank": 5,
+      "ec_position": 5,
+      "image_path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\120.Fox_Sparrow\\Fox_Sparrow_0044_114747.jpg",
+      "source_paths": [
+        "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\120.Fox_Sparrow\\Fox_Sparrow_0044_114747.jpg"
+      ],
+      "ec_entry": {
+        "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\120.Fox_Sparrow\\Fox_Sparrow_0044_114747.jpg",
+        "mean_similarity": 0.30000000000000004,
+        "rank": 5,
+        "source": "fewshot",
+        "weight": 3.0,
+        "mean_similarity_to_fewshot_backbone": 0.979216,
+        "source_json": "C:\\Users\\FPT SHOP\\CODING PROBLEM\\LLM via FSCIL\\Ec_result\\120.fox_sparrow_Ec.json"
+      },
+      "distance_to_top5_mean": 0.2991102933883667,
+      "ec_sizes": [
+        5,
+        10,
+        15,
+        20
+      ]
+    },
+    {
+      "method": "synthesizer_ec",
+      "class_key": "fox_sparrow",
+      "class_name": "120.Fox_Sparrow",
+      "source": "fewshot",
+      "rank": 6,
+      "ec_position": 6,
+      "image_path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\120.Fox_Sparrow\\Fox_Sparrow_0041_115218.jpg",
+      "source_paths": [
+        "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\120.Fox_Sparrow\\Fox_Sparrow_0041_115218.jpg"
+      ],
+      "ec_entry": {
+        "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\120.Fox_Sparrow\\Fox_Sparrow_0041_115218.jpg",
+        "mean_similarity": 0.30000000000000004,
+        "rank": 6,
+        "source": "fewshot",
+        "weight": 3.0,
+        "mean_similarity_to_fewshot_backbone": 0.979215,
+        "source_json": "C:\\Users\\FPT SHOP\\CODING PROBLEM\\LLM via FSCIL\\Ec_result\\120.fox_sparrow_Ec.json"
+      },
+      "distance_to_top5_mean": 0.41153836250305176,
+      "ec_sizes": [
+        10,
+        15,
+        20
+      ]
+    },
+    {
+      "method": "synthesizer_ec",
+      "class_key": "fox_sparrow",
+      "class_name": "120.Fox_Sparrow",
+      "source": "fewshot",
+      "rank": 7,
+      "ec_position": 7,
+      "image_path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\120.Fox_Sparrow\\Fox_Sparrow_0116_115311.jpg",
+      "source_paths": [
+        "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\120.Fox_Sparrow\\Fox_Sparrow_0116_115311.jpg"
+      ],
+      "ec_entry": {
+        "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\120.Fox_Sparrow\\Fox_Sparrow_0116_115311.jpg",
+        "mean_similarity": 0.30000000000000004,
+        "rank": 7,
+        "source": "fewshot",
+        "weight": 3.0,
+        "mean_similarity_to_fewshot_backbone": 0.979216,
+        "source_json": "C:\\Users\\FPT SHOP\\CODING PROBLEM\\LLM via FSCIL\\Ec_result\\120.fox_sparrow_Ec.json"
+      },
+      "distance_to_top5_mean": 0.3747594356536865,
+      "ec_sizes": [
+        10,
+        15,
+        20
+      ]
+    },
+    {
+      "method": "synthesizer_ec",
+      "class_key": "fox_sparrow",
+      "class_name": "120.Fox_Sparrow",
+      "source": "fewshot",
+      "rank": 8,
+      "ec_position": 8,
+      "image_path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\120.Fox_Sparrow\\Fox_Sparrow_0035_114866.jpg",
+      "source_paths": [
+        "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\120.Fox_Sparrow\\Fox_Sparrow_0035_114866.jpg"
+      ],
+      "ec_entry": {
+        "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\120.Fox_Sparrow\\Fox_Sparrow_0035_114866.jpg",
+        "mean_similarity": 0.30000000000000004,
+        "rank": 8,
+        "source": "fewshot",
+        "weight": 3.0,
+        "mean_similarity_to_fewshot_backbone": 0.979216,
+        "source_json": "C:\\Users\\FPT SHOP\\CODING PROBLEM\\LLM via FSCIL\\Ec_result\\120.fox_sparrow_Ec.json"
+      },
+      "distance_to_top5_mean": 0.3472258746623993,
+      "ec_sizes": [
+        10,
+        15,
+        20
+      ]
+    },
+    {
+      "method": "synthesizer_ec",
+      "class_key": "fox_sparrow",
+      "class_name": "120.Fox_Sparrow",
+      "source": "fewshot",
+      "rank": 9,
+      "ec_position": 9,
+      "image_path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\120.Fox_Sparrow\\Fox_Sparrow_0124_114662.jpg",
+      "source_paths": [
+        "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\120.Fox_Sparrow\\Fox_Sparrow_0124_114662.jpg"
+      ],
+      "ec_entry": {
+        "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\120.Fox_Sparrow\\Fox_Sparrow_0124_114662.jpg",
+        "mean_similarity": 0.30000000000000004,
+        "rank": 9,
+        "source": "fewshot",
+        "weight": 3.0,
+        "mean_similarity_to_fewshot_backbone": 0.979216,
+        "source_json": "C:\\Users\\FPT SHOP\\CODING PROBLEM\\LLM via FSCIL\\Ec_result\\120.fox_sparrow_Ec.json"
+      },
+      "distance_to_top5_mean": 0.34299179911613464,
+      "ec_sizes": [
+        10,
+        15,
+        20
+      ]
+    },
+    {
+      "method": "synthesizer_ec",
+      "class_key": "fox_sparrow",
+      "class_name": "120.Fox_Sparrow",
+      "source": "fewshot",
+      "rank": 10,
+      "ec_position": 10,
+      "image_path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\120.Fox_Sparrow\\Fox_Sparrow_0091_115550.jpg",
+      "source_paths": [
+        "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\120.Fox_Sparrow\\Fox_Sparrow_0091_115550.jpg"
+      ],
+      "ec_entry": {
+        "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\120.Fox_Sparrow\\Fox_Sparrow_0091_115550.jpg",
+        "mean_similarity": 0.30000000000000004,
+        "rank": 10,
+        "source": "fewshot",
+        "weight": 3.0,
+        "mean_similarity_to_fewshot_backbone": 0.979216,
+        "source_json": "C:\\Users\\FPT SHOP\\CODING PROBLEM\\LLM via FSCIL\\Ec_result\\120.fox_sparrow_Ec.json"
+      },
+      "distance_to_top5_mean": 0.33894625306129456,
+      "ec_sizes": [
+        10,
+        15,
+        20
+      ]
+    },
+    {
+      "method": "synthesizer_ec",
+      "class_key": "fox_sparrow",
+      "class_name": "120.Fox_Sparrow",
+      "source": "synthesized",
+      "rank": 11,
+      "ec_position": 11,
+      "image_path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\099.Ovenbird\\Ovenbird_0010_92957.jpg",
+      "source_paths": [
+        "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\099.Ovenbird\\Ovenbird_0010_92957.jpg"
+      ],
+      "ec_entry": {
+        "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\099.Ovenbird\\Ovenbird_0010_92957.jpg",
+        "mean_similarity": 0.9792157,
+        "rank": 11,
+        "source": "synthesized",
+        "weight": 1.0,
+        "mean_similarity_to_fewshot_backbone": 0.979216,
+        "source_json": "C:\\Users\\FPT SHOP\\CODING PROBLEM\\LLM via FSCIL\\Ec_result\\120.fox_sparrow_Ec.json"
+      },
+      "distance_to_top5_mean": 0.384475439786911,
+      "ec_sizes": [
+        15,
+        20
+      ]
+    },
+    {
+      "method": "synthesizer_ec",
+      "class_key": "fox_sparrow",
+      "class_name": "120.Fox_Sparrow",
+      "source": "synthesized",
+      "rank": 12,
+      "ec_position": 12,
+      "image_path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\099.Ovenbird\\Ovenbird_0034_93006.jpg",
+      "source_paths": [
+        "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\099.Ovenbird\\Ovenbird_0034_93006.jpg"
+      ],
+      "ec_entry": {
+        "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\099.Ovenbird\\Ovenbird_0034_93006.jpg",
+        "mean_similarity": 0.9792157,
+        "rank": 12,
+        "source": "synthesized",
+        "weight": 1.0,
+        "mean_similarity_to_fewshot_backbone": 0.979216,
+        "source_json": "C:\\Users\\FPT SHOP\\CODING PROBLEM\\LLM via FSCIL\\Ec_result\\120.fox_sparrow_Ec.json"
+      },
+      "distance_to_top5_mean": 0.36619672179222107,
+      "ec_sizes": [
+        15,
+        20
+      ]
+    },
+    {
+      "method": "synthesizer_ec",
+      "class_key": "fox_sparrow",
+      "class_name": "120.Fox_Sparrow",
+      "source": "synthesized",
+      "rank": 13,
+      "ec_position": 13,
+      "image_path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\099.Ovenbird\\Ovenbird_0064_93208.jpg",
+      "source_paths": [
+        "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\099.Ovenbird\\Ovenbird_0064_93208.jpg"
+      ],
+      "ec_entry": {
+        "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\099.Ovenbird\\Ovenbird_0064_93208.jpg",
+        "mean_similarity": 0.9792155,
+        "rank": 13,
+        "source": "synthesized",
+        "weight": 1.0,
+        "mean_similarity_to_fewshot_backbone": 0.979216,
+        "source_json": "C:\\Users\\FPT SHOP\\CODING PROBLEM\\LLM via FSCIL\\Ec_result\\120.fox_sparrow_Ec.json"
+      },
+      "distance_to_top5_mean": 0.5025724172592163,
+      "ec_sizes": [
+        15,
+        20
+      ]
+    },
+    {
+      "method": "synthesizer_ec",
+      "class_key": "fox_sparrow",
+      "class_name": "120.Fox_Sparrow",
+      "source": "synthesized",
+      "rank": 14,
+      "ec_position": 14,
+      "image_path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\099.Ovenbird\\Ovenbird_0104_92763.jpg",
+      "source_paths": [
+        "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\099.Ovenbird\\Ovenbird_0104_92763.jpg"
+      ],
+      "ec_entry": {
+        "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\099.Ovenbird\\Ovenbird_0104_92763.jpg",
+        "mean_similarity": 0.9792154000000001,
+        "rank": 14,
+        "source": "synthesized",
+        "weight": 1.0,
+        "mean_similarity_to_fewshot_backbone": 0.979215,
+        "source_json": "C:\\Users\\FPT SHOP\\CODING PROBLEM\\LLM via FSCIL\\Ec_result\\120.fox_sparrow_Ec.json"
+      },
+      "distance_to_top5_mean": 0.6480695605278015,
+      "ec_sizes": [
+        15,
+        20
+      ]
+    },
+    {
+      "method": "synthesizer_ec",
+      "class_key": "fox_sparrow",
+      "class_name": "120.Fox_Sparrow",
+      "source": "synthesized",
+      "rank": 15,
+      "ec_position": 15,
+      "image_path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\099.Ovenbird\\Ovenbird_0024_92583.jpg",
+      "source_paths": [
+        "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\099.Ovenbird\\Ovenbird_0024_92583.jpg"
+      ],
+      "ec_entry": {
+        "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\099.Ovenbird\\Ovenbird_0024_92583.jpg",
+        "mean_similarity": 0.979215,
+        "rank": 15,
+        "source": "synthesized",
+        "weight": 1.0,
+        "mean_similarity_to_fewshot_backbone": 0.979215,
+        "source_json": "C:\\Users\\FPT SHOP\\CODING PROBLEM\\LLM via FSCIL\\Ec_result\\120.fox_sparrow_Ec.json"
+      },
+      "distance_to_top5_mean": 0.5834975242614746,
+      "ec_sizes": [
+        15,
+        20
+      ]
+    },
+    {
+      "method": "synthesizer_ec",
+      "class_key": "fox_sparrow",
+      "class_name": "120.Fox_Sparrow",
+      "source": "synthesized",
+      "rank": 16,
+      "ec_position": 16,
+      "image_path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\099.Ovenbird\\Ovenbird_0128_93366.jpg",
+      "source_paths": [
+        "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\099.Ovenbird\\Ovenbird_0128_93366.jpg"
+      ],
+      "ec_entry": {
+        "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\099.Ovenbird\\Ovenbird_0128_93366.jpg",
+        "mean_similarity": 0.979215,
+        "rank": 16,
+        "source": "synthesized",
+        "weight": 1.0,
+        "mean_similarity_to_fewshot_backbone": 0.979215,
+        "source_json": "C:\\Users\\FPT SHOP\\CODING PROBLEM\\LLM via FSCIL\\Ec_result\\120.fox_sparrow_Ec.json"
+      },
+      "distance_to_top5_mean": 0.6187840104103088,
+      "ec_sizes": [
+        20
+      ]
+    },
+    {
+      "method": "synthesizer_ec",
+      "class_key": "fox_sparrow",
+      "class_name": "120.Fox_Sparrow",
+      "source": "synthesized",
+      "rank": 17,
+      "ec_position": 17,
+      "image_path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\099.Ovenbird\\Ovenbird_0136_92859.jpg",
+      "source_paths": [
+        "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\099.Ovenbird\\Ovenbird_0136_92859.jpg"
+      ],
+      "ec_entry": {
+        "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\099.Ovenbird\\Ovenbird_0136_92859.jpg",
+        "mean_similarity": 0.9792149000000001,
+        "rank": 17,
+        "source": "synthesized",
+        "weight": 1.0,
+        "mean_similarity_to_fewshot_backbone": 0.979215,
+        "source_json": "C:\\Users\\FPT SHOP\\CODING PROBLEM\\LLM via FSCIL\\Ec_result\\120.fox_sparrow_Ec.json"
+      },
+      "distance_to_top5_mean": 0.5641964673995972,
+      "ec_sizes": [
+        20
+      ]
+    },
+    {
+      "method": "synthesizer_ec",
+      "class_key": "fox_sparrow",
+      "class_name": "120.Fox_Sparrow",
+      "source": "synthesized",
+      "rank": 18,
+      "ec_position": 18,
+      "image_path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\088.Western_Meadowlark\\Western_Meadowlark_0053_77774.jpg",
+      "source_paths": [
+        "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\088.Western_Meadowlark\\Western_Meadowlark_0053_77774.jpg"
+      ],
+      "ec_entry": {
+        "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\088.Western_Meadowlark\\Western_Meadowlark_0053_77774.jpg",
+        "mean_similarity": 0.9792149000000001,
+        "rank": 18,
+        "source": "synthesized",
+        "weight": 1.0,
+        "mean_similarity_to_fewshot_backbone": 0.979215,
+        "source_json": "C:\\Users\\FPT SHOP\\CODING PROBLEM\\LLM via FSCIL\\Ec_result\\120.fox_sparrow_Ec.json"
+      },
+      "distance_to_top5_mean": 0.5119444727897644,
+      "ec_sizes": [
+        20
+      ]
+    },
+    {
+      "method": "synthesizer_ec",
+      "class_key": "fox_sparrow",
+      "class_name": "120.Fox_Sparrow",
+      "source": "synthesized",
+      "rank": 19,
+      "ec_position": 19,
+      "image_path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\028.Brown_Creeper\\Brown_Creeper_0061_24601.jpg",
+      "source_paths": [
+        "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\028.Brown_Creeper\\Brown_Creeper_0061_24601.jpg"
+      ],
+      "ec_entry": {
+        "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\028.Brown_Creeper\\Brown_Creeper_0061_24601.jpg",
+        "mean_similarity": 0.9792149000000001,
+        "rank": 19,
+        "source": "synthesized",
+        "weight": 1.0,
+        "mean_similarity_to_fewshot_backbone": 0.979215,
+        "source_json": "C:\\Users\\FPT SHOP\\CODING PROBLEM\\LLM via FSCIL\\Ec_result\\120.fox_sparrow_Ec.json"
+      },
+      "distance_to_top5_mean": 0.5292840600013733,
+      "ec_sizes": [
+        20
+      ]
+    },
+    {
+      "method": "synthesizer_ec",
+      "class_key": "fox_sparrow",
+      "class_name": "120.Fox_Sparrow",
+      "source": "synthesized",
+      "rank": 20,
+      "ec_position": 20,
+      "image_path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\099.Ovenbird\\Ovenbird_0046_92821.jpg",
+      "source_paths": [
+        "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\099.Ovenbird\\Ovenbird_0046_92821.jpg"
+      ],
+      "ec_entry": {
+        "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\099.Ovenbird\\Ovenbird_0046_92821.jpg",
+        "mean_similarity": 0.9792147999999999,
+        "rank": 20,
+        "source": "synthesized",
+        "weight": 1.0,
+        "mean_similarity_to_fewshot_backbone": 0.979215,
+        "source_json": "C:\\Users\\FPT SHOP\\CODING PROBLEM\\LLM via FSCIL\\Ec_result\\120.fox_sparrow_Ec.json"
+      },
+      "distance_to_top5_mean": 0.7073428630828857,
+      "ec_sizes": [
+        20
+      ]
+    },
+    {
+      "method": "top5_ec_mean",
+      "class_key": "fox_sparrow",
+      "class_name": "120.Fox_Sparrow",
+      "source": "top5_ec_arithmetic_mean",
+      "rank": null,
+      "ec_position": null,
+      "image_path": "",
+      "source_paths": [
+        "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\120.Fox_Sparrow\\Fox_Sparrow_0104_114908.jpg",
+        "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\120.Fox_Sparrow\\Fox_Sparrow_0025_114555.jpg",
+        "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\120.Fox_Sparrow\\Fox_Sparrow_0009_114796.jpg",
+        "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\120.Fox_Sparrow\\Fox_Sparrow_0113_114389.jpg",
+        "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\120.Fox_Sparrow\\Fox_Sparrow_0044_114747.jpg"
+      ],
+      "ec_entries": [
+        {
+          "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\120.Fox_Sparrow\\Fox_Sparrow_0104_114908.jpg",
+          "mean_similarity": 0.30000000000000004,
+          "rank": 1,
+          "source": "fewshot",
+          "weight": 3.0,
+          "mean_similarity_to_fewshot_backbone": 0.979216,
+          "source_json": "C:\\Users\\FPT SHOP\\CODING PROBLEM\\LLM via FSCIL\\Ec_result\\120.fox_sparrow_Ec.json"
+        },
+        {
+          "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\120.Fox_Sparrow\\Fox_Sparrow_0025_114555.jpg",
+          "mean_similarity": 0.30000000000000004,
+          "rank": 2,
+          "source": "fewshot",
+          "weight": 3.0,
+          "mean_similarity_to_fewshot_backbone": 0.979216,
+          "source_json": "C:\\Users\\FPT SHOP\\CODING PROBLEM\\LLM via FSCIL\\Ec_result\\120.fox_sparrow_Ec.json"
+        },
+        {
+          "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\120.Fox_Sparrow\\Fox_Sparrow_0009_114796.jpg",
+          "mean_similarity": 0.30000000000000004,
+          "rank": 3,
+          "source": "fewshot",
+          "weight": 3.0,
+          "mean_similarity_to_fewshot_backbone": 0.979215,
+          "source_json": "C:\\Users\\FPT SHOP\\CODING PROBLEM\\LLM via FSCIL\\Ec_result\\120.fox_sparrow_Ec.json"
+        },
+        {
+          "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\120.Fox_Sparrow\\Fox_Sparrow_0113_114389.jpg",
+          "mean_similarity": 0.30000000000000004,
+          "rank": 4,
+          "source": "fewshot",
+          "weight": 3.0,
+          "mean_similarity_to_fewshot_backbone": 0.979216,
+          "source_json": "C:\\Users\\FPT SHOP\\CODING PROBLEM\\LLM via FSCIL\\Ec_result\\120.fox_sparrow_Ec.json"
+        },
+        {
+          "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\120.Fox_Sparrow\\Fox_Sparrow_0044_114747.jpg",
+          "mean_similarity": 0.30000000000000004,
+          "rank": 5,
+          "source": "fewshot",
+          "weight": 3.0,
+          "mean_similarity_to_fewshot_backbone": 0.979216,
+          "source_json": "C:\\Users\\FPT SHOP\\CODING PROBLEM\\LLM via FSCIL\\Ec_result\\120.fox_sparrow_Ec.json"
+        }
+      ],
+      "distance_to_top5_mean": null,
+      "ec_sizes": [
+        5,
+        10,
+        15,
+        20
+      ]
+    },
+    {
+      "method": "average",
+      "class_key": "fox_sparrow",
+      "class_name": "120.Fox_Sparrow",
+      "source": "fewshot_arithmetic_mean",
+      "rank": null,
+      "ec_position": null,
+      "image_path": "",
+      "source_paths": [
+        "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\120.Fox_Sparrow\\Fox_Sparrow_0104_114908.jpg",
+        "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\120.Fox_Sparrow\\Fox_Sparrow_0025_114555.jpg",
+        "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\120.Fox_Sparrow\\Fox_Sparrow_0009_114796.jpg",
+        "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\120.Fox_Sparrow\\Fox_Sparrow_0113_114389.jpg",
+        "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\120.Fox_Sparrow\\Fox_Sparrow_0044_114747.jpg",
+        "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\120.Fox_Sparrow\\Fox_Sparrow_0041_115218.jpg",
+        "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\120.Fox_Sparrow\\Fox_Sparrow_0116_115311.jpg",
+        "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\120.Fox_Sparrow\\Fox_Sparrow_0035_114866.jpg",
+        "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\120.Fox_Sparrow\\Fox_Sparrow_0124_114662.jpg",
+        "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\120.Fox_Sparrow\\Fox_Sparrow_0091_115550.jpg"
+      ],
+      "ec_entries": [
+        {
+          "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\120.Fox_Sparrow\\Fox_Sparrow_0104_114908.jpg",
+          "mean_similarity": 0.30000000000000004,
+          "rank": 1,
+          "source": "fewshot",
+          "weight": 3.0,
+          "mean_similarity_to_fewshot_backbone": 0.979216,
+          "source_json": "C:\\Users\\FPT SHOP\\CODING PROBLEM\\LLM via FSCIL\\Ec_result\\120.fox_sparrow_Ec.json"
+        },
+        {
+          "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\120.Fox_Sparrow\\Fox_Sparrow_0025_114555.jpg",
+          "mean_similarity": 0.30000000000000004,
+          "rank": 2,
+          "source": "fewshot",
+          "weight": 3.0,
+          "mean_similarity_to_fewshot_backbone": 0.979216,
+          "source_json": "C:\\Users\\FPT SHOP\\CODING PROBLEM\\LLM via FSCIL\\Ec_result\\120.fox_sparrow_Ec.json"
+        },
+        {
+          "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\120.Fox_Sparrow\\Fox_Sparrow_0009_114796.jpg",
+          "mean_similarity": 0.30000000000000004,
+          "rank": 3,
+          "source": "fewshot",
+          "weight": 3.0,
+          "mean_similarity_to_fewshot_backbone": 0.979215,
+          "source_json": "C:\\Users\\FPT SHOP\\CODING PROBLEM\\LLM via FSCIL\\Ec_result\\120.fox_sparrow_Ec.json"
+        },
+        {
+          "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\120.Fox_Sparrow\\Fox_Sparrow_0113_114389.jpg",
+          "mean_similarity": 0.30000000000000004,
+          "rank": 4,
+          "source": "fewshot",
+          "weight": 3.0,
+          "mean_similarity_to_fewshot_backbone": 0.979216,
+          "source_json": "C:\\Users\\FPT SHOP\\CODING PROBLEM\\LLM via FSCIL\\Ec_result\\120.fox_sparrow_Ec.json"
+        },
+        {
+          "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\120.Fox_Sparrow\\Fox_Sparrow_0044_114747.jpg",
+          "mean_similarity": 0.30000000000000004,
+          "rank": 5,
+          "source": "fewshot",
+          "weight": 3.0,
+          "mean_similarity_to_fewshot_backbone": 0.979216,
+          "source_json": "C:\\Users\\FPT SHOP\\CODING PROBLEM\\LLM via FSCIL\\Ec_result\\120.fox_sparrow_Ec.json"
+        },
+        {
+          "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\120.Fox_Sparrow\\Fox_Sparrow_0041_115218.jpg",
+          "mean_similarity": 0.30000000000000004,
+          "rank": 6,
+          "source": "fewshot",
+          "weight": 3.0,
+          "mean_similarity_to_fewshot_backbone": 0.979215,
+          "source_json": "C:\\Users\\FPT SHOP\\CODING PROBLEM\\LLM via FSCIL\\Ec_result\\120.fox_sparrow_Ec.json"
+        },
+        {
+          "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\120.Fox_Sparrow\\Fox_Sparrow_0116_115311.jpg",
+          "mean_similarity": 0.30000000000000004,
+          "rank": 7,
+          "source": "fewshot",
+          "weight": 3.0,
+          "mean_similarity_to_fewshot_backbone": 0.979216,
+          "source_json": "C:\\Users\\FPT SHOP\\CODING PROBLEM\\LLM via FSCIL\\Ec_result\\120.fox_sparrow_Ec.json"
+        },
+        {
+          "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\120.Fox_Sparrow\\Fox_Sparrow_0035_114866.jpg",
+          "mean_similarity": 0.30000000000000004,
+          "rank": 8,
+          "source": "fewshot",
+          "weight": 3.0,
+          "mean_similarity_to_fewshot_backbone": 0.979216,
+          "source_json": "C:\\Users\\FPT SHOP\\CODING PROBLEM\\LLM via FSCIL\\Ec_result\\120.fox_sparrow_Ec.json"
+        },
+        {
+          "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\120.Fox_Sparrow\\Fox_Sparrow_0124_114662.jpg",
+          "mean_similarity": 0.30000000000000004,
+          "rank": 9,
+          "source": "fewshot",
+          "weight": 3.0,
+          "mean_similarity_to_fewshot_backbone": 0.979216,
+          "source_json": "C:\\Users\\FPT SHOP\\CODING PROBLEM\\LLM via FSCIL\\Ec_result\\120.fox_sparrow_Ec.json"
+        },
+        {
+          "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\120.Fox_Sparrow\\Fox_Sparrow_0091_115550.jpg",
+          "mean_similarity": 0.30000000000000004,
+          "rank": 10,
+          "source": "fewshot",
+          "weight": 3.0,
+          "mean_similarity_to_fewshot_backbone": 0.979216,
+          "source_json": "C:\\Users\\FPT SHOP\\CODING PROBLEM\\LLM via FSCIL\\Ec_result\\120.fox_sparrow_Ec.json"
+        }
+      ],
+      "distance_to_top5_mean": null,
+      "ec_sizes": [
+        5,
+        10,
+        15,
+        20
+      ]
+    }
+  ]
+}

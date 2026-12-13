@@ -1,0 +1,122 @@
+{
+  "kan_implementation": "Model.kan_model.KANRanker (exact original class)",
+  "mlp_implementation": "Revised MLP head with canonical modality/attention front-end math",
+  "pipeline_config": {
+    "weights": "c:\\users\\fpt shop\\coding problem\\llm via fscil\\weights",
+    "ec_json_dir": "c:\\users\\fpt shop\\coding problem\\llm via fscil\\artifacts\\model_modul_validation\\fixtures\\kan_ec",
+    "embeddings_dir": "c:\\users\\fpt shop\\coding problem\\llm via fscil\\my_fscil_data\\output_json\\output_json\\cub200",
+    "novel_ec_dir": "",
+    "clip_model": "ViT-B-32",
+    "clip_pretrained": "laion2b_s34b_b79k",
+    "top_k": 2,
+    "candidate_pool_k": 2,
+    "num_segments": 0,
+    "image_per_ec": 0,
+    "ec_class_limit": 0
+  },
+  "results": {
+    "kan": {
+      "checkpoint": "C:\\Users\\FPT SHOP\\CODING PROBLEM\\LLM via FSCIL\\artifacts\\model_modul_validation\\comparison\\kan.pth",
+      "parameters": 19225,
+      "metadata": {
+        "model_type": "kan",
+        "model_config": {
+          "in_dim": 41,
+          "hidden_dim": 8,
+          "grid_size": 4,
+          "dropout": 0.1,
+          "use_feature_encoder": true
+        },
+        "train_indices": [
+          2,
+          8,
+          5,
+          6,
+          9,
+          4,
+          0,
+          1
+        ],
+        "val_indices": [
+          7,
+          3
+        ],
+        "seed": 42,
+        "best_val_acc": 0.5,
+        "history": [
+          {
+            "epoch": 1,
+            "train_loss": 0.718698538839817,
+            "train_acc": 0.125,
+            "val_loss": 0.7982638716697692,
+            "val_acc": 0.5
+          }
+        ],
+        "training_config": {
+          "epochs": 1,
+          "val_ratio": 0.2,
+          "lr": 0.001,
+          "weight_decay": 0.0001,
+          "patience": 10,
+          "lambda_aux": 0.1,
+          "loss_alpha": 0.15,
+          "loss_beta": 0.15,
+          "loss_gamma": 0.25,
+          "loss_rank_power": 1.0
+        }
+      }
+    },
+    "mlp": {
+      "checkpoint": "C:\\Users\\FPT SHOP\\CODING PROBLEM\\LLM via FSCIL\\artifacts\\model_modul_validation\\comparison\\mlp.pth",
+      "parameters": 19201,
+      "metadata": {
+        "model_type": "mlp",
+        "model_config": {
+          "in_dim": 41,
+          "hidden_dim": 8,
+          "grid_size": 4,
+          "dropout": 0.1,
+          "use_feature_encoder": true
+        },
+        "train_indices": [
+          2,
+          8,
+          5,
+          6,
+          9,
+          4,
+          0,
+          1
+        ],
+        "val_indices": [
+          7,
+          3
+        ],
+        "seed": 42,
+        "best_val_acc": 0.5,
+        "history": [
+          {
+            "epoch": 1,
+            "train_loss": 0.7174803540110588,
+            "train_acc": 0.375,
+            "val_loss": 0.7972822725772857,
+            "val_acc": 0.5
+          }
+        ],
+        "training_config": {
+          "epochs": 1,
+          "val_ratio": 0.2,
+          "lr": 0.001,
+          "weight_decay": 0.0001,
+          "patience": 10,
+          "lambda_aux": 0.1,
+          "loss_alpha": 0.15,
+          "loss_beta": 0.15,
+          "loss_gamma": 0.25,
+          "loss_rank_power": 1.0
+        }
+      }
+    }
+  },
+  "shared_protocol_verified": true
+}

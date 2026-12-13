@@ -1,0 +1,1 @@
+{"experiment_id":"E04","dataset":"cub200","scorer":"cosine","loss_active":false,"refiner":"kan","transfer_enabled":true,"implementation_status":"not_end_to_end","rebuild":["memory","matching","candidate_inputs","refiner"]}

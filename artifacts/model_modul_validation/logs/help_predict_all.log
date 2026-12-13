@@ -1,0 +1,58 @@
+usage: predict_all.py [-h] [--test_image TEST_IMAGE] [--test_dir TEST_DIR]
+                      [--output_json OUTPUT_JSON] [--ec_json_dir EC_JSON_DIR]
+                      [--support_dir SUPPORT_DIR] [--weights WEIGHTS]
+                      [--novel_ec_dir NOVEL_EC_DIR]
+                      [--num_segments NUM_SEGMENTS]
+                      [--image_per_ec IMAGE_PER_EC] [--k_shot K_SHOT]
+                      [--ec_classes [EC_CLASSES ...]]
+                      [--ec_class_limit EC_CLASS_LIMIT] [--top_k TOP_K]
+                      [--clip_topk_json CLIP_TOPK_JSON]
+                      [--clip_topk_source {final_topk,global_topk}]
+                      [--test_class_limit TEST_CLASS_LIMIT]
+                      [--test_images_per_class TEST_IMAGES_PER_CLASS]
+
+FSCIL Prediction Script
+
+options:
+  -h, --help            show this help message and exit
+  --test_image TEST_IMAGE
+                        Path to a single test image (single-image mode)
+  --test_dir TEST_DIR   Path to test root dir containing class folders (batch
+                        mode)
+  --output_json OUTPUT_JSON
+                        Output json path for --test_dir mode
+  --ec_json_dir EC_JSON_DIR
+                        Directory containing Ec json files (preferred)
+  --support_dir SUPPORT_DIR
+                        Fallback directory containing class folders
+  --weights WEIGHTS     Directory containing .pth
+  --novel_ec_dir NOVEL_EC_DIR
+                        Directory containing cumulative per-class novel EC
+                        JSON files.
+  --num_segments NUM_SEGMENTS
+                        Ordered segments per class, or 0 to use every stored
+                        exemplar.
+  --image_per_ec IMAGE_PER_EC
+                        0 = use all Ec images per class; k > 0 = use top-k Ec
+                        images before segmenting
+  --k_shot K_SHOT       Deprecated. Kept only for backward compatibility.
+  --ec_classes [EC_CLASSES ...]
+                        List of Ec class names to compare (example:
+                        --ec_classes classA classB)
+  --ec_class_limit EC_CLASS_LIMIT
+                        Number of first Ec classes (sorted by class name) to
+                        compare (0 = all)
+  --top_k TOP_K         Show/store top-k classes
+  --clip_topk_json CLIP_TOPK_JSON
+                        Optional: CLIP top-k result JSON (e.g.
+                        output_json/clip_top5_test_first100classes.json). If
+                        provided in --test_dir mode, prediction will only
+                        score classes from CLIP top-k.
+  --clip_topk_source {final_topk,global_topk}
+                        Which CLIP top-k list to use from clip_topk_json.
+  --test_class_limit TEST_CLASS_LIMIT
+                        Number of first class folders to evaluate in
+                        --test_dir mode (0 = all)
+  --test_images_per_class TEST_IMAGES_PER_CLASS
+                        Number of first images per class in --test_dir mode (0
+                        = all)

@@ -1,0 +1,80 @@
+{
+  "class_name": "Groove billed Ani",
+  "class_idx": 4,
+  "class_folder": "004.Groove_billed_Ani",
+  "num_images_in_class": 2,
+  "ec_size_requested": 4,
+  "ec_size_actual": 4,
+  "num_fewshot": 2,
+  "num_synthesized": 2,
+  "donor_cap": 2,
+  "construction_clip": false,
+  "fewshot_emphasis_weight": 3.0,
+  "hybrid_lambda": 0.6,
+  "related_base_classes": [
+    {
+      "class_key": "black_footed_albatross",
+      "relevance_score": 1.1638
+    },
+    {
+      "class_key": "laysan_albatross",
+      "relevance_score": 1.1021
+    }
+  ],
+  "Ec": [
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\004.Groove_billed_Ani\\Groove_Billed_Ani_0002_1670.jpg",
+      "mean_similarity": 0.30000000000000004,
+      "rank": 1,
+      "source": "fewshot",
+      "weight": 3.0,
+      "mean_similarity_to_fewshot_backbone": 0.979216
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\004.Groove_billed_Ani\\Groove_Billed_Ani_0004_1528.jpg",
+      "mean_similarity": 0.30000000000000004,
+      "rank": 2,
+      "source": "fewshot",
+      "weight": 3.0,
+      "mean_similarity_to_fewshot_backbone": 0.979216
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\001.Black_footed_Albatross\\Black_Footed_Albatross_0009_34.jpg",
+      "mean_similarity": 0.1958427,
+      "rank": 3,
+      "source": "synthesized",
+      "weight": 1.0,
+      "mean_similarity_to_fewshot_backbone": 0.979214
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\002.Laysan_Albatross\\Laysan_Albatross_0006_702.jpg",
+      "mean_similarity": 0.1958427,
+      "rank": 4,
+      "source": "synthesized",
+      "weight": 1.0,
+      "mean_similarity_to_fewshot_backbone": 0.979213
+    }
+  ],
+  "debug": {
+    "total_candidates": 4,
+    "after_voting": 4,
+    "after_dedup": 2,
+    "dedup_mode": "backbone",
+    "top_segments": [
+      {
+        "class": "001.Black_footed_Albatross",
+        "seg": 0,
+        "hybrid": 0.9877,
+        "magnitude": 1.9584,
+        "borda": 4.0
+      },
+      {
+        "class": "002.Laysan_Albatross",
+        "seg": 0,
+        "hybrid": -0.9877,
+        "magnitude": 1.9584,
+        "borda": 2.0
+      }
+    ]
+  }
+}

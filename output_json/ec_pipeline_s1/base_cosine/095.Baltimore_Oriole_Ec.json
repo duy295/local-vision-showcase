@@ -1,0 +1,159 @@
+{
+  "class_name": "095.Baltimore_Oriole",
+  "class_idx": 94,
+  "num_images_in_class": 30,
+  "ec_size_requested": 30,
+  "ec_size_actual": 30,
+  "Ec": [
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\095.Baltimore_Oriole\\Baltimore_Oriole_0069_87839.jpg",
+      "mean_similarity": 0.951470136642456,
+      "rank": 1
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\095.Baltimore_Oriole\\Baltimore_Oriole_0052_89553.jpg",
+      "mean_similarity": 0.951259434223175,
+      "rank": 2
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\095.Baltimore_Oriole\\Baltimore_Oriole_0104_86979.jpg",
+      "mean_similarity": 0.9512107968330383,
+      "rank": 3
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\095.Baltimore_Oriole\\Baltimore_Oriole_0130_89596.jpg",
+      "mean_similarity": 0.9504738450050354,
+      "rank": 4
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\095.Baltimore_Oriole\\Baltimore_Oriole_0091_88487.jpg",
+      "mean_similarity": 0.949627697467804,
+      "rank": 5
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\095.Baltimore_Oriole\\Baltimore_Oriole_0039_88027.jpg",
+      "mean_similarity": 0.948272168636322,
+      "rank": 6
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\095.Baltimore_Oriole\\Baltimore_Oriole_0101_87207.jpg",
+      "mean_similarity": 0.9475691914558411,
+      "rank": 7
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\095.Baltimore_Oriole\\Baltimore_Oriole_0102_88818.jpg",
+      "mean_similarity": 0.9473662376403809,
+      "rank": 8
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\095.Baltimore_Oriole\\Baltimore_Oriole_0045_88178.jpg",
+      "mean_similarity": 0.9466946721076965,
+      "rank": 9
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\095.Baltimore_Oriole\\Baltimore_Oriole_0111_87449.jpg",
+      "mean_similarity": 0.9458230137825012,
+      "rank": 10
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\095.Baltimore_Oriole\\Baltimore_Oriole_0128_87796.jpg",
+      "mean_similarity": 0.9455046057701111,
+      "rank": 11
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\095.Baltimore_Oriole\\Baltimore_Oriole_0027_87561.jpg",
+      "mean_similarity": 0.945068895816803,
+      "rank": 12
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\095.Baltimore_Oriole\\Baltimore_Oriole_0064_89554.jpg",
+      "mean_similarity": 0.9441621899604797,
+      "rank": 13
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\095.Baltimore_Oriole\\Baltimore_Oriole_0092_87435.jpg",
+      "mean_similarity": 0.9439722299575806,
+      "rank": 14
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\095.Baltimore_Oriole\\Baltimore_Oriole_0071_89611.jpg",
+      "mean_similarity": 0.9437395334243774,
+      "rank": 15
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\095.Baltimore_Oriole\\Baltimore_Oriole_0038_87083.jpg",
+      "mean_similarity": 0.9426530003547668,
+      "rank": 16
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\095.Baltimore_Oriole\\Baltimore_Oriole_0007_88038.jpg",
+      "mean_similarity": 0.9376164078712463,
+      "rank": 17
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\095.Baltimore_Oriole\\Baltimore_Oriole_0024_89720.jpg",
+      "mean_similarity": 0.935952365398407,
+      "rank": 18
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\095.Baltimore_Oriole\\Baltimore_Oriole_0084_89684.jpg",
+      "mean_similarity": 0.9354604482650757,
+      "rank": 19
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\095.Baltimore_Oriole\\Baltimore_Oriole_0120_88403.jpg",
+      "mean_similarity": 0.9324060082435608,
+      "rank": 20
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\095.Baltimore_Oriole\\Baltimore_Oriole_0119_88022.jpg",
+      "mean_similarity": 0.9317816495895386,
+      "rank": 21
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\095.Baltimore_Oriole\\Baltimore_Oriole_0014_87690.jpg",
+      "mean_similarity": 0.9311725497245789,
+      "rank": 22
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\095.Baltimore_Oriole\\Baltimore_Oriole_0021_87089.jpg",
+      "mean_similarity": 0.9294922351837158,
+      "rank": 23
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\095.Baltimore_Oriole\\Baltimore_Oriole_0131_87542.jpg",
+      "mean_similarity": 0.9275224804878235,
+      "rank": 24
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\095.Baltimore_Oriole\\Baltimore_Oriole_0050_89750.jpg",
+      "mean_similarity": 0.9236936569213867,
+      "rank": 25
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\095.Baltimore_Oriole\\Baltimore_Oriole_0106_89680.jpg",
+      "mean_similarity": 0.9209048748016357,
+      "rank": 26
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\095.Baltimore_Oriole\\Baltimore_Oriole_0020_87066.jpg",
+      "mean_similarity": 0.9174800515174866,
+      "rank": 27
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\095.Baltimore_Oriole\\Baltimore_Oriole_0100_89908.jpg",
+      "mean_similarity": 0.9132315516471863,
+      "rank": 28
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\095.Baltimore_Oriole\\Baltimore_Oriole_0033_88347.jpg",
+      "mean_similarity": 0.905606746673584,
+      "rank": 29
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\095.Baltimore_Oriole\\Baltimore_Oriole_0133_87602.jpg",
+      "mean_similarity": 0.9048383235931396,
+      "rank": 30
+    }
+  ]
+}

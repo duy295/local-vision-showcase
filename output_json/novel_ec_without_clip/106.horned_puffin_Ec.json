@@ -1,0 +1,456 @@
+{
+  "class_name": "Horned Puffin",
+  "class_idx": 106,
+  "class_folder": "106.Horned_Puffin",
+  "num_images_in_class": 10,
+  "ec_size_requested": 40,
+  "ec_size_actual": 40,
+  "num_fewshot": 10,
+  "num_synthesized": 30,
+  "donor_cap": 30,
+  "construction_clip": false,
+  "fewshot_emphasis_weight": 3.0,
+  "hybrid_lambda": 0.6,
+  "related_base_classes": [
+    {
+      "class_key": "pigeon_guillemot",
+      "relevance_score": 8.9191
+    },
+    {
+      "class_key": "rhinoceros_auklet",
+      "relevance_score": 8.8642
+    },
+    {
+      "class_key": "frigatebird",
+      "relevance_score": 8.5615
+    },
+    {
+      "class_key": "long_tailed_jaeger",
+      "relevance_score": 8.5503
+    },
+    {
+      "class_key": "pelagic_cormorant",
+      "relevance_score": 8.5298
+    },
+    {
+      "class_key": "hooded_merganser",
+      "relevance_score": 8.5124
+    },
+    {
+      "class_key": "pomarine_jaeger",
+      "relevance_score": 8.5014
+    },
+    {
+      "class_key": "red_faced_cormorant",
+      "relevance_score": 8.4698
+    },
+    {
+      "class_key": "crested_auklet",
+      "relevance_score": 8.424
+    },
+    {
+      "class_key": "brandt_cormorant",
+      "relevance_score": 8.419
+    }
+  ],
+  "Ec": [
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\106.Horned_Puffin\\Horned_Puffin_0055_100882.jpg",
+      "mean_similarity": 0.30000000000000004,
+      "rank": 1,
+      "source": "fewshot",
+      "weight": 3.0,
+      "mean_similarity_to_fewshot_backbone": 0.979214
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\106.Horned_Puffin\\Horned_Puffin_0007_100699.jpg",
+      "mean_similarity": 0.30000000000000004,
+      "rank": 2,
+      "source": "fewshot",
+      "weight": 3.0,
+      "mean_similarity_to_fewshot_backbone": 0.979214
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\106.Horned_Puffin\\Horned_Puffin_0001_100973.jpg",
+      "mean_similarity": 0.30000000000000004,
+      "rank": 3,
+      "source": "fewshot",
+      "weight": 3.0,
+      "mean_similarity_to_fewshot_backbone": 0.979214
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\106.Horned_Puffin\\Horned_Puffin_0062_100693.jpg",
+      "mean_similarity": 0.30000000000000004,
+      "rank": 4,
+      "source": "fewshot",
+      "weight": 3.0,
+      "mean_similarity_to_fewshot_backbone": 0.979215
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\106.Horned_Puffin\\Horned_Puffin_0024_100620.jpg",
+      "mean_similarity": 0.30000000000000004,
+      "rank": 5,
+      "source": "fewshot",
+      "weight": 3.0,
+      "mean_similarity_to_fewshot_backbone": 0.979214
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\106.Horned_Puffin\\Horned_Puffin_0022_100766.jpg",
+      "mean_similarity": 0.30000000000000004,
+      "rank": 6,
+      "source": "fewshot",
+      "weight": 3.0,
+      "mean_similarity_to_fewshot_backbone": 0.979214
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\106.Horned_Puffin\\Horned_Puffin_0066_100877.jpg",
+      "mean_similarity": 0.30000000000000004,
+      "rank": 7,
+      "source": "fewshot",
+      "weight": 3.0,
+      "mean_similarity_to_fewshot_backbone": 0.979214
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\106.Horned_Puffin\\Horned_Puffin_0012_100763.jpg",
+      "mean_similarity": 0.30000000000000004,
+      "rank": 8,
+      "source": "fewshot",
+      "weight": 3.0,
+      "mean_similarity_to_fewshot_backbone": 0.979214
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\106.Horned_Puffin\\Horned_Puffin_0081_101054.jpg",
+      "mean_similarity": 0.30000000000000004,
+      "rank": 9,
+      "source": "fewshot",
+      "weight": 3.0,
+      "mean_similarity_to_fewshot_backbone": 0.979214
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\106.Horned_Puffin\\Horned_Puffin_0042_100760.jpg",
+      "mean_similarity": 0.30000000000000004,
+      "rank": 10,
+      "source": "fewshot",
+      "weight": 3.0,
+      "mean_similarity_to_fewshot_backbone": 0.979214
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\023.Brandt_Cormorant\\Brandt_Cormorant_0009_22890.jpg",
+      "mean_similarity": 0.9792147,
+      "rank": 11,
+      "source": "synthesized",
+      "weight": 1.0,
+      "mean_similarity_to_fewshot_backbone": 0.979215
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\008.Rhinoceros_Auklet\\Rhinoceros_Auklet_0028_2056.jpg",
+      "mean_similarity": 0.9792146000000002,
+      "rank": 12,
+      "source": "synthesized",
+      "weight": 1.0,
+      "mean_similarity_to_fewshot_backbone": 0.979215
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\025.Pelagic_Cormorant\\Pelagic_Cormorant_0100_23894.jpg",
+      "mean_similarity": 0.9792146000000002,
+      "rank": 13,
+      "source": "synthesized",
+      "weight": 1.0,
+      "mean_similarity_to_fewshot_backbone": 0.979215
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\008.Rhinoceros_Auklet\\Rhinoceros_Auklet_0023_797501.jpg",
+      "mean_similarity": 0.9792146000000002,
+      "rank": 14,
+      "source": "synthesized",
+      "weight": 1.0,
+      "mean_similarity_to_fewshot_backbone": 0.979215
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\008.Rhinoceros_Auklet\\Rhinoceros_Auklet_0012_2161.jpg",
+      "mean_similarity": 0.9792145,
+      "rank": 15,
+      "source": "synthesized",
+      "weight": 1.0,
+      "mean_similarity_to_fewshot_backbone": 0.979214
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\008.Rhinoceros_Auklet\\Rhinoceros_Auklet_0006_797512.jpg",
+      "mean_similarity": 0.9792145,
+      "rank": 16,
+      "source": "synthesized",
+      "weight": 1.0,
+      "mean_similarity_to_fewshot_backbone": 0.979215
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\058.Pigeon_Guillemot\\Pigeon_Guillemot_0058_40184.jpg",
+      "mean_similarity": 0.9792145,
+      "rank": 17,
+      "source": "synthesized",
+      "weight": 1.0,
+      "mean_similarity_to_fewshot_backbone": 0.979215
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\025.Pelagic_Cormorant\\Pelagic_Cormorant_0018_23880.jpg",
+      "mean_similarity": 0.9792145,
+      "rank": 18,
+      "source": "synthesized",
+      "weight": 1.0,
+      "mean_similarity_to_fewshot_backbone": 0.979214
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\058.Pigeon_Guillemot\\Pigeon_Guillemot_0092_39864.jpg",
+      "mean_similarity": 0.9792144,
+      "rank": 19,
+      "source": "synthesized",
+      "weight": 1.0,
+      "mean_similarity_to_fewshot_backbone": 0.979214
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\008.Rhinoceros_Auklet\\Rhinoceros_Auklet_0005_2111.jpg",
+      "mean_similarity": 0.9792144,
+      "rank": 20,
+      "source": "synthesized",
+      "weight": 1.0,
+      "mean_similarity_to_fewshot_backbone": 0.979214
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\008.Rhinoceros_Auklet\\Rhinoceros_Auklet_0017_2155.jpg",
+      "mean_similarity": 0.9792144,
+      "rank": 21,
+      "source": "synthesized",
+      "weight": 1.0,
+      "mean_similarity_to_fewshot_backbone": 0.979214
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\058.Pigeon_Guillemot\\Pigeon_Guillemot_0084_40217.jpg",
+      "mean_similarity": 0.9792144,
+      "rank": 22,
+      "source": "synthesized",
+      "weight": 1.0,
+      "mean_similarity_to_fewshot_backbone": 0.979214
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\058.Pigeon_Guillemot\\Pigeon_Guillemot_0028_40046.jpg",
+      "mean_similarity": 0.9792144,
+      "rank": 23,
+      "source": "synthesized",
+      "weight": 1.0,
+      "mean_similarity_to_fewshot_backbone": 0.979214
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\044.Frigatebird\\Frigatebird_0045_42823.jpg",
+      "mean_similarity": 0.9792144,
+      "rank": 24,
+      "source": "synthesized",
+      "weight": 1.0,
+      "mean_similarity_to_fewshot_backbone": 0.979214
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\024.Red_faced_Cormorant\\Red_Faced_Cormorant_0048_796296.jpg",
+      "mean_similarity": 0.9792144,
+      "rank": 25,
+      "source": "synthesized",
+      "weight": 1.0,
+      "mean_similarity_to_fewshot_backbone": 0.979214
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\058.Pigeon_Guillemot\\Pigeon_Guillemot_0005_40375.jpg",
+      "mean_similarity": 0.9792144,
+      "rank": 26,
+      "source": "synthesized",
+      "weight": 1.0,
+      "mean_similarity_to_fewshot_backbone": 0.979214
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\024.Red_faced_Cormorant\\Red_Faced_Cormorant_0053_796331.jpg",
+      "mean_similarity": 0.9792144,
+      "rank": 27,
+      "source": "synthesized",
+      "weight": 1.0,
+      "mean_similarity_to_fewshot_backbone": 0.979214
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\023.Brandt_Cormorant\\Brandt_Cormorant_0023_23254.jpg",
+      "mean_similarity": 0.9792144,
+      "rank": 28,
+      "source": "synthesized",
+      "weight": 1.0,
+      "mean_similarity_to_fewshot_backbone": 0.979214
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\008.Rhinoceros_Auklet\\Rhinoceros_Auklet_0029_797520.jpg",
+      "mean_similarity": 0.9792144,
+      "rank": 29,
+      "source": "synthesized",
+      "weight": 1.0,
+      "mean_similarity_to_fewshot_backbone": 0.979214
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\044.Frigatebird\\Frigatebird_0057_43016.jpg",
+      "mean_similarity": 0.9792144,
+      "rank": 30,
+      "source": "synthesized",
+      "weight": 1.0,
+      "mean_similarity_to_fewshot_backbone": 0.979214
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\044.Frigatebird\\Frigatebird_0095_42785.jpg",
+      "mean_similarity": 0.9792144,
+      "rank": 31,
+      "source": "synthesized",
+      "weight": 1.0,
+      "mean_similarity_to_fewshot_backbone": 0.979214
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\008.Rhinoceros_Auklet\\Rhinoceros_Auklet_0049_797543.jpg",
+      "mean_similarity": 0.9792143,
+      "rank": 32,
+      "source": "synthesized",
+      "weight": 1.0,
+      "mean_similarity_to_fewshot_backbone": 0.979214
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\008.Rhinoceros_Auklet\\Rhinoceros_Auklet_0009_797539.jpg",
+      "mean_similarity": 0.9792143,
+      "rank": 33,
+      "source": "synthesized",
+      "weight": 1.0,
+      "mean_similarity_to_fewshot_backbone": 0.979214
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\008.Rhinoceros_Auklet\\Rhinoceros_Auklet_0013_797537.jpg",
+      "mean_similarity": 0.9792143,
+      "rank": 34,
+      "source": "synthesized",
+      "weight": 1.0,
+      "mean_similarity_to_fewshot_backbone": 0.979214
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\058.Pigeon_Guillemot\\Pigeon_Guillemot_0083_39980.jpg",
+      "mean_similarity": 0.9792143,
+      "rank": 35,
+      "source": "synthesized",
+      "weight": 1.0,
+      "mean_similarity_to_fewshot_backbone": 0.979214
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\044.Frigatebird\\Frigatebird_0006_43381.jpg",
+      "mean_similarity": 0.9792143,
+      "rank": 36,
+      "source": "synthesized",
+      "weight": 1.0,
+      "mean_similarity_to_fewshot_backbone": 0.979214
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\025.Pelagic_Cormorant\\Pelagic_Cormorant_0029_23545.jpg",
+      "mean_similarity": 0.9792143,
+      "rank": 37,
+      "source": "synthesized",
+      "weight": 1.0,
+      "mean_similarity_to_fewshot_backbone": 0.979214
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\024.Red_faced_Cormorant\\Red_Faced_Cormorant_0070_796319.jpg",
+      "mean_similarity": 0.9792143,
+      "rank": 38,
+      "source": "synthesized",
+      "weight": 1.0,
+      "mean_similarity_to_fewshot_backbone": 0.979214
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\025.Pelagic_Cormorant\\Pelagic_Cormorant_0017_23875.jpg",
+      "mean_similarity": 0.9792143,
+      "rank": 39,
+      "source": "synthesized",
+      "weight": 1.0,
+      "mean_similarity_to_fewshot_backbone": 0.979214
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\025.Pelagic_Cormorant\\Pelagic_Cormorant_0064_23641.jpg",
+      "mean_similarity": 0.9792143,
+      "rank": 40,
+      "source": "synthesized",
+      "weight": 1.0,
+      "mean_similarity_to_fewshot_backbone": 0.979214
+    }
+  ],
+  "debug": {
+    "total_candidates": 175,
+    "after_voting": 175,
+    "after_dedup": 30,
+    "dedup_mode": "backbone",
+    "top_segments": [
+      {
+        "class": "008.Rhinoceros_Auklet",
+        "seg": 1,
+        "hybrid": 1.6334,
+        "magnitude": 9.7921,
+        "borda": 484.0
+      },
+      {
+        "class": "025.Pelagic_Cormorant",
+        "seg": 3,
+        "hybrid": 1.5195,
+        "magnitude": 9.7921,
+        "borda": 450.0
+      },
+      {
+        "class": "008.Rhinoceros_Auklet",
+        "seg": 3,
+        "hybrid": 1.3563,
+        "magnitude": 9.7921,
+        "borda": 453.0
+      },
+      {
+        "class": "008.Rhinoceros_Auklet",
+        "seg": 0,
+        "hybrid": 1.3161,
+        "magnitude": 9.7921,
+        "borda": 441.0
+      },
+      {
+        "class": "058.Pigeon_Guillemot",
+        "seg": 3,
+        "hybrid": 1.0725,
+        "magnitude": 9.7921,
+        "borda": 420.0
+      },
+      {
+        "class": "008.Rhinoceros_Auklet",
+        "seg": 4,
+        "hybrid": 1.0189,
+        "magnitude": 9.7921,
+        "borda": 404.0
+      },
+      {
+        "class": "058.Pigeon_Guillemot",
+        "seg": 2,
+        "hybrid": 1.0122,
+        "magnitude": 9.7921,
+        "borda": 402.0
+      },
+      {
+        "class": "044.Frigatebird",
+        "seg": 3,
+        "hybrid": 0.9887,
+        "magnitude": 9.7921,
+        "borda": 395.0
+      },
+      {
+        "class": "025.Pelagic_Cormorant",
+        "seg": 1,
+        "hybrid": 0.9452,
+        "magnitude": 9.7921,
+        "borda": 382.0
+      },
+      {
+        "class": "024.Red_faced_Cormorant",
+        "seg": 1,
+        "hybrid": 0.9251,
+        "magnitude": 9.7921,
+        "borda": 376.0
+      }
+    ]
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "experiment_id": "E01",
+  "dataset": "cub200",
+  "refiner": "none",
+  "candidate_pool_k": 12,
+  "scorer": "learned_pairwise",
+  "target_mode": "soft",
+  "use_margin": true,
+  "transfer_enabled": true,
+  "clip_in_construction": true,
+  "base_selection": "original"
+}

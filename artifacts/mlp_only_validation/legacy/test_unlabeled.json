@@ -1,0 +1,795 @@
+{
+  "shared_protocol_verified": false,
+  "shared_inputs_verified": true,
+  "kan_training_provenance_verified": false,
+  "results": {
+    "kan": {
+      "total_images": 4,
+      "labeled_images": 0,
+      "correct": 0,
+      "accuracy": null,
+      "candidate_misses": 0,
+      "parameters": 29441,
+      "results": [
+        {
+          "image_path": "e:\\dataset-fscil\\cub_200_2011\\building model\\test\\001.black_footed_albatross\\black_footed_albatross_0001_796111.jpg",
+          "pred_class": "001.Black_footed_Albatross",
+          "pred_key": "black_footed_albatross",
+          "candidate_keys": [
+            "laysan_albatross",
+            "black_footed_albatross"
+          ],
+          "probabilities": [
+            0.02368101477622986,
+            0.9763190150260925
+          ],
+          "top_k": [
+            {
+              "rank": 1,
+              "class_key": "black_footed_albatross",
+              "class": "001.Black_footed_Albatross",
+              "prob": 0.9763190150260925,
+              "logit": 1.7330284118652344
+            },
+            {
+              "rank": 2,
+              "class_key": "laysan_albatross",
+              "class": "002.Laysan_Albatross",
+              "prob": 0.02368101477622986,
+              "logit": -1.9860872030258179
+            }
+          ],
+          "signals": {
+            "image_path": "e:\\dataset-fscil\\cub_200_2011\\building model\\test\\001.black_footed_albatross\\black_footed_albatross_0001_796111.jpg",
+            "final_topk": {
+              "top_k": [
+                {
+                  "class_raw": "002.Laysan_Albatross",
+                  "mean_score": 0.9790465831756592,
+                  "total_score": 0.9790465831756592,
+                  "reps_used": 1,
+                  "rank": 1
+                },
+                {
+                  "class_raw": "001.Black_footed_Albatross",
+                  "mean_score": 0.977445662021637,
+                  "total_score": 0.977445662021637,
+                  "reps_used": 1,
+                  "rank": 2
+                }
+              ],
+              "clip_topk": [
+                {
+                  "rank": 1,
+                  "class_name": "black_footed_albatross",
+                  "similarity": 0.370191365480423,
+                  "embedding_file": "c:\\users\\fpt shop\\coding problem\\llm via fscil\\my_fscil_data\\output_json\\output_json\\cub200\\black_footed_albatross_final.json"
+                },
+                {
+                  "rank": 2,
+                  "class_name": "laysan_albatross",
+                  "similarity": 0.33753710985183716,
+                  "embedding_file": "c:\\users\\fpt shop\\coding problem\\llm via fscil\\my_fscil_data\\output_json\\output_json\\cub200\\laysan_albatross_final.json"
+                }
+              ]
+            },
+            "global_topk": {
+              "top_k": [
+                {
+                  "class_raw": "002.Laysan_Albatross",
+                  "mean_score": 0.9790465831756592,
+                  "total_score": 0.9790465831756592,
+                  "reps_used": 1,
+                  "rank": 1
+                },
+                {
+                  "class_raw": "001.Black_footed_Albatross",
+                  "mean_score": 0.977445662021637,
+                  "total_score": 0.977445662021637,
+                  "reps_used": 1,
+                  "rank": 2
+                }
+              ],
+              "clip_topk": [
+                {
+                  "rank": 1,
+                  "class_name": "black_footed_albatross",
+                  "similarity": 0.3650003671646118,
+                  "embedding_file": "c:\\users\\fpt shop\\coding problem\\llm via fscil\\my_fscil_data\\output_json\\output_json\\cub200\\black_footed_albatross_global.json"
+                },
+                {
+                  "rank": 2,
+                  "class_name": "laysan_albatross",
+                  "similarity": 0.3281998038291931,
+                  "embedding_file": "c:\\users\\fpt shop\\coding problem\\llm via fscil\\my_fscil_data\\output_json\\output_json\\cub200\\laysan_albatross_global.json"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "image_path": "e:\\dataset-fscil\\cub_200_2011\\building model\\test\\001.black_footed_albatross\\black_footed_albatross_0002_55.jpg",
+          "pred_class": "001.Black_footed_Albatross",
+          "pred_key": "black_footed_albatross",
+          "candidate_keys": [
+            "black_footed_albatross",
+            "laysan_albatross"
+          ],
+          "probabilities": [
+            0.9837393164634705,
+            0.016260657459497452
+          ],
+          "top_k": [
+            {
+              "rank": 1,
+              "class_key": "black_footed_albatross",
+              "class": "001.Black_footed_Albatross",
+              "prob": 0.9837393164634705,
+              "logit": 1.728197455406189
+            },
+            {
+              "rank": 2,
+              "class_key": "laysan_albatross",
+              "class": "002.Laysan_Albatross",
+              "prob": 0.016260657459497452,
+              "logit": -2.3744149208068848
+            }
+          ],
+          "signals": {
+            "image_path": "e:\\dataset-fscil\\cub_200_2011\\building model\\test\\001.black_footed_albatross\\black_footed_albatross_0002_55.jpg",
+            "final_topk": {
+              "top_k": [
+                {
+                  "class_raw": "001.Black_footed_Albatross",
+                  "mean_score": 0.9790601134300232,
+                  "total_score": 0.9790601134300232,
+                  "reps_used": 1,
+                  "rank": 1
+                },
+                {
+                  "class_raw": "002.Laysan_Albatross",
+                  "mean_score": 0.9789997935295105,
+                  "total_score": 0.9789997935295105,
+                  "reps_used": 1,
+                  "rank": 2
+                }
+              ],
+              "clip_topk": [
+                {
+                  "rank": 1,
+                  "class_name": "black_footed_albatross",
+                  "similarity": 0.3684314787387848,
+                  "embedding_file": "c:\\users\\fpt shop\\coding problem\\llm via fscil\\my_fscil_data\\output_json\\output_json\\cub200\\black_footed_albatross_final.json"
+                },
+                {
+                  "rank": 2,
+                  "class_name": "laysan_albatross",
+                  "similarity": 0.33611270785331726,
+                  "embedding_file": "c:\\users\\fpt shop\\coding problem\\llm via fscil\\my_fscil_data\\output_json\\output_json\\cub200\\laysan_albatross_final.json"
+                }
+              ]
+            },
+            "global_topk": {
+              "top_k": [
+                {
+                  "class_raw": "001.Black_footed_Albatross",
+                  "mean_score": 0.9790601134300232,
+                  "total_score": 0.9790601134300232,
+                  "reps_used": 1,
+                  "rank": 1
+                },
+                {
+                  "class_raw": "002.Laysan_Albatross",
+                  "mean_score": 0.9789997935295105,
+                  "total_score": 0.9789997935295105,
+                  "reps_used": 1,
+                  "rank": 2
+                }
+              ],
+              "clip_topk": [
+                {
+                  "rank": 1,
+                  "class_name": "black_footed_albatross",
+                  "similarity": 0.3652067184448242,
+                  "embedding_file": "c:\\users\\fpt shop\\coding problem\\llm via fscil\\my_fscil_data\\output_json\\output_json\\cub200\\black_footed_albatross_global.json"
+                },
+                {
+                  "rank": 2,
+                  "class_name": "laysan_albatross",
+                  "similarity": 0.32002124190330505,
+                  "embedding_file": "c:\\users\\fpt shop\\coding problem\\llm via fscil\\my_fscil_data\\output_json\\output_json\\cub200\\laysan_albatross_global.json"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "image_path": "e:\\dataset-fscil\\cub_200_2011\\building model\\test\\002.laysan_albatross\\laysan_albatross_0001_545.jpg",
+          "pred_class": "002.Laysan_Albatross",
+          "pred_key": "laysan_albatross",
+          "candidate_keys": [
+            "laysan_albatross",
+            "black_footed_albatross"
+          ],
+          "probabilities": [
+            0.9886000752449036,
+            0.011399838142096996
+          ],
+          "top_k": [
+            {
+              "rank": 1,
+              "class_key": "laysan_albatross",
+              "class": "002.Laysan_Albatross",
+              "prob": 0.9886000752449036,
+              "logit": 1.743003487586975
+            },
+            {
+              "rank": 2,
+              "class_key": "black_footed_albatross",
+              "class": "001.Black_footed_Albatross",
+              "prob": 0.011399838142096996,
+              "logit": -2.7196874618530273
+            }
+          ],
+          "signals": {
+            "image_path": "e:\\dataset-fscil\\cub_200_2011\\building model\\test\\002.laysan_albatross\\laysan_albatross_0001_545.jpg",
+            "final_topk": {
+              "top_k": [
+                {
+                  "class_raw": "002.Laysan_Albatross",
+                  "mean_score": 0.9789682626724243,
+                  "total_score": 0.9789682626724243,
+                  "reps_used": 1,
+                  "rank": 1
+                },
+                {
+                  "class_raw": "001.Black_footed_Albatross",
+                  "mean_score": 0.9788364171981812,
+                  "total_score": 0.9788364171981812,
+                  "reps_used": 1,
+                  "rank": 2
+                }
+              ],
+              "clip_topk": [
+                {
+                  "rank": 1,
+                  "class_name": "laysan_albatross",
+                  "similarity": 0.3077471852302551,
+                  "embedding_file": "c:\\users\\fpt shop\\coding problem\\llm via fscil\\my_fscil_data\\output_json\\output_json\\cub200\\laysan_albatross_final.json"
+                },
+                {
+                  "rank": 2,
+                  "class_name": "black_footed_albatross",
+                  "similarity": 0.2353505939245224,
+                  "embedding_file": "c:\\users\\fpt shop\\coding problem\\llm via fscil\\my_fscil_data\\output_json\\output_json\\cub200\\black_footed_albatross_final.json"
+                }
+              ]
+            },
+            "global_topk": {
+              "top_k": [
+                {
+                  "class_raw": "002.Laysan_Albatross",
+                  "mean_score": 0.9789682626724243,
+                  "total_score": 0.9789682626724243,
+                  "reps_used": 1,
+                  "rank": 1
+                },
+                {
+                  "class_raw": "001.Black_footed_Albatross",
+                  "mean_score": 0.9788364171981812,
+                  "total_score": 0.9788364171981812,
+                  "reps_used": 1,
+                  "rank": 2
+                }
+              ],
+              "clip_topk": [
+                {
+                  "rank": 1,
+                  "class_name": "laysan_albatross",
+                  "similarity": 0.29793938994407654,
+                  "embedding_file": "c:\\users\\fpt shop\\coding problem\\llm via fscil\\my_fscil_data\\output_json\\output_json\\cub200\\laysan_albatross_global.json"
+                },
+                {
+                  "rank": 2,
+                  "class_name": "black_footed_albatross",
+                  "similarity": 0.2238743156194687,
+                  "embedding_file": "c:\\users\\fpt shop\\coding problem\\llm via fscil\\my_fscil_data\\output_json\\output_json\\cub200\\black_footed_albatross_global.json"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "image_path": "e:\\dataset-fscil\\cub_200_2011\\building model\\test\\002.laysan_albatross\\laysan_albatross_0002_1027.jpg",
+          "pred_class": "002.Laysan_Albatross",
+          "pred_key": "laysan_albatross",
+          "candidate_keys": [
+            "black_footed_albatross",
+            "laysan_albatross"
+          ],
+          "probabilities": [
+            0.04338764399290085,
+            0.9566122889518738
+          ],
+          "top_k": [
+            {
+              "rank": 1,
+              "class_key": "laysan_albatross",
+              "class": "002.Laysan_Albatross",
+              "prob": 0.9566122889518738,
+              "logit": 1.732669711112976
+            },
+            {
+              "rank": 2,
+              "class_key": "black_footed_albatross",
+              "class": "001.Black_footed_Albatross",
+              "prob": 0.04338764399290085,
+              "logit": -1.3605538606643677
+            }
+          ],
+          "signals": {
+            "image_path": "e:\\dataset-fscil\\cub_200_2011\\building model\\test\\002.laysan_albatross\\laysan_albatross_0002_1027.jpg",
+            "final_topk": {
+              "top_k": [
+                {
+                  "class_raw": "001.Black_footed_Albatross",
+                  "mean_score": 0.9789789915084839,
+                  "total_score": 0.9789789915084839,
+                  "reps_used": 1,
+                  "rank": 1
+                },
+                {
+                  "class_raw": "002.Laysan_Albatross",
+                  "mean_score": 0.9788678884506226,
+                  "total_score": 0.9788678884506226,
+                  "reps_used": 1,
+                  "rank": 2
+                }
+              ],
+              "clip_topk": [
+                {
+                  "rank": 1,
+                  "class_name": "laysan_albatross",
+                  "similarity": 0.3371090888977051,
+                  "embedding_file": "c:\\users\\fpt shop\\coding problem\\llm via fscil\\my_fscil_data\\output_json\\output_json\\cub200\\laysan_albatross_final.json"
+                },
+                {
+                  "rank": 2,
+                  "class_name": "black_footed_albatross",
+                  "similarity": 0.3092022240161896,
+                  "embedding_file": "c:\\users\\fpt shop\\coding problem\\llm via fscil\\my_fscil_data\\output_json\\output_json\\cub200\\black_footed_albatross_final.json"
+                }
+              ]
+            },
+            "global_topk": {
+              "top_k": [
+                {
+                  "class_raw": "001.Black_footed_Albatross",
+                  "mean_score": 0.9789789915084839,
+                  "total_score": 0.9789789915084839,
+                  "reps_used": 1,
+                  "rank": 1
+                },
+                {
+                  "class_raw": "002.Laysan_Albatross",
+                  "mean_score": 0.9788678884506226,
+                  "total_score": 0.9788678884506226,
+                  "reps_used": 1,
+                  "rank": 2
+                }
+              ],
+              "clip_topk": [
+                {
+                  "rank": 1,
+                  "class_name": "laysan_albatross",
+                  "similarity": 0.3381285071372986,
+                  "embedding_file": "c:\\users\\fpt shop\\coding problem\\llm via fscil\\my_fscil_data\\output_json\\output_json\\cub200\\laysan_albatross_global.json"
+                },
+                {
+                  "rank": 2,
+                  "class_name": "black_footed_albatross",
+                  "similarity": 0.302329421043396,
+                  "embedding_file": "c:\\users\\fpt shop\\coding problem\\llm via fscil\\my_fscil_data\\output_json\\output_json\\cub200\\black_footed_albatross_global.json"
+                }
+              ]
+            }
+          }
+        }
+      ]
+    },
+    "mlp": {
+      "total_images": 4,
+      "labeled_images": 0,
+      "correct": 0,
+      "accuracy": null,
+      "candidate_misses": 0,
+      "parameters": 31297,
+      "results": [
+        {
+          "image_path": "e:\\dataset-fscil\\cub_200_2011\\building model\\test\\001.black_footed_albatross\\black_footed_albatross_0001_796111.jpg",
+          "pred_class": "001.Black_footed_Albatross",
+          "pred_key": "black_footed_albatross",
+          "candidate_keys": [
+            "laysan_albatross",
+            "black_footed_albatross"
+          ],
+          "probabilities": [
+            0.49981239438056946,
+            0.5001876354217529
+          ],
+          "top_k": [
+            {
+              "rank": 1,
+              "class_key": "black_footed_albatross",
+              "class": "001.Black_footed_Albatross",
+              "prob": 0.5001876354217529,
+              "logit": -0.14689984917640686
+            },
+            {
+              "rank": 2,
+              "class_key": "laysan_albatross",
+              "class": "002.Laysan_Albatross",
+              "prob": 0.49981239438056946,
+              "logit": -0.1476503610610962
+            }
+          ],
+          "signals": {
+            "image_path": "e:\\dataset-fscil\\cub_200_2011\\building model\\test\\001.black_footed_albatross\\black_footed_albatross_0001_796111.jpg",
+            "final_topk": {
+              "top_k": [
+                {
+                  "class_raw": "002.Laysan_Albatross",
+                  "mean_score": 0.9790465831756592,
+                  "total_score": 0.9790465831756592,
+                  "reps_used": 1,
+                  "rank": 1
+                },
+                {
+                  "class_raw": "001.Black_footed_Albatross",
+                  "mean_score": 0.977445662021637,
+                  "total_score": 0.977445662021637,
+                  "reps_used": 1,
+                  "rank": 2
+                }
+              ],
+              "clip_topk": [
+                {
+                  "rank": 1,
+                  "class_name": "black_footed_albatross",
+                  "similarity": 0.370191365480423,
+                  "embedding_file": "c:\\users\\fpt shop\\coding problem\\llm via fscil\\my_fscil_data\\output_json\\output_json\\cub200\\black_footed_albatross_final.json"
+                },
+                {
+                  "rank": 2,
+                  "class_name": "laysan_albatross",
+                  "similarity": 0.33753710985183716,
+                  "embedding_file": "c:\\users\\fpt shop\\coding problem\\llm via fscil\\my_fscil_data\\output_json\\output_json\\cub200\\laysan_albatross_final.json"
+                }
+              ]
+            },
+            "global_topk": {
+              "top_k": [
+                {
+                  "class_raw": "002.Laysan_Albatross",
+                  "mean_score": 0.9790465831756592,
+                  "total_score": 0.9790465831756592,
+                  "reps_used": 1,
+                  "rank": 1
+                },
+                {
+                  "class_raw": "001.Black_footed_Albatross",
+                  "mean_score": 0.977445662021637,
+                  "total_score": 0.977445662021637,
+                  "reps_used": 1,
+                  "rank": 2
+                }
+              ],
+              "clip_topk": [
+                {
+                  "rank": 1,
+                  "class_name": "black_footed_albatross",
+                  "similarity": 0.3650003671646118,
+                  "embedding_file": "c:\\users\\fpt shop\\coding problem\\llm via fscil\\my_fscil_data\\output_json\\output_json\\cub200\\black_footed_albatross_global.json"
+                },
+                {
+                  "rank": 2,
+                  "class_name": "laysan_albatross",
+                  "similarity": 0.3281998038291931,
+                  "embedding_file": "c:\\users\\fpt shop\\coding problem\\llm via fscil\\my_fscil_data\\output_json\\output_json\\cub200\\laysan_albatross_global.json"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "image_path": "e:\\dataset-fscil\\cub_200_2011\\building model\\test\\001.black_footed_albatross\\black_footed_albatross_0002_55.jpg",
+          "pred_class": "001.Black_footed_Albatross",
+          "pred_key": "black_footed_albatross",
+          "candidate_keys": [
+            "black_footed_albatross",
+            "laysan_albatross"
+          ],
+          "probabilities": [
+            0.5000064373016357,
+            0.49999353289604187
+          ],
+          "top_k": [
+            {
+              "rank": 1,
+              "class_key": "black_footed_albatross",
+              "class": "001.Black_footed_Albatross",
+              "prob": 0.5000064373016357,
+              "logit": -0.14719268679618835
+            },
+            {
+              "rank": 2,
+              "class_key": "laysan_albatross",
+              "class": "002.Laysan_Albatross",
+              "prob": 0.49999353289604187,
+              "logit": -0.1472185254096985
+            }
+          ],
+          "signals": {
+            "image_path": "e:\\dataset-fscil\\cub_200_2011\\building model\\test\\001.black_footed_albatross\\black_footed_albatross_0002_55.jpg",
+            "final_topk": {
+              "top_k": [
+                {
+                  "class_raw": "001.Black_footed_Albatross",
+                  "mean_score": 0.9790601134300232,
+                  "total_score": 0.9790601134300232,
+                  "reps_used": 1,
+                  "rank": 1
+                },
+                {
+                  "class_raw": "002.Laysan_Albatross",
+                  "mean_score": 0.9789997935295105,
+                  "total_score": 0.9789997935295105,
+                  "reps_used": 1,
+                  "rank": 2
+                }
+              ],
+              "clip_topk": [
+                {
+                  "rank": 1,
+                  "class_name": "black_footed_albatross",
+                  "similarity": 0.3684314787387848,
+                  "embedding_file": "c:\\users\\fpt shop\\coding problem\\llm via fscil\\my_fscil_data\\output_json\\output_json\\cub200\\black_footed_albatross_final.json"
+                },
+                {
+                  "rank": 2,
+                  "class_name": "laysan_albatross",
+                  "similarity": 0.33611270785331726,
+                  "embedding_file": "c:\\users\\fpt shop\\coding problem\\llm via fscil\\my_fscil_data\\output_json\\output_json\\cub200\\laysan_albatross_final.json"
+                }
+              ]
+            },
+            "global_topk": {
+              "top_k": [
+                {
+                  "class_raw": "001.Black_footed_Albatross",
+                  "mean_score": 0.9790601134300232,
+                  "total_score": 0.9790601134300232,
+                  "reps_used": 1,
+                  "rank": 1
+                },
+                {
+                  "class_raw": "002.Laysan_Albatross",
+                  "mean_score": 0.9789997935295105,
+                  "total_score": 0.9789997935295105,
+                  "reps_used": 1,
+                  "rank": 2
+                }
+              ],
+              "clip_topk": [
+                {
+                  "rank": 1,
+                  "class_name": "black_footed_albatross",
+                  "similarity": 0.3652067184448242,
+                  "embedding_file": "c:\\users\\fpt shop\\coding problem\\llm via fscil\\my_fscil_data\\output_json\\output_json\\cub200\\black_footed_albatross_global.json"
+                },
+                {
+                  "rank": 2,
+                  "class_name": "laysan_albatross",
+                  "similarity": 0.32002124190330505,
+                  "embedding_file": "c:\\users\\fpt shop\\coding problem\\llm via fscil\\my_fscil_data\\output_json\\output_json\\cub200\\laysan_albatross_global.json"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "image_path": "e:\\dataset-fscil\\cub_200_2011\\building model\\test\\002.laysan_albatross\\laysan_albatross_0001_545.jpg",
+          "pred_class": "001.Black_footed_Albatross",
+          "pred_key": "black_footed_albatross",
+          "candidate_keys": [
+            "laysan_albatross",
+            "black_footed_albatross"
+          ],
+          "probabilities": [
+            0.4998980760574341,
+            0.5001019239425659
+          ],
+          "top_k": [
+            {
+              "rank": 1,
+              "class_key": "black_footed_albatross",
+              "class": "001.Black_footed_Albatross",
+              "prob": 0.5001019239425659,
+              "logit": -0.14667445421218872
+            },
+            {
+              "rank": 2,
+              "class_key": "laysan_albatross",
+              "class": "002.Laysan_Albatross",
+              "prob": 0.4998980760574341,
+              "logit": -0.14708212018013
+            }
+          ],
+          "signals": {
+            "image_path": "e:\\dataset-fscil\\cub_200_2011\\building model\\test\\002.laysan_albatross\\laysan_albatross_0001_545.jpg",
+            "final_topk": {
+              "top_k": [
+                {
+                  "class_raw": "002.Laysan_Albatross",
+                  "mean_score": 0.9789682626724243,
+                  "total_score": 0.9789682626724243,
+                  "reps_used": 1,
+                  "rank": 1
+                },
+                {
+                  "class_raw": "001.Black_footed_Albatross",
+                  "mean_score": 0.9788364171981812,
+                  "total_score": 0.9788364171981812,
+                  "reps_used": 1,
+                  "rank": 2
+                }
+              ],
+              "clip_topk": [
+                {
+                  "rank": 1,
+                  "class_name": "laysan_albatross",
+                  "similarity": 0.3077471852302551,
+                  "embedding_file": "c:\\users\\fpt shop\\coding problem\\llm via fscil\\my_fscil_data\\output_json\\output_json\\cub200\\laysan_albatross_final.json"
+                },
+                {
+                  "rank": 2,
+                  "class_name": "black_footed_albatross",
+                  "similarity": 0.2353505939245224,
+                  "embedding_file": "c:\\users\\fpt shop\\coding problem\\llm via fscil\\my_fscil_data\\output_json\\output_json\\cub200\\black_footed_albatross_final.json"
+                }
+              ]
+            },
+            "global_topk": {
+              "top_k": [
+                {
+                  "class_raw": "002.Laysan_Albatross",
+                  "mean_score": 0.9789682626724243,
+                  "total_score": 0.9789682626724243,
+                  "reps_used": 1,
+                  "rank": 1
+                },
+                {
+                  "class_raw": "001.Black_footed_Albatross",
+                  "mean_score": 0.9788364171981812,
+                  "total_score": 0.9788364171981812,
+                  "reps_used": 1,
+                  "rank": 2
+                }
+              ],
+              "clip_topk": [
+                {
+                  "rank": 1,
+                  "class_name": "laysan_albatross",
+                  "similarity": 0.29793938994407654,
+                  "embedding_file": "c:\\users\\fpt shop\\coding problem\\llm via fscil\\my_fscil_data\\output_json\\output_json\\cub200\\laysan_albatross_global.json"
+                },
+                {
+                  "rank": 2,
+                  "class_name": "black_footed_albatross",
+                  "similarity": 0.2238743156194687,
+                  "embedding_file": "c:\\users\\fpt shop\\coding problem\\llm via fscil\\my_fscil_data\\output_json\\output_json\\cub200\\black_footed_albatross_global.json"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "image_path": "e:\\dataset-fscil\\cub_200_2011\\building model\\test\\002.laysan_albatross\\laysan_albatross_0002_1027.jpg",
+          "pred_class": "002.Laysan_Albatross",
+          "pred_key": "laysan_albatross",
+          "candidate_keys": [
+            "black_footed_albatross",
+            "laysan_albatross"
+          ],
+          "probabilities": [
+            0.49982336163520813,
+            0.5001766681671143
+          ],
+          "top_k": [
+            {
+              "rank": 1,
+              "class_key": "laysan_albatross",
+              "class": "002.Laysan_Albatross",
+              "prob": 0.5001766681671143,
+              "logit": -0.14683009684085846
+            },
+            {
+              "rank": 2,
+              "class_key": "black_footed_albatross",
+              "class": "001.Black_footed_Albatross",
+              "prob": 0.49982336163520813,
+              "logit": -0.1475367248058319
+            }
+          ],
+          "signals": {
+            "image_path": "e:\\dataset-fscil\\cub_200_2011\\building model\\test\\002.laysan_albatross\\laysan_albatross_0002_1027.jpg",
+            "final_topk": {
+              "top_k": [
+                {
+                  "class_raw": "001.Black_footed_Albatross",
+                  "mean_score": 0.9789789915084839,
+                  "total_score": 0.9789789915084839,
+                  "reps_used": 1,
+                  "rank": 1
+                },
+                {
+                  "class_raw": "002.Laysan_Albatross",
+                  "mean_score": 0.9788678884506226,
+                  "total_score": 0.9788678884506226,
+                  "reps_used": 1,
+                  "rank": 2
+                }
+              ],
+              "clip_topk": [
+                {
+                  "rank": 1,
+                  "class_name": "laysan_albatross",
+                  "similarity": 0.3371090888977051,
+                  "embedding_file": "c:\\users\\fpt shop\\coding problem\\llm via fscil\\my_fscil_data\\output_json\\output_json\\cub200\\laysan_albatross_final.json"
+                },
+                {
+                  "rank": 2,
+                  "class_name": "black_footed_albatross",
+                  "similarity": 0.3092022240161896,
+                  "embedding_file": "c:\\users\\fpt shop\\coding problem\\llm via fscil\\my_fscil_data\\output_json\\output_json\\cub200\\black_footed_albatross_final.json"
+                }
+              ]
+            },
+            "global_topk": {
+              "top_k": [
+                {
+                  "class_raw": "001.Black_footed_Albatross",
+                  "mean_score": 0.9789789915084839,
+                  "total_score": 0.9789789915084839,
+                  "reps_used": 1,
+                  "rank": 1
+                },
+                {
+                  "class_raw": "002.Laysan_Albatross",
+                  "mean_score": 0.9788678884506226,
+                  "total_score": 0.9788678884506226,
+                  "reps_used": 1,
+                  "rank": 2
+                }
+              ],
+              "clip_topk": [
+                {
+                  "rank": 1,
+                  "class_name": "laysan_albatross",
+                  "similarity": 0.3381285071372986,
+                  "embedding_file": "c:\\users\\fpt shop\\coding problem\\llm via fscil\\my_fscil_data\\output_json\\output_json\\cub200\\laysan_albatross_global.json"
+                },
+                {
+                  "rank": 2,
+                  "class_name": "black_footed_albatross",
+                  "similarity": 0.302329421043396,
+                  "embedding_file": "c:\\users\\fpt shop\\coding problem\\llm via fscil\\my_fscil_data\\output_json\\output_json\\cub200\\black_footed_albatross_global.json"
+                }
+              ]
+            }
+          }
+        }
+      ]
+    }
+  }
+}

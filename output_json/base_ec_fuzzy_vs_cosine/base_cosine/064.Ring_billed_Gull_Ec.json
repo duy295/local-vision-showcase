@@ -1,0 +1,109 @@
+{
+  "class_name": "064.Ring_billed_Gull",
+  "class_idx": 63,
+  "num_images_in_class": 30,
+  "ec_size_requested": 20,
+  "ec_size_actual": 20,
+  "Ec": [
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\064.Ring_billed_Gull\\Ring_Billed_Gull_0052_51357.jpg",
+      "mean_similarity": 0.9541383981704712,
+      "rank": 1
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\064.Ring_billed_Gull\\Ring_Billed_Gull_0098_51410.jpg",
+      "mean_similarity": 0.952955961227417,
+      "rank": 2
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\064.Ring_billed_Gull\\Ring_Billed_Gull_0092_51521.jpg",
+      "mean_similarity": 0.952948808670044,
+      "rank": 3
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\064.Ring_billed_Gull\\Ring_Billed_Gull_0100_52779.jpg",
+      "mean_similarity": 0.9525355696678162,
+      "rank": 4
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\064.Ring_billed_Gull\\Ring_Billed_Gull_0070_51316.jpg",
+      "mean_similarity": 0.951524019241333,
+      "rank": 5
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\064.Ring_billed_Gull\\Ring_Billed_Gull_0054_51414.jpg",
+      "mean_similarity": 0.9512127637863159,
+      "rank": 6
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\064.Ring_billed_Gull\\Ring_Billed_Gull_0118_51322.jpg",
+      "mean_similarity": 0.9503922462463379,
+      "rank": 7
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\064.Ring_billed_Gull\\Ring_Billed_Gull_0095_50362.jpg",
+      "mean_similarity": 0.9484901428222656,
+      "rank": 8
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\064.Ring_billed_Gull\\Ring_Billed_Gull_0108_51108.jpg",
+      "mean_similarity": 0.948448121547699,
+      "rank": 9
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\064.Ring_billed_Gull\\Ring_Billed_Gull_0003_51480.jpg",
+      "mean_similarity": 0.94825679063797,
+      "rank": 10
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\064.Ring_billed_Gull\\Ring_Billed_Gull_0101_51375.jpg",
+      "mean_similarity": 0.9468058943748474,
+      "rank": 11
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\064.Ring_billed_Gull\\Ring_Billed_Gull_0074_52258.jpg",
+      "mean_similarity": 0.9466156363487244,
+      "rank": 12
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\064.Ring_billed_Gull\\Ring_Billed_Gull_0129_51246.jpg",
+      "mean_similarity": 0.9464269280433655,
+      "rank": 13
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\064.Ring_billed_Gull\\Ring_Billed_Gull_0117_51363.jpg",
+      "mean_similarity": 0.9461246132850647,
+      "rank": 14
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\064.Ring_billed_Gull\\Ring_Billed_Gull_0001_51416.jpg",
+      "mean_similarity": 0.9456368684768677,
+      "rank": 15
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\064.Ring_billed_Gull\\Ring_Billed_Gull_0027_51266.jpg",
+      "mean_similarity": 0.9451174139976501,
+      "rank": 16
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\064.Ring_billed_Gull\\Ring_Billed_Gull_0020_50204.jpg",
+      "mean_similarity": 0.9449861645698547,
+      "rank": 17
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\064.Ring_billed_Gull\\Ring_Billed_Gull_0119_51551.jpg",
+      "mean_similarity": 0.9434922337532043,
+      "rank": 18
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\064.Ring_billed_Gull\\Ring_Billed_Gull_0127_51485.jpg",
+      "mean_similarity": 0.9431433081626892,
+      "rank": 19
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\064.Ring_billed_Gull\\Ring_Billed_Gull_0131_51370.jpg",
+      "mean_similarity": 0.942401111125946,
+      "rank": 20
+    }
+  ]
+}

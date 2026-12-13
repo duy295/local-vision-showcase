@@ -1,0 +1,109 @@
+{
+  "class_name": "021.Eastern_Towhee",
+  "class_idx": 20,
+  "num_images_in_class": 30,
+  "ec_size_requested": 20,
+  "ec_size_actual": 20,
+  "Ec": [
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\021.Eastern_Towhee\\Eastern_Towhee_0007_22172.jpg",
+      "mean_similarity": 0.9498743414878845,
+      "rank": 1
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\021.Eastern_Towhee\\Eastern_Towhee_0120_22189.jpg",
+      "mean_similarity": 0.9493817090988159,
+      "rank": 2
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\021.Eastern_Towhee\\Eastern_Towhee_0021_22152.jpg",
+      "mean_similarity": 0.9493053555488586,
+      "rank": 3
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\021.Eastern_Towhee\\Eastern_Towhee_0099_22566.jpg",
+      "mean_similarity": 0.9483726024627686,
+      "rank": 4
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\021.Eastern_Towhee\\Eastern_Towhee_0079_22690.jpg",
+      "mean_similarity": 0.9482828378677368,
+      "rank": 5
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\021.Eastern_Towhee\\Eastern_Towhee_0054_22147.jpg",
+      "mean_similarity": 0.9465991258621216,
+      "rank": 6
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\021.Eastern_Towhee\\Eastern_Towhee_0038_22399.jpg",
+      "mean_similarity": 0.9464836120605469,
+      "rank": 7
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\021.Eastern_Towhee\\Eastern_Towhee_0042_22155.jpg",
+      "mean_similarity": 0.9454190731048584,
+      "rank": 8
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\021.Eastern_Towhee\\Eastern_Towhee_0002_22318.jpg",
+      "mean_similarity": 0.9452318549156189,
+      "rank": 9
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\021.Eastern_Towhee\\Eastern_Towhee_0126_22639.jpg",
+      "mean_similarity": 0.9448202252388,
+      "rank": 10
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\021.Eastern_Towhee\\Eastern_Towhee_0030_22693.jpg",
+      "mean_similarity": 0.9443383812904358,
+      "rank": 11
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\021.Eastern_Towhee\\Eastern_Towhee_0040_22341.jpg",
+      "mean_similarity": 0.9440504312515259,
+      "rank": 12
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\021.Eastern_Towhee\\Eastern_Towhee_0052_22558.jpg",
+      "mean_similarity": 0.9430186152458191,
+      "rank": 13
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\021.Eastern_Towhee\\Eastern_Towhee_0075_22588.jpg",
+      "mean_similarity": 0.9392092227935791,
+      "rank": 14
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\021.Eastern_Towhee\\Eastern_Towhee_0035_22223.jpg",
+      "mean_similarity": 0.9386328458786011,
+      "rank": 15
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\021.Eastern_Towhee\\Eastern_Towhee_0073_22247.jpg",
+      "mean_similarity": 0.9384602904319763,
+      "rank": 16
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\021.Eastern_Towhee\\Eastern_Towhee_0090_22273.jpg",
+      "mean_similarity": 0.9382269978523254,
+      "rank": 17
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\021.Eastern_Towhee\\Eastern_Towhee_0111_22168.jpg",
+      "mean_similarity": 0.9362534880638123,
+      "rank": 18
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\021.Eastern_Towhee\\Eastern_Towhee_0082_22330.jpg",
+      "mean_similarity": 0.9340568780899048,
+      "rank": 19
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\021.Eastern_Towhee\\Eastern_Towhee_0124_22585.jpg",
+      "mean_similarity": 0.9332837462425232,
+      "rank": 20
+    }
+  ]
+}

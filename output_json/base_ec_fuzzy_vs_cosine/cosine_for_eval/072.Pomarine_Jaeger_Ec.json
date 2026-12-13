@@ -1,0 +1,109 @@
+{
+  "class_name": "072.Pomarine_Jaeger",
+  "class_idx": 71,
+  "num_images_in_class": 30,
+  "ec_size_requested": 20,
+  "ec_size_actual": 20,
+  "Ec": [
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\072.Pomarine_Jaeger\\Pomarine_Jaeger_0032_795789.jpg",
+      "mean_similarity": 0.9381629824638367,
+      "rank": 1
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\072.Pomarine_Jaeger\\Pomarine_Jaeger_0013_795759.jpg",
+      "mean_similarity": 0.9369279742240906,
+      "rank": 2
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\072.Pomarine_Jaeger\\Pomarine_Jaeger_0001_795772.jpg",
+      "mean_similarity": 0.9364395141601562,
+      "rank": 3
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\072.Pomarine_Jaeger\\Pomarine_Jaeger_0055_795762.jpg",
+      "mean_similarity": 0.9340131282806396,
+      "rank": 4
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\072.Pomarine_Jaeger\\Pomarine_Jaeger_0036_61410.jpg",
+      "mean_similarity": 0.9331283569335938,
+      "rank": 5
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\072.Pomarine_Jaeger\\Pomarine_Jaeger_0043_61384.jpg",
+      "mean_similarity": 0.929777979850769,
+      "rank": 6
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\072.Pomarine_Jaeger\\Pomarine_Jaeger_0003_795778.jpg",
+      "mean_similarity": 0.9294098019599915,
+      "rank": 7
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\072.Pomarine_Jaeger\\Pomarine_Jaeger_0004_795796.jpg",
+      "mean_similarity": 0.9288966655731201,
+      "rank": 8
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\072.Pomarine_Jaeger\\Pomarine_Jaeger_0006_795775.jpg",
+      "mean_similarity": 0.9286727905273438,
+      "rank": 9
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\072.Pomarine_Jaeger\\Pomarine_Jaeger_0009_795740.jpg",
+      "mean_similarity": 0.928056001663208,
+      "rank": 10
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\072.Pomarine_Jaeger\\Pomarine_Jaeger_0075_61349.jpg",
+      "mean_similarity": 0.926677942276001,
+      "rank": 11
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\072.Pomarine_Jaeger\\Pomarine_Jaeger_0022_795747.jpg",
+      "mean_similarity": 0.9260183572769165,
+      "rank": 12
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\072.Pomarine_Jaeger\\Pomarine_Jaeger_0012_795773.jpg",
+      "mean_similarity": 0.9258761405944824,
+      "rank": 13
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\072.Pomarine_Jaeger\\Pomarine_Jaeger_0041_61305.jpg",
+      "mean_similarity": 0.9258403182029724,
+      "rank": 14
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\072.Pomarine_Jaeger\\Pomarine_Jaeger_0007_795764.jpg",
+      "mean_similarity": 0.9250075221061707,
+      "rank": 15
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\072.Pomarine_Jaeger\\Pomarine_Jaeger_0039_61348.jpg",
+      "mean_similarity": 0.9226437211036682,
+      "rank": 16
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\072.Pomarine_Jaeger\\Pomarine_Jaeger_0048_795771.jpg",
+      "mean_similarity": 0.9224722981452942,
+      "rank": 17
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\072.Pomarine_Jaeger\\Pomarine_Jaeger_0046_61301.jpg",
+      "mean_similarity": 0.9222173690795898,
+      "rank": 18
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\072.Pomarine_Jaeger\\Pomarine_Jaeger_0031_61420.jpg",
+      "mean_similarity": 0.9190595149993896,
+      "rank": 19
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\072.Pomarine_Jaeger\\Pomarine_Jaeger_0061_795788.jpg",
+      "mean_similarity": 0.918197751045227,
+      "rank": 20
+    }
+  ]
+}

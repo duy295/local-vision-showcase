@@ -1,0 +1,109 @@
+{
+  "class_name": "074.Florida_Jay",
+  "class_idx": 73,
+  "num_images_in_class": 30,
+  "ec_size_requested": 20,
+  "ec_size_actual": 20,
+  "Ec": [
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\074.Florida_Jay\\Florida_Jay_0075_65093.jpg",
+      "mean_similarity": 0.9518079161643982,
+      "rank": 1
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\074.Florida_Jay\\Florida_Jay_0039_64576.jpg",
+      "mean_similarity": 0.9497300982475281,
+      "rank": 2
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\074.Florida_Jay\\Florida_Jay_0109_64558.jpg",
+      "mean_similarity": 0.9496890902519226,
+      "rank": 3
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\074.Florida_Jay\\Florida_Jay_0018_64994.jpg",
+      "mean_similarity": 0.9483797550201416,
+      "rank": 4
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\074.Florida_Jay\\Florida_Jay_0108_64694.jpg",
+      "mean_similarity": 0.9481256008148193,
+      "rank": 5
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\074.Florida_Jay\\Florida_Jay_0036_65107.jpg",
+      "mean_similarity": 0.9480366110801697,
+      "rank": 6
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\074.Florida_Jay\\Florida_Jay_0008_64482.jpg",
+      "mean_similarity": 0.947291910648346,
+      "rank": 7
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\074.Florida_Jay\\Florida_Jay_0093_64675.jpg",
+      "mean_similarity": 0.946826696395874,
+      "rank": 8
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\074.Florida_Jay\\Florida_Jay_0066_65018.jpg",
+      "mean_similarity": 0.9462584257125854,
+      "rank": 9
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\074.Florida_Jay\\Florida_Jay_0025_64673.jpg",
+      "mean_similarity": 0.9458332657814026,
+      "rank": 10
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\074.Florida_Jay\\Florida_Jay_0035_64463.jpg",
+      "mean_similarity": 0.9443944692611694,
+      "rank": 11
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\074.Florida_Jay\\Florida_Jay_0050_65099.jpg",
+      "mean_similarity": 0.9433839321136475,
+      "rank": 12
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\074.Florida_Jay\\Florida_Jay_0021_64698.jpg",
+      "mean_similarity": 0.9432204365730286,
+      "rank": 13
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\074.Florida_Jay\\Florida_Jay_0003_65036.jpg",
+      "mean_similarity": 0.9428039789199829,
+      "rank": 14
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\074.Florida_Jay\\Florida_Jay_0002_64476.jpg",
+      "mean_similarity": 0.9422746300697327,
+      "rank": 15
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\074.Florida_Jay\\Florida_Jay_0104_64885.jpg",
+      "mean_similarity": 0.9410637021064758,
+      "rank": 16
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\074.Florida_Jay\\Florida_Jay_0085_65129.jpg",
+      "mean_similarity": 0.9398036599159241,
+      "rank": 17
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\074.Florida_Jay\\Florida_Jay_0054_65046.jpg",
+      "mean_similarity": 0.9358818531036377,
+      "rank": 18
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\074.Florida_Jay\\Florida_Jay_0111_64651.jpg",
+      "mean_similarity": 0.9344626665115356,
+      "rank": 19
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\074.Florida_Jay\\Florida_Jay_0081_64859.jpg",
+      "mean_similarity": 0.9336363673210144,
+      "rank": 20
+    }
+  ]
+}

@@ -1,0 +1,109 @@
+{
+  "class_name": "029.American_Crow",
+  "class_idx": 28,
+  "num_images_in_class": 30,
+  "ec_size_requested": 20,
+  "ec_size_actual": 20,
+  "Ec": [
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\029.American_Crow\\American_Crow_0102_25066.jpg",
+      "mean_similarity": 0.9588169455528259,
+      "rank": 1
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\029.American_Crow\\American_Crow_0062_25587.jpg",
+      "mean_similarity": 0.9550778865814209,
+      "rank": 2
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\029.American_Crow\\American_Crow_0134_25206.jpg",
+      "mean_similarity": 0.9531375169754028,
+      "rank": 3
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\029.American_Crow\\American_Crow_0036_25313.jpg",
+      "mean_similarity": 0.9529874920845032,
+      "rank": 4
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\029.American_Crow\\American_Crow_0132_25704.jpg",
+      "mean_similarity": 0.9529010653495789,
+      "rank": 5
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\029.American_Crow\\American_Crow_0016_25112.jpg",
+      "mean_similarity": 0.9517896175384521,
+      "rank": 6
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\029.American_Crow\\American_Crow_0107_25353.jpg",
+      "mean_similarity": 0.9515699744224548,
+      "rank": 7
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\029.American_Crow\\American_Crow_0130_25163.jpg",
+      "mean_similarity": 0.9508089423179626,
+      "rank": 8
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\029.American_Crow\\American_Crow_0093_25694.jpg",
+      "mean_similarity": 0.9507582187652588,
+      "rank": 9
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\029.American_Crow\\American_Crow_0101_25118.jpg",
+      "mean_similarity": 0.9504345655441284,
+      "rank": 10
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\029.American_Crow\\American_Crow_0074_25350.jpg",
+      "mean_similarity": 0.9504205584526062,
+      "rank": 11
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\029.American_Crow\\American_Crow_0117_25090.jpg",
+      "mean_similarity": 0.9499173760414124,
+      "rank": 12
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\029.American_Crow\\American_Crow_0039_25061.jpg",
+      "mean_similarity": 0.9497988224029541,
+      "rank": 13
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\029.American_Crow\\American_Crow_0020_25618.jpg",
+      "mean_similarity": 0.9489334225654602,
+      "rank": 14
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\029.American_Crow\\American_Crow_0002_25122.jpg",
+      "mean_similarity": 0.9487357139587402,
+      "rank": 15
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\029.American_Crow\\American_Crow_0113_25149.jpg",
+      "mean_similarity": 0.9484297037124634,
+      "rank": 16
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\029.American_Crow\\American_Crow_0081_25837.jpg",
+      "mean_similarity": 0.9470760822296143,
+      "rank": 17
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\029.American_Crow\\American_Crow_0124_25356.jpg",
+      "mean_similarity": 0.9468178749084473,
+      "rank": 18
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\029.American_Crow\\American_Crow_0136_25117.jpg",
+      "mean_similarity": 0.9458224177360535,
+      "rank": 19
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\029.American_Crow\\American_Crow_0109_25123.jpg",
+      "mean_similarity": 0.9451798796653748,
+      "rank": 20
+    }
+  ]
+}

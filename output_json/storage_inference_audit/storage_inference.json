@@ -1,0 +1,142 @@
+{
+  "device": "CPU",
+  "cpu": "AMD Ryzen 7 5800H",
+  "torch_threads": 2,
+  "precision": "float32",
+  "inference_mode": true,
+  "checkpoint_bytes": {
+    "fuzzy_backbone": 98550371,
+    "fuzzy_relation": 765684,
+    "fuzzy_combiner": 12773,
+    "kan": 141272,
+    "mlp": 648430,
+    "kan_context": 522944,
+    "clip": 605143316
+  },
+  "checkpoints": {
+    "fuzzy_backbone": "C:\\Users\\FPT SHOP\\CODING PROBLEM\\LLM via FSCIL\\weights\\backbone_full.pth",
+    "fuzzy_relation": "C:\\Users\\FPT SHOP\\CODING PROBLEM\\LLM via FSCIL\\weights\\relation_full.pth",
+    "fuzzy_combiner": "C:\\Users\\FPT SHOP\\CODING PROBLEM\\LLM via FSCIL\\weights\\score_combiner_full.pth",
+    "kan": "C:\\Users\\FPT SHOP\\CODING PROBLEM\\LLM via FSCIL\\output_json\\kan_vs_mlp_s0\\kan.pth",
+    "mlp": "C:\\Users\\FPT SHOP\\CODING PROBLEM\\LLM via FSCIL\\output_json\\kan_vs_mlp_s0\\mlp.pth",
+    "kan_context": "C:\\Users\\FPT SHOP\\CODING PROBLEM\\LLM via FSCIL\\output_json\\kan_vs_mlp_s0\\kan_context.json",
+    "clip": "C:\\Users\\FPT SHOP\\.cache\\huggingface\\hub\\models--laion--CLIP-ViT-B-32-laion2B-s34B-b79K\\snapshots\\1a25a446712ba5ee05982a381eed697ef9b435cf\\open_clip_model.safetensors"
+  },
+  "ec": [
+    {
+      "session": 0,
+      "classes": 100,
+      "references": 2000,
+      "distinct_image_paths": 2000,
+      "asset_bytes": 192050360,
+      "median_image_bytes": 92850.5,
+      "metadata_bytes": 414567
+    },
+    {
+      "session": 1,
+      "classes": 110,
+      "references": 2400,
+      "distinct_image_paths": 2201,
+      "asset_bytes": 211250000,
+      "median_image_bytes": 92751,
+      "metadata_bytes": 568775
+    },
+    {
+      "session": 10,
+      "classes": 200,
+      "references": 6000,
+      "distinct_image_paths": 3276,
+      "asset_bytes": 317953851,
+      "median_image_bytes": 93658.0,
+      "metadata_bytes": 1967020
+    }
+  ],
+  "model_parameters": {
+    "fuzzy_backbone": 24557120,
+    "fuzzy_relation": 189443,
+    "fuzzy_combiner": 2369,
+    "kan": 29441,
+    "mlp": 31297,
+    "clip": 151277313,
+    "clip_image_tower": 87849216
+  },
+  "latency_ms": {
+    "kan_forward_12": {
+      "n": 240,
+      "warmup": 32,
+      "median": 1.2111499963793904,
+      "p90": 1.3822200009599328
+    },
+    "mlp_forward_12": {
+      "n": 240,
+      "warmup": 32,
+      "median": 0.9411499995621853,
+      "p90": 1.2220000033266842
+    },
+    "fuzzy_backbone_encode_1": {
+      "n": 24,
+      "warmup": 8,
+      "median": 229.76020000351127,
+      "p90": 256.2942800010205
+    },
+    "fuzzy_score_20_cached_pairs": {
+      "n": 240,
+      "warmup": 32,
+      "median": 2.027050002652686,
+      "p90": 2.199350004957523
+    },
+    "clip_image_encode_1": {
+      "n": 24,
+      "warmup": 8,
+      "median": 148.23819999583066,
+      "p90": 178.6632500050473
+    }
+  },
+  "clip_embedding_json_bytes": 4523839,
+  "ranker_dimensions": {
+    "candidates": 12,
+    "features": 41
+  },
+  "encoder_query_paths": [
+    "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\test\\001.Black_footed_Albatross\\Black_Footed_Albatross_0001_796111.jpg",
+    "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\test\\013.Bobolink\\Bobolink_0007_9246.jpg",
+    "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\test\\025.Pelagic_Cormorant\\Pelagic_Cormorant_0001_23538.jpg",
+    "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\test\\037.Acadian_Flycatcher\\Acadian_Flycatcher_0005_29157.jpg",
+    "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\test\\049.Boat_tailed_Grackle\\Boat_Tailed_Grackle_0004_33858.jpg",
+    "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\test\\061.Heermann_Gull\\Heermann_Gull_0001_45472.jpg",
+    "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\test\\073.Blue_Jay\\Blue_Jay_0006_63504.jpg",
+    "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\test\\085.Horned_Lark\\Horned_Lark_0001_73835.jpg"
+  ],
+  "fuzzy_cache_bytes_per_reference": 6144,
+  "conditions": "Model components measured independently after warm-up, CPU batch=1 query, prepared tensors; excludes image I/O, preprocessing, EC/CLIP retrieval, result formatting, initialization and warmup. An independent GPU evaluation was active.",
+  "session0_top_k_storage": [
+    {
+      "exemplars_per_class": 5,
+      "references": 500,
+      "distinct_image_paths": 500,
+      "asset_bytes": 48096048,
+      "fp32_cache_bytes": 3072000
+    },
+    {
+      "exemplars_per_class": 10,
+      "references": 1000,
+      "distinct_image_paths": 1000,
+      "asset_bytes": 95841847,
+      "fp32_cache_bytes": 6144000
+    },
+    {
+      "exemplars_per_class": 15,
+      "references": 1500,
+      "distinct_image_paths": 1500,
+      "asset_bytes": 143184465,
+      "fp32_cache_bytes": 9216000
+    },
+    {
+      "exemplars_per_class": 20,
+      "references": 2000,
+      "distinct_image_paths": 2000,
+      "asset_bytes": 192050360,
+      "fp32_cache_bytes": 12288000
+    }
+  ]
+}

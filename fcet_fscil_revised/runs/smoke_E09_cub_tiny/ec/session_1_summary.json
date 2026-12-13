@@ -1,0 +1,18 @@
+{
+  "session": 1,
+  "hybrid_lambda": 0.6,
+  "n_classes": 1,
+  "classes": [
+    "003.Sooty_Albatross"
+  ],
+  "results": {
+    "003.Sooty_Albatross": {
+      "class_name": "Sooty Albatross",
+      "class_idx": 3,
+      "num_fewshot": 2,
+      "num_synthesized": 2,
+      "ec_size_actual": 4,
+      "output_file": "003.sooty_albatross_ec.json"
+    }
+  }
+}

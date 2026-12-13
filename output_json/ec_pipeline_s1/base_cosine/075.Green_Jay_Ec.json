@@ -1,0 +1,159 @@
+{
+  "class_name": "075.Green_Jay",
+  "class_idx": 74,
+  "num_images_in_class": 30,
+  "ec_size_requested": 30,
+  "ec_size_actual": 30,
+  "Ec": [
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\075.Green_Jay\\Green_Jay_0040_65863.jpg",
+      "mean_similarity": 0.9563567042350769,
+      "rank": 1
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\075.Green_Jay\\Green_Jay_0129_65680.jpg",
+      "mean_similarity": 0.954921543598175,
+      "rank": 2
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\075.Green_Jay\\Green_Jay_0044_66228.jpg",
+      "mean_similarity": 0.9542348980903625,
+      "rank": 3
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\075.Green_Jay\\Green_Jay_0114_65841.jpg",
+      "mean_similarity": 0.953391432762146,
+      "rank": 4
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\075.Green_Jay\\Green_Jay_0121_65564.jpg",
+      "mean_similarity": 0.9522420763969421,
+      "rank": 5
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\075.Green_Jay\\Green_Jay_0049_65600.jpg",
+      "mean_similarity": 0.9518787860870361,
+      "rank": 6
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\075.Green_Jay\\Green_Jay_0095_65881.jpg",
+      "mean_similarity": 0.9513916373252869,
+      "rank": 7
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\075.Green_Jay\\Green_Jay_0055_65807.jpg",
+      "mean_similarity": 0.9512635469436646,
+      "rank": 8
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\075.Green_Jay\\Green_Jay_0086_65847.jpg",
+      "mean_similarity": 0.9512075185775757,
+      "rank": 9
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\075.Green_Jay\\Green_Jay_0020_66168.jpg",
+      "mean_similarity": 0.950066328048706,
+      "rank": 10
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\075.Green_Jay\\Green_Jay_0032_65851.jpg",
+      "mean_similarity": 0.9499202370643616,
+      "rank": 11
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\075.Green_Jay\\Green_Jay_0071_65799.jpg",
+      "mean_similarity": 0.9492049217224121,
+      "rank": 12
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\075.Green_Jay\\Green_Jay_0128_65629.jpg",
+      "mean_similarity": 0.9488608837127686,
+      "rank": 13
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\075.Green_Jay\\Green_Jay_0051_65662.jpg",
+      "mean_similarity": 0.9476810693740845,
+      "rank": 14
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\075.Green_Jay\\Green_Jay_0111_65869.jpg",
+      "mean_similarity": 0.9467777609825134,
+      "rank": 15
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\075.Green_Jay\\Green_Jay_0100_65786.jpg",
+      "mean_similarity": 0.9458450675010681,
+      "rank": 16
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\075.Green_Jay\\Green_Jay_0016_65864.jpg",
+      "mean_similarity": 0.9450415372848511,
+      "rank": 17
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\075.Green_Jay\\Green_Jay_0003_65767.jpg",
+      "mean_similarity": 0.9446361064910889,
+      "rank": 18
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\075.Green_Jay\\Green_Jay_0085_66077.jpg",
+      "mean_similarity": 0.9442577958106995,
+      "rank": 19
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\075.Green_Jay\\Green_Jay_0006_65788.jpg",
+      "mean_similarity": 0.9441588521003723,
+      "rank": 20
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\075.Green_Jay\\Green_Jay_0075_65701.jpg",
+      "mean_similarity": 0.9441516399383545,
+      "rank": 21
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\075.Green_Jay\\Green_Jay_0039_66118.jpg",
+      "mean_similarity": 0.9426278471946716,
+      "rank": 22
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\075.Green_Jay\\Green_Jay_0014_65825.jpg",
+      "mean_similarity": 0.9397905468940735,
+      "rank": 23
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\075.Green_Jay\\Green_Jay_0036_65660.jpg",
+      "mean_similarity": 0.9367466568946838,
+      "rank": 24
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\075.Green_Jay\\Green_Jay_0023_65898.jpg",
+      "mean_similarity": 0.9354335069656372,
+      "rank": 25
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\075.Green_Jay\\Green_Jay_0015_65796.jpg",
+      "mean_similarity": 0.9278445839881897,
+      "rank": 26
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\075.Green_Jay\\Green_Jay_0043_65805.jpg",
+      "mean_similarity": 0.922242283821106,
+      "rank": 27
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\075.Green_Jay\\Green_Jay_0102_65813.jpg",
+      "mean_similarity": 0.9103366136550903,
+      "rank": 28
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\075.Green_Jay\\Green_Jay_0066_65902.jpg",
+      "mean_similarity": 0.9084765911102295,
+      "rank": 29
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\075.Green_Jay\\Green_Jay_0094_65775.jpg",
+      "mean_similarity": 0.89396733045578,
+      "rank": 30
+    }
+  ]
+}

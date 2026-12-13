@@ -1,0 +1,109 @@
+{
+  "class_name": "084.Red_legged_Kittiwake",
+  "class_idx": 83,
+  "num_images_in_class": 30,
+  "ec_size_requested": 20,
+  "ec_size_actual": 20,
+  "Ec": [
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\084.Red_legged_Kittiwake\\Red_Legged_Kittiwake_0066_795419.jpg",
+      "mean_similarity": 0.9568936824798584,
+      "rank": 1
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\084.Red_legged_Kittiwake\\Red_Legged_Kittiwake_0032_795399.jpg",
+      "mean_similarity": 0.9554433822631836,
+      "rank": 2
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\084.Red_legged_Kittiwake\\Red_Legged_Kittiwake_0072_795438.jpg",
+      "mean_similarity": 0.9551900029182434,
+      "rank": 3
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\084.Red_legged_Kittiwake\\Red_Legged_Kittiwake_0027_795454.jpg",
+      "mean_similarity": 0.9515737891197205,
+      "rank": 4
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\084.Red_legged_Kittiwake\\Red_Legged_Kittiwake_0054_795396.jpg",
+      "mean_similarity": 0.9493905901908875,
+      "rank": 5
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\084.Red_legged_Kittiwake\\Red_Legged_Kittiwake_0045_795426.jpg",
+      "mean_similarity": 0.9484517574310303,
+      "rank": 6
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\084.Red_legged_Kittiwake\\Red_Legged_Kittiwake_0036_73814.jpg",
+      "mean_similarity": 0.9477236270904541,
+      "rank": 7
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\084.Red_legged_Kittiwake\\Red_Legged_Kittiwake_0006_795436.jpg",
+      "mean_similarity": 0.9471731185913086,
+      "rank": 8
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\084.Red_legged_Kittiwake\\Red_Legged_Kittiwake_0029_795403.jpg",
+      "mean_similarity": 0.9470406770706177,
+      "rank": 9
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\084.Red_legged_Kittiwake\\Red_Legged_Kittiwake_0031_795442.jpg",
+      "mean_similarity": 0.9468566179275513,
+      "rank": 10
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\084.Red_legged_Kittiwake\\Red_Legged_Kittiwake_0068_795430.jpg",
+      "mean_similarity": 0.9466685652732849,
+      "rank": 11
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\084.Red_legged_Kittiwake\\Red_Legged_Kittiwake_0071_73800.jpg",
+      "mean_similarity": 0.9466642141342163,
+      "rank": 12
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\084.Red_legged_Kittiwake\\Red_Legged_Kittiwake_0016_795460.jpg",
+      "mean_similarity": 0.9464004039764404,
+      "rank": 13
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\084.Red_legged_Kittiwake\\Red_Legged_Kittiwake_0024_795441.jpg",
+      "mean_similarity": 0.9463878870010376,
+      "rank": 14
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\084.Red_legged_Kittiwake\\Red_Legged_Kittiwake_0002_73788.jpg",
+      "mean_similarity": 0.9453496932983398,
+      "rank": 15
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\084.Red_legged_Kittiwake\\Red_Legged_Kittiwake_0022_795418.jpg",
+      "mean_similarity": 0.9441325664520264,
+      "rank": 16
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\084.Red_legged_Kittiwake\\Red_Legged_Kittiwake_0064_795422.jpg",
+      "mean_similarity": 0.9438263177871704,
+      "rank": 17
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\084.Red_legged_Kittiwake\\Red_Legged_Kittiwake_0007_795402.jpg",
+      "mean_similarity": 0.9420610070228577,
+      "rank": 18
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\084.Red_legged_Kittiwake\\Red_Legged_Kittiwake_0030_73818.jpg",
+      "mean_similarity": 0.9418048858642578,
+      "rank": 19
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\084.Red_legged_Kittiwake\\Red_Legged_Kittiwake_0019_795398.jpg",
+      "mean_similarity": 0.9408058524131775,
+      "rank": 20
+    }
+  ]
+}

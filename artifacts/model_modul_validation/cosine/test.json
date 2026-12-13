@@ -1,0 +1,349 @@
+{
+  "selection": "cosine",
+  "query_score": "cosine",
+  "score_formula": "(mean(cos(final_q,final_s), cos(global_q,global_s), cos(patch_q,patch_s)) + 1) / 2",
+  "score_range": [
+    0,
+    1
+  ],
+  "backbone": "c:\\users\\fpt shop\\coding problem\\llm via fscil\\weights\\backbone_full.pth",
+  "selection_protocol": "intra-class mean cosine excluding self -> top image_per_ec -> ranked segment representatives",
+  "image_per_ec": 0,
+  "num_segments": 0,
+  "selected_ec": {
+    "black_footed_albatross": {
+      "class_name": "001.Black_footed_Albatross",
+      "entries": [
+        {
+          "path": "e:\\dataset-fscil\\cub_200_2011\\building model\\train\\001.black_footed_albatross\\black_footed_albatross_0010_796097.jpg",
+          "rank": 3,
+          "source": "base_training",
+          "source_json": "C:\\Users\\FPT SHOP\\CODING PROBLEM\\LLM via FSCIL\\artifacts\\model_modul_validation\\fixtures\\base_ec\\001.Black_footed_Albatross_Ec.json",
+          "cosine_rank": 1,
+          "mean_cosine_score": 0.930178165435791
+        },
+        {
+          "path": "e:\\dataset-fscil\\cub_200_2011\\building model\\train\\001.black_footed_albatross\\black_footed_albatross_0009_34.jpg",
+          "rank": 2,
+          "source": "base_training",
+          "source_json": "C:\\Users\\FPT SHOP\\CODING PROBLEM\\LLM via FSCIL\\artifacts\\model_modul_validation\\fixtures\\base_ec\\001.Black_footed_Albatross_Ec.json",
+          "cosine_rank": 2,
+          "mean_cosine_score": 0.9058566689491272
+        },
+        {
+          "path": "e:\\dataset-fscil\\cub_200_2011\\building model\\train\\001.black_footed_albatross\\black_footed_albatross_0007_796138.jpg",
+          "rank": 1,
+          "source": "base_training",
+          "source_json": "C:\\Users\\FPT SHOP\\CODING PROBLEM\\LLM via FSCIL\\artifacts\\model_modul_validation\\fixtures\\base_ec\\001.Black_footed_Albatross_Ec.json",
+          "cosine_rank": 3,
+          "mean_cosine_score": 0.8811097145080566
+        }
+      ]
+    },
+    "laysan_albatross": {
+      "class_name": "002.Laysan_Albatross",
+      "entries": [
+        {
+          "path": "e:\\dataset-fscil\\cub_200_2011\\building model\\train\\002.laysan_albatross\\laysan_albatross_0003_1033.jpg",
+          "rank": 1,
+          "source": "base_training",
+          "source_json": "C:\\Users\\FPT SHOP\\CODING PROBLEM\\LLM via FSCIL\\artifacts\\model_modul_validation\\fixtures\\base_ec\\002.Laysan_Albatross_Ec.json",
+          "cosine_rank": 1,
+          "mean_cosine_score": 0.9520248770713806
+        },
+        {
+          "path": "e:\\dataset-fscil\\cub_200_2011\\building model\\train\\002.laysan_albatross\\laysan_albatross_0006_702.jpg",
+          "rank": 3,
+          "source": "base_training",
+          "source_json": "C:\\Users\\FPT SHOP\\CODING PROBLEM\\LLM via FSCIL\\artifacts\\model_modul_validation\\fixtures\\base_ec\\002.Laysan_Albatross_Ec.json",
+          "cosine_rank": 2,
+          "mean_cosine_score": 0.9504580497741699
+        },
+        {
+          "path": "e:\\dataset-fscil\\cub_200_2011\\building model\\train\\002.laysan_albatross\\laysan_albatross_0005_565.jpg",
+          "rank": 2,
+          "source": "base_training",
+          "source_json": "C:\\Users\\FPT SHOP\\CODING PROBLEM\\LLM via FSCIL\\artifacts\\model_modul_validation\\fixtures\\base_ec\\002.Laysan_Albatross_Ec.json",
+          "cosine_rank": 3,
+          "mean_cosine_score": 0.9502708911895752
+        }
+      ]
+    },
+    "sooty_albatross": {
+      "class_name": "003.Sooty_Albatross",
+      "entries": [
+        {
+          "path": "e:\\dataset-fscil\\cub_200_2011\\building model\\train\\002.laysan_albatross\\laysan_albatross_0006_702.jpg",
+          "mean_similarity": 0.18705020000000003,
+          "rank": 3,
+          "source": "synthesized",
+          "weight": 1.0,
+          "mean_similarity_to_fewshot_backbone": 0.935251,
+          "mean_cosine_similarity_to_fewshot": 0.935251,
+          "source_json": "C:\\Users\\FPT SHOP\\CODING PROBLEM\\LLM via FSCIL\\artifacts\\model_modul_validation\\cosine\\ec\\003.sooty_albatross_Ec.json",
+          "cosine_rank": 1,
+          "mean_cosine_score": 0.9397352933883667
+        },
+        {
+          "path": "e:\\dataset-fscil\\cub_200_2011\\building model\\train\\002.laysan_albatross\\laysan_albatross_0005_565.jpg",
+          "mean_similarity": 0.18522970000000002,
+          "rank": 4,
+          "source": "synthesized",
+          "weight": 1.0,
+          "mean_similarity_to_fewshot_backbone": 0.926149,
+          "mean_cosine_similarity_to_fewshot": 0.926149,
+          "source_json": "C:\\Users\\FPT SHOP\\CODING PROBLEM\\LLM via FSCIL\\artifacts\\model_modul_validation\\cosine\\ec\\003.sooty_albatross_Ec.json",
+          "cosine_rank": 2,
+          "mean_cosine_score": 0.9336671233177185
+        },
+        {
+          "path": "e:\\dataset-fscil\\cub_200_2011\\building model\\train\\003.sooty_albatross\\sooty_albatross_0014_796373.jpg",
+          "mean_similarity": 0.30000000000000004,
+          "rank": 2,
+          "source": "fewshot",
+          "weight": 3.0,
+          "mean_similarity_to_fewshot_backbone": 0.943618,
+          "mean_cosine_similarity_to_fewshot": 0.943618,
+          "source_json": "C:\\Users\\FPT SHOP\\CODING PROBLEM\\LLM via FSCIL\\artifacts\\model_modul_validation\\cosine\\ec\\003.sooty_albatross_Ec.json",
+          "cosine_rank": 3,
+          "mean_cosine_score": 0.9190181493759155
+        },
+        {
+          "path": "e:\\dataset-fscil\\cub_200_2011\\building model\\train\\003.sooty_albatross\\sooty_albatross_0001_1071.jpg",
+          "mean_similarity": 0.30000000000000004,
+          "rank": 1,
+          "source": "fewshot",
+          "weight": 3.0,
+          "mean_similarity_to_fewshot_backbone": 0.943618,
+          "mean_cosine_similarity_to_fewshot": 0.943618,
+          "source_json": "C:\\Users\\FPT SHOP\\CODING PROBLEM\\LLM via FSCIL\\artifacts\\model_modul_validation\\cosine\\ec\\003.sooty_albatross_Ec.json",
+          "cosine_rank": 4,
+          "mean_cosine_score": 0.9134057760238647
+        }
+      ]
+    },
+    "groove_billed_ani": {
+      "class_name": "004.Groove_billed_Ani",
+      "entries": [
+        {
+          "path": "e:\\dataset-fscil\\cub_200_2011\\building model\\train\\004.groove_billed_ani\\groove_billed_ani_0004_1528.jpg",
+          "mean_similarity": 0.30000000000000004,
+          "rank": 2,
+          "source": "fewshot",
+          "weight": 3.0,
+          "mean_similarity_to_fewshot_backbone": 0.958725,
+          "mean_cosine_similarity_to_fewshot": 0.958725,
+          "source_json": "C:\\Users\\FPT SHOP\\CODING PROBLEM\\LLM via FSCIL\\artifacts\\model_modul_validation\\cosine\\ec\\004.groove_billed_ani_Ec.json",
+          "cosine_rank": 1,
+          "mean_cosine_score": 0.8425190448760986
+        },
+        {
+          "path": "e:\\dataset-fscil\\cub_200_2011\\building model\\train\\001.black_footed_albatross\\black_footed_albatross_0010_796097.jpg",
+          "mean_similarity": 0.16111920000000002,
+          "rank": 3,
+          "source": "synthesized",
+          "weight": 1.0,
+          "mean_similarity_to_fewshot_backbone": 0.805596,
+          "mean_cosine_similarity_to_fewshot": 0.805596,
+          "source_json": "C:\\Users\\FPT SHOP\\CODING PROBLEM\\LLM via FSCIL\\artifacts\\model_modul_validation\\cosine\\ec\\004.groove_billed_ani_Ec.json",
+          "cosine_rank": 2,
+          "mean_cosine_score": 0.8379909992218018
+        },
+        {
+          "path": "e:\\dataset-fscil\\cub_200_2011\\building model\\train\\004.groove_billed_ani\\groove_billed_ani_0002_1670.jpg",
+          "mean_similarity": 0.30000000000000004,
+          "rank": 1,
+          "source": "fewshot",
+          "weight": 3.0,
+          "mean_similarity_to_fewshot_backbone": 0.958725,
+          "mean_cosine_similarity_to_fewshot": 0.958725,
+          "source_json": "C:\\Users\\FPT SHOP\\CODING PROBLEM\\LLM via FSCIL\\artifacts\\model_modul_validation\\cosine\\ec\\004.groove_billed_ani_Ec.json",
+          "cosine_rank": 3,
+          "mean_cosine_score": 0.8373923301696777
+        },
+        {
+          "path": "e:\\dataset-fscil\\cub_200_2011\\building model\\train\\002.laysan_albatross\\laysan_albatross_0006_702.jpg",
+          "mean_similarity": 0.1593642,
+          "rank": 4,
+          "source": "synthesized",
+          "weight": 1.0,
+          "mean_similarity_to_fewshot_backbone": 0.796821,
+          "mean_cosine_similarity_to_fewshot": 0.796821,
+          "source_json": "C:\\Users\\FPT SHOP\\CODING PROBLEM\\LLM via FSCIL\\artifacts\\model_modul_validation\\cosine\\ec\\004.groove_billed_ani_Ec.json",
+          "cosine_rank": 4,
+          "mean_cosine_score": 0.8321410417556763
+        }
+      ]
+    }
+  },
+  "total_images": 4,
+  "labeled_images": 4,
+  "correct": 2,
+  "accuracy": 50.0,
+  "results": [
+    {
+      "image_path": "e:\\dataset-fscil\\cub_200_2011\\building model\\test\\003.sooty_albatross\\sooty_albatross_0002_796395.jpg",
+      "pred_class": "002.Laysan_Albatross",
+      "pred_key": "laysan_albatross",
+      "top_k": [
+        {
+          "class_key": "laysan_albatross",
+          "class": "002.Laysan_Albatross",
+          "mean_score": 0.9400085210800171,
+          "total_score": 2.8200254440307617,
+          "reps_used": 3,
+          "rank": 1
+        },
+        {
+          "class_key": "sooty_albatross",
+          "class": "003.Sooty_Albatross",
+          "mean_score": 0.9388651847839355,
+          "total_score": 3.755460739135742,
+          "reps_used": 4,
+          "rank": 2
+        },
+        {
+          "class_key": "black_footed_albatross",
+          "class": "001.Black_footed_Albatross",
+          "mean_score": 0.9116876125335693,
+          "total_score": 2.735062837600708,
+          "reps_used": 3,
+          "rank": 3
+        },
+        {
+          "class_key": "groove_billed_ani",
+          "class": "004.Groove_billed_Ani",
+          "mean_score": 0.8710955381393433,
+          "total_score": 3.484382152557373,
+          "reps_used": 4,
+          "rank": 4
+        }
+      ],
+      "true_class": "003.Sooty_Albatross",
+      "is_correct": false
+    },
+    {
+      "image_path": "e:\\dataset-fscil\\cub_200_2011\\building model\\test\\003.sooty_albatross\\sooty_albatross_0003_1078.jpg",
+      "pred_class": "002.Laysan_Albatross",
+      "pred_key": "laysan_albatross",
+      "top_k": [
+        {
+          "class_key": "laysan_albatross",
+          "class": "002.Laysan_Albatross",
+          "mean_score": 0.9385053515434265,
+          "total_score": 2.8155159950256348,
+          "reps_used": 3,
+          "rank": 1
+        },
+        {
+          "class_key": "sooty_albatross",
+          "class": "003.Sooty_Albatross",
+          "mean_score": 0.9329583644866943,
+          "total_score": 3.7318334579467773,
+          "reps_used": 4,
+          "rank": 2
+        },
+        {
+          "class_key": "black_footed_albatross",
+          "class": "001.Black_footed_Albatross",
+          "mean_score": 0.897007167339325,
+          "total_score": 2.69102144241333,
+          "reps_used": 3,
+          "rank": 3
+        },
+        {
+          "class_key": "groove_billed_ani",
+          "class": "004.Groove_billed_Ani",
+          "mean_score": 0.85459965467453,
+          "total_score": 3.41839861869812,
+          "reps_used": 4,
+          "rank": 4
+        }
+      ],
+      "true_class": "003.Sooty_Albatross",
+      "is_correct": false
+    },
+    {
+      "image_path": "e:\\dataset-fscil\\cub_200_2011\\building model\\test\\004.groove_billed_ani\\groove_billed_ani_0005_1750.jpg",
+      "pred_class": "004.Groove_billed_Ani",
+      "pred_key": "groove_billed_ani",
+      "top_k": [
+        {
+          "class_key": "groove_billed_ani",
+          "class": "004.Groove_billed_Ani",
+          "mean_score": 0.8701727986335754,
+          "total_score": 3.4806911945343018,
+          "reps_used": 4,
+          "rank": 1
+        },
+        {
+          "class_key": "black_footed_albatross",
+          "class": "001.Black_footed_Albatross",
+          "mean_score": 0.7986935377120972,
+          "total_score": 2.396080493927002,
+          "reps_used": 3,
+          "rank": 2
+        },
+        {
+          "class_key": "sooty_albatross",
+          "class": "003.Sooty_Albatross",
+          "mean_score": 0.771125853061676,
+          "total_score": 3.084503412246704,
+          "reps_used": 4,
+          "rank": 3
+        },
+        {
+          "class_key": "laysan_albatross",
+          "class": "002.Laysan_Albatross",
+          "mean_score": 0.7690460085868835,
+          "total_score": 2.307137966156006,
+          "reps_used": 3,
+          "rank": 4
+        }
+      ],
+      "true_class": "004.Groove_billed_Ani",
+      "is_correct": true
+    },
+    {
+      "image_path": "e:\\dataset-fscil\\cub_200_2011\\building model\\test\\004.groove_billed_ani\\groove_billed_ani_0009_1522.jpg",
+      "pred_class": "004.Groove_billed_Ani",
+      "pred_key": "groove_billed_ani",
+      "top_k": [
+        {
+          "class_key": "groove_billed_ani",
+          "class": "004.Groove_billed_Ani",
+          "mean_score": 0.857761025428772,
+          "total_score": 3.431044101715088,
+          "reps_used": 4,
+          "rank": 1
+        },
+        {
+          "class_key": "black_footed_albatross",
+          "class": "001.Black_footed_Albatross",
+          "mean_score": 0.8042291402816772,
+          "total_score": 2.412687301635742,
+          "reps_used": 3,
+          "rank": 2
+        },
+        {
+          "class_key": "sooty_albatross",
+          "class": "003.Sooty_Albatross",
+          "mean_score": 0.7898606061935425,
+          "total_score": 3.15944242477417,
+          "reps_used": 4,
+          "rank": 3
+        },
+        {
+          "class_key": "laysan_albatross",
+          "class": "002.Laysan_Albatross",
+          "mean_score": 0.7857109904289246,
+          "total_score": 2.357132911682129,
+          "reps_used": 3,
+          "rank": 4
+        }
+      ],
+      "true_class": "004.Groove_billed_Ani",
+      "is_correct": true
+    }
+  ]
+}

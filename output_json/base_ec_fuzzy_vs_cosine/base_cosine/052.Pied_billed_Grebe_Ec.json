@@ -1,0 +1,109 @@
+{
+  "class_name": "052.Pied_billed_Grebe",
+  "class_idx": 51,
+  "num_images_in_class": 30,
+  "ec_size_requested": 20,
+  "ec_size_actual": 20,
+  "Ec": [
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\052.Pied_billed_Grebe\\Pied_Billed_Grebe_0086_35483.jpg",
+      "mean_similarity": 0.9566771388053894,
+      "rank": 1
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\052.Pied_billed_Grebe\\Pied_Billed_Grebe_0123_35469.jpg",
+      "mean_similarity": 0.955506443977356,
+      "rank": 2
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\052.Pied_billed_Grebe\\Pied_Billed_Grebe_0044_35425.jpg",
+      "mean_similarity": 0.9551929831504822,
+      "rank": 3
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\052.Pied_billed_Grebe\\Pied_Billed_Grebe_0100_35310.jpg",
+      "mean_similarity": 0.9551569819450378,
+      "rank": 4
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\052.Pied_billed_Grebe\\Pied_Billed_Grebe_0070_35472.jpg",
+      "mean_similarity": 0.9548695087432861,
+      "rank": 5
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\052.Pied_billed_Grebe\\Pied_Billed_Grebe_0122_35970.jpg",
+      "mean_similarity": 0.9539351463317871,
+      "rank": 6
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\052.Pied_billed_Grebe\\Pied_Billed_Grebe_0114_35493.jpg",
+      "mean_similarity": 0.9528070688247681,
+      "rank": 7
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\052.Pied_billed_Grebe\\Pied_Billed_Grebe_0024_35949.jpg",
+      "mean_similarity": 0.9521549940109253,
+      "rank": 8
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\052.Pied_billed_Grebe\\Pied_Billed_Grebe_0063_35529.jpg",
+      "mean_similarity": 0.9521317481994629,
+      "rank": 9
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\052.Pied_billed_Grebe\\Pied_Billed_Grebe_0005_35437.jpg",
+      "mean_similarity": 0.9513182640075684,
+      "rank": 10
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\052.Pied_billed_Grebe\\Pied_Billed_Grebe_0119_35377.jpg",
+      "mean_similarity": 0.9510417580604553,
+      "rank": 11
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\052.Pied_billed_Grebe\\Pied_Billed_Grebe_0125_35322.jpg",
+      "mean_similarity": 0.9505059719085693,
+      "rank": 12
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\052.Pied_billed_Grebe\\Pied_Billed_Grebe_0081_35409.jpg",
+      "mean_similarity": 0.9502076506614685,
+      "rank": 13
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\052.Pied_billed_Grebe\\Pied_Billed_Grebe_0099_35872.jpg",
+      "mean_similarity": 0.9490342140197754,
+      "rank": 14
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\052.Pied_billed_Grebe\\Pied_Billed_Grebe_0068_35963.jpg",
+      "mean_similarity": 0.9488174915313721,
+      "rank": 15
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\052.Pied_billed_Grebe\\Pied_Billed_Grebe_0082_35356.jpg",
+      "mean_similarity": 0.9479577541351318,
+      "rank": 16
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\052.Pied_billed_Grebe\\Pied_Billed_Grebe_0058_35503.jpg",
+      "mean_similarity": 0.9479461908340454,
+      "rank": 17
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\052.Pied_billed_Grebe\\Pied_Billed_Grebe_0064_35843.jpg",
+      "mean_similarity": 0.9478564858436584,
+      "rank": 18
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\052.Pied_billed_Grebe\\Pied_Billed_Grebe_0050_35530.jpg",
+      "mean_similarity": 0.9443984031677246,
+      "rank": 19
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\052.Pied_billed_Grebe\\Pied_Billed_Grebe_0096_35579.jpg",
+      "mean_similarity": 0.9430717825889587,
+      "rank": 20
+    }
+  ]
+}

@@ -1,0 +1,109 @@
+{
+  "class_name": "034.Gray_crowned_Rosy_Finch",
+  "class_idx": 33,
+  "num_images_in_class": 30,
+  "ec_size_requested": 20,
+  "ec_size_actual": 20,
+  "Ec": [
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\034.Gray_crowned_Rosy_Finch\\Gray_Crowned_Rosy_Finch_0051_26988.jpg",
+      "mean_similarity": 0.9376835823059082,
+      "rank": 1
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\034.Gray_crowned_Rosy_Finch\\Gray_Crowned_Rosy_Finch_0038_797309.jpg",
+      "mean_similarity": 0.9374746680259705,
+      "rank": 2
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\034.Gray_crowned_Rosy_Finch\\Gray_Crowned_Rosy_Finch_0068_27196.jpg",
+      "mean_similarity": 0.936657726764679,
+      "rank": 3
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\034.Gray_crowned_Rosy_Finch\\Gray_Crowned_Rosy_Finch_0001_27211.jpg",
+      "mean_similarity": 0.936525285243988,
+      "rank": 4
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\034.Gray_crowned_Rosy_Finch\\Gray_Crowned_Rosy_Finch_0056_797293.jpg",
+      "mean_similarity": 0.9362648129463196,
+      "rank": 5
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\034.Gray_crowned_Rosy_Finch\\Gray_Crowned_Rosy_Finch_0071_797285.jpg",
+      "mean_similarity": 0.9357439279556274,
+      "rank": 6
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\034.Gray_crowned_Rosy_Finch\\Gray_Crowned_Rosy_Finch_0080_27108.jpg",
+      "mean_similarity": 0.9352704882621765,
+      "rank": 7
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\034.Gray_crowned_Rosy_Finch\\Gray_Crowned_Rosy_Finch_0061_26979.jpg",
+      "mean_similarity": 0.9348928332328796,
+      "rank": 8
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\034.Gray_crowned_Rosy_Finch\\Gray_Crowned_Rosy_Finch_0016_27181.jpg",
+      "mean_similarity": 0.9348581433296204,
+      "rank": 9
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\034.Gray_crowned_Rosy_Finch\\Gray_Crowned_Rosy_Finch_0006_797284.jpg",
+      "mean_similarity": 0.933811604976654,
+      "rank": 10
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\034.Gray_crowned_Rosy_Finch\\Gray_Crowned_Rosy_Finch_0021_797286.jpg",
+      "mean_similarity": 0.931395947933197,
+      "rank": 11
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\034.Gray_crowned_Rosy_Finch\\Gray_Crowned_Rosy_Finch_0025_797274.jpg",
+      "mean_similarity": 0.9301870465278625,
+      "rank": 12
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\034.Gray_crowned_Rosy_Finch\\Gray_Crowned_Rosy_Finch_0075_27165.jpg",
+      "mean_similarity": 0.9299184083938599,
+      "rank": 13
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\034.Gray_crowned_Rosy_Finch\\Gray_Crowned_Rosy_Finch_0013_27110.jpg",
+      "mean_similarity": 0.9294196963310242,
+      "rank": 14
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\034.Gray_crowned_Rosy_Finch\\Gray_Crowned_Rosy_Finch_0055_27112.jpg",
+      "mean_similarity": 0.9290966391563416,
+      "rank": 15
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\034.Gray_crowned_Rosy_Finch\\Gray_Crowned_Rosy_Finch_0074_27156.jpg",
+      "mean_similarity": 0.9286150336265564,
+      "rank": 16
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\034.Gray_crowned_Rosy_Finch\\Gray_Crowned_Rosy_Finch_0043_26990.jpg",
+      "mean_similarity": 0.928391695022583,
+      "rank": 17
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\034.Gray_crowned_Rosy_Finch\\Gray_Crowned_Rosy_Finch_0065_797301.jpg",
+      "mean_similarity": 0.9268571138381958,
+      "rank": 18
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\034.Gray_crowned_Rosy_Finch\\Gray_Crowned_Rosy_Finch_0044_26976.jpg",
+      "mean_similarity": 0.9248703122138977,
+      "rank": 19
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\034.Gray_crowned_Rosy_Finch\\Gray_Crowned_Rosy_Finch_0024_27057.jpg",
+      "mean_similarity": 0.9245569109916687,
+      "rank": 20
+    }
+  ]
+}

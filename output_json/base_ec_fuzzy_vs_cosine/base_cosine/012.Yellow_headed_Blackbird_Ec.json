@@ -1,0 +1,109 @@
+{
+  "class_name": "012.Yellow_headed_Blackbird",
+  "class_idx": 11,
+  "num_images_in_class": 30,
+  "ec_size_requested": 20,
+  "ec_size_actual": 20,
+  "Ec": [
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\012.Yellow_headed_Blackbird\\Yellow_Headed_Blackbird_0003_8337.jpg",
+      "mean_similarity": 0.9501684904098511,
+      "rank": 1
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\012.Yellow_headed_Blackbird\\Yellow_Headed_Blackbird_0051_8387.jpg",
+      "mean_similarity": 0.9494660496711731,
+      "rank": 2
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\012.Yellow_headed_Blackbird\\Yellow_Headed_Blackbird_0084_8435.jpg",
+      "mean_similarity": 0.9492188096046448,
+      "rank": 3
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\012.Yellow_headed_Blackbird\\Yellow_Headed_Blackbird_0072_8606.jpg",
+      "mean_similarity": 0.9491907954216003,
+      "rank": 4
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\012.Yellow_headed_Blackbird\\Yellow_Headed_Blackbird_0007_8366.jpg",
+      "mean_similarity": 0.9489390850067139,
+      "rank": 5
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\012.Yellow_headed_Blackbird\\Yellow_Headed_Blackbird_0086_8487.jpg",
+      "mean_similarity": 0.9476850032806396,
+      "rank": 6
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\012.Yellow_headed_Blackbird\\Yellow_Headed_Blackbird_0008_8756.jpg",
+      "mean_similarity": 0.947020411491394,
+      "rank": 7
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\012.Yellow_headed_Blackbird\\Yellow_Headed_Blackbird_0038_8689.jpg",
+      "mean_similarity": 0.9463815093040466,
+      "rank": 8
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\012.Yellow_headed_Blackbird\\Yellow_Headed_Blackbird_0056_8455.jpg",
+      "mean_similarity": 0.9461280107498169,
+      "rank": 9
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\012.Yellow_headed_Blackbird\\Yellow_Headed_Blackbird_0083_8300.jpg",
+      "mean_similarity": 0.9432326555252075,
+      "rank": 10
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\012.Yellow_headed_Blackbird\\Yellow_Headed_Blackbird_0070_8583.jpg",
+      "mean_similarity": 0.9410644173622131,
+      "rank": 11
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\012.Yellow_headed_Blackbird\\Yellow_Headed_Blackbird_0058_8350.jpg",
+      "mean_similarity": 0.9399716854095459,
+      "rank": 12
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\012.Yellow_headed_Blackbird\\Yellow_Headed_Blackbird_0020_8549.jpg",
+      "mean_similarity": 0.9373002648353577,
+      "rank": 13
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\012.Yellow_headed_Blackbird\\Yellow_Headed_Blackbird_0057_8236.jpg",
+      "mean_similarity": 0.9371451139450073,
+      "rank": 14
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\012.Yellow_headed_Blackbird\\Yellow_Headed_Blackbird_0025_8262.jpg",
+      "mean_similarity": 0.9369198083877563,
+      "rank": 15
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\012.Yellow_headed_Blackbird\\Yellow_Headed_Blackbird_0040_7514.jpg",
+      "mean_similarity": 0.9366174340248108,
+      "rank": 16
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\012.Yellow_headed_Blackbird\\Yellow_Headed_Blackbird_0017_8511.jpg",
+      "mean_similarity": 0.9364134669303894,
+      "rank": 17
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\012.Yellow_headed_Blackbird\\Yellow_Headed_Blackbird_0095_8458.jpg",
+      "mean_similarity": 0.9362022280693054,
+      "rank": 18
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\012.Yellow_headed_Blackbird\\Yellow_Headed_Blackbird_0041_8264.jpg",
+      "mean_similarity": 0.9361980557441711,
+      "rank": 19
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\012.Yellow_headed_Blackbird\\Yellow_Headed_Blackbird_0073_8442.jpg",
+      "mean_similarity": 0.9358474612236023,
+      "rank": 20
+    }
+  ]
+}

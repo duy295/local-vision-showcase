@@ -1,0 +1,109 @@
+{
+  "class_name": "086.Pacific_Loon",
+  "class_idx": 85,
+  "num_images_in_class": 30,
+  "ec_size_requested": 20,
+  "ec_size_actual": 20,
+  "Ec": [
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\086.Pacific_Loon\\Pacific_Loon_0046_75439.jpg",
+      "mean_similarity": 0.9500035047531128,
+      "rank": 1
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\086.Pacific_Loon\\Pacific_Loon_0067_75423.jpg",
+      "mean_similarity": 0.94660884141922,
+      "rank": 2
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\086.Pacific_Loon\\Pacific_Loon_0065_75588.jpg",
+      "mean_similarity": 0.9443348050117493,
+      "rank": 3
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\086.Pacific_Loon\\Pacific_Loon_0023_75476.jpg",
+      "mean_similarity": 0.9399378299713135,
+      "rank": 4
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\086.Pacific_Loon\\Pacific_Loon_0057_75854.jpg",
+      "mean_similarity": 0.9392471313476562,
+      "rank": 5
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\086.Pacific_Loon\\Pacific_Loon_0038_75526.jpg",
+      "mean_similarity": 0.9388968348503113,
+      "rank": 6
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\086.Pacific_Loon\\Pacific_Loon_0014_75468.jpg",
+      "mean_similarity": 0.9374885559082031,
+      "rank": 7
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\086.Pacific_Loon\\Pacific_Loon_0029_75495.jpg",
+      "mean_similarity": 0.9365822076797485,
+      "rank": 8
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\086.Pacific_Loon\\Pacific_Loon_0051_75514.jpg",
+      "mean_similarity": 0.9354596734046936,
+      "rank": 9
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\086.Pacific_Loon\\Pacific_Loon_0066_75547.jpg",
+      "mean_similarity": 0.9347419142723083,
+      "rank": 10
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\086.Pacific_Loon\\Pacific_Loon_0025_75436.jpg",
+      "mean_similarity": 0.9343540072441101,
+      "rank": 11
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\086.Pacific_Loon\\Pacific_Loon_0052_75451.jpg",
+      "mean_similarity": 0.9336987733840942,
+      "rank": 12
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\086.Pacific_Loon\\Pacific_Loon_0015_75443.jpg",
+      "mean_similarity": 0.9327598810195923,
+      "rank": 13
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\086.Pacific_Loon\\Pacific_Loon_0036_75539.jpg",
+      "mean_similarity": 0.9326481223106384,
+      "rank": 14
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\086.Pacific_Loon\\Pacific_Loon_0031_75531.jpg",
+      "mean_similarity": 0.9324144721031189,
+      "rank": 15
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\086.Pacific_Loon\\Pacific_Loon_0017_75835.jpg",
+      "mean_similarity": 0.9323597550392151,
+      "rank": 16
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\086.Pacific_Loon\\Pacific_Loon_0006_75386.jpg",
+      "mean_similarity": 0.9322468042373657,
+      "rank": 17
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\086.Pacific_Loon\\Pacific_Loon_0021_75859.jpg",
+      "mean_similarity": 0.9285153150558472,
+      "rank": 18
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\086.Pacific_Loon\\Pacific_Loon_0039_75517.jpg",
+      "mean_similarity": 0.927814245223999,
+      "rank": 19
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\086.Pacific_Loon\\Pacific_Loon_0013_75530.jpg",
+      "mean_similarity": 0.926388680934906,
+      "rank": 20
+    }
+  ]
+}

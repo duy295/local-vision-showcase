@@ -1,0 +1,153 @@
+{
+  "class_name": "Groove billed Ani",
+  "class_idx": 4,
+  "class_folder": "004.Groove_billed_Ani",
+  "num_images_in_class": 2,
+  "ec_size_requested": 4,
+  "ec_size_actual": 4,
+  "num_fewshot": 2,
+  "num_synthesized": 2,
+  "donor_cap": 2,
+  "construction_clip": false,
+  "fewshot_emphasis_weight": 3.0,
+  "hybrid_lambda": 0.6,
+  "related_base_classes": [
+    {
+      "class_key": "black_footed_albatross",
+      "relevance_score": 1.1638
+    },
+    {
+      "class_key": "laysan_albatross",
+      "relevance_score": 1.1021
+    }
+  ],
+  "Ec": [
+    {
+      "path": "e:\\dataset-fscil\\cub_200_2011\\building model\\train\\004.groove_billed_ani\\groove_billed_ani_0002_1670.jpg",
+      "mean_similarity": 0.30000000000000004,
+      "rank": 1,
+      "source": "fewshot",
+      "weight": 3.0,
+      "mean_similarity_to_fewshot_backbone": 0.958725,
+      "mean_cosine_similarity_to_fewshot": 0.958725
+    },
+    {
+      "path": "e:\\dataset-fscil\\cub_200_2011\\building model\\train\\004.groove_billed_ani\\groove_billed_ani_0004_1528.jpg",
+      "mean_similarity": 0.30000000000000004,
+      "rank": 2,
+      "source": "fewshot",
+      "weight": 3.0,
+      "mean_similarity_to_fewshot_backbone": 0.958725,
+      "mean_cosine_similarity_to_fewshot": 0.958725
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\001.Black_footed_Albatross\\Black_Footed_Albatross_0010_796097.jpg",
+      "mean_similarity": 0.16111920000000002,
+      "rank": 3,
+      "source": "synthesized",
+      "weight": 1.0,
+      "mean_similarity_to_fewshot_backbone": 0.805596,
+      "mean_cosine_similarity_to_fewshot": 0.805596
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\002.Laysan_Albatross\\Laysan_Albatross_0006_702.jpg",
+      "mean_similarity": 0.1593642,
+      "rank": 4,
+      "source": "synthesized",
+      "weight": 1.0,
+      "mean_similarity_to_fewshot_backbone": 0.796821,
+      "mean_cosine_similarity_to_fewshot": 0.796821
+    }
+  ],
+  "debug": {
+    "total_candidates": 4,
+    "after_voting": 4,
+    "after_dedup": 2,
+    "dedup_mode": "backbone",
+    "top_segments": [
+      {
+        "class": "001.Black_footed_Albatross",
+        "seg": 0,
+        "hybrid": 0.6,
+        "magnitude": 1.5726,
+        "borda": 3.0
+      },
+      {
+        "class": "002.Laysan_Albatross",
+        "seg": 0,
+        "hybrid": -0.6,
+        "magnitude": 1.5489,
+        "borda": 3.0
+      }
+    ]
+  },
+  "selection": "cosine",
+  "score_formula": "(mean(cos(final_q,final_s), cos(global_q,global_s), cos(patch_q,patch_s)) + 1) / 2",
+  "score_range": [
+    0,
+    1
+  ],
+  "related_class_metric": "signed cosine of final feature to base-class final-feature centroid",
+  "ec_metric": "cosine_triplet, averaged over three backbone feature branches",
+  "backbone": "c:\\users\\fpt shop\\coding problem\\llm via fscil\\weights\\backbone_full.pth",
+  "base_selection": {
+    "black_footed_albatross": [
+      {
+        "path": "e:\\dataset-fscil\\cub_200_2011\\building model\\train\\001.black_footed_albatross\\black_footed_albatross_0010_796097.jpg",
+        "rank": 1,
+        "mean_cosine_score": 0.930178165435791
+      },
+      {
+        "path": "e:\\dataset-fscil\\cub_200_2011\\building model\\train\\001.black_footed_albatross\\black_footed_albatross_0009_34.jpg",
+        "rank": 2,
+        "mean_cosine_score": 0.9058566689491272
+      },
+      {
+        "path": "e:\\dataset-fscil\\cub_200_2011\\building model\\train\\001.black_footed_albatross\\black_footed_albatross_0007_796138.jpg",
+        "rank": 3,
+        "mean_cosine_score": 0.8811097145080566
+      }
+    ],
+    "laysan_albatross": [
+      {
+        "path": "e:\\dataset-fscil\\cub_200_2011\\building model\\train\\002.laysan_albatross\\laysan_albatross_0003_1033.jpg",
+        "rank": 1,
+        "mean_cosine_score": 0.9520248770713806
+      },
+      {
+        "path": "e:\\dataset-fscil\\cub_200_2011\\building model\\train\\002.laysan_albatross\\laysan_albatross_0006_702.jpg",
+        "rank": 2,
+        "mean_cosine_score": 0.9504580497741699
+      },
+      {
+        "path": "e:\\dataset-fscil\\cub_200_2011\\building model\\train\\002.laysan_albatross\\laysan_albatross_0005_565.jpg",
+        "rank": 3,
+        "mean_cosine_score": 0.9502708911895752
+      }
+    ]
+  },
+  "input_fewshot_paths": [
+    "e:\\dataset-fscil\\cub_200_2011\\building model\\train\\004.groove_billed_ani\\groove_billed_ani_0002_1670.jpg",
+    "e:\\dataset-fscil\\cub_200_2011\\building model\\train\\004.groove_billed_ani\\groove_billed_ani_0004_1528.jpg"
+  ],
+  "input_fewshot_sha256": [
+    "4b8af9400853b349867ec0dd011bd9c590235e44a0a787e54a3fac5d9bbdc3a4",
+    "764f3488adfc257c4c104721a8eadcb18551e01bf3d9fa2b6051b54b2eae8148"
+  ],
+  "donor_paths": [
+    "e:\\dataset-fscil\\cub_200_2011\\building model\\train\\001.black_footed_albatross\\black_footed_albatross_0010_796097.jpg",
+    "e:\\dataset-fscil\\cub_200_2011\\building model\\train\\001.black_footed_albatross\\black_footed_albatross_0009_34.jpg",
+    "e:\\dataset-fscil\\cub_200_2011\\building model\\train\\001.black_footed_albatross\\black_footed_albatross_0007_796138.jpg",
+    "e:\\dataset-fscil\\cub_200_2011\\building model\\train\\002.laysan_albatross\\laysan_albatross_0003_1033.jpg",
+    "e:\\dataset-fscil\\cub_200_2011\\building model\\train\\002.laysan_albatross\\laysan_albatross_0006_702.jpg",
+    "e:\\dataset-fscil\\cub_200_2011\\building model\\train\\002.laysan_albatross\\laysan_albatross_0005_565.jpg"
+  ],
+  "donor_sha256": [
+    "f95c432e413ad6686203e36c972f39640aea88ae96e3caf6706a41617403327a",
+    "2b05c5f8832170db0a9b1a591413d5f07aee72aa2702fa0ead9c0f03d500890a",
+    "e461c7fc4b820cfeb18dce9b37f7def57011c61d2fc7718f65eb8f52a373a4d5",
+    "3e1e04d0abbe5b237beaa1c88202a315b6c1e409535f51a5318fc7784c2a06f4",
+    "32b6bccd9d2a05bd428f7df5ac1082283c9f194a0d962c48662e19ad207e8bd3",
+    "2bbc0fc945e00be333715aef66754de6357d2ee10aea3e70296be7088b8f0f3a"
+  ]
+}

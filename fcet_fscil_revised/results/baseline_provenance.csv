@@ -1,0 +1,2 @@
+method,year,dataset,source_url_or_file,source_table,reported_or_reproduced,backbone,checkpoint_pretraining,resolution,protocol,image_memory_bytes,feature_memory_bytes,external_clip_or_llm,tuning_budget,notes
+FCET-FSCIL,unknown,cub200,repository source,unknown,unverified,ResNet50,ImageNet pretrained initialization claimed in code,224,100 base plus 10/session in script,unknown,unknown,CLIP in construction and refiner,unknown,No measured strict E00 run yet

@@ -1,0 +1,109 @@
+{
+  "class_name": "030.Fish_Crow",
+  "class_idx": 29,
+  "num_images_in_class": 30,
+  "ec_size_requested": 20,
+  "ec_size_actual": 20,
+  "Ec": [
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\030.Fish_Crow\\Fish_Crow_0010_25836.jpg",
+      "mean_similarity": 0.9522851705551147,
+      "rank": 1
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\030.Fish_Crow\\Fish_Crow_0014_26041.jpg",
+      "mean_similarity": 0.9515463709831238,
+      "rank": 2
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\030.Fish_Crow\\Fish_Crow_0038_26000.jpg",
+      "mean_similarity": 0.9508259296417236,
+      "rank": 3
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\030.Fish_Crow\\Fish_Crow_0017_26127.jpg",
+      "mean_similarity": 0.9504432678222656,
+      "rank": 4
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\030.Fish_Crow\\Fish_Crow_0078_26144.jpg",
+      "mean_similarity": 0.9485836625099182,
+      "rank": 5
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\030.Fish_Crow\\Fish_Crow_0025_25893.jpg",
+      "mean_similarity": 0.9471654295921326,
+      "rank": 6
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\030.Fish_Crow\\Fish_Crow_0003_25970.jpg",
+      "mean_similarity": 0.9469243884086609,
+      "rank": 7
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\030.Fish_Crow\\Fish_Crow_0079_26030.jpg",
+      "mean_similarity": 0.9466975331306458,
+      "rank": 8
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\030.Fish_Crow\\Fish_Crow_0049_26040.jpg",
+      "mean_similarity": 0.9464375972747803,
+      "rank": 9
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\030.Fish_Crow\\Fish_Crow_0011_25866.jpg",
+      "mean_similarity": 0.9437745213508606,
+      "rank": 10
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\030.Fish_Crow\\Fish_Crow_0004_25936.jpg",
+      "mean_similarity": 0.9431337714195251,
+      "rank": 11
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\030.Fish_Crow\\Fish_Crow_0022_26062.jpg",
+      "mean_similarity": 0.9431333541870117,
+      "rank": 12
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\030.Fish_Crow\\Fish_Crow_0044_25964.jpg",
+      "mean_similarity": 0.9422280788421631,
+      "rank": 13
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\030.Fish_Crow\\Fish_Crow_0007_26023.jpg",
+      "mean_similarity": 0.9421452283859253,
+      "rank": 14
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\030.Fish_Crow\\Fish_Crow_0043_25847.jpg",
+      "mean_similarity": 0.9416707754135132,
+      "rank": 15
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\030.Fish_Crow\\Fish_Crow_0023_26037.jpg",
+      "mean_similarity": 0.9406344890594482,
+      "rank": 16
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\030.Fish_Crow\\Fish_Crow_0070_25504.jpg",
+      "mean_similarity": 0.9403210282325745,
+      "rank": 17
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\030.Fish_Crow\\Fish_Crow_0001_26031.jpg",
+      "mean_similarity": 0.9373892545700073,
+      "rank": 18
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\030.Fish_Crow\\Fish_Crow_0068_25859.jpg",
+      "mean_similarity": 0.9370944499969482,
+      "rank": 19
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\030.Fish_Crow\\Fish_Crow_0081_25908.jpg",
+      "mean_similarity": 0.9367003440856934,
+      "rank": 20
+    }
+  ]
+}

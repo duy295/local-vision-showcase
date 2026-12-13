@@ -172,6 +172,7 @@ def train(args):
         else "cpu" if args.device == "auto" else args.device
     )
 
+    print(f"Preparing training data on {device}.", flush=True)
     root = args.dataset_root.resolve(strict=True)
     catalog = read_classes(args.classes)
     splits = load_splits(root, args.manifest, catalog)
@@ -188,6 +189,7 @@ def train(args):
     train_images = PlantImages(root, splits["splits"]["train"], class_ids, augment)
     loader_options = {"num_workers": args.workers, "pin_memory": device.type == "cuda"}
 
+    print("Loading the pretrained ResNet50 backbone.", flush=True)
     model = FuzzyModel(profile="train", pretrained=True).to(device)
     if args.freeze_backbone:
         model.backbone.requires_grad_(False)
@@ -230,6 +232,7 @@ def train(args):
     }
     best_val = -1.0
     for epoch in range(args.epochs):
+        print(f"Epoch {epoch + 1}/{args.epochs} | training {args.steps_per_epoch} batches", flush=True)
         if epoch < args.warmup_epochs:
             pos_fraction, hard_fraction = 1.0, 0.0
         elif epoch < args.warmup_epochs + args.phase2_epochs:

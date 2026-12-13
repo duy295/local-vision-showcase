@@ -1,0 +1,109 @@
+{
+  "class_name": "008.Rhinoceros_Auklet",
+  "class_idx": 7,
+  "num_images_in_class": 30,
+  "ec_size_requested": 20,
+  "ec_size_actual": 20,
+  "Ec": [
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\008.Rhinoceros_Auklet\\Rhinoceros_Auklet_0031_797518.jpg",
+      "mean_similarity": 0.9371720552444458,
+      "rank": 1
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\008.Rhinoceros_Auklet\\Rhinoceros_Auklet_0024_797529.jpg",
+      "mean_similarity": 0.9322349429130554,
+      "rank": 2
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\008.Rhinoceros_Auklet\\Rhinoceros_Auklet_0008_797531.jpg",
+      "mean_similarity": 0.9321645498275757,
+      "rank": 3
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\008.Rhinoceros_Auklet\\Rhinoceros_Auklet_0015_2160.jpg",
+      "mean_similarity": 0.9306907653808594,
+      "rank": 4
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\008.Rhinoceros_Auklet\\Rhinoceros_Auklet_0038_797544.jpg",
+      "mean_similarity": 0.9304068684577942,
+      "rank": 5
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\008.Rhinoceros_Auklet\\Rhinoceros_Auklet_0007_797521.jpg",
+      "mean_similarity": 0.928257405757904,
+      "rank": 6
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\008.Rhinoceros_Auklet\\Rhinoceros_Auklet_0014_797522.jpg",
+      "mean_similarity": 0.9280449151992798,
+      "rank": 7
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\008.Rhinoceros_Auklet\\Rhinoceros_Auklet_0016_2114.jpg",
+      "mean_similarity": 0.9268823862075806,
+      "rank": 8
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\008.Rhinoceros_Auklet\\Rhinoceros_Auklet_0012_2161.jpg",
+      "mean_similarity": 0.9260249733924866,
+      "rank": 9
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\008.Rhinoceros_Auklet\\Rhinoceros_Auklet_0030_797509.jpg",
+      "mean_similarity": 0.9258252382278442,
+      "rank": 10
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\008.Rhinoceros_Auklet\\Rhinoceros_Auklet_0018_797517.jpg",
+      "mean_similarity": 0.9249677658081055,
+      "rank": 11
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\008.Rhinoceros_Auklet\\Rhinoceros_Auklet_0029_797520.jpg",
+      "mean_similarity": 0.9244849681854248,
+      "rank": 12
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\008.Rhinoceros_Auklet\\Rhinoceros_Auklet_0028_2056.jpg",
+      "mean_similarity": 0.9244123101234436,
+      "rank": 13
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\008.Rhinoceros_Auklet\\Rhinoceros_Auklet_0032_797516.jpg",
+      "mean_similarity": 0.9211335182189941,
+      "rank": 14
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\008.Rhinoceros_Auklet\\Rhinoceros_Auklet_0023_797501.jpg",
+      "mean_similarity": 0.9195457100868225,
+      "rank": 15
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\008.Rhinoceros_Auklet\\Rhinoceros_Auklet_0009_797539.jpg",
+      "mean_similarity": 0.9192909598350525,
+      "rank": 16
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\008.Rhinoceros_Auklet\\Rhinoceros_Auklet_0050_797534.jpg",
+      "mean_similarity": 0.9192091226577759,
+      "rank": 17
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\008.Rhinoceros_Auklet\\Rhinoceros_Auklet_0043_2096.jpg",
+      "mean_similarity": 0.9191527366638184,
+      "rank": 18
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\008.Rhinoceros_Auklet\\Rhinoceros_Auklet_0005_2111.jpg",
+      "mean_similarity": 0.9175756573677063,
+      "rank": 19
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\008.Rhinoceros_Auklet\\Rhinoceros_Auklet_0010_797545.jpg",
+      "mean_similarity": 0.9167097210884094,
+      "rank": 20
+    }
+  ]
+}

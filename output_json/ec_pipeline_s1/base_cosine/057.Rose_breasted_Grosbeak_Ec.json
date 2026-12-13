@@ -1,0 +1,159 @@
+{
+  "class_name": "057.Rose_breasted_Grosbeak",
+  "class_idx": 56,
+  "num_images_in_class": 30,
+  "ec_size_requested": 30,
+  "ec_size_actual": 30,
+  "Ec": [
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\057.Rose_breasted_Grosbeak\\Rose_Breasted_Grosbeak_0020_39152.jpg",
+      "mean_similarity": 0.9665490984916687,
+      "rank": 1
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\057.Rose_breasted_Grosbeak\\Rose_Breasted_Grosbeak_0088_39035.jpg",
+      "mean_similarity": 0.9661381244659424,
+      "rank": 2
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\057.Rose_breasted_Grosbeak\\Rose_Breasted_Grosbeak_0012_39149.jpg",
+      "mean_similarity": 0.9660523533821106,
+      "rank": 3
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\057.Rose_breasted_Grosbeak\\Rose_Breasted_Grosbeak_0106_39714.jpg",
+      "mean_similarity": 0.9660417437553406,
+      "rank": 4
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\057.Rose_breasted_Grosbeak\\Rose_Breasted_Grosbeak_0114_39770.jpg",
+      "mean_similarity": 0.9656789302825928,
+      "rank": 5
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\057.Rose_breasted_Grosbeak\\Rose_Breasted_Grosbeak_0104_39189.jpg",
+      "mean_similarity": 0.9640958905220032,
+      "rank": 6
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\057.Rose_breasted_Grosbeak\\Rose_Breasted_Grosbeak_0063_39802.jpg",
+      "mean_similarity": 0.9637413024902344,
+      "rank": 7
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\057.Rose_breasted_Grosbeak\\Rose_Breasted_Grosbeak_0095_39178.jpg",
+      "mean_similarity": 0.9630135893821716,
+      "rank": 8
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\057.Rose_breasted_Grosbeak\\Rose_Breasted_Grosbeak_0068_39094.jpg",
+      "mean_similarity": 0.9627470970153809,
+      "rank": 9
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\057.Rose_breasted_Grosbeak\\Rose_Breasted_Grosbeak_0086_39658.jpg",
+      "mean_similarity": 0.9622614979743958,
+      "rank": 10
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\057.Rose_breasted_Grosbeak\\Rose_Breasted_Grosbeak_0081_39136.jpg",
+      "mean_similarity": 0.9620260000228882,
+      "rank": 11
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\057.Rose_breasted_Grosbeak\\Rose_Breasted_Grosbeak_0080_39734.jpg",
+      "mean_similarity": 0.9615800380706787,
+      "rank": 12
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\057.Rose_breasted_Grosbeak\\Rose_Breasted_Grosbeak_0050_39695.jpg",
+      "mean_similarity": 0.9606677889823914,
+      "rank": 13
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\057.Rose_breasted_Grosbeak\\Rose_Breasted_Grosbeak_0084_39053.jpg",
+      "mean_similarity": 0.9603354930877686,
+      "rank": 14
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\057.Rose_breasted_Grosbeak\\Rose_Breasted_Grosbeak_0019_39274.jpg",
+      "mean_similarity": 0.9598000645637512,
+      "rank": 15
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\057.Rose_breasted_Grosbeak\\Rose_Breasted_Grosbeak_0067_39592.jpg",
+      "mean_similarity": 0.9597892761230469,
+      "rank": 16
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\057.Rose_breasted_Grosbeak\\Rose_Breasted_Grosbeak_0029_39434.jpg",
+      "mean_similarity": 0.9596248865127563,
+      "rank": 17
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\057.Rose_breasted_Grosbeak\\Rose_Breasted_Grosbeak_0077_39613.jpg",
+      "mean_similarity": 0.959299623966217,
+      "rank": 18
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\057.Rose_breasted_Grosbeak\\Rose_Breasted_Grosbeak_0125_39597.jpg",
+      "mean_similarity": 0.9585757851600647,
+      "rank": 19
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\057.Rose_breasted_Grosbeak\\Rose_Breasted_Grosbeak_0011_39207.jpg",
+      "mean_similarity": 0.9585636258125305,
+      "rank": 20
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\057.Rose_breasted_Grosbeak\\Rose_Breasted_Grosbeak_0075_39795.jpg",
+      "mean_similarity": 0.9582002758979797,
+      "rank": 21
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\057.Rose_breasted_Grosbeak\\Rose_Breasted_Grosbeak_0001_39801.jpg",
+      "mean_similarity": 0.9547284841537476,
+      "rank": 22
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\057.Rose_breasted_Grosbeak\\Rose_Breasted_Grosbeak_0047_39407.jpg",
+      "mean_similarity": 0.9529691338539124,
+      "rank": 23
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\057.Rose_breasted_Grosbeak\\Rose_Breasted_Grosbeak_0097_39514.jpg",
+      "mean_similarity": 0.9525195360183716,
+      "rank": 24
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\057.Rose_breasted_Grosbeak\\Rose_Breasted_Grosbeak_0135_39227.jpg",
+      "mean_similarity": 0.9521709084510803,
+      "rank": 25
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\057.Rose_breasted_Grosbeak\\Rose_Breasted_Grosbeak_0092_39367.jpg",
+      "mean_similarity": 0.9498563408851624,
+      "rank": 26
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\057.Rose_breasted_Grosbeak\\Rose_Breasted_Grosbeak_0062_39234.jpg",
+      "mean_similarity": 0.946966826915741,
+      "rank": 27
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\057.Rose_breasted_Grosbeak\\Rose_Breasted_Grosbeak_0042_39158.jpg",
+      "mean_similarity": 0.9417378902435303,
+      "rank": 28
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\057.Rose_breasted_Grosbeak\\Rose_Breasted_Grosbeak_0017_39161.jpg",
+      "mean_similarity": 0.9362868070602417,
+      "rank": 29
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\057.Rose_breasted_Grosbeak\\Rose_Breasted_Grosbeak_0024_39398.jpg",
+      "mean_similarity": 0.9168235063552856,
+      "rank": 30
+    }
+  ]
+}

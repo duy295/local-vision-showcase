@@ -1,0 +1,58 @@
+{
+  "status": "PASS",
+  "smoke_only": true,
+  "full_benchmark": false,
+  "device": "cuda",
+  "preservation": {
+    "backbone_files": 7,
+    "original_scripts": [
+      "train/clip_topk_from_json_fixed.py",
+      "train/kan_fusion_ranker.py"
+    ]
+  },
+  "outputs": {
+    "kan": {
+      "images": 4,
+      "accuracy": 50.0,
+      "label_invariance": true,
+      "normalized_probabilities": true,
+      "checkpoint_reload": true
+    },
+    "comparison": {
+      "kan": {
+        "images": 4,
+        "accuracy": 50.0,
+        "parameters": 19225
+      },
+      "mlp": {
+        "images": 4,
+        "accuracy": 50.0,
+        "parameters": 19201
+      }
+    },
+    "tsne": {
+      "counts": {
+        "synthesizer_ec": 8,
+        "average": 2
+      },
+      "feature_dimension": 512,
+      "genuine_fewshot_and_donors": true,
+      "average_inputs": "fewshot_only",
+      "average_fewshot_counts": {
+        "groove_billed_ani": 2,
+        "sooty_albatross": 2
+      }
+    },
+    "cosine": {
+      "images": 4,
+      "accuracy": 50.0,
+      "synthesized_ec_sizes": [
+        4,
+        4
+      ]
+    }
+  },
+  "commands": 18,
+  "user_clarification": "t-SNE averages few-shot features only",
+  "interruption_record": "C:\\Users\\FPT SHOP\\CODING PROBLEM\\LLM via FSCIL\\artifacts\\model_modul_validation\\interruption.json"
+}

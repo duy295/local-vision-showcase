@@ -1,0 +1,159 @@
+{
+  "class_name": "003.Sooty_Albatross",
+  "class_idx": 2,
+  "num_images_in_class": 30,
+  "ec_size_requested": 30,
+  "ec_size_actual": 30,
+  "Ec": [
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\003.Sooty_Albatross\\Sooty_Albatross_0058_796360.jpg",
+      "mean_similarity": 0.9340833425521851,
+      "rank": 1
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\003.Sooty_Albatross\\Sooty_Albatross_0022_796398.jpg",
+      "mean_similarity": 0.9333293437957764,
+      "rank": 2
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\003.Sooty_Albatross\\Sooty_Albatross_0031_1066.jpg",
+      "mean_similarity": 0.9329513907432556,
+      "rank": 3
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\003.Sooty_Albatross\\Sooty_Albatross_0074_1221.jpg",
+      "mean_similarity": 0.9314111471176147,
+      "rank": 4
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\003.Sooty_Albatross\\Sooty_Albatross_0021_796339.jpg",
+      "mean_similarity": 0.9281092882156372,
+      "rank": 5
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\003.Sooty_Albatross\\Sooty_Albatross_0040_796375.jpg",
+      "mean_similarity": 0.9271247982978821,
+      "rank": 6
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\003.Sooty_Albatross\\Sooty_Albatross_0025_796361.jpg",
+      "mean_similarity": 0.9257344007492065,
+      "rank": 7
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\003.Sooty_Albatross\\Sooty_Albatross_0041_796364.jpg",
+      "mean_similarity": 0.9253484606742859,
+      "rank": 8
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\003.Sooty_Albatross\\Sooty_Albatross_0063_1101.jpg",
+      "mean_similarity": 0.9243147969245911,
+      "rank": 9
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\003.Sooty_Albatross\\Sooty_Albatross_0016_1075.jpg",
+      "mean_similarity": 0.9223556518554688,
+      "rank": 10
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\003.Sooty_Albatross\\Sooty_Albatross_0057_796354.jpg",
+      "mean_similarity": 0.9203409552574158,
+      "rank": 11
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\003.Sooty_Albatross\\Sooty_Albatross_0072_796371.jpg",
+      "mean_similarity": 0.9200166463851929,
+      "rank": 12
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\003.Sooty_Albatross\\Sooty_Albatross_0023_796401.jpg",
+      "mean_similarity": 0.9196966886520386,
+      "rank": 13
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\003.Sooty_Albatross\\Sooty_Albatross_0001_1071.jpg",
+      "mean_similarity": 0.9168584942817688,
+      "rank": 14
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\003.Sooty_Albatross\\Sooty_Albatross_0070_796346.jpg",
+      "mean_similarity": 0.9155430793762207,
+      "rank": 15
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\003.Sooty_Albatross\\Sooty_Albatross_0034_1154.jpg",
+      "mean_similarity": 0.9151148200035095,
+      "rank": 16
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\003.Sooty_Albatross\\Sooty_Albatross_0077_1080.jpg",
+      "mean_similarity": 0.9143586754798889,
+      "rank": 17
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\003.Sooty_Albatross\\Sooty_Albatross_0068_796353.jpg",
+      "mean_similarity": 0.9141750931739807,
+      "rank": 18
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\003.Sooty_Albatross\\Sooty_Albatross_0045_1162.jpg",
+      "mean_similarity": 0.9135138392448425,
+      "rank": 19
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\003.Sooty_Albatross\\Sooty_Albatross_0075_796352.jpg",
+      "mean_similarity": 0.9133904576301575,
+      "rank": 20
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\003.Sooty_Albatross\\Sooty_Albatross_0038_1065.jpg",
+      "mean_similarity": 0.9130176901817322,
+      "rank": 21
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\003.Sooty_Albatross\\Sooty_Albatross_0064_796343.jpg",
+      "mean_similarity": 0.9077216982841492,
+      "rank": 22
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\003.Sooty_Albatross\\Sooty_Albatross_0014_796373.jpg",
+      "mean_similarity": 0.90230792760849,
+      "rank": 23
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\003.Sooty_Albatross\\Sooty_Albatross_0055_1160.jpg",
+      "mean_similarity": 0.9021036624908447,
+      "rank": 24
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\003.Sooty_Albatross\\Sooty_Albatross_0079_796389.jpg",
+      "mean_similarity": 0.901871383190155,
+      "rank": 25
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\003.Sooty_Albatross\\Sooty_Albatross_0043_1076.jpg",
+      "mean_similarity": 0.8985986113548279,
+      "rank": 26
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\003.Sooty_Albatross\\Sooty_Albatross_0019_796391.jpg",
+      "mean_similarity": 0.8963044285774231,
+      "rank": 27
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\003.Sooty_Albatross\\Sooty_Albatross_0017_796349.jpg",
+      "mean_similarity": 0.8939489722251892,
+      "rank": 28
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\003.Sooty_Albatross\\Sooty_Albatross_0032_1149.jpg",
+      "mean_similarity": 0.8870269656181335,
+      "rank": 29
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\003.Sooty_Albatross\\Sooty_Albatross_0073_1171.jpg",
+      "mean_similarity": 0.8586705923080444,
+      "rank": 30
+    }
+  ]
+}

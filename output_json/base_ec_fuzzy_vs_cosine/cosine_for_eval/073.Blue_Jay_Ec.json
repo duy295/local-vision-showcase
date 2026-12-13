@@ -1,0 +1,109 @@
+{
+  "class_name": "073.Blue_Jay",
+  "class_idx": 72,
+  "num_images_in_class": 30,
+  "ec_size_requested": 20,
+  "ec_size_actual": 20,
+  "Ec": [
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\073.Blue_Jay\\Blue_Jay_0052_63148.jpg",
+      "mean_similarity": 0.9726308584213257,
+      "rank": 1
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\073.Blue_Jay\\Blue_Jay_0086_63394.jpg",
+      "mean_similarity": 0.972227156162262,
+      "rank": 2
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\073.Blue_Jay\\Blue_Jay_0015_62916.jpg",
+      "mean_similarity": 0.9716671109199524,
+      "rank": 3
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\073.Blue_Jay\\Blue_Jay_0017_62854.jpg",
+      "mean_similarity": 0.9705360531806946,
+      "rank": 4
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\073.Blue_Jay\\Blue_Jay_0013_61463.jpg",
+      "mean_similarity": 0.9700496792793274,
+      "rank": 5
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\073.Blue_Jay\\Blue_Jay_0078_62351.jpg",
+      "mean_similarity": 0.9693344831466675,
+      "rank": 6
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\073.Blue_Jay\\Blue_Jay_0038_62784.jpg",
+      "mean_similarity": 0.9683097004890442,
+      "rank": 7
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\073.Blue_Jay\\Blue_Jay_0099_64435.jpg",
+      "mean_similarity": 0.9665148258209229,
+      "rank": 8
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\073.Blue_Jay\\Blue_Jay_0009_62873.jpg",
+      "mean_similarity": 0.9663434624671936,
+      "rank": 9
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\073.Blue_Jay\\Blue_Jay_0070_63684.jpg",
+      "mean_similarity": 0.9656473398208618,
+      "rank": 10
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\073.Blue_Jay\\Blue_Jay_0022_63074.jpg",
+      "mean_similarity": 0.9649510979652405,
+      "rank": 11
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\073.Blue_Jay\\Blue_Jay_0048_62433.jpg",
+      "mean_similarity": 0.964038074016571,
+      "rank": 12
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\073.Blue_Jay\\Blue_Jay_0085_62831.jpg",
+      "mean_similarity": 0.9639509916305542,
+      "rank": 13
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\073.Blue_Jay\\Blue_Jay_0035_63560.jpg",
+      "mean_similarity": 0.9633218050003052,
+      "rank": 14
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\073.Blue_Jay\\Blue_Jay_0066_61490.jpg",
+      "mean_similarity": 0.9631471037864685,
+      "rank": 15
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\073.Blue_Jay\\Blue_Jay_0054_61656.jpg",
+      "mean_similarity": 0.9628894329071045,
+      "rank": 16
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\073.Blue_Jay\\Blue_Jay_0061_63645.jpg",
+      "mean_similarity": 0.9604908227920532,
+      "rank": 17
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\073.Blue_Jay\\Blue_Jay_0024_63167.jpg",
+      "mean_similarity": 0.9602891802787781,
+      "rank": 18
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\073.Blue_Jay\\Blue_Jay_0003_63408.jpg",
+      "mean_similarity": 0.9590038657188416,
+      "rank": 19
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\073.Blue_Jay\\Blue_Jay_0010_61939.jpg",
+      "mean_similarity": 0.9589387774467468,
+      "rank": 20
+    }
+  ]
+}

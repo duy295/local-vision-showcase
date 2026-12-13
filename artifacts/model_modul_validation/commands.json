@@ -1,0 +1,378 @@
+[
+  {
+    "name": "unit_tests",
+    "command": [
+      "C:\\Users\\FPT SHOP\\CODING PROBLEM\\LLM via FSCIL\\env\\Scripts\\python.exe",
+      "-X",
+      "utf8",
+      "-m",
+      "unittest",
+      "discover",
+      "-s",
+      "tests",
+      "-p",
+      "test_model_modul_*.py",
+      "-v"
+    ],
+    "exit_code": 0,
+    "seconds": 13.62,
+    "log": "C:\\Users\\FPT SHOP\\CODING PROBLEM\\LLM via FSCIL\\artifacts\\model_modul_validation\\logs\\unit_tests.log"
+  },
+  {
+    "name": "help_Kan-model",
+    "command": [
+      "C:\\Users\\FPT SHOP\\CODING PROBLEM\\LLM via FSCIL\\env\\Scripts\\python.exe",
+      "-X",
+      "utf8",
+      "Model/Kan-model.py",
+      "--help"
+    ],
+    "exit_code": 0,
+    "seconds": 6.72,
+    "log": "C:\\Users\\FPT SHOP\\CODING PROBLEM\\LLM via FSCIL\\artifacts\\model_modul_validation\\logs\\help_Kan-model.log"
+  },
+  {
+    "name": "help_compare",
+    "command": [
+      "C:\\Users\\FPT SHOP\\CODING PROBLEM\\LLM via FSCIL\\env\\Scripts\\python.exe",
+      "-X",
+      "utf8",
+      "Modul/KAN_vs_MLP/compare.py",
+      "--help"
+    ],
+    "exit_code": 0,
+    "seconds": 7.41,
+    "log": "C:\\Users\\FPT SHOP\\CODING PROBLEM\\LLM via FSCIL\\artifacts\\model_modul_validation\\logs\\help_compare.log"
+  },
+  {
+    "name": "help_plot_exemplars",
+    "command": [
+      "C:\\Users\\FPT SHOP\\CODING PROBLEM\\LLM via FSCIL\\env\\Scripts\\python.exe",
+      "-X",
+      "utf8",
+      "Modul/Tsne/plot_exemplars.py",
+      "--help"
+    ],
+    "exit_code": 0,
+    "seconds": 7.06,
+    "log": "C:\\Users\\FPT SHOP\\CODING PROBLEM\\LLM via FSCIL\\artifacts\\model_modul_validation\\logs\\help_plot_exemplars.log"
+  },
+  {
+    "name": "help_Ec_synthesizer_cosine",
+    "command": [
+      "C:\\Users\\FPT SHOP\\CODING PROBLEM\\LLM via FSCIL\\env\\Scripts\\python.exe",
+      "-X",
+      "utf8",
+      "Modul/Cosine/Ec_synthesizer_cosine.py",
+      "--help"
+    ],
+    "exit_code": 0,
+    "seconds": 7.34,
+    "log": "C:\\Users\\FPT SHOP\\CODING PROBLEM\\LLM via FSCIL\\artifacts\\model_modul_validation\\logs\\help_Ec_synthesizer_cosine.log"
+  },
+  {
+    "name": "help_test_cosine",
+    "command": [
+      "C:\\Users\\FPT SHOP\\CODING PROBLEM\\LLM via FSCIL\\env\\Scripts\\python.exe",
+      "-X",
+      "utf8",
+      "Modul/Cosine/test_cosine.py",
+      "--help"
+    ],
+    "exit_code": 0,
+    "seconds": 6.67,
+    "log": "C:\\Users\\FPT SHOP\\CODING PROBLEM\\LLM via FSCIL\\artifacts\\model_modul_validation\\logs\\help_test_cosine.log"
+  },
+  {
+    "name": "help_predict_all",
+    "command": [
+      "C:\\Users\\FPT SHOP\\CODING PROBLEM\\LLM via FSCIL\\env\\Scripts\\python.exe",
+      "-X",
+      "utf8",
+      "train/predict_all.py",
+      "--help"
+    ],
+    "exit_code": 0,
+    "seconds": 6.75,
+    "log": "C:\\Users\\FPT SHOP\\CODING PROBLEM\\LLM via FSCIL\\artifacts\\model_modul_validation\\logs\\help_predict_all.log"
+  },
+  {
+    "name": "help_Ec_generate",
+    "command": [
+      "C:\\Users\\FPT SHOP\\CODING PROBLEM\\LLM via FSCIL\\env\\Scripts\\python.exe",
+      "-X",
+      "utf8",
+      "train/Ec_generate.py",
+      "--help"
+    ],
+    "exit_code": 0,
+    "seconds": 6.62,
+    "log": "C:\\Users\\FPT SHOP\\CODING PROBLEM\\LLM via FSCIL\\artifacts\\model_modul_validation\\logs\\help_Ec_generate.log"
+  },
+  {
+    "name": "kan_train",
+    "command": [
+      "C:\\Users\\FPT SHOP\\CODING PROBLEM\\LLM via FSCIL\\env\\Scripts\\python.exe",
+      "-X",
+      "utf8",
+      "Model/Kan-model.py",
+      "train",
+      "--train_manifest",
+      "C:\\Users\\FPT SHOP\\CODING PROBLEM\\LLM via FSCIL\\artifacts\\model_modul_validation\\fixtures\\train.json",
+      "--weights",
+      "C:\\Users\\FPT SHOP\\CODING PROBLEM\\LLM via FSCIL\\weights",
+      "--ec_json_dir",
+      "C:\\Users\\FPT SHOP\\CODING PROBLEM\\LLM via FSCIL\\artifacts\\model_modul_validation\\fixtures\\kan_ec",
+      "--embeddings_dir",
+      "C:\\Users\\FPT SHOP\\CODING PROBLEM\\LLM via FSCIL\\my_fscil_data\\output_json\\output_json\\CUB200",
+      "--top_k",
+      "2",
+      "--candidate_pool_k",
+      "2",
+      "--num_segments",
+      "0",
+      "--epochs",
+      "1",
+      "--hidden_dim",
+      "8",
+      "--grid_size",
+      "4",
+      "--device",
+      "cuda",
+      "--checkpoint",
+      "C:\\Users\\FPT SHOP\\CODING PROBLEM\\LLM via FSCIL\\artifacts\\model_modul_validation\\kan\\kan.pth",
+      "--report",
+      "C:\\Users\\FPT SHOP\\CODING PROBLEM\\LLM via FSCIL\\artifacts\\model_modul_validation\\kan\\train.json"
+    ],
+    "exit_code": 0,
+    "seconds": 14.02,
+    "log": "C:\\Users\\FPT SHOP\\CODING PROBLEM\\LLM via FSCIL\\artifacts\\model_modul_validation\\logs\\kan_train.log"
+  },
+  {
+    "name": "kan_test",
+    "command": [
+      "C:\\Users\\FPT SHOP\\CODING PROBLEM\\LLM via FSCIL\\env\\Scripts\\python.exe",
+      "-X",
+      "utf8",
+      "Model/Kan-model.py",
+      "test",
+      "--test_manifest",
+      "C:\\Users\\FPT SHOP\\CODING PROBLEM\\LLM via FSCIL\\artifacts\\model_modul_validation\\fixtures\\test.json",
+      "--checkpoint",
+      "C:\\Users\\FPT SHOP\\CODING PROBLEM\\LLM via FSCIL\\artifacts\\model_modul_validation\\kan\\kan.pth",
+      "--device",
+      "cuda",
+      "--output_json",
+      "C:\\Users\\FPT SHOP\\CODING PROBLEM\\LLM via FSCIL\\artifacts\\model_modul_validation\\kan\\test.json"
+    ],
+    "exit_code": 0,
+    "seconds": 12.97,
+    "log": "C:\\Users\\FPT SHOP\\CODING PROBLEM\\LLM via FSCIL\\artifacts\\model_modul_validation\\logs\\kan_test.log"
+  },
+  {
+    "name": "kan_unlabeled",
+    "command": [
+      "C:\\Users\\FPT SHOP\\CODING PROBLEM\\LLM via FSCIL\\env\\Scripts\\python.exe",
+      "-X",
+      "utf8",
+      "Model/Kan-model.py",
+      "test",
+      "--test_manifest",
+      "C:\\Users\\FPT SHOP\\CODING PROBLEM\\LLM via FSCIL\\artifacts\\model_modul_validation\\fixtures\\test_unlabeled.json",
+      "--checkpoint",
+      "C:\\Users\\FPT SHOP\\CODING PROBLEM\\LLM via FSCIL\\artifacts\\model_modul_validation\\kan\\kan.pth",
+      "--device",
+      "cuda",
+      "--output_json",
+      "C:\\Users\\FPT SHOP\\CODING PROBLEM\\LLM via FSCIL\\artifacts\\model_modul_validation\\kan\\unlabeled.json"
+    ],
+    "exit_code": 0,
+    "seconds": 12.44,
+    "log": "C:\\Users\\FPT SHOP\\CODING PROBLEM\\LLM via FSCIL\\artifacts\\model_modul_validation\\logs\\kan_unlabeled.log"
+  },
+  {
+    "name": "comparison_train",
+    "command": [
+      "C:\\Users\\FPT SHOP\\CODING PROBLEM\\LLM via FSCIL\\env\\Scripts\\python.exe",
+      "-X",
+      "utf8",
+      "Modul/KAN_vs_MLP/compare.py",
+      "train",
+      "--train_manifest",
+      "C:\\Users\\FPT SHOP\\CODING PROBLEM\\LLM via FSCIL\\artifacts\\model_modul_validation\\fixtures\\train.json",
+      "--weights",
+      "C:\\Users\\FPT SHOP\\CODING PROBLEM\\LLM via FSCIL\\weights",
+      "--ec_json_dir",
+      "C:\\Users\\FPT SHOP\\CODING PROBLEM\\LLM via FSCIL\\artifacts\\model_modul_validation\\fixtures\\kan_ec",
+      "--embeddings_dir",
+      "C:\\Users\\FPT SHOP\\CODING PROBLEM\\LLM via FSCIL\\my_fscil_data\\output_json\\output_json\\CUB200",
+      "--top_k",
+      "2",
+      "--candidate_pool_k",
+      "2",
+      "--num_segments",
+      "0",
+      "--epochs",
+      "1",
+      "--hidden_dim",
+      "8",
+      "--grid_size",
+      "4",
+      "--device",
+      "cuda",
+      "--output_dir",
+      "C:\\Users\\FPT SHOP\\CODING PROBLEM\\LLM via FSCIL\\artifacts\\model_modul_validation\\comparison"
+    ],
+    "exit_code": 0,
+    "seconds": 12.86,
+    "log": "C:\\Users\\FPT SHOP\\CODING PROBLEM\\LLM via FSCIL\\artifacts\\model_modul_validation\\logs\\comparison_train.log"
+  },
+  {
+    "name": "comparison_test",
+    "command": [
+      "C:\\Users\\FPT SHOP\\CODING PROBLEM\\LLM via FSCIL\\env\\Scripts\\python.exe",
+      "-X",
+      "utf8",
+      "Modul/KAN_vs_MLP/compare.py",
+      "test",
+      "--test_manifest",
+      "C:\\Users\\FPT SHOP\\CODING PROBLEM\\LLM via FSCIL\\artifacts\\model_modul_validation\\fixtures\\test.json",
+      "--checkpoint_dir",
+      "C:\\Users\\FPT SHOP\\CODING PROBLEM\\LLM via FSCIL\\artifacts\\model_modul_validation\\comparison",
+      "--device",
+      "cuda",
+      "--output_json",
+      "C:\\Users\\FPT SHOP\\CODING PROBLEM\\LLM via FSCIL\\artifacts\\model_modul_validation\\comparison\\test.json"
+    ],
+    "exit_code": 0,
+    "seconds": 12.67,
+    "log": "C:\\Users\\FPT SHOP\\CODING PROBLEM\\LLM via FSCIL\\artifacts\\model_modul_validation\\logs\\comparison_test.log"
+  },
+  {
+    "name": "cosine_synthesis",
+    "command": [
+      "C:\\Users\\FPT SHOP\\CODING PROBLEM\\LLM via FSCIL\\env\\Scripts\\python.exe",
+      "-X",
+      "utf8",
+      "Modul/Cosine/Ec_synthesizer_cosine.py",
+      "--base_ec_dir",
+      "C:\\Users\\FPT SHOP\\CODING PROBLEM\\LLM via FSCIL\\artifacts\\model_modul_validation\\fixtures\\base_ec",
+      "--base_class_limit",
+      "2",
+      "--fewshot_manifest",
+      "C:\\Users\\FPT SHOP\\CODING PROBLEM\\LLM via FSCIL\\artifacts\\model_modul_validation\\fixtures\\novel.json",
+      "--n_shots",
+      "2",
+      "--backbone_pth",
+      "C:\\Users\\FPT SHOP\\CODING PROBLEM\\LLM via FSCIL\\weights\\backbone_full.pth",
+      "--n_segments",
+      "1",
+      "--n_repr_per_seg",
+      "3",
+      "--max_exemplars",
+      "2",
+      "--top_per_seg",
+      "2",
+      "--consensus_t",
+      "1",
+      "--top_n_classes",
+      "2",
+      "--top_k_per_img",
+      "2",
+      "--device",
+      "cuda",
+      "--output_dir",
+      "C:\\Users\\FPT SHOP\\CODING PROBLEM\\LLM via FSCIL\\artifacts\\model_modul_validation\\cosine\\ec"
+    ],
+    "exit_code": 0,
+    "seconds": 13.27,
+    "log": "C:\\Users\\FPT SHOP\\CODING PROBLEM\\LLM via FSCIL\\artifacts\\model_modul_validation\\logs\\cosine_synthesis.log"
+  },
+  {
+    "name": "cosine_test",
+    "command": [
+      "C:\\Users\\FPT SHOP\\CODING PROBLEM\\LLM via FSCIL\\env\\Scripts\\python.exe",
+      "-X",
+      "utf8",
+      "Modul/Cosine/test_cosine.py",
+      "--ec_json_dir",
+      "C:\\Users\\FPT SHOP\\CODING PROBLEM\\LLM via FSCIL\\artifacts\\model_modul_validation\\fixtures\\base_ec",
+      "--novel_ec_dir",
+      "C:\\Users\\FPT SHOP\\CODING PROBLEM\\LLM via FSCIL\\artifacts\\model_modul_validation\\cosine\\ec",
+      "--test_manifest",
+      "C:\\Users\\FPT SHOP\\CODING PROBLEM\\LLM via FSCIL\\artifacts\\model_modul_validation\\fixtures\\novel_test.json",
+      "--backbone_pth",
+      "C:\\Users\\FPT SHOP\\CODING PROBLEM\\LLM via FSCIL\\weights\\backbone_full.pth",
+      "--num_segments",
+      "0",
+      "--device",
+      "cuda",
+      "--output_json",
+      "C:\\Users\\FPT SHOP\\CODING PROBLEM\\LLM via FSCIL\\artifacts\\model_modul_validation\\cosine\\test.json"
+    ],
+    "exit_code": 0,
+    "seconds": 9.86,
+    "log": "C:\\Users\\FPT SHOP\\CODING PROBLEM\\LLM via FSCIL\\artifacts\\model_modul_validation\\logs\\cosine_test.log"
+  },
+  {
+    "name": "fuzzy_synthesis_verified",
+    "command": [
+      "C:\\Users\\FPT SHOP\\CODING PROBLEM\\LLM via FSCIL\\env\\Scripts\\python.exe",
+      "-X",
+      "utf8",
+      "C:\\Users\\FPT SHOP\\CODING PROBLEM\\LLM via FSCIL\\tests\\run_model_modul_system.py",
+      "--stage",
+      "fuzzy",
+      "--output_dir",
+      "C:\\Users\\FPT SHOP\\CODING PROBLEM\\LLM via FSCIL\\artifacts\\model_modul_validation",
+      "--device",
+      "cuda"
+    ],
+    "exit_code": 0,
+    "seconds": 12.12,
+    "log": "C:\\Users\\FPT SHOP\\CODING PROBLEM\\LLM via FSCIL\\artifacts\\model_modul_validation\\logs\\fuzzy_synthesis_verified.log"
+  },
+  {
+    "name": "tsne_fewshot_baseline",
+    "command": [
+      "C:\\Users\\FPT SHOP\\CODING PROBLEM\\LLM via FSCIL\\env\\Scripts\\python.exe",
+      "-X",
+      "utf8",
+      "Modul/Tsne/plot_exemplars.py",
+      "--synth_ec_dir",
+      "C:\\Users\\FPT SHOP\\CODING PROBLEM\\LLM via FSCIL\\artifacts\\model_modul_validation\\fuzzy_ec",
+      "--weights",
+      "C:\\Users\\FPT SHOP\\CODING PROBLEM\\LLM via FSCIL\\weights",
+      "--feature",
+      "final",
+      "--max_iter",
+      "500",
+      "--device",
+      "cuda",
+      "--output_dir",
+      "C:\\Users\\FPT SHOP\\CODING PROBLEM\\LLM via FSCIL\\artifacts\\model_modul_validation\\tsne"
+    ],
+    "exit_code": 0,
+    "seconds": 11.14,
+    "log": "C:\\Users\\FPT SHOP\\CODING PROBLEM\\LLM via FSCIL\\artifacts\\model_modul_validation\\logs\\tsne_fewshot_baseline.log"
+  },
+  {
+    "name": "unit_tests_final",
+    "command": [
+      "C:\\Users\\FPT SHOP\\CODING PROBLEM\\LLM via FSCIL\\env\\Scripts\\python.exe",
+      "-X",
+      "utf8",
+      "-m",
+      "unittest",
+      "discover",
+      "-s",
+      "tests",
+      "-p",
+      "test_model_modul_*.py",
+      "-v"
+    ],
+    "exit_code": 0,
+    "seconds": 11.97,
+    "log": "C:\\Users\\FPT SHOP\\CODING PROBLEM\\LLM via FSCIL\\artifacts\\model_modul_validation\\logs\\unit_tests_final.log"
+  }
+]

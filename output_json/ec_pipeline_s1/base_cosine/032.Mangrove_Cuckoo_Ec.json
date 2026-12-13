@@ -1,0 +1,159 @@
+{
+  "class_name": "032.Mangrove_Cuckoo",
+  "class_idx": 31,
+  "num_images_in_class": 30,
+  "ec_size_requested": 30,
+  "ec_size_actual": 30,
+  "Ec": [
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\032.Mangrove_Cuckoo\\Mangrove_Cuckoo_0038_794600.jpg",
+      "mean_similarity": 0.9355063438415527,
+      "rank": 1
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\032.Mangrove_Cuckoo\\Mangrove_Cuckoo_0052_794608.jpg",
+      "mean_similarity": 0.9318782687187195,
+      "rank": 2
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\032.Mangrove_Cuckoo\\Mangrove_Cuckoo_0022_794625.jpg",
+      "mean_similarity": 0.9307462573051453,
+      "rank": 3
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\032.Mangrove_Cuckoo\\Mangrove_Cuckoo_0039_26348.jpg",
+      "mean_similarity": 0.9305732846260071,
+      "rank": 4
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\032.Mangrove_Cuckoo\\Mangrove_Cuckoo_0005_794599.jpg",
+      "mean_similarity": 0.9299102425575256,
+      "rank": 5
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\032.Mangrove_Cuckoo\\Mangrove_Cuckoo_0046_794616.jpg",
+      "mean_similarity": 0.9289953708648682,
+      "rank": 6
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\032.Mangrove_Cuckoo\\Mangrove_Cuckoo_0004_794614.jpg",
+      "mean_similarity": 0.9289348721504211,
+      "rank": 7
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\032.Mangrove_Cuckoo\\Mangrove_Cuckoo_0013_794620.jpg",
+      "mean_similarity": 0.9277997612953186,
+      "rank": 8
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\032.Mangrove_Cuckoo\\Mangrove_Cuckoo_0031_26401.jpg",
+      "mean_similarity": 0.9263532757759094,
+      "rank": 9
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\032.Mangrove_Cuckoo\\Mangrove_Cuckoo_0012_26382.jpg",
+      "mean_similarity": 0.9253266453742981,
+      "rank": 10
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\032.Mangrove_Cuckoo\\Mangrove_Cuckoo_0019_794621.jpg",
+      "mean_similarity": 0.9238829016685486,
+      "rank": 11
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\032.Mangrove_Cuckoo\\Mangrove_Cuckoo_0048_26351.jpg",
+      "mean_similarity": 0.9238643646240234,
+      "rank": 12
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\032.Mangrove_Cuckoo\\Mangrove_Cuckoo_0016_794607.jpg",
+      "mean_similarity": 0.9213573932647705,
+      "rank": 13
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\032.Mangrove_Cuckoo\\Mangrove_Cuckoo_0014_26388.jpg",
+      "mean_similarity": 0.9209538102149963,
+      "rank": 14
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\032.Mangrove_Cuckoo\\Mangrove_Cuckoo_0042_794628.jpg",
+      "mean_similarity": 0.9189396500587463,
+      "rank": 15
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\032.Mangrove_Cuckoo\\Mangrove_Cuckoo_0045_794612.jpg",
+      "mean_similarity": 0.9173752069473267,
+      "rank": 16
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\032.Mangrove_Cuckoo\\Mangrove_Cuckoo_0006_794626.jpg",
+      "mean_similarity": 0.9170270562171936,
+      "rank": 17
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\032.Mangrove_Cuckoo\\Mangrove_Cuckoo_0029_794624.jpg",
+      "mean_similarity": 0.9149039387702942,
+      "rank": 18
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\032.Mangrove_Cuckoo\\Mangrove_Cuckoo_0025_26375.jpg",
+      "mean_similarity": 0.9141090512275696,
+      "rank": 19
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\032.Mangrove_Cuckoo\\Mangrove_Cuckoo_0034_26415.jpg",
+      "mean_similarity": 0.9134356379508972,
+      "rank": 20
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\032.Mangrove_Cuckoo\\Mangrove_Cuckoo_0050_794594.jpg",
+      "mean_similarity": 0.9132528305053711,
+      "rank": 21
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\032.Mangrove_Cuckoo\\Mangrove_Cuckoo_0028_26358.jpg",
+      "mean_similarity": 0.9128435254096985,
+      "rank": 22
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\032.Mangrove_Cuckoo\\Mangrove_Cuckoo_0015_26380.jpg",
+      "mean_similarity": 0.9122014045715332,
+      "rank": 23
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\032.Mangrove_Cuckoo\\Mangrove_Cuckoo_0036_794606.jpg",
+      "mean_similarity": 0.9118154644966125,
+      "rank": 24
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\032.Mangrove_Cuckoo\\Mangrove_Cuckoo_0020_794629.jpg",
+      "mean_similarity": 0.9085319638252258,
+      "rank": 25
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\032.Mangrove_Cuckoo\\Mangrove_Cuckoo_0041_26370.jpg",
+      "mean_similarity": 0.9070196151733398,
+      "rank": 26
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\032.Mangrove_Cuckoo\\Mangrove_Cuckoo_0027_26360.jpg",
+      "mean_similarity": 0.901246190071106,
+      "rank": 27
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\032.Mangrove_Cuckoo\\Mangrove_Cuckoo_0033_26359.jpg",
+      "mean_similarity": 0.89915531873703,
+      "rank": 28
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\032.Mangrove_Cuckoo\\Mangrove_Cuckoo_0044_26393.jpg",
+      "mean_similarity": 0.8825844526290894,
+      "rank": 29
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\032.Mangrove_Cuckoo\\Mangrove_Cuckoo_0051_794627.jpg",
+      "mean_similarity": 0.8736404776573181,
+      "rank": 30
+    }
+  ]
+}

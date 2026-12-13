@@ -1,0 +1,11 @@
+{
+  "run_id": "smoke_E08_cub_s1",
+  "session_id": 1,
+  "logical_memberships": 100,
+  "unique_images": 100,
+  "persisted_image_bytes": 9559139,
+  "transferred_memberships": 0,
+  "feature_tensor_bytes": null,
+  "model_weight_bytes": null,
+  "notes": "Image byte count uses actual compressed files; other storage requires stage artifacts"
+}

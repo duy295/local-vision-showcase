@@ -1,0 +1,456 @@
+{
+  "class_name": "American Pipit",
+  "class_idx": 104,
+  "class_folder": "104.American_Pipit",
+  "num_images_in_class": 10,
+  "ec_size_requested": 40,
+  "ec_size_actual": 40,
+  "num_fewshot": 10,
+  "num_synthesized": 30,
+  "donor_cap": 30,
+  "construction_clip": true,
+  "fewshot_emphasis_weight": 3.0,
+  "hybrid_lambda": 0.6,
+  "related_base_classes": [
+    {
+      "class_key": "ovenbird",
+      "relevance_score": 7.7322
+    },
+    {
+      "class_key": "least_flycatcher",
+      "relevance_score": 7.4337
+    },
+    {
+      "class_key": "mockingbird",
+      "relevance_score": 7.3878
+    },
+    {
+      "class_key": "yellow_bellied_flycatcher",
+      "relevance_score": 7.3205
+    },
+    {
+      "class_key": "acadian_flycatcher",
+      "relevance_score": 7.278
+    },
+    {
+      "class_key": "horned_lark",
+      "relevance_score": 7.1637
+    },
+    {
+      "class_key": "olive_sided_flycatcher",
+      "relevance_score": 7.1588
+    },
+    {
+      "class_key": "western_meadowlark",
+      "relevance_score": 7.134
+    },
+    {
+      "class_key": "rusty_blackbird",
+      "relevance_score": 7.0713
+    },
+    {
+      "class_key": "bobolink",
+      "relevance_score": 7.0349
+    }
+  ],
+  "Ec": [
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\104.American_Pipit\\American_Pipit_0081_99785.jpg",
+      "mean_similarity": 0.30000000000000004,
+      "rank": 1,
+      "source": "fewshot",
+      "weight": 3.0,
+      "mean_similarity_to_fewshot_backbone": 0.979215
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\104.American_Pipit\\American_Pipit_0011_99630.jpg",
+      "mean_similarity": 0.30000000000000004,
+      "rank": 2,
+      "source": "fewshot",
+      "weight": 3.0,
+      "mean_similarity_to_fewshot_backbone": 0.979215
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\104.American_Pipit\\American_Pipit_0002_100023.jpg",
+      "mean_similarity": 0.30000000000000004,
+      "rank": 3,
+      "source": "fewshot",
+      "weight": 3.0,
+      "mean_similarity_to_fewshot_backbone": 0.979215
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\104.American_Pipit\\American_Pipit_0087_99996.jpg",
+      "mean_similarity": 0.30000000000000004,
+      "rank": 4,
+      "source": "fewshot",
+      "weight": 3.0,
+      "mean_similarity_to_fewshot_backbone": 0.979216
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\104.American_Pipit\\American_Pipit_0027_100189.jpg",
+      "mean_similarity": 0.30000000000000004,
+      "rank": 5,
+      "source": "fewshot",
+      "weight": 3.0,
+      "mean_similarity_to_fewshot_backbone": 0.979216
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\104.American_Pipit\\American_Pipit_0024_99813.jpg",
+      "mean_similarity": 0.30000000000000004,
+      "rank": 6,
+      "source": "fewshot",
+      "weight": 3.0,
+      "mean_similarity_to_fewshot_backbone": 0.979216
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\104.American_Pipit\\American_Pipit_0089_100260.jpg",
+      "mean_similarity": 0.30000000000000004,
+      "rank": 7,
+      "source": "fewshot",
+      "weight": 3.0,
+      "mean_similarity_to_fewshot_backbone": 0.979216
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\104.American_Pipit\\American_Pipit_0015_99932.jpg",
+      "mean_similarity": 0.30000000000000004,
+      "rank": 8,
+      "source": "fewshot",
+      "weight": 3.0,
+      "mean_similarity_to_fewshot_backbone": 0.979215
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\104.American_Pipit\\American_Pipit_0114_100380.jpg",
+      "mean_similarity": 0.30000000000000004,
+      "rank": 9,
+      "source": "fewshot",
+      "weight": 3.0,
+      "mean_similarity_to_fewshot_backbone": 0.979216
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\104.American_Pipit\\American_Pipit_0067_100237.jpg",
+      "mean_similarity": 0.30000000000000004,
+      "rank": 10,
+      "source": "fewshot",
+      "weight": 3.0,
+      "mean_similarity_to_fewshot_backbone": 0.979215
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\099.Ovenbird\\Ovenbird_0137_92639.jpg",
+      "mean_similarity": 0.9792156000000001,
+      "rank": 11,
+      "source": "synthesized",
+      "weight": 1.0,
+      "mean_similarity_to_fewshot_backbone": 0.979216
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\099.Ovenbird\\Ovenbird_0104_92763.jpg",
+      "mean_similarity": 0.9792152000000001,
+      "rank": 12,
+      "source": "synthesized",
+      "weight": 1.0,
+      "mean_similarity_to_fewshot_backbone": 0.979215
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\099.Ovenbird\\Ovenbird_0034_93006.jpg",
+      "mean_similarity": 0.9792151000000001,
+      "rank": 13,
+      "source": "synthesized",
+      "weight": 1.0,
+      "mean_similarity_to_fewshot_backbone": 0.979215
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\099.Ovenbird\\Ovenbird_0024_92583.jpg",
+      "mean_similarity": 0.9792151000000001,
+      "rank": 14,
+      "source": "synthesized",
+      "weight": 1.0,
+      "mean_similarity_to_fewshot_backbone": 0.979215
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\099.Ovenbird\\Ovenbird_0064_93208.jpg",
+      "mean_similarity": 0.979215,
+      "rank": 15,
+      "source": "synthesized",
+      "weight": 1.0,
+      "mean_similarity_to_fewshot_backbone": 0.979215
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\099.Ovenbird\\Ovenbird_0136_92859.jpg",
+      "mean_similarity": 0.979215,
+      "rank": 16,
+      "source": "synthesized",
+      "weight": 1.0,
+      "mean_similarity_to_fewshot_backbone": 0.979215
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\099.Ovenbird\\Ovenbird_0032_93199.jpg",
+      "mean_similarity": 0.979215,
+      "rank": 17,
+      "source": "synthesized",
+      "weight": 1.0,
+      "mean_similarity_to_fewshot_backbone": 0.979215
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\099.Ovenbird\\Ovenbird_0046_92821.jpg",
+      "mean_similarity": 0.979215,
+      "rank": 18,
+      "source": "synthesized",
+      "weight": 1.0,
+      "mean_similarity_to_fewshot_backbone": 0.979215
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\085.Horned_Lark\\Horned_Lark_0130_74001.jpg",
+      "mean_similarity": 0.9792149000000001,
+      "rank": 19,
+      "source": "synthesized",
+      "weight": 1.0,
+      "mean_similarity_to_fewshot_backbone": 0.979215
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\091.Mockingbird\\Mockingbird_0004_81991.jpg",
+      "mean_similarity": 0.9792149000000001,
+      "rank": 20,
+      "source": "synthesized",
+      "weight": 1.0,
+      "mean_similarity_to_fewshot_backbone": 0.979215
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\099.Ovenbird\\Ovenbird_0045_92973.jpg",
+      "mean_similarity": 0.9792147999999999,
+      "rank": 21,
+      "source": "synthesized",
+      "weight": 1.0,
+      "mean_similarity_to_fewshot_backbone": 0.979215
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\099.Ovenbird\\Ovenbird_0128_93366.jpg",
+      "mean_similarity": 0.9792147999999999,
+      "rank": 22,
+      "source": "synthesized",
+      "weight": 1.0,
+      "mean_similarity_to_fewshot_backbone": 0.979215
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\085.Horned_Lark\\Horned_Lark_0079_73958.jpg",
+      "mean_similarity": 0.9792147,
+      "rank": 23,
+      "source": "synthesized",
+      "weight": 1.0,
+      "mean_similarity_to_fewshot_backbone": 0.979215
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\085.Horned_Lark\\Horned_Lark_0097_74496.jpg",
+      "mean_similarity": 0.9792147,
+      "rank": 24,
+      "source": "synthesized",
+      "weight": 1.0,
+      "mean_similarity_to_fewshot_backbone": 0.979215
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\085.Horned_Lark\\Horned_Lark_0009_74646.jpg",
+      "mean_similarity": 0.9792146000000002,
+      "rank": 25,
+      "source": "synthesized",
+      "weight": 1.0,
+      "mean_similarity_to_fewshot_backbone": 0.979215
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\011.Rusty_Blackbird\\Rusty_Blackbird_0017_6755.jpg",
+      "mean_similarity": 0.9792146000000002,
+      "rank": 26,
+      "source": "synthesized",
+      "weight": 1.0,
+      "mean_similarity_to_fewshot_backbone": 0.979215
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\085.Horned_Lark\\Horned_Lark_0028_74408.jpg",
+      "mean_similarity": 0.9792146000000002,
+      "rank": 27,
+      "source": "synthesized",
+      "weight": 1.0,
+      "mean_similarity_to_fewshot_backbone": 0.979215
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\085.Horned_Lark\\Horned_Lark_0069_74093.jpg",
+      "mean_similarity": 0.9792145,
+      "rank": 28,
+      "source": "synthesized",
+      "weight": 1.0,
+      "mean_similarity_to_fewshot_backbone": 0.979214
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\037.Acadian_Flycatcher\\Acadian_Flycatcher_0010_29199.jpg",
+      "mean_similarity": 0.9792145,
+      "rank": 29,
+      "source": "synthesized",
+      "weight": 1.0,
+      "mean_similarity_to_fewshot_backbone": 0.979214
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\091.Mockingbird\\Mockingbird_0108_81908.jpg",
+      "mean_similarity": 0.9792145,
+      "rank": 30,
+      "source": "synthesized",
+      "weight": 1.0,
+      "mean_similarity_to_fewshot_backbone": 0.979214
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\039.Least_Flycatcher\\Least_Flycatcher_0096_30233.jpg",
+      "mean_similarity": 0.9792145,
+      "rank": 31,
+      "source": "synthesized",
+      "weight": 1.0,
+      "mean_similarity_to_fewshot_backbone": 0.979214
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\040.Olive_sided_Flycatcher\\Olive_Sided_Flycatcher_0059_30536.jpg",
+      "mean_similarity": 0.9792144,
+      "rank": 32,
+      "source": "synthesized",
+      "weight": 1.0,
+      "mean_similarity_to_fewshot_backbone": 0.979214
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\037.Acadian_Flycatcher\\Acadian_Flycatcher_0065_29070.jpg",
+      "mean_similarity": 0.9792143,
+      "rank": 33,
+      "source": "synthesized",
+      "weight": 1.0,
+      "mean_similarity_to_fewshot_backbone": 0.979214
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\091.Mockingbird\\Mockingbird_0046_81086.jpg",
+      "mean_similarity": 0.9792141000000001,
+      "rank": 34,
+      "source": "synthesized",
+      "weight": 1.0,
+      "mean_similarity_to_fewshot_backbone": 0.979214
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\011.Rusty_Blackbird\\Rusty_Blackbird_0048_6632.jpg",
+      "mean_similarity": 0.979214,
+      "rank": 35,
+      "source": "synthesized",
+      "weight": 1.0,
+      "mean_similarity_to_fewshot_backbone": 0.979214
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\085.Horned_Lark\\Horned_Lark_0138_74083.jpg",
+      "mean_similarity": 0.979214,
+      "rank": 36,
+      "source": "synthesized",
+      "weight": 1.0,
+      "mean_similarity_to_fewshot_backbone": 0.979214
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\088.Western_Meadowlark\\Western_Meadowlark_0053_77774.jpg",
+      "mean_similarity": 0.979214,
+      "rank": 37,
+      "source": "synthesized",
+      "weight": 1.0,
+      "mean_similarity_to_fewshot_backbone": 0.979214
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\037.Acadian_Flycatcher\\Acadian_Flycatcher_0019_795592.jpg",
+      "mean_similarity": 0.979214,
+      "rank": 38,
+      "source": "synthesized",
+      "weight": 1.0,
+      "mean_similarity_to_fewshot_backbone": 0.979214
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\085.Horned_Lark\\Horned_Lark_0010_75291.jpg",
+      "mean_similarity": 0.9792139000000001,
+      "rank": 39,
+      "source": "synthesized",
+      "weight": 1.0,
+      "mean_similarity_to_fewshot_backbone": 0.979214
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\085.Horned_Lark\\Horned_Lark_0116_73840.jpg",
+      "mean_similarity": 0.9792139000000001,
+      "rank": 40,
+      "source": "synthesized",
+      "weight": 1.0,
+      "mean_similarity_to_fewshot_backbone": 0.979214
+    }
+  ],
+  "debug": {
+    "total_candidates": 164,
+    "after_voting": 164,
+    "after_dedup": 30,
+    "dedup_mode": "backbone",
+    "top_segments": [
+      {
+        "class": "099.Ovenbird",
+        "seg": 2,
+        "hybrid": 2.0847,
+        "magnitude": 9.7922,
+        "borda": 492.0
+      },
+      {
+        "class": "099.Ovenbird",
+        "seg": 4,
+        "hybrid": 1.9943,
+        "magnitude": 9.7922,
+        "borda": 486.0
+      },
+      {
+        "class": "099.Ovenbird",
+        "seg": 0,
+        "hybrid": 1.9794,
+        "magnitude": 9.7922,
+        "borda": 481.0
+      },
+      {
+        "class": "099.Ovenbird",
+        "seg": 1,
+        "hybrid": 1.8196,
+        "magnitude": 9.7922,
+        "borda": 476.0
+      },
+      {
+        "class": "099.Ovenbird",
+        "seg": 3,
+        "hybrid": 1.6209,
+        "magnitude": 9.7921,
+        "borda": 458.0
+      },
+      {
+        "class": "085.Horned_Lark",
+        "seg": 4,
+        "hybrid": 1.5366,
+        "magnitude": 9.7921,
+        "borda": 454.0
+      },
+      {
+        "class": "011.Rusty_Blackbird",
+        "seg": 4,
+        "hybrid": 1.0669,
+        "magnitude": 9.7921,
+        "borda": 418.0
+      },
+      {
+        "class": "085.Horned_Lark",
+        "seg": 3,
+        "hybrid": 0.9101,
+        "magnitude": 9.7921,
+        "borda": 414.0
+      },
+      {
+        "class": "085.Horned_Lark",
+        "seg": 0,
+        "hybrid": 0.7928,
+        "magnitude": 9.7921,
+        "borda": 399.0
+      },
+      {
+        "class": "037.Acadian_Flycatcher",
+        "seg": 0,
+        "hybrid": 0.6486,
+        "magnitude": 9.7921,
+        "borda": 375.0
+      }
+    ]
+  }
+}

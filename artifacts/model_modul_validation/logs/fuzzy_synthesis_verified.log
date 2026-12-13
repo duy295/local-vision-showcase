@@ -1,0 +1,43 @@
+ECScorer ready: C:\Users\FPT SHOP\CODING PROBLEM\LLM via FSCIL\weights
+Loading base EC for 2 classes...
+Load EC:   0%|          | 0/2 [00:00<?, ?it/s]
+EC extract:   0%|          | 0/3 [00:00<?, ?it/s][A
+EC extract:  33%|███▎      | 1/3 [00:02<00:04,  2.21s/it][A
+                                                         [ALoad EC:  50%|█████     | 1/2 [00:02<00:02,  2.27s/it]Loaded EC models from: C:\Users\FPT SHOP\CODING PROBLEM\LLM via FSCIL\weights
+
+EC extract:   0%|          | 0/3 [00:00<?, ?it/s][A
+                                                 [ALoad EC: 100%|██████████| 2/2 [00:02<00:00,  1.18s/it]
+Loaded 2 base classes EC
+Pre-segmenting base class EC...
+Segmenting:   0%|          | 0/2 [00:00<?, ?it/s]Segmenting:  50%|█████     | 1/2 [00:02<00:02,  2.77s/it]Segmenting: 100%|██████████| 2/2 [00:02<00:00,  1.40s/it]
+
+============================================================
+Synthesizing: 003.Sooty_Albatross  (idx=3, 2 few-shot)
+============================================================
+EC extract:   0%|          | 0/2 [00:00<?, ?it/s]                                                 Step 1+2: 2 related (T=1)
+  002.Laysan_Albatross           score=1.7597
+  001.Black_footed_Albatross     score=1.6855
+
+Step 4: 2 segments from 2 related classes
+Top 5 segments:
+  002.Laysan_Albatross           seg=0  hybrid=0.000  mag=1.958  borda=3
+  001.Black_footed_Albatross     seg=0  hybrid=0.000  mag=1.958  borda=3
+EC extract:   0%|          | 0/4 [00:00<?, ?it/s]                                                 
+Ec = 2 few-shot + 2 synthesized = 4 (requested 4)
+Saved: C:\Users\FPT SHOP\CODING PROBLEM\LLM via FSCIL\artifacts\model_modul_validation\fuzzy_ec\003.sooty_albatross_Ec.json
+
+============================================================
+Synthesizing: 004.Groove_billed_Ani  (idx=4, 2 few-shot)
+============================================================
+EC extract:   0%|          | 0/2 [00:00<?, ?it/s]                                                 Step 1+2: 2 related (T=1)
+  001.Black_footed_Albatross     score=1.1638
+  002.Laysan_Albatross           score=1.1021
+
+Step 4: 2 segments from 2 related classes
+Top 5 segments:
+  001.Black_footed_Albatross     seg=0  hybrid=0.988  mag=1.958  borda=4
+  002.Laysan_Albatross           seg=0  hybrid=-0.988  mag=1.958  borda=2
+EC extract:   0%|          | 0/4 [00:00<?, ?it/s]                                                 
+Ec = 2 few-shot + 2 synthesized = 4 (requested 4)
+Saved: C:\Users\FPT SHOP\CODING PROBLEM\LLM via FSCIL\artifacts\model_modul_validation\fuzzy_ec\004.groove_billed_ani_Ec.json
+{"003.Sooty_Albatross": {"fewshot": 2, "synthesized": 2}, "004.Groove_billed_Ani": {"fewshot": 2, "synthesized": 2}}

@@ -1,0 +1,109 @@
+{
+  "class_name": "054.Blue_Grosbeak",
+  "class_idx": 53,
+  "num_images_in_class": 30,
+  "ec_size_requested": 20,
+  "ec_size_actual": 20,
+  "Ec": [
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\054.Blue_Grosbeak\\Blue_Grosbeak_0072_36774.jpg",
+      "mean_similarity": 0.9605382680892944,
+      "rank": 1
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\054.Blue_Grosbeak\\Blue_Grosbeak_0066_36632.jpg",
+      "mean_similarity": 0.9603850841522217,
+      "rank": 2
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\054.Blue_Grosbeak\\Blue_Grosbeak_0107_36696.jpg",
+      "mean_similarity": 0.9577817320823669,
+      "rank": 3
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\054.Blue_Grosbeak\\Blue_Grosbeak_0065_36847.jpg",
+      "mean_similarity": 0.9576430320739746,
+      "rank": 4
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\054.Blue_Grosbeak\\Blue_Grosbeak_0004_14988.jpg",
+      "mean_similarity": 0.957399845123291,
+      "rank": 5
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\054.Blue_Grosbeak\\Blue_Grosbeak_0037_36794.jpg",
+      "mean_similarity": 0.955338716506958,
+      "rank": 6
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\054.Blue_Grosbeak\\Blue_Grosbeak_0031_37173.jpg",
+      "mean_similarity": 0.9551912546157837,
+      "rank": 7
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\054.Blue_Grosbeak\\Blue_Grosbeak_0111_36841.jpg",
+      "mean_similarity": 0.9541110992431641,
+      "rank": 8
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\054.Blue_Grosbeak\\Blue_Grosbeak_0067_36965.jpg",
+      "mean_similarity": 0.954015851020813,
+      "rank": 9
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\054.Blue_Grosbeak\\Blue_Grosbeak_0043_37200.jpg",
+      "mean_similarity": 0.9535231590270996,
+      "rank": 10
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\054.Blue_Grosbeak\\Blue_Grosbeak_0101_36719.jpg",
+      "mean_similarity": 0.9528244137763977,
+      "rank": 11
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\054.Blue_Grosbeak\\Blue_Grosbeak_0009_36992.jpg",
+      "mean_similarity": 0.9527016878128052,
+      "rank": 12
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\054.Blue_Grosbeak\\Blue_Grosbeak_0033_36980.jpg",
+      "mean_similarity": 0.9525646567344666,
+      "rank": 13
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\054.Blue_Grosbeak\\Blue_Grosbeak_0093_37107.jpg",
+      "mean_similarity": 0.9522917866706848,
+      "rank": 14
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\054.Blue_Grosbeak\\Blue_Grosbeak_0099_36828.jpg",
+      "mean_similarity": 0.951047956943512,
+      "rank": 15
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\054.Blue_Grosbeak\\Blue_Grosbeak_0092_36711.jpg",
+      "mean_similarity": 0.9509231448173523,
+      "rank": 16
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\054.Blue_Grosbeak\\Blue_Grosbeak_0103_36673.jpg",
+      "mean_similarity": 0.950779378414154,
+      "rank": 17
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\054.Blue_Grosbeak\\Blue_Grosbeak_0020_36967.jpg",
+      "mean_similarity": 0.9502968788146973,
+      "rank": 18
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\054.Blue_Grosbeak\\Blue_Grosbeak_0094_36995.jpg",
+      "mean_similarity": 0.9486827850341797,
+      "rank": 19
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\054.Blue_Grosbeak\\Blue_Grosbeak_0086_36818.jpg",
+      "mean_similarity": 0.9456756711006165,
+      "rank": 20
+    }
+  ]
+}

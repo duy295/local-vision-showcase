@@ -1,0 +1,8 @@
+Traceback (most recent call last):
+  File "C:\Users\FPT SHOP\CODING PROBLEM\LLM via FSCIL\Modul\KAN_vs_MLP\compare.py", line 525, in <module>
+    main()
+  File "C:\Users\FPT SHOP\CODING PROBLEM\LLM via FSCIL\Modul\KAN_vs_MLP\compare.py", line 512, in main
+    ensure_disjoint(samples, checkpoint["lineage"])
+  File "C:\Users\FPT SHOP\CODING PROBLEM\LLM via FSCIL\Model\kan_model.py", line 425, in ensure_disjoint
+    raise ValueError(f"Test query overlaps training/validation or EC support (path/content): {path}")
+ValueError: Test query overlaps training/validation or EC support (path/content): e:\dataset-fscil\cub_200_2011\building model\train\001.black_footed_albatross\black_footed_albatross_0009_34.jpg

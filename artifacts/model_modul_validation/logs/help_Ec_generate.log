@@ -1,0 +1,32 @@
+usage: Ec_generate.py [-h] --root ROOT [--backbone_pth BACKBONE_PTH]
+                      [--relation_pth RELATION_PTH]
+                      [--score_combiner_pth SCORE_COMBINER_PTH] --ec_size
+                      EC_SIZE [--output_dir OUTPUT_DIR]
+                      [--batch_size BATCH_SIZE]
+                      [--selection {fuzzy,cosine,random}]
+                      [--base_class_limit BASE_CLASS_LIMIT] [--seed SEED]
+                      [--num_workers NUM_WORKERS] [--device {cuda,cpu}]
+
+Generate Ec set for each class by mean intra-class similarity.
+
+options:
+  -h, --help            show this help message and exit
+  --root ROOT           Path to dataset root or images folder.
+  --backbone_pth BACKBONE_PTH
+                        Trained backbone checkpoint for fuzzy or cosine
+                        selection.
+  --relation_pth RELATION_PTH
+                        Trained relation checkpoint for fuzzy selection.
+  --score_combiner_pth SCORE_COMBINER_PTH
+                        Optional path to trained score_combiner .pth
+  --ec_size EC_SIZE     Top-k images kept for Ec per class.
+  --output_dir OUTPUT_DIR
+                        Directory to save per-class Ec files.
+  --batch_size BATCH_SIZE
+  --selection {fuzzy,cosine,random}
+  --base_class_limit BASE_CLASS_LIMIT
+                        Use only the first N class folders, ordered by class
+                        ID for CUB.
+  --seed SEED           Seed for random selection.
+  --num_workers NUM_WORKERS
+  --device {cuda,cpu}

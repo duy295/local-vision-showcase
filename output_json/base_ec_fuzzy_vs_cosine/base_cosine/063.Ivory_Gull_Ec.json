@@ -1,0 +1,109 @@
+{
+  "class_name": "063.Ivory_Gull",
+  "class_idx": 62,
+  "num_images_in_class": 30,
+  "ec_size_requested": 20,
+  "ec_size_actual": 20,
+  "Ec": [
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\063.Ivory_Gull\\Ivory_Gull_0039_49412.jpg",
+      "mean_similarity": 0.9606096744537354,
+      "rank": 1
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\063.Ivory_Gull\\Ivory_Gull_0020_49978.jpg",
+      "mean_similarity": 0.9596652388572693,
+      "rank": 2
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\063.Ivory_Gull\\Ivory_Gull_0055_49353.jpg",
+      "mean_similarity": 0.9592583775520325,
+      "rank": 3
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\063.Ivory_Gull\\Ivory_Gull_0099_49218.jpg",
+      "mean_similarity": 0.9577107429504395,
+      "rank": 4
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\063.Ivory_Gull\\Ivory_Gull_0061_49416.jpg",
+      "mean_similarity": 0.9568865299224854,
+      "rank": 5
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\063.Ivory_Gull\\Ivory_Gull_0074_49698.jpg",
+      "mean_similarity": 0.9566110968589783,
+      "rank": 6
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\063.Ivory_Gull\\Ivory_Gull_0067_49659.jpg",
+      "mean_similarity": 0.9565722942352295,
+      "rank": 7
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\063.Ivory_Gull\\Ivory_Gull_0109_49382.jpg",
+      "mean_similarity": 0.9564334154129028,
+      "rank": 8
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\063.Ivory_Gull\\Ivory_Gull_0035_49523.jpg",
+      "mean_similarity": 0.9555984735488892,
+      "rank": 9
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\063.Ivory_Gull\\Ivory_Gull_0105_49559.jpg",
+      "mean_similarity": 0.9553428292274475,
+      "rank": 10
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\063.Ivory_Gull\\Ivory_Gull_0096_49487.jpg",
+      "mean_similarity": 0.9535335898399353,
+      "rank": 11
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\063.Ivory_Gull\\Ivory_Gull_0117_49227.jpg",
+      "mean_similarity": 0.9518659114837646,
+      "rank": 12
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\063.Ivory_Gull\\Ivory_Gull_0043_49755.jpg",
+      "mean_similarity": 0.9518494606018066,
+      "rank": 13
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\063.Ivory_Gull\\Ivory_Gull_0089_49699.jpg",
+      "mean_similarity": 0.9513164162635803,
+      "rank": 14
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\063.Ivory_Gull\\Ivory_Gull_0005_49021.jpg",
+      "mean_similarity": 0.9507749080657959,
+      "rank": 15
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\063.Ivory_Gull\\Ivory_Gull_0065_49566.jpg",
+      "mean_similarity": 0.9507185816764832,
+      "rank": 16
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\063.Ivory_Gull\\Ivory_Gull_0041_49172.jpg",
+      "mean_similarity": 0.9505995512008667,
+      "rank": 17
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\063.Ivory_Gull\\Ivory_Gull_0015_49199.jpg",
+      "mean_similarity": 0.9504157900810242,
+      "rank": 18
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\063.Ivory_Gull\\Ivory_Gull_0045_49696.jpg",
+      "mean_similarity": 0.948700487613678,
+      "rank": 19
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\063.Ivory_Gull\\Ivory_Gull_0037_49068.jpg",
+      "mean_similarity": 0.948676586151123,
+      "rank": 20
+    }
+  ]
+}

@@ -1,0 +1,159 @@
+{
+  "class_name": "023.Brandt_Cormorant",
+  "class_idx": 22,
+  "num_images_in_class": 30,
+  "ec_size_requested": 30,
+  "ec_size_actual": 30,
+  "Ec": [
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\023.Brandt_Cormorant\\Brandt_Cormorant_0068_23019.jpg",
+      "mean_similarity": 0.930097222328186,
+      "rank": 1
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\023.Brandt_Cormorant\\Brandt_Cormorant_0017_23141.jpg",
+      "mean_similarity": 0.9298180341720581,
+      "rank": 2
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\023.Brandt_Cormorant\\Brandt_Cormorant_0015_23198.jpg",
+      "mean_similarity": 0.9283966422080994,
+      "rank": 3
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\023.Brandt_Cormorant\\Brandt_Cormorant_0072_23069.jpg",
+      "mean_similarity": 0.9267668724060059,
+      "rank": 4
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\023.Brandt_Cormorant\\Brandt_Cormorant_0032_22886.jpg",
+      "mean_similarity": 0.9253579378128052,
+      "rank": 5
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\023.Brandt_Cormorant\\Brandt_Cormorant_0038_23110.jpg",
+      "mean_similarity": 0.9242036938667297,
+      "rank": 6
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\023.Brandt_Cormorant\\Brandt_Cormorant_0087_23126.jpg",
+      "mean_similarity": 0.9239792227745056,
+      "rank": 7
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\023.Brandt_Cormorant\\Brandt_Cormorant_0014_23050.jpg",
+      "mean_similarity": 0.9200609922409058,
+      "rank": 8
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\023.Brandt_Cormorant\\Brandt_Cormorant_0021_23097.jpg",
+      "mean_similarity": 0.9199435710906982,
+      "rank": 9
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\023.Brandt_Cormorant\\Brandt_Cormorant_0080_23002.jpg",
+      "mean_similarity": 0.9198887348175049,
+      "rank": 10
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\023.Brandt_Cormorant\\Brandt_Cormorant_0013_23391.jpg",
+      "mean_similarity": 0.9189280867576599,
+      "rank": 11
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\023.Brandt_Cormorant\\Brandt_Cormorant_0067_23352.jpg",
+      "mean_similarity": 0.9183619618415833,
+      "rank": 12
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\023.Brandt_Cormorant\\Brandt_Cormorant_0045_22916.jpg",
+      "mean_similarity": 0.9179416298866272,
+      "rank": 13
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\023.Brandt_Cormorant\\Brandt_Cormorant_0044_22884.jpg",
+      "mean_similarity": 0.9175651669502258,
+      "rank": 14
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\023.Brandt_Cormorant\\Brandt_Cormorant_0035_23000.jpg",
+      "mean_similarity": 0.9174622893333435,
+      "rank": 15
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\023.Brandt_Cormorant\\Brandt_Cormorant_0083_23156.jpg",
+      "mean_similarity": 0.9134876728057861,
+      "rank": 16
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\023.Brandt_Cormorant\\Brandt_Cormorant_0076_23021.jpg",
+      "mean_similarity": 0.9121963977813721,
+      "rank": 17
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\023.Brandt_Cormorant\\Brandt_Cormorant_0025_22820.jpg",
+      "mean_similarity": 0.9119535088539124,
+      "rank": 18
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\023.Brandt_Cormorant\\Brandt_Cormorant_0074_22881.jpg",
+      "mean_similarity": 0.911561131477356,
+      "rank": 19
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\023.Brandt_Cormorant\\Brandt_Cormorant_0006_22925.jpg",
+      "mean_similarity": 0.9109039902687073,
+      "rank": 20
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\023.Brandt_Cormorant\\Brandt_Cormorant_0070_23137.jpg",
+      "mean_similarity": 0.9084047675132751,
+      "rank": 21
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\023.Brandt_Cormorant\\Brandt_Cormorant_0075_22970.jpg",
+      "mean_similarity": 0.9077074527740479,
+      "rank": 22
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\023.Brandt_Cormorant\\Brandt_Cormorant_0009_22890.jpg",
+      "mean_similarity": 0.9041146636009216,
+      "rank": 23
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\023.Brandt_Cormorant\\Brandt_Cormorant_0063_22865.jpg",
+      "mean_similarity": 0.903297483921051,
+      "rank": 24
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\023.Brandt_Cormorant\\Brandt_Cormorant_0022_23157.jpg",
+      "mean_similarity": 0.9031694531440735,
+      "rank": 25
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\023.Brandt_Cormorant\\Brandt_Cormorant_0023_23254.jpg",
+      "mean_similarity": 0.9012828469276428,
+      "rank": 26
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\023.Brandt_Cormorant\\Brandt_Cormorant_0062_23038.jpg",
+      "mean_similarity": 0.896687388420105,
+      "rank": 27
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\023.Brandt_Cormorant\\Brandt_Cormorant_0016_23077.jpg",
+      "mean_similarity": 0.8954368829727173,
+      "rank": 28
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\023.Brandt_Cormorant\\Brandt_Cormorant_0029_23043.jpg",
+      "mean_similarity": 0.89540696144104,
+      "rank": 29
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\023.Brandt_Cormorant\\Brandt_Cormorant_0082_22978.jpg",
+      "mean_similarity": 0.8901482820510864,
+      "rank": 30
+    }
+  ]
+}

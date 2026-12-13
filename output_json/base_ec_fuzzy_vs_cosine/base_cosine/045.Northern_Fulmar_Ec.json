@@ -1,0 +1,109 @@
+{
+  "class_name": "045.Northern_Fulmar",
+  "class_idx": 44,
+  "num_images_in_class": 30,
+  "ec_size_requested": 20,
+  "ec_size_actual": 20,
+  "Ec": [
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\045.Northern_Fulmar\\Northern_Fulmar_0100_43732.jpg",
+      "mean_similarity": 0.9461071491241455,
+      "rank": 1
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\045.Northern_Fulmar\\Northern_Fulmar_0098_43578.jpg",
+      "mean_similarity": 0.9449427127838135,
+      "rank": 2
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\045.Northern_Fulmar\\Northern_Fulmar_0004_43755.jpg",
+      "mean_similarity": 0.9442201256752014,
+      "rank": 3
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\045.Northern_Fulmar\\Northern_Fulmar_0006_43753.jpg",
+      "mean_similarity": 0.9433057308197021,
+      "rank": 4
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\045.Northern_Fulmar\\Northern_Fulmar_0043_43685.jpg",
+      "mean_similarity": 0.9424793720245361,
+      "rank": 5
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\045.Northern_Fulmar\\Northern_Fulmar_0079_43599.jpg",
+      "mean_similarity": 0.9415467381477356,
+      "rank": 6
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\045.Northern_Fulmar\\Northern_Fulmar_0050_43839.jpg",
+      "mean_similarity": 0.9410093426704407,
+      "rank": 7
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\045.Northern_Fulmar\\Northern_Fulmar_0014_43895.jpg",
+      "mean_similarity": 0.9393783807754517,
+      "rank": 8
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\045.Northern_Fulmar\\Northern_Fulmar_0047_43698.jpg",
+      "mean_similarity": 0.9386427998542786,
+      "rank": 9
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\045.Northern_Fulmar\\Northern_Fulmar_0070_43916.jpg",
+      "mean_similarity": 0.9383265972137451,
+      "rank": 10
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\045.Northern_Fulmar\\Northern_Fulmar_0066_43714.jpg",
+      "mean_similarity": 0.9375393986701965,
+      "rank": 11
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\045.Northern_Fulmar\\Northern_Fulmar_0074_43955.jpg",
+      "mean_similarity": 0.9371579885482788,
+      "rank": 12
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\045.Northern_Fulmar\\Northern_Fulmar_0065_44081.jpg",
+      "mean_similarity": 0.9345730543136597,
+      "rank": 13
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\045.Northern_Fulmar\\Northern_Fulmar_0058_44114.jpg",
+      "mean_similarity": 0.9343974590301514,
+      "rank": 14
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\045.Northern_Fulmar\\Northern_Fulmar_0048_43672.jpg",
+      "mean_similarity": 0.9343059062957764,
+      "rank": 15
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\045.Northern_Fulmar\\Northern_Fulmar_0076_43893.jpg",
+      "mean_similarity": 0.9338976144790649,
+      "rank": 16
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\045.Northern_Fulmar\\Northern_Fulmar_0029_44049.jpg",
+      "mean_similarity": 0.9318740963935852,
+      "rank": 17
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\045.Northern_Fulmar\\Northern_Fulmar_0083_43618.jpg",
+      "mean_similarity": 0.9310184121131897,
+      "rank": 18
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\045.Northern_Fulmar\\Northern_Fulmar_0095_43860.jpg",
+      "mean_similarity": 0.9299858212471008,
+      "rank": 19
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\045.Northern_Fulmar\\Northern_Fulmar_0019_43853.jpg",
+      "mean_similarity": 0.9298150539398193,
+      "rank": 20
+    }
+  ]
+}

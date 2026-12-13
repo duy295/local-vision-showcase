@@ -1,0 +1,109 @@
+{
+  "class_name": "090.Red_breasted_Merganser",
+  "class_idx": 89,
+  "num_images_in_class": 30,
+  "ec_size_requested": 20,
+  "ec_size_actual": 20,
+  "Ec": [
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\090.Red_breasted_Merganser\\Red_Breasted_Merganser_0048_79323.jpg",
+      "mean_similarity": 0.956619143486023,
+      "rank": 1
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\090.Red_breasted_Merganser\\Red_Breasted_Merganser_0071_79379.jpg",
+      "mean_similarity": 0.9541538953781128,
+      "rank": 2
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\090.Red_breasted_Merganser\\Red_Breasted_Merganser_0049_79432.jpg",
+      "mean_similarity": 0.9533992409706116,
+      "rank": 3
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\090.Red_breasted_Merganser\\Red_Breasted_Merganser_0022_79274.jpg",
+      "mean_similarity": 0.9526044726371765,
+      "rank": 4
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\090.Red_breasted_Merganser\\Red_Breasted_Merganser_0002_79447.jpg",
+      "mean_similarity": 0.9512965679168701,
+      "rank": 5
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\090.Red_breasted_Merganser\\Red_Breasted_Merganser_0074_79497.jpg",
+      "mean_similarity": 0.9511576890945435,
+      "rank": 6
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\090.Red_breasted_Merganser\\Red_Breasted_Merganser_0063_79238.jpg",
+      "mean_similarity": 0.9510976076126099,
+      "rank": 7
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\090.Red_breasted_Merganser\\Red_Breasted_Merganser_0046_79330.jpg",
+      "mean_similarity": 0.9510418176651001,
+      "rank": 8
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\090.Red_breasted_Merganser\\Red_Breasted_Merganser_0085_79285.jpg",
+      "mean_similarity": 0.9508247375488281,
+      "rank": 9
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\090.Red_breasted_Merganser\\Red_Breasted_Merganser_0010_79567.jpg",
+      "mean_similarity": 0.9506597518920898,
+      "rank": 10
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\090.Red_breasted_Merganser\\Red_Breasted_Merganser_0006_79216.jpg",
+      "mean_similarity": 0.9504163265228271,
+      "rank": 11
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\090.Red_breasted_Merganser\\Red_Breasted_Merganser_0032_79280.jpg",
+      "mean_similarity": 0.9497777223587036,
+      "rank": 12
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\090.Red_breasted_Merganser\\Red_Breasted_Merganser_0054_79542.jpg",
+      "mean_similarity": 0.9493963718414307,
+      "rank": 13
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\090.Red_breasted_Merganser\\Red_Breasted_Merganser_0017_79224.jpg",
+      "mean_similarity": 0.9490134716033936,
+      "rank": 14
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\090.Red_breasted_Merganser\\Red_Breasted_Merganser_0081_79396.jpg",
+      "mean_similarity": 0.948567271232605,
+      "rank": 15
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\090.Red_breasted_Merganser\\Red_Breasted_Merganser_0033_79353.jpg",
+      "mean_similarity": 0.9483548998832703,
+      "rank": 16
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\090.Red_breasted_Merganser\\Red_Breasted_Merganser_0016_79476.jpg",
+      "mean_similarity": 0.94712233543396,
+      "rank": 17
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\090.Red_breasted_Merganser\\Red_Breasted_Merganser_0013_79301.jpg",
+      "mean_similarity": 0.9465566277503967,
+      "rank": 18
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\090.Red_breasted_Merganser\\Red_Breasted_Merganser_0047_79486.jpg",
+      "mean_similarity": 0.9460844993591309,
+      "rank": 19
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\090.Red_breasted_Merganser\\Red_Breasted_Merganser_0021_79168.jpg",
+      "mean_similarity": 0.9440411329269409,
+      "rank": 20
+    }
+  ]
+}

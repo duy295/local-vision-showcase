@@ -1,0 +1,19 @@
+{
+  "class_name": "002.Laysan_Albatross",
+  "class_idx": 1,
+  "num_images_in_class": 4,
+  "ec_size_requested": 2,
+  "ec_size_actual": 2,
+  "Ec": [
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\002.Laysan_Albatross\\Laysan_Albatross_0005_565.jpg",
+      "mean_similarity": 0.9482403993606567,
+      "rank": 1
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\002.Laysan_Albatross\\Laysan_Albatross_0006_702.jpg",
+      "mean_similarity": 0.9482181072235107,
+      "rank": 2
+    }
+  ]
+}

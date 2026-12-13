@@ -1,0 +1,13 @@
+{
+  "reason": "User clarified t-SNE baseline must average few-shot features only; automatic outer harness stopped before t-SNE. Completed subprocess records retained. Fuzzy child already running completed output successfully; exit status not captured after outer interruption.",
+  "fuzzy_output_validated": {
+    "003.Sooty_Albatross": {
+      "fewshot": 2,
+      "synthesized": 2
+    },
+    "004.Groove_billed_Ani": {
+      "fewshot": 2,
+      "synthesized": 2
+    }
+  }
+}

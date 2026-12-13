@@ -1,0 +1,782 @@
+{
+  "synth_ec_source": "C:\\Users\\FPT SHOP\\CODING PROBLEM\\LLM via FSCIL\\Ec_result\\cifar100\\096.whale_Ec.json",
+  "average_ec_source": "C:\\Users\\FPT SHOP\\CODING PROBLEM\\LLM via FSCIL\\Ec_result\\cifar100\\096.whale_Ec.json",
+  "average_input_kind": "all source='fewshot' entries from the input EC before plot limits",
+  "average_unavailable_classes": [],
+  "plotted_ec_images_per_class_limit": 0,
+  "ec_sizes": [
+    5,
+    10,
+    15,
+    20
+  ],
+  "plot_files": [
+    "exemplars_tsne_top5.png",
+    "exemplars_tsne_top10.png",
+    "exemplars_tsne_top15.png",
+    "exemplars_tsne_top20.png"
+  ],
+  "ec_image_counts_by_size": {
+    "5": {
+      "whale": 5
+    },
+    "10": {
+      "whale": 10
+    },
+    "15": {
+      "whale": 15
+    },
+    "20": {
+      "whale": 20
+    }
+  },
+  "average_fewshot_counts": {
+    "whale": 10
+  },
+  "average_uses_same_selected_images": false,
+  "extractor": "FuzzyModel.backbone (unchanged HybridResNetBackbone)",
+  "weights": "C:\\Users\\FPT SHOP\\CODING PROBLEM\\LLM via FSCIL\\weights",
+  "profile": "predict",
+  "feature": "final",
+  "feature_dimension": 512,
+  "normalization": "Each image feature is L2-normalized along feature dimension before projection/averaging.",
+  "average_formula": "arithmetic_mean(L2(feature(fewshot_image)) for fewshot_image in source_paths) without renormalizing the mean",
+  "top5_ec_mean_formula": "arithmetic_mean(L2(feature(image)) for the first five ranked EC entries)",
+  "distance_to_top5_mean": "Euclidean distance to the class top-5 mean before t-SNE",
+  "projection": "One TSNE.fit_transform on the largest ranked EC selection and available top-5 EC and few-shot means; each size reuses those coordinates",
+  "distance": "euclidean",
+  "seed": 42,
+  "perplexity_requested": 30.0,
+  "perplexity_effective": 21.0,
+  "max_iter": 1000,
+  "class_indices": {
+    "0": "whale"
+  },
+  "counts": {
+    "synthesizer_ec": 20,
+    "top5_ec_mean": 1,
+    "average": 1
+  },
+  "points": [
+    {
+      "method": "synthesizer_ec",
+      "class_key": "whale",
+      "class_name": "096.whale",
+      "source": "fewshot",
+      "rank": 1,
+      "ec_position": 1,
+      "image_path": "E:\\DATASET-FSCIL\\CIFAR 100\\images\\096.whale\\balaena_mysticetus_s_000001.png",
+      "source_paths": [
+        "E:\\DATASET-FSCIL\\CIFAR 100\\images\\096.whale\\balaena_mysticetus_s_000001.png"
+      ],
+      "ec_entry": {
+        "path": "E:\\DATASET-FSCIL\\CIFAR 100\\images\\096.whale\\balaena_mysticetus_s_000001.png",
+        "mean_similarity": 0.30000000000000004,
+        "rank": 1,
+        "source": "fewshot",
+        "weight": 3.0,
+        "mean_similarity_to_fewshot_backbone": 0.979725,
+        "source_json": "C:\\Users\\FPT SHOP\\CODING PROBLEM\\LLM via FSCIL\\Ec_result\\cifar100\\096.whale_Ec.json"
+      },
+      "distance_to_top5_mean": 0.2523037791252136,
+      "ec_sizes": [
+        5,
+        10,
+        15,
+        20
+      ]
+    },
+    {
+      "method": "synthesizer_ec",
+      "class_key": "whale",
+      "class_name": "096.whale",
+      "source": "fewshot",
+      "rank": 2,
+      "ec_position": 2,
+      "image_path": "E:\\DATASET-FSCIL\\CIFAR 100\\images\\096.whale\\balaena_mysticetus_s_000003.png",
+      "source_paths": [
+        "E:\\DATASET-FSCIL\\CIFAR 100\\images\\096.whale\\balaena_mysticetus_s_000003.png"
+      ],
+      "ec_entry": {
+        "path": "E:\\DATASET-FSCIL\\CIFAR 100\\images\\096.whale\\balaena_mysticetus_s_000003.png",
+        "mean_similarity": 0.30000000000000004,
+        "rank": 2,
+        "source": "fewshot",
+        "weight": 3.0,
+        "mean_similarity_to_fewshot_backbone": 0.979725,
+        "source_json": "C:\\Users\\FPT SHOP\\CODING PROBLEM\\LLM via FSCIL\\Ec_result\\cifar100\\096.whale_Ec.json"
+      },
+      "distance_to_top5_mean": 0.34664371609687805,
+      "ec_sizes": [
+        5,
+        10,
+        15,
+        20
+      ]
+    },
+    {
+      "method": "synthesizer_ec",
+      "class_key": "whale",
+      "class_name": "096.whale",
+      "source": "fewshot",
+      "rank": 3,
+      "ec_position": 3,
+      "image_path": "E:\\DATASET-FSCIL\\CIFAR 100\\images\\096.whale\\balaena_mysticetus_s_000005.png",
+      "source_paths": [
+        "E:\\DATASET-FSCIL\\CIFAR 100\\images\\096.whale\\balaena_mysticetus_s_000005.png"
+      ],
+      "ec_entry": {
+        "path": "E:\\DATASET-FSCIL\\CIFAR 100\\images\\096.whale\\balaena_mysticetus_s_000005.png",
+        "mean_similarity": 0.30000000000000004,
+        "rank": 3,
+        "source": "fewshot",
+        "weight": 3.0,
+        "mean_similarity_to_fewshot_backbone": 0.979725,
+        "source_json": "C:\\Users\\FPT SHOP\\CODING PROBLEM\\LLM via FSCIL\\Ec_result\\cifar100\\096.whale_Ec.json"
+      },
+      "distance_to_top5_mean": 0.383297324180603,
+      "ec_sizes": [
+        5,
+        10,
+        15,
+        20
+      ]
+    },
+    {
+      "method": "synthesizer_ec",
+      "class_key": "whale",
+      "class_name": "096.whale",
+      "source": "fewshot",
+      "rank": 4,
+      "ec_position": 4,
+      "image_path": "E:\\DATASET-FSCIL\\CIFAR 100\\images\\096.whale\\balaena_mysticetus_s_000022.png",
+      "source_paths": [
+        "E:\\DATASET-FSCIL\\CIFAR 100\\images\\096.whale\\balaena_mysticetus_s_000022.png"
+      ],
+      "ec_entry": {
+        "path": "E:\\DATASET-FSCIL\\CIFAR 100\\images\\096.whale\\balaena_mysticetus_s_000022.png",
+        "mean_similarity": 0.30000000000000004,
+        "rank": 4,
+        "source": "fewshot",
+        "weight": 3.0,
+        "mean_similarity_to_fewshot_backbone": 0.979725,
+        "source_json": "C:\\Users\\FPT SHOP\\CODING PROBLEM\\LLM via FSCIL\\Ec_result\\cifar100\\096.whale_Ec.json"
+      },
+      "distance_to_top5_mean": 0.293881356716156,
+      "ec_sizes": [
+        5,
+        10,
+        15,
+        20
+      ]
+    },
+    {
+      "method": "synthesizer_ec",
+      "class_key": "whale",
+      "class_name": "096.whale",
+      "source": "fewshot",
+      "rank": 5,
+      "ec_position": 5,
+      "image_path": "E:\\DATASET-FSCIL\\CIFAR 100\\images\\096.whale\\balaena_mysticetus_s_000057.png",
+      "source_paths": [
+        "E:\\DATASET-FSCIL\\CIFAR 100\\images\\096.whale\\balaena_mysticetus_s_000057.png"
+      ],
+      "ec_entry": {
+        "path": "E:\\DATASET-FSCIL\\CIFAR 100\\images\\096.whale\\balaena_mysticetus_s_000057.png",
+        "mean_similarity": 0.30000000000000004,
+        "rank": 5,
+        "source": "fewshot",
+        "weight": 3.0,
+        "mean_similarity_to_fewshot_backbone": 0.979725,
+        "source_json": "C:\\Users\\FPT SHOP\\CODING PROBLEM\\LLM via FSCIL\\Ec_result\\cifar100\\096.whale_Ec.json"
+      },
+      "distance_to_top5_mean": 0.42621588706970215,
+      "ec_sizes": [
+        5,
+        10,
+        15,
+        20
+      ]
+    },
+    {
+      "method": "synthesizer_ec",
+      "class_key": "whale",
+      "class_name": "096.whale",
+      "source": "fewshot",
+      "rank": 6,
+      "ec_position": 6,
+      "image_path": "E:\\DATASET-FSCIL\\CIFAR 100\\images\\096.whale\\balaena_mysticetus_s_000106.png",
+      "source_paths": [
+        "E:\\DATASET-FSCIL\\CIFAR 100\\images\\096.whale\\balaena_mysticetus_s_000106.png"
+      ],
+      "ec_entry": {
+        "path": "E:\\DATASET-FSCIL\\CIFAR 100\\images\\096.whale\\balaena_mysticetus_s_000106.png",
+        "mean_similarity": 0.30000000000000004,
+        "rank": 6,
+        "source": "fewshot",
+        "weight": 3.0,
+        "mean_similarity_to_fewshot_backbone": 0.979725,
+        "source_json": "C:\\Users\\FPT SHOP\\CODING PROBLEM\\LLM via FSCIL\\Ec_result\\cifar100\\096.whale_Ec.json"
+      },
+      "distance_to_top5_mean": 0.5059531331062317,
+      "ec_sizes": [
+        10,
+        15,
+        20
+      ]
+    },
+    {
+      "method": "synthesizer_ec",
+      "class_key": "whale",
+      "class_name": "096.whale",
+      "source": "fewshot",
+      "rank": 7,
+      "ec_position": 7,
+      "image_path": "E:\\DATASET-FSCIL\\CIFAR 100\\images\\096.whale\\balaena_mysticetus_s_000205.png",
+      "source_paths": [
+        "E:\\DATASET-FSCIL\\CIFAR 100\\images\\096.whale\\balaena_mysticetus_s_000205.png"
+      ],
+      "ec_entry": {
+        "path": "E:\\DATASET-FSCIL\\CIFAR 100\\images\\096.whale\\balaena_mysticetus_s_000205.png",
+        "mean_similarity": 0.30000000000000004,
+        "rank": 7,
+        "source": "fewshot",
+        "weight": 3.0,
+        "mean_similarity_to_fewshot_backbone": 0.979726,
+        "source_json": "C:\\Users\\FPT SHOP\\CODING PROBLEM\\LLM via FSCIL\\Ec_result\\cifar100\\096.whale_Ec.json"
+      },
+      "distance_to_top5_mean": 0.39231598377227783,
+      "ec_sizes": [
+        10,
+        15,
+        20
+      ]
+    },
+    {
+      "method": "synthesizer_ec",
+      "class_key": "whale",
+      "class_name": "096.whale",
+      "source": "fewshot",
+      "rank": 8,
+      "ec_position": 8,
+      "image_path": "E:\\DATASET-FSCIL\\CIFAR 100\\images\\096.whale\\balaena_mysticetus_s_000211.png",
+      "source_paths": [
+        "E:\\DATASET-FSCIL\\CIFAR 100\\images\\096.whale\\balaena_mysticetus_s_000211.png"
+      ],
+      "ec_entry": {
+        "path": "E:\\DATASET-FSCIL\\CIFAR 100\\images\\096.whale\\balaena_mysticetus_s_000211.png",
+        "mean_similarity": 0.30000000000000004,
+        "rank": 8,
+        "source": "fewshot",
+        "weight": 3.0,
+        "mean_similarity_to_fewshot_backbone": 0.979726,
+        "source_json": "C:\\Users\\FPT SHOP\\CODING PROBLEM\\LLM via FSCIL\\Ec_result\\cifar100\\096.whale_Ec.json"
+      },
+      "distance_to_top5_mean": 0.49643826484680176,
+      "ec_sizes": [
+        10,
+        15,
+        20
+      ]
+    },
+    {
+      "method": "synthesizer_ec",
+      "class_key": "whale",
+      "class_name": "096.whale",
+      "source": "fewshot",
+      "rank": 9,
+      "ec_position": 9,
+      "image_path": "E:\\DATASET-FSCIL\\CIFAR 100\\images\\096.whale\\balaena_mysticetus_s_000234.png",
+      "source_paths": [
+        "E:\\DATASET-FSCIL\\CIFAR 100\\images\\096.whale\\balaena_mysticetus_s_000234.png"
+      ],
+      "ec_entry": {
+        "path": "E:\\DATASET-FSCIL\\CIFAR 100\\images\\096.whale\\balaena_mysticetus_s_000234.png",
+        "mean_similarity": 0.30000000000000004,
+        "rank": 9,
+        "source": "fewshot",
+        "weight": 3.0,
+        "mean_similarity_to_fewshot_backbone": 0.979726,
+        "source_json": "C:\\Users\\FPT SHOP\\CODING PROBLEM\\LLM via FSCIL\\Ec_result\\cifar100\\096.whale_Ec.json"
+      },
+      "distance_to_top5_mean": 0.41351279616355896,
+      "ec_sizes": [
+        10,
+        15,
+        20
+      ]
+    },
+    {
+      "method": "synthesizer_ec",
+      "class_key": "whale",
+      "class_name": "096.whale",
+      "source": "fewshot",
+      "rank": 10,
+      "ec_position": 10,
+      "image_path": "E:\\DATASET-FSCIL\\CIFAR 100\\images\\096.whale\\balaena_mysticetus_s_000284.png",
+      "source_paths": [
+        "E:\\DATASET-FSCIL\\CIFAR 100\\images\\096.whale\\balaena_mysticetus_s_000284.png"
+      ],
+      "ec_entry": {
+        "path": "E:\\DATASET-FSCIL\\CIFAR 100\\images\\096.whale\\balaena_mysticetus_s_000284.png",
+        "mean_similarity": 0.30000000000000004,
+        "rank": 10,
+        "source": "fewshot",
+        "weight": 3.0,
+        "mean_similarity_to_fewshot_backbone": 0.979725,
+        "source_json": "C:\\Users\\FPT SHOP\\CODING PROBLEM\\LLM via FSCIL\\Ec_result\\cifar100\\096.whale_Ec.json"
+      },
+      "distance_to_top5_mean": 0.3843967914581299,
+      "ec_sizes": [
+        10,
+        15,
+        20
+      ]
+    },
+    {
+      "method": "synthesizer_ec",
+      "class_key": "whale",
+      "class_name": "096.whale",
+      "source": "synthesized",
+      "rank": 11,
+      "ec_position": 11,
+      "image_path": "E:\\DATASET-FSCIL\\CIFAR 100\\train\\033.flatfish\\winter_flounder_s_000202.png",
+      "source_paths": [
+        "E:\\DATASET-FSCIL\\CIFAR 100\\train\\033.flatfish\\winter_flounder_s_000202.png"
+      ],
+      "ec_entry": {
+        "path": "E:\\DATASET-FSCIL\\CIFAR 100\\train\\033.flatfish\\winter_flounder_s_000202.png",
+        "mean_similarity": 0.9797256000000001,
+        "rank": 11,
+        "source": "synthesized",
+        "weight": 1.0,
+        "mean_similarity_to_fewshot_backbone": 0.979726,
+        "source_json": "C:\\Users\\FPT SHOP\\CODING PROBLEM\\LLM via FSCIL\\Ec_result\\cifar100\\096.whale_Ec.json"
+      },
+      "distance_to_top5_mean": 0.5281603932380676,
+      "ec_sizes": [
+        15,
+        20
+      ]
+    },
+    {
+      "method": "synthesizer_ec",
+      "class_key": "whale",
+      "class_name": "096.whale",
+      "source": "synthesized",
+      "rank": 12,
+      "ec_position": 12,
+      "image_path": "E:\\DATASET-FSCIL\\CIFAR 100\\train\\031.dolphin\\delphinus_delphis_s_000257.png",
+      "source_paths": [
+        "E:\\DATASET-FSCIL\\CIFAR 100\\train\\031.dolphin\\delphinus_delphis_s_000257.png"
+      ],
+      "ec_entry": {
+        "path": "E:\\DATASET-FSCIL\\CIFAR 100\\train\\031.dolphin\\delphinus_delphis_s_000257.png",
+        "mean_similarity": 0.9797254000000001,
+        "rank": 12,
+        "source": "synthesized",
+        "weight": 1.0,
+        "mean_similarity_to_fewshot_backbone": 0.979725,
+        "source_json": "C:\\Users\\FPT SHOP\\CODING PROBLEM\\LLM via FSCIL\\Ec_result\\cifar100\\096.whale_Ec.json"
+      },
+      "distance_to_top5_mean": 0.44493013620376587,
+      "ec_sizes": [
+        15,
+        20
+      ]
+    },
+    {
+      "method": "synthesizer_ec",
+      "class_key": "whale",
+      "class_name": "096.whale",
+      "source": "synthesized",
+      "rank": 13,
+      "ec_position": 13,
+      "image_path": "E:\\DATASET-FSCIL\\CIFAR 100\\train\\033.flatfish\\halibut_s_000735.png",
+      "source_paths": [
+        "E:\\DATASET-FSCIL\\CIFAR 100\\train\\033.flatfish\\halibut_s_000735.png"
+      ],
+      "ec_entry": {
+        "path": "E:\\DATASET-FSCIL\\CIFAR 100\\train\\033.flatfish\\halibut_s_000735.png",
+        "mean_similarity": 0.9797254000000001,
+        "rank": 13,
+        "source": "synthesized",
+        "weight": 1.0,
+        "mean_similarity_to_fewshot_backbone": 0.979725,
+        "source_json": "C:\\Users\\FPT SHOP\\CODING PROBLEM\\LLM via FSCIL\\Ec_result\\cifar100\\096.whale_Ec.json"
+      },
+      "distance_to_top5_mean": 0.5388837456703186,
+      "ec_sizes": [
+        15,
+        20
+      ]
+    },
+    {
+      "method": "synthesizer_ec",
+      "class_key": "whale",
+      "class_name": "096.whale",
+      "source": "synthesized",
+      "rank": 14,
+      "ec_position": 14,
+      "image_path": "E:\\DATASET-FSCIL\\CIFAR 100\\train\\033.flatfish\\halibut_s_000102.png",
+      "source_paths": [
+        "E:\\DATASET-FSCIL\\CIFAR 100\\train\\033.flatfish\\halibut_s_000102.png"
+      ],
+      "ec_entry": {
+        "path": "E:\\DATASET-FSCIL\\CIFAR 100\\train\\033.flatfish\\halibut_s_000102.png",
+        "mean_similarity": 0.9797253,
+        "rank": 14,
+        "source": "synthesized",
+        "weight": 1.0,
+        "mean_similarity_to_fewshot_backbone": 0.979725,
+        "source_json": "C:\\Users\\FPT SHOP\\CODING PROBLEM\\LLM via FSCIL\\Ec_result\\cifar100\\096.whale_Ec.json"
+      },
+      "distance_to_top5_mean": 0.5618611574172974,
+      "ec_sizes": [
+        15,
+        20
+      ]
+    },
+    {
+      "method": "synthesizer_ec",
+      "class_key": "whale",
+      "class_name": "096.whale",
+      "source": "synthesized",
+      "rank": 15,
+      "ec_position": 15,
+      "image_path": "E:\\DATASET-FSCIL\\CIFAR 100\\train\\031.dolphin\\dolphin_s_002126.png",
+      "source_paths": [
+        "E:\\DATASET-FSCIL\\CIFAR 100\\train\\031.dolphin\\dolphin_s_002126.png"
+      ],
+      "ec_entry": {
+        "path": "E:\\DATASET-FSCIL\\CIFAR 100\\train\\031.dolphin\\dolphin_s_002126.png",
+        "mean_similarity": 0.9797252000000001,
+        "rank": 15,
+        "source": "synthesized",
+        "weight": 1.0,
+        "mean_similarity_to_fewshot_backbone": 0.979725,
+        "source_json": "C:\\Users\\FPT SHOP\\CODING PROBLEM\\LLM via FSCIL\\Ec_result\\cifar100\\096.whale_Ec.json"
+      },
+      "distance_to_top5_mean": 0.47838154435157776,
+      "ec_sizes": [
+        15,
+        20
+      ]
+    },
+    {
+      "method": "synthesizer_ec",
+      "class_key": "whale",
+      "class_name": "096.whale",
+      "source": "synthesized",
+      "rank": 16,
+      "ec_position": 16,
+      "image_path": "E:\\DATASET-FSCIL\\CIFAR 100\\train\\031.dolphin\\dolphin_s_001100.png",
+      "source_paths": [
+        "E:\\DATASET-FSCIL\\CIFAR 100\\train\\031.dolphin\\dolphin_s_001100.png"
+      ],
+      "ec_entry": {
+        "path": "E:\\DATASET-FSCIL\\CIFAR 100\\train\\031.dolphin\\dolphin_s_001100.png",
+        "mean_similarity": 0.9797252000000001,
+        "rank": 16,
+        "source": "synthesized",
+        "weight": 1.0,
+        "mean_similarity_to_fewshot_backbone": 0.979725,
+        "source_json": "C:\\Users\\FPT SHOP\\CODING PROBLEM\\LLM via FSCIL\\Ec_result\\cifar100\\096.whale_Ec.json"
+      },
+      "distance_to_top5_mean": 0.4695662260055542,
+      "ec_sizes": [
+        20
+      ]
+    },
+    {
+      "method": "synthesizer_ec",
+      "class_key": "whale",
+      "class_name": "096.whale",
+      "source": "synthesized",
+      "rank": 17,
+      "ec_position": 17,
+      "image_path": "E:\\DATASET-FSCIL\\CIFAR 100\\train\\033.flatfish\\halibut_s_000157.png",
+      "source_paths": [
+        "E:\\DATASET-FSCIL\\CIFAR 100\\train\\033.flatfish\\halibut_s_000157.png"
+      ],
+      "ec_entry": {
+        "path": "E:\\DATASET-FSCIL\\CIFAR 100\\train\\033.flatfish\\halibut_s_000157.png",
+        "mean_similarity": 0.9797252000000001,
+        "rank": 17,
+        "source": "synthesized",
+        "weight": 1.0,
+        "mean_similarity_to_fewshot_backbone": 0.979725,
+        "source_json": "C:\\Users\\FPT SHOP\\CODING PROBLEM\\LLM via FSCIL\\Ec_result\\cifar100\\096.whale_Ec.json"
+      },
+      "distance_to_top5_mean": 0.5537549257278442,
+      "ec_sizes": [
+        20
+      ]
+    },
+    {
+      "method": "synthesizer_ec",
+      "class_key": "whale",
+      "class_name": "096.whale",
+      "source": "synthesized",
+      "rank": 18,
+      "ec_position": 18,
+      "image_path": "E:\\DATASET-FSCIL\\CIFAR 100\\train\\002.aquarium_fish\\cichlid_s_000393.png",
+      "source_paths": [
+        "E:\\DATASET-FSCIL\\CIFAR 100\\train\\002.aquarium_fish\\cichlid_s_000393.png"
+      ],
+      "ec_entry": {
+        "path": "E:\\DATASET-FSCIL\\CIFAR 100\\train\\002.aquarium_fish\\cichlid_s_000393.png",
+        "mean_similarity": 0.9797252000000001,
+        "rank": 18,
+        "source": "synthesized",
+        "weight": 1.0,
+        "mean_similarity_to_fewshot_backbone": 0.979725,
+        "source_json": "C:\\Users\\FPT SHOP\\CODING PROBLEM\\LLM via FSCIL\\Ec_result\\cifar100\\096.whale_Ec.json"
+      },
+      "distance_to_top5_mean": 0.552647590637207,
+      "ec_sizes": [
+        20
+      ]
+    },
+    {
+      "method": "synthesizer_ec",
+      "class_key": "whale",
+      "class_name": "096.whale",
+      "source": "synthesized",
+      "rank": 19,
+      "ec_position": 19,
+      "image_path": "E:\\DATASET-FSCIL\\CIFAR 100\\train\\051.mouse\\harvest_mouse_s_001066.png",
+      "source_paths": [
+        "E:\\DATASET-FSCIL\\CIFAR 100\\train\\051.mouse\\harvest_mouse_s_001066.png"
+      ],
+      "ec_entry": {
+        "path": "E:\\DATASET-FSCIL\\CIFAR 100\\train\\051.mouse\\harvest_mouse_s_001066.png",
+        "mean_similarity": 0.9797252000000001,
+        "rank": 19,
+        "source": "synthesized",
+        "weight": 1.0,
+        "mean_similarity_to_fewshot_backbone": 0.979725,
+        "source_json": "C:\\Users\\FPT SHOP\\CODING PROBLEM\\LLM via FSCIL\\Ec_result\\cifar100\\096.whale_Ec.json"
+      },
+      "distance_to_top5_mean": 0.6495802402496338,
+      "ec_sizes": [
+        20
+      ]
+    },
+    {
+      "method": "synthesizer_ec",
+      "class_key": "whale",
+      "class_name": "096.whale",
+      "source": "synthesized",
+      "rank": 20,
+      "ec_position": 20,
+      "image_path": "E:\\DATASET-FSCIL\\CIFAR 100\\train\\031.dolphin\\common_dolphin_s_001207.png",
+      "source_paths": [
+        "E:\\DATASET-FSCIL\\CIFAR 100\\train\\031.dolphin\\common_dolphin_s_001207.png"
+      ],
+      "ec_entry": {
+        "path": "E:\\DATASET-FSCIL\\CIFAR 100\\train\\031.dolphin\\common_dolphin_s_001207.png",
+        "mean_similarity": 0.9797251,
+        "rank": 20,
+        "source": "synthesized",
+        "weight": 1.0,
+        "mean_similarity_to_fewshot_backbone": 0.979725,
+        "source_json": "C:\\Users\\FPT SHOP\\CODING PROBLEM\\LLM via FSCIL\\Ec_result\\cifar100\\096.whale_Ec.json"
+      },
+      "distance_to_top5_mean": 0.5091866850852966,
+      "ec_sizes": [
+        20
+      ]
+    },
+    {
+      "method": "top5_ec_mean",
+      "class_key": "whale",
+      "class_name": "096.whale",
+      "source": "top5_ec_arithmetic_mean",
+      "rank": null,
+      "ec_position": null,
+      "image_path": "",
+      "source_paths": [
+        "E:\\DATASET-FSCIL\\CIFAR 100\\images\\096.whale\\balaena_mysticetus_s_000001.png",
+        "E:\\DATASET-FSCIL\\CIFAR 100\\images\\096.whale\\balaena_mysticetus_s_000003.png",
+        "E:\\DATASET-FSCIL\\CIFAR 100\\images\\096.whale\\balaena_mysticetus_s_000005.png",
+        "E:\\DATASET-FSCIL\\CIFAR 100\\images\\096.whale\\balaena_mysticetus_s_000022.png",
+        "E:\\DATASET-FSCIL\\CIFAR 100\\images\\096.whale\\balaena_mysticetus_s_000057.png"
+      ],
+      "ec_entries": [
+        {
+          "path": "E:\\DATASET-FSCIL\\CIFAR 100\\images\\096.whale\\balaena_mysticetus_s_000001.png",
+          "mean_similarity": 0.30000000000000004,
+          "rank": 1,
+          "source": "fewshot",
+          "weight": 3.0,
+          "mean_similarity_to_fewshot_backbone": 0.979725,
+          "source_json": "C:\\Users\\FPT SHOP\\CODING PROBLEM\\LLM via FSCIL\\Ec_result\\cifar100\\096.whale_Ec.json"
+        },
+        {
+          "path": "E:\\DATASET-FSCIL\\CIFAR 100\\images\\096.whale\\balaena_mysticetus_s_000003.png",
+          "mean_similarity": 0.30000000000000004,
+          "rank": 2,
+          "source": "fewshot",
+          "weight": 3.0,
+          "mean_similarity_to_fewshot_backbone": 0.979725,
+          "source_json": "C:\\Users\\FPT SHOP\\CODING PROBLEM\\LLM via FSCIL\\Ec_result\\cifar100\\096.whale_Ec.json"
+        },
+        {
+          "path": "E:\\DATASET-FSCIL\\CIFAR 100\\images\\096.whale\\balaena_mysticetus_s_000005.png",
+          "mean_similarity": 0.30000000000000004,
+          "rank": 3,
+          "source": "fewshot",
+          "weight": 3.0,
+          "mean_similarity_to_fewshot_backbone": 0.979725,
+          "source_json": "C:\\Users\\FPT SHOP\\CODING PROBLEM\\LLM via FSCIL\\Ec_result\\cifar100\\096.whale_Ec.json"
+        },
+        {
+          "path": "E:\\DATASET-FSCIL\\CIFAR 100\\images\\096.whale\\balaena_mysticetus_s_000022.png",
+          "mean_similarity": 0.30000000000000004,
+          "rank": 4,
+          "source": "fewshot",
+          "weight": 3.0,
+          "mean_similarity_to_fewshot_backbone": 0.979725,
+          "source_json": "C:\\Users\\FPT SHOP\\CODING PROBLEM\\LLM via FSCIL\\Ec_result\\cifar100\\096.whale_Ec.json"
+        },
+        {
+          "path": "E:\\DATASET-FSCIL\\CIFAR 100\\images\\096.whale\\balaena_mysticetus_s_000057.png",
+          "mean_similarity": 0.30000000000000004,
+          "rank": 5,
+          "source": "fewshot",
+          "weight": 3.0,
+          "mean_similarity_to_fewshot_backbone": 0.979725,
+          "source_json": "C:\\Users\\FPT SHOP\\CODING PROBLEM\\LLM via FSCIL\\Ec_result\\cifar100\\096.whale_Ec.json"
+        }
+      ],
+      "distance_to_top5_mean": null,
+      "ec_sizes": [
+        5,
+        10,
+        15,
+        20
+      ]
+    },
+    {
+      "method": "average",
+      "class_key": "whale",
+      "class_name": "096.whale",
+      "source": "fewshot_arithmetic_mean",
+      "rank": null,
+      "ec_position": null,
+      "image_path": "",
+      "source_paths": [
+        "E:\\DATASET-FSCIL\\CIFAR 100\\images\\096.whale\\balaena_mysticetus_s_000001.png",
+        "E:\\DATASET-FSCIL\\CIFAR 100\\images\\096.whale\\balaena_mysticetus_s_000003.png",
+        "E:\\DATASET-FSCIL\\CIFAR 100\\images\\096.whale\\balaena_mysticetus_s_000005.png",
+        "E:\\DATASET-FSCIL\\CIFAR 100\\images\\096.whale\\balaena_mysticetus_s_000022.png",
+        "E:\\DATASET-FSCIL\\CIFAR 100\\images\\096.whale\\balaena_mysticetus_s_000057.png",
+        "E:\\DATASET-FSCIL\\CIFAR 100\\images\\096.whale\\balaena_mysticetus_s_000106.png",
+        "E:\\DATASET-FSCIL\\CIFAR 100\\images\\096.whale\\balaena_mysticetus_s_000205.png",
+        "E:\\DATASET-FSCIL\\CIFAR 100\\images\\096.whale\\balaena_mysticetus_s_000211.png",
+        "E:\\DATASET-FSCIL\\CIFAR 100\\images\\096.whale\\balaena_mysticetus_s_000234.png",
+        "E:\\DATASET-FSCIL\\CIFAR 100\\images\\096.whale\\balaena_mysticetus_s_000284.png"
+      ],
+      "ec_entries": [
+        {
+          "path": "E:\\DATASET-FSCIL\\CIFAR 100\\images\\096.whale\\balaena_mysticetus_s_000001.png",
+          "mean_similarity": 0.30000000000000004,
+          "rank": 1,
+          "source": "fewshot",
+          "weight": 3.0,
+          "mean_similarity_to_fewshot_backbone": 0.979725,
+          "source_json": "C:\\Users\\FPT SHOP\\CODING PROBLEM\\LLM via FSCIL\\Ec_result\\cifar100\\096.whale_Ec.json"
+        },
+        {
+          "path": "E:\\DATASET-FSCIL\\CIFAR 100\\images\\096.whale\\balaena_mysticetus_s_000003.png",
+          "mean_similarity": 0.30000000000000004,
+          "rank": 2,
+          "source": "fewshot",
+          "weight": 3.0,
+          "mean_similarity_to_fewshot_backbone": 0.979725,
+          "source_json": "C:\\Users\\FPT SHOP\\CODING PROBLEM\\LLM via FSCIL\\Ec_result\\cifar100\\096.whale_Ec.json"
+        },
+        {
+          "path": "E:\\DATASET-FSCIL\\CIFAR 100\\images\\096.whale\\balaena_mysticetus_s_000005.png",
+          "mean_similarity": 0.30000000000000004,
+          "rank": 3,
+          "source": "fewshot",
+          "weight": 3.0,
+          "mean_similarity_to_fewshot_backbone": 0.979725,
+          "source_json": "C:\\Users\\FPT SHOP\\CODING PROBLEM\\LLM via FSCIL\\Ec_result\\cifar100\\096.whale_Ec.json"
+        },
+        {
+          "path": "E:\\DATASET-FSCIL\\CIFAR 100\\images\\096.whale\\balaena_mysticetus_s_000022.png",
+          "mean_similarity": 0.30000000000000004,
+          "rank": 4,
+          "source": "fewshot",
+          "weight": 3.0,
+          "mean_similarity_to_fewshot_backbone": 0.979725,
+          "source_json": "C:\\Users\\FPT SHOP\\CODING PROBLEM\\LLM via FSCIL\\Ec_result\\cifar100\\096.whale_Ec.json"
+        },
+        {
+          "path": "E:\\DATASET-FSCIL\\CIFAR 100\\images\\096.whale\\balaena_mysticetus_s_000057.png",
+          "mean_similarity": 0.30000000000000004,
+          "rank": 5,
+          "source": "fewshot",
+          "weight": 3.0,
+          "mean_similarity_to_fewshot_backbone": 0.979725,
+          "source_json": "C:\\Users\\FPT SHOP\\CODING PROBLEM\\LLM via FSCIL\\Ec_result\\cifar100\\096.whale_Ec.json"
+        },
+        {
+          "path": "E:\\DATASET-FSCIL\\CIFAR 100\\images\\096.whale\\balaena_mysticetus_s_000106.png",
+          "mean_similarity": 0.30000000000000004,
+          "rank": 6,
+          "source": "fewshot",
+          "weight": 3.0,
+          "mean_similarity_to_fewshot_backbone": 0.979725,
+          "source_json": "C:\\Users\\FPT SHOP\\CODING PROBLEM\\LLM via FSCIL\\Ec_result\\cifar100\\096.whale_Ec.json"
+        },
+        {
+          "path": "E:\\DATASET-FSCIL\\CIFAR 100\\images\\096.whale\\balaena_mysticetus_s_000205.png",
+          "mean_similarity": 0.30000000000000004,
+          "rank": 7,
+          "source": "fewshot",
+          "weight": 3.0,
+          "mean_similarity_to_fewshot_backbone": 0.979726,
+          "source_json": "C:\\Users\\FPT SHOP\\CODING PROBLEM\\LLM via FSCIL\\Ec_result\\cifar100\\096.whale_Ec.json"
+        },
+        {
+          "path": "E:\\DATASET-FSCIL\\CIFAR 100\\images\\096.whale\\balaena_mysticetus_s_000211.png",
+          "mean_similarity": 0.30000000000000004,
+          "rank": 8,
+          "source": "fewshot",
+          "weight": 3.0,
+          "mean_similarity_to_fewshot_backbone": 0.979726,
+          "source_json": "C:\\Users\\FPT SHOP\\CODING PROBLEM\\LLM via FSCIL\\Ec_result\\cifar100\\096.whale_Ec.json"
+        },
+        {
+          "path": "E:\\DATASET-FSCIL\\CIFAR 100\\images\\096.whale\\balaena_mysticetus_s_000234.png",
+          "mean_similarity": 0.30000000000000004,
+          "rank": 9,
+          "source": "fewshot",
+          "weight": 3.0,
+          "mean_similarity_to_fewshot_backbone": 0.979726,
+          "source_json": "C:\\Users\\FPT SHOP\\CODING PROBLEM\\LLM via FSCIL\\Ec_result\\cifar100\\096.whale_Ec.json"
+        },
+        {
+          "path": "E:\\DATASET-FSCIL\\CIFAR 100\\images\\096.whale\\balaena_mysticetus_s_000284.png",
+          "mean_similarity": 0.30000000000000004,
+          "rank": 10,
+          "source": "fewshot",
+          "weight": 3.0,
+          "mean_similarity_to_fewshot_backbone": 0.979725,
+          "source_json": "C:\\Users\\FPT SHOP\\CODING PROBLEM\\LLM via FSCIL\\Ec_result\\cifar100\\096.whale_Ec.json"
+        }
+      ],
+      "distance_to_top5_mean": null,
+      "ec_sizes": [
+        5,
+        10,
+        15,
+        20
+      ]
+    }
+  ]
+}

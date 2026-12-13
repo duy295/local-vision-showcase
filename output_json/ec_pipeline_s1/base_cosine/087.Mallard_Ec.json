@@ -1,0 +1,159 @@
+{
+  "class_name": "087.Mallard",
+  "class_idx": 86,
+  "num_images_in_class": 30,
+  "ec_size_requested": 30,
+  "ec_size_actual": 30,
+  "Ec": [
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\087.Mallard\\Mallard_0098_77490.jpg",
+      "mean_similarity": 0.9509618282318115,
+      "rank": 1
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\087.Mallard\\Mallard_0095_76080.jpg",
+      "mean_similarity": 0.9496855139732361,
+      "rank": 2
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\087.Mallard\\Mallard_0020_76239.jpg",
+      "mean_similarity": 0.9480313658714294,
+      "rank": 3
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\087.Mallard\\Mallard_0123_76653.jpg",
+      "mean_similarity": 0.9470951557159424,
+      "rank": 4
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\087.Mallard\\Mallard_0069_76926.jpg",
+      "mean_similarity": 0.9464302062988281,
+      "rank": 5
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\087.Mallard\\Mallard_0055_77102.jpg",
+      "mean_similarity": 0.9458752274513245,
+      "rank": 6
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\087.Mallard\\Mallard_0052_76946.jpg",
+      "mean_similarity": 0.9446438550949097,
+      "rank": 7
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\087.Mallard\\Mallard_0086_76567.jpg",
+      "mean_similarity": 0.9441835284233093,
+      "rank": 8
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\087.Mallard\\Mallard_0121_77434.jpg",
+      "mean_similarity": 0.9436957240104675,
+      "rank": 9
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\087.Mallard\\Mallard_0050_76519.jpg",
+      "mean_similarity": 0.9429845809936523,
+      "rank": 10
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\087.Mallard\\Mallard_0103_77105.jpg",
+      "mean_similarity": 0.942181408405304,
+      "rank": 11
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\087.Mallard\\Mallard_0071_76940.jpg",
+      "mean_similarity": 0.941407322883606,
+      "rank": 12
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\087.Mallard\\Mallard_0013_77619.jpg",
+      "mean_similarity": 0.940829873085022,
+      "rank": 13
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\087.Mallard\\Mallard_0005_76026.jpg",
+      "mean_similarity": 0.9406497478485107,
+      "rank": 14
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\087.Mallard\\Mallard_0136_76593.jpg",
+      "mean_similarity": 0.9398045539855957,
+      "rank": 15
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\087.Mallard\\Mallard_0022_77166.jpg",
+      "mean_similarity": 0.9379279017448425,
+      "rank": 16
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\087.Mallard\\Mallard_0111_76722.jpg",
+      "mean_similarity": 0.935604989528656,
+      "rank": 17
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\087.Mallard\\Mallard_0077_75911.jpg",
+      "mean_similarity": 0.9349930882453918,
+      "rank": 18
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\087.Mallard\\Mallard_0025_76465.jpg",
+      "mean_similarity": 0.9332008361816406,
+      "rank": 19
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\087.Mallard\\Mallard_0026_76725.jpg",
+      "mean_similarity": 0.9312483668327332,
+      "rank": 20
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\087.Mallard\\Mallard_0119_76925.jpg",
+      "mean_similarity": 0.9305230379104614,
+      "rank": 21
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\087.Mallard\\Mallard_0014_76166.jpg",
+      "mean_similarity": 0.9295200705528259,
+      "rank": 22
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\087.Mallard\\Mallard_0114_76924.jpg",
+      "mean_similarity": 0.9294394254684448,
+      "rank": 23
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\087.Mallard\\Mallard_0018_76511.jpg",
+      "mean_similarity": 0.9268153309822083,
+      "rank": 24
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\087.Mallard\\Mallard_0061_76378.jpg",
+      "mean_similarity": 0.924708366394043,
+      "rank": 25
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\087.Mallard\\Mallard_0053_75985.jpg",
+      "mean_similarity": 0.9235489368438721,
+      "rank": 26
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\087.Mallard\\Mallard_0030_77143.jpg",
+      "mean_similarity": 0.9171169400215149,
+      "rank": 27
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\087.Mallard\\Mallard_0082_75954.jpg",
+      "mean_similarity": 0.9115324020385742,
+      "rank": 28
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\087.Mallard\\Mallard_0093_77419.jpg",
+      "mean_similarity": 0.9110679626464844,
+      "rank": 29
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\087.Mallard\\Mallard_0141_76977.jpg",
+      "mean_similarity": 0.9108453989028931,
+      "rank": 30
+    }
+  ]
+}

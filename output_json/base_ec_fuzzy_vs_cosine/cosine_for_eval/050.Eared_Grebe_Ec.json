@@ -1,0 +1,109 @@
+{
+  "class_name": "050.Eared_Grebe",
+  "class_idx": 49,
+  "num_images_in_class": 30,
+  "ec_size_requested": 20,
+  "ec_size_actual": 20,
+  "Ec": [
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\050.Eared_Grebe\\Eared_Grebe_0038_34321.jpg",
+      "mean_similarity": 0.95347660779953,
+      "rank": 1
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\050.Eared_Grebe\\Eared_Grebe_0016_34334.jpg",
+      "mean_similarity": 0.9527902007102966,
+      "rank": 2
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\050.Eared_Grebe\\Eared_Grebe_0034_34142.jpg",
+      "mean_similarity": 0.952141523361206,
+      "rank": 3
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\050.Eared_Grebe\\Eared_Grebe_0027_34341.jpg",
+      "mean_similarity": 0.9518424272537231,
+      "rank": 4
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\050.Eared_Grebe\\Eared_Grebe_0051_34209.jpg",
+      "mean_similarity": 0.9503767490386963,
+      "rank": 5
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\050.Eared_Grebe\\Eared_Grebe_0015_34231.jpg",
+      "mean_similarity": 0.9495825171470642,
+      "rank": 6
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\050.Eared_Grebe\\Eared_Grebe_0029_34258.jpg",
+      "mean_similarity": 0.9491357803344727,
+      "rank": 7
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\050.Eared_Grebe\\Eared_Grebe_0058_34174.jpg",
+      "mean_similarity": 0.9489746689796448,
+      "rank": 8
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\050.Eared_Grebe\\Eared_Grebe_0056_34098.jpg",
+      "mean_similarity": 0.9483869671821594,
+      "rank": 9
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\050.Eared_Grebe\\Eared_Grebe_0010_34151.jpg",
+      "mean_similarity": 0.947866678237915,
+      "rank": 10
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\050.Eared_Grebe\\Eared_Grebe_0061_34407.jpg",
+      "mean_similarity": 0.9465480446815491,
+      "rank": 11
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\050.Eared_Grebe\\Eared_Grebe_0073_34172.jpg",
+      "mean_similarity": 0.9459240436553955,
+      "rank": 12
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\050.Eared_Grebe\\Eared_Grebe_0053_34084.jpg",
+      "mean_similarity": 0.9451879262924194,
+      "rank": 13
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\050.Eared_Grebe\\Eared_Grebe_0067_34416.jpg",
+      "mean_similarity": 0.944852352142334,
+      "rank": 14
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\050.Eared_Grebe\\Eared_Grebe_0006_34347.jpg",
+      "mean_similarity": 0.9444706439971924,
+      "rank": 15
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\050.Eared_Grebe\\Eared_Grebe_0068_34052.jpg",
+      "mean_similarity": 0.9441079497337341,
+      "rank": 16
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\050.Eared_Grebe\\Eared_Grebe_0023_34309.jpg",
+      "mean_similarity": 0.9440155029296875,
+      "rank": 17
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\050.Eared_Grebe\\Eared_Grebe_0062_34249.jpg",
+      "mean_similarity": 0.9434605240821838,
+      "rank": 18
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\050.Eared_Grebe\\Eared_Grebe_0004_34277.jpg",
+      "mean_similarity": 0.9432482123374939,
+      "rank": 19
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\050.Eared_Grebe\\Eared_Grebe_0025_34344.jpg",
+      "mean_similarity": 0.9412288665771484,
+      "rank": 20
+    }
+  ]
+}

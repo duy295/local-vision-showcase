@@ -1,0 +1,5 @@
+run_id,session_id,owner_class_id,source_class_id,exemplar_id,source_session,is_transferred,feature_reference,retrieval_source,retrieval_score,fuzzy_agreement,selection_rank,threshold,selection_method
+smoke_E09_cub_tiny,1,3,3,E:\DATASET-FSCIL\CUB_200_2011\building model\train\003.Sooty_Albatross\Sooty_Albatross_0001_1071.jpg,unknown,False,,,,0.979215,1,,fewshot_support
+smoke_E09_cub_tiny,1,3,3,E:\DATASET-FSCIL\CUB_200_2011\building model\train\003.Sooty_Albatross\Sooty_Albatross_0014_796373.jpg,unknown,False,,,,0.979215,2,,fewshot_support
+smoke_E09_cub_tiny,1,3,laysan_albatross,E:\DATASET-FSCIL\CUB_200_2011\building model\train\002.Laysan_Albatross\Laysan_Albatross_0003_1033.jpg,unknown,True,,backbone_visual,1.7270097732543945,0.979214,3,,segment_vote_dedup
+smoke_E09_cub_tiny,1,3,black_footed_albatross,E:\DATASET-FSCIL\CUB_200_2011\building model\train\001.Black_footed_Albatross\Black_Footed_Albatross_0007_796138.jpg,unknown,True,,backbone_visual,1.630373477935791,0.979214,4,,segment_vote_dedup

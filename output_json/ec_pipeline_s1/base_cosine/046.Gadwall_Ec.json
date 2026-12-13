@@ -1,0 +1,159 @@
+{
+  "class_name": "046.Gadwall",
+  "class_idx": 45,
+  "num_images_in_class": 30,
+  "ec_size_requested": 30,
+  "ec_size_actual": 30,
+  "Ec": [
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\046.Gadwall\\Gadwall_0031_30935.jpg",
+      "mean_similarity": 0.9531896710395813,
+      "rank": 1
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\046.Gadwall\\Gadwall_0035_30985.jpg",
+      "mean_similarity": 0.9523571729660034,
+      "rank": 2
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\046.Gadwall\\Gadwall_0005_30924.jpg",
+      "mean_similarity": 0.9519348740577698,
+      "rank": 3
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\046.Gadwall\\Gadwall_0030_31855.jpg",
+      "mean_similarity": 0.9514756202697754,
+      "rank": 4
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\046.Gadwall\\Gadwall_0060_31686.jpg",
+      "mean_similarity": 0.9508548974990845,
+      "rank": 5
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\046.Gadwall\\Gadwall_0070_31187.jpg",
+      "mean_similarity": 0.9503358006477356,
+      "rank": 6
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\046.Gadwall\\Gadwall_0077_30929.jpg",
+      "mean_similarity": 0.9492936134338379,
+      "rank": 7
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\046.Gadwall\\Gadwall_0084_31135.jpg",
+      "mean_similarity": 0.9465293884277344,
+      "rank": 8
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\046.Gadwall\\Gadwall_0066_31557.jpg",
+      "mean_similarity": 0.9463661313056946,
+      "rank": 9
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\046.Gadwall\\Gadwall_0049_30936.jpg",
+      "mean_similarity": 0.9449136853218079,
+      "rank": 10
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\046.Gadwall\\Gadwall_0076_31639.jpg",
+      "mean_similarity": 0.9440768361091614,
+      "rank": 11
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\046.Gadwall\\Gadwall_0048_31312.jpg",
+      "mean_similarity": 0.9415774941444397,
+      "rank": 12
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\046.Gadwall\\Gadwall_0039_31013.jpg",
+      "mean_similarity": 0.9413681030273438,
+      "rank": 13
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\046.Gadwall\\Gadwall_0083_30959.jpg",
+      "mean_similarity": 0.941301167011261,
+      "rank": 14
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\046.Gadwall\\Gadwall_0064_31504.jpg",
+      "mean_similarity": 0.940532922744751,
+      "rank": 15
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\046.Gadwall\\Gadwall_0069_31291.jpg",
+      "mean_similarity": 0.9391034841537476,
+      "rank": 16
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\046.Gadwall\\Gadwall_0017_30979.jpg",
+      "mean_similarity": 0.938952624797821,
+      "rank": 17
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\046.Gadwall\\Gadwall_0001_31235.jpg",
+      "mean_similarity": 0.9378697872161865,
+      "rank": 18
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\046.Gadwall\\Gadwall_0071_31655.jpg",
+      "mean_similarity": 0.9362238049507141,
+      "rank": 19
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\046.Gadwall\\Gadwall_0024_30942.jpg",
+      "mean_similarity": 0.9321913123130798,
+      "rank": 20
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\046.Gadwall\\Gadwall_0097_30893.jpg",
+      "mean_similarity": 0.9311462640762329,
+      "rank": 21
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\046.Gadwall\\Gadwall_0036_31760.jpg",
+      "mean_similarity": 0.9310417771339417,
+      "rank": 22
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\046.Gadwall\\Gadwall_0096_31560.jpg",
+      "mean_similarity": 0.9305521249771118,
+      "rank": 23
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\046.Gadwall\\Gadwall_0034_31212.jpg",
+      "mean_similarity": 0.9302971959114075,
+      "rank": 24
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\046.Gadwall\\Gadwall_0086_31346.jpg",
+      "mean_similarity": 0.9300036430358887,
+      "rank": 25
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\046.Gadwall\\Gadwall_0075_30892.jpg",
+      "mean_similarity": 0.9263433218002319,
+      "rank": 26
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\046.Gadwall\\Gadwall_0029_31637.jpg",
+      "mean_similarity": 0.9222092628479004,
+      "rank": 27
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\046.Gadwall\\Gadwall_0042_31411.jpg",
+      "mean_similarity": 0.9194629788398743,
+      "rank": 28
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\046.Gadwall\\Gadwall_0012_30920.jpg",
+      "mean_similarity": 0.9159839153289795,
+      "rank": 29
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\046.Gadwall\\Gadwall_0091_30941.jpg",
+      "mean_similarity": 0.9114649891853333,
+      "rank": 30
+    }
+  ]
+}

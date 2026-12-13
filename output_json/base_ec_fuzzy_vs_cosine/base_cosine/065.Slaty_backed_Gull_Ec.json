@@ -1,0 +1,109 @@
+{
+  "class_name": "065.Slaty_backed_Gull",
+  "class_idx": 64,
+  "num_images_in_class": 30,
+  "ec_size_requested": 20,
+  "ec_size_actual": 20,
+  "Ec": [
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\065.Slaty_backed_Gull\\Slaty_Backed_Gull_0051_796031.jpg",
+      "mean_similarity": 0.9455857276916504,
+      "rank": 1
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\065.Slaty_backed_Gull\\Slaty_Backed_Gull_0025_796047.jpg",
+      "mean_similarity": 0.9438509941101074,
+      "rank": 2
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\065.Slaty_backed_Gull\\Slaty_Backed_Gull_0053_796051.jpg",
+      "mean_similarity": 0.9430006146430969,
+      "rank": 3
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\065.Slaty_backed_Gull\\Slaty_Backed_Gull_0002_53238.jpg",
+      "mean_similarity": 0.9407506585121155,
+      "rank": 4
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\065.Slaty_backed_Gull\\Slaty_Backed_Gull_0045_796025.jpg",
+      "mean_similarity": 0.9390774369239807,
+      "rank": 5
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\065.Slaty_backed_Gull\\Slaty_Backed_Gull_0006_796014.jpg",
+      "mean_similarity": 0.9379435777664185,
+      "rank": 6
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\065.Slaty_backed_Gull\\Slaty_Backed_Gull_0072_53314.jpg",
+      "mean_similarity": 0.9359982013702393,
+      "rank": 7
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\065.Slaty_backed_Gull\\Slaty_Backed_Gull_0046_796035.jpg",
+      "mean_similarity": 0.9356684684753418,
+      "rank": 8
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\065.Slaty_backed_Gull\\Slaty_Backed_Gull_0077_796017.jpg",
+      "mean_similarity": 0.9354568123817444,
+      "rank": 9
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\065.Slaty_backed_Gull\\Slaty_Backed_Gull_0026_53245.jpg",
+      "mean_similarity": 0.9353886246681213,
+      "rank": 10
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\065.Slaty_backed_Gull\\Slaty_Backed_Gull_0058_796024.jpg",
+      "mean_similarity": 0.9342556595802307,
+      "rank": 11
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\065.Slaty_backed_Gull\\Slaty_Backed_Gull_0020_796012.jpg",
+      "mean_similarity": 0.9332687258720398,
+      "rank": 12
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\065.Slaty_backed_Gull\\Slaty_Backed_Gull_0029_45047.jpg",
+      "mean_similarity": 0.9328816533088684,
+      "rank": 13
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\065.Slaty_backed_Gull\\Slaty_Backed_Gull_0031_796029.jpg",
+      "mean_similarity": 0.9328242540359497,
+      "rank": 14
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\065.Slaty_backed_Gull\\Slaty_Backed_Gull_0043_796009.jpg",
+      "mean_similarity": 0.9326204061508179,
+      "rank": 15
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\065.Slaty_backed_Gull\\Slaty_Backed_Gull_0071_796037.jpg",
+      "mean_similarity": 0.9323359727859497,
+      "rank": 16
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\065.Slaty_backed_Gull\\Slaty_Backed_Gull_0038_796044.jpg",
+      "mean_similarity": 0.9315285682678223,
+      "rank": 17
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\065.Slaty_backed_Gull\\Slaty_Backed_Gull_0087_786374.jpg",
+      "mean_similarity": 0.9284591674804688,
+      "rank": 18
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\065.Slaty_backed_Gull\\Slaty_Backed_Gull_0033_796023.jpg",
+      "mean_similarity": 0.9281636476516724,
+      "rank": 19
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\065.Slaty_backed_Gull\\Slaty_Backed_Gull_0076_796005.jpg",
+      "mean_similarity": 0.927534282207489,
+      "rank": 20
+    }
+  ]
+}

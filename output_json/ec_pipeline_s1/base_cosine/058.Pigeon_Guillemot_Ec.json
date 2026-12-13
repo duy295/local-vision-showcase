@@ -1,0 +1,159 @@
+{
+  "class_name": "058.Pigeon_Guillemot",
+  "class_idx": 57,
+  "num_images_in_class": 30,
+  "ec_size_requested": 30,
+  "ec_size_actual": 30,
+  "Ec": [
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\058.Pigeon_Guillemot\\Pigeon_Guillemot_0018_40195.jpg",
+      "mean_similarity": 0.9386292695999146,
+      "rank": 1
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\058.Pigeon_Guillemot\\Pigeon_Guillemot_0081_40339.jpg",
+      "mean_similarity": 0.9386292695999146,
+      "rank": 2
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\058.Pigeon_Guillemot\\Pigeon_Guillemot_0014_40040.jpg",
+      "mean_similarity": 0.934233546257019,
+      "rank": 3
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\058.Pigeon_Guillemot\\Pigeon_Guillemot_0098_39902.jpg",
+      "mean_similarity": 0.9340736269950867,
+      "rank": 4
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\058.Pigeon_Guillemot\\Pigeon_Guillemot_0068_40039.jpg",
+      "mean_similarity": 0.9329174757003784,
+      "rank": 5
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\058.Pigeon_Guillemot\\Pigeon_Guillemot_0090_40090.jpg",
+      "mean_similarity": 0.9324530363082886,
+      "rank": 6
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\058.Pigeon_Guillemot\\Pigeon_Guillemot_0092_39864.jpg",
+      "mean_similarity": 0.931995689868927,
+      "rank": 7
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\058.Pigeon_Guillemot\\Pigeon_Guillemot_0025_40511.jpg",
+      "mean_similarity": 0.9316475987434387,
+      "rank": 8
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\058.Pigeon_Guillemot\\Pigeon_Guillemot_0041_39807.jpg",
+      "mean_similarity": 0.9310389757156372,
+      "rank": 9
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\058.Pigeon_Guillemot\\Pigeon_Guillemot_0073_40209.jpg",
+      "mean_similarity": 0.9307670593261719,
+      "rank": 10
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\058.Pigeon_Guillemot\\Pigeon_Guillemot_0024_39814.jpg",
+      "mean_similarity": 0.9306979775428772,
+      "rank": 11
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\058.Pigeon_Guillemot\\Pigeon_Guillemot_0105_40078.jpg",
+      "mean_similarity": 0.9299872517585754,
+      "rank": 12
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\058.Pigeon_Guillemot\\Pigeon_Guillemot_0059_39929.jpg",
+      "mean_similarity": 0.9297874569892883,
+      "rank": 13
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\058.Pigeon_Guillemot\\Pigeon_Guillemot_0058_40184.jpg",
+      "mean_similarity": 0.9287276864051819,
+      "rank": 14
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\058.Pigeon_Guillemot\\Pigeon_Guillemot_0026_40126.jpg",
+      "mean_similarity": 0.9267882108688354,
+      "rank": 15
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\058.Pigeon_Guillemot\\Pigeon_Guillemot_0103_39882.jpg",
+      "mean_similarity": 0.9245505332946777,
+      "rank": 16
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\058.Pigeon_Guillemot\\Pigeon_Guillemot_0069_40278.jpg",
+      "mean_similarity": 0.9239025712013245,
+      "rank": 17
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\058.Pigeon_Guillemot\\Pigeon_Guillemot_0055_40171.jpg",
+      "mean_similarity": 0.9235460758209229,
+      "rank": 18
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\058.Pigeon_Guillemot\\Pigeon_Guillemot_0053_39876.jpg",
+      "mean_similarity": 0.9233536720275879,
+      "rank": 19
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\058.Pigeon_Guillemot\\Pigeon_Guillemot_0083_39980.jpg",
+      "mean_similarity": 0.920957088470459,
+      "rank": 20
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\058.Pigeon_Guillemot\\Pigeon_Guillemot_0077_39885.jpg",
+      "mean_similarity": 0.9206879138946533,
+      "rank": 21
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\058.Pigeon_Guillemot\\Pigeon_Guillemot_0064_40044.jpg",
+      "mean_similarity": 0.9205359220504761,
+      "rank": 22
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\058.Pigeon_Guillemot\\Pigeon_Guillemot_0084_40217.jpg",
+      "mean_similarity": 0.9198899269104004,
+      "rank": 23
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\058.Pigeon_Guillemot\\Pigeon_Guillemot_0020_40088.jpg",
+      "mean_similarity": 0.9190678000450134,
+      "rank": 24
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\058.Pigeon_Guillemot\\Pigeon_Guillemot_0034_40074.jpg",
+      "mean_similarity": 0.9185245037078857,
+      "rank": 25
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\058.Pigeon_Guillemot\\Pigeon_Guillemot_0028_40046.jpg",
+      "mean_similarity": 0.9153551459312439,
+      "rank": 26
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\058.Pigeon_Guillemot\\Pigeon_Guillemot_0095_39867.jpg",
+      "mean_similarity": 0.9127675294876099,
+      "rank": 27
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\058.Pigeon_Guillemot\\Pigeon_Guillemot_0005_40375.jpg",
+      "mean_similarity": 0.9061049222946167,
+      "rank": 28
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\058.Pigeon_Guillemot\\Pigeon_Guillemot_0072_39905.jpg",
+      "mean_similarity": 0.9001352787017822,
+      "rank": 29
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\058.Pigeon_Guillemot\\Pigeon_Guillemot_0019_40515.jpg",
+      "mean_similarity": 0.8965182304382324,
+      "rank": 30
+    }
+  ]
+}

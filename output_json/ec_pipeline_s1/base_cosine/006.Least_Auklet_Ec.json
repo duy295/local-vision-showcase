@@ -1,0 +1,159 @@
+{
+  "class_name": "006.Least_Auklet",
+  "class_idx": 5,
+  "num_images_in_class": 30,
+  "ec_size_requested": 30,
+  "ec_size_actual": 30,
+  "Ec": [
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\006.Least_Auklet\\Least_Auklet_0035_1888.jpg",
+      "mean_similarity": 0.951919436454773,
+      "rank": 1
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\006.Least_Auklet\\Least_Auklet_0018_795077.jpg",
+      "mean_similarity": 0.9497163891792297,
+      "rank": 2
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\006.Least_Auklet\\Least_Auklet_0020_795080.jpg",
+      "mean_similarity": 0.9494897127151489,
+      "rank": 3
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\006.Least_Auklet\\Least_Auklet_0016_1903.jpg",
+      "mean_similarity": 0.9483079314231873,
+      "rank": 4
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\006.Least_Auklet\\Least_Auklet_0060_795095.jpg",
+      "mean_similarity": 0.948085367679596,
+      "rank": 5
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\006.Least_Auklet\\Least_Auklet_0050_1924.jpg",
+      "mean_similarity": 0.9473706483840942,
+      "rank": 6
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\006.Least_Auklet\\Least_Auklet_0010_795092.jpg",
+      "mean_similarity": 0.9471256136894226,
+      "rank": 7
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\006.Least_Auklet\\Least_Auklet_0040_795100.jpg",
+      "mean_similarity": 0.9456851482391357,
+      "rank": 8
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\006.Least_Auklet\\Least_Auklet_0027_795091.jpg",
+      "mean_similarity": 0.9442296624183655,
+      "rank": 9
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\006.Least_Auklet\\Least_Auklet_0011_795109.jpg",
+      "mean_similarity": 0.9434126615524292,
+      "rank": 10
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\006.Least_Auklet\\Least_Auklet_0052_795088.jpg",
+      "mean_similarity": 0.9431339502334595,
+      "rank": 11
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\006.Least_Auklet\\Least_Auklet_0034_795096.jpg",
+      "mean_similarity": 0.9427040219306946,
+      "rank": 12
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\006.Least_Auklet\\Least_Auklet_0063_795134.jpg",
+      "mean_similarity": 0.9418709874153137,
+      "rank": 13
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\006.Least_Auklet\\Least_Auklet_0026_795066.jpg",
+      "mean_similarity": 0.9397544860839844,
+      "rank": 14
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\006.Least_Auklet\\Least_Auklet_0054_795130.jpg",
+      "mean_similarity": 0.9396650791168213,
+      "rank": 15
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\006.Least_Auklet\\Least_Auklet_0030_795116.jpg",
+      "mean_similarity": 0.9386107325553894,
+      "rank": 16
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\006.Least_Auklet\\Least_Auklet_0012_795074.jpg",
+      "mean_similarity": 0.9376561641693115,
+      "rank": 17
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\006.Least_Auklet\\Least_Auklet_0024_795120.jpg",
+      "mean_similarity": 0.9372299313545227,
+      "rank": 18
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\006.Least_Auklet\\Least_Auklet_0017_795084.jpg",
+      "mean_similarity": 0.936270534992218,
+      "rank": 19
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\006.Least_Auklet\\Least_Auklet_0015_795065.jpg",
+      "mean_similarity": 0.9359781742095947,
+      "rank": 20
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\006.Least_Auklet\\Least_Auklet_0057_795126.jpg",
+      "mean_similarity": 0.9350765943527222,
+      "rank": 21
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\006.Least_Auklet\\Least_Auklet_0021_795127.jpg",
+      "mean_similarity": 0.9342639446258545,
+      "rank": 22
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\006.Least_Auklet\\Least_Auklet_0042_1874.jpg",
+      "mean_similarity": 0.9310348629951477,
+      "rank": 23
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\006.Least_Auklet\\Least_Auklet_0043_795067.jpg",
+      "mean_similarity": 0.93101567029953,
+      "rank": 24
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\006.Least_Auklet\\Least_Auklet_0045_795069.jpg",
+      "mean_similarity": 0.9266961812973022,
+      "rank": 25
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\006.Least_Auklet\\Least_Auklet_0008_795071.jpg",
+      "mean_similarity": 0.9233924746513367,
+      "rank": 26
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\006.Least_Auklet\\Least_Auklet_0007_795123.jpg",
+      "mean_similarity": 0.9209044575691223,
+      "rank": 27
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\006.Least_Auklet\\Least_Auklet_0029_795122.jpg",
+      "mean_similarity": 0.9179792404174805,
+      "rank": 28
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\006.Least_Auklet\\Least_Auklet_0058_1931.jpg",
+      "mean_similarity": 0.9162368774414062,
+      "rank": 29
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\006.Least_Auklet\\Least_Auklet_0038_795132.jpg",
+      "mean_similarity": 0.8966991901397705,
+      "rank": 30
+    }
+  ]
+}

@@ -1,0 +1,197 @@
+{
+  "kan_implementation": "Model.kan_model.KANRanker (loaded, frozen, never trained)",
+  "mlp_implementation": "Revised MLP head with canonical modality/attention front-end math",
+  "reference_kan": {
+    "source_path": "C:\\Users\\FPT SHOP\\CODING PROBLEM\\LLM via FSCIL\\artifacts\\model_modul_validation\\kan\\kan.pth",
+    "checkpoint_sha256": "91bb32d166d5f54795e0b29186ebd970087a2d98edd6415398c760eb8afd1fc4",
+    "model_state_sha256": "a7bbe375ef600518a8095e9d6b5c18e434996677b2012fa584bd255c12395a4a",
+    "checkpoint_format": "model",
+    "kan_frozen": true,
+    "kan_trained_in_this_run": false,
+    "training_budget_overrides": {}
+  },
+  "pipeline_config": {
+    "weights": "c:\\users\\fpt shop\\coding problem\\llm via fscil\\weights",
+    "ec_json_dir": "c:\\users\\fpt shop\\coding problem\\llm via fscil\\artifacts\\model_modul_validation\\fixtures\\kan_ec",
+    "embeddings_dir": "c:\\users\\fpt shop\\coding problem\\llm via fscil\\my_fscil_data\\output_json\\output_json\\cub200",
+    "novel_ec_dir": "",
+    "clip_model": "ViT-B-32",
+    "clip_pretrained": "laion2b_s34b_b79k",
+    "top_k": 2,
+    "candidate_pool_k": 2,
+    "num_segments": 0,
+    "image_per_ec": 0,
+    "ec_class_limit": 0
+  },
+  "shared_protocol_verified": true,
+  "shared_inputs_verified": true,
+  "kan_training_provenance_verified": true,
+  "results": {
+    "kan": {
+      "checkpoint": "C:\\Users\\FPT SHOP\\CODING PROBLEM\\LLM via FSCIL\\artifacts\\mlp_only_validation\\model\\kan.pth",
+      "parameters": 19225,
+      "metadata": {
+        "model_type": "kan",
+        "model_config": {
+          "in_dim": 41,
+          "hidden_dim": 8,
+          "grid_size": 4,
+          "dropout": 0.1,
+          "use_feature_encoder": true
+        },
+        "train_indices": [
+          2,
+          8,
+          5,
+          6,
+          9,
+          4,
+          0,
+          1
+        ],
+        "val_indices": [
+          7,
+          3
+        ],
+        "seed": 42,
+        "best_val_acc": 0.5,
+        "history": [
+          {
+            "epoch": 1,
+            "train_loss": 0.718698538839817,
+            "train_acc": 0.125,
+            "val_loss": 0.7982638716697692,
+            "val_acc": 0.5
+          }
+        ],
+        "training_config": {
+          "epochs": 1,
+          "val_ratio": 0.2,
+          "lr": 0.001,
+          "weight_decay": 0.0001,
+          "patience": 10,
+          "lambda_aux": 0.1,
+          "loss_alpha": 0.15,
+          "loss_beta": 0.15,
+          "loss_gamma": 0.25,
+          "loss_rank_power": 1.0
+        }
+      },
+      "trained": false
+    },
+    "mlp": {
+      "checkpoint": "C:\\Users\\FPT SHOP\\CODING PROBLEM\\LLM via FSCIL\\artifacts\\mlp_only_validation\\model\\mlp.pth",
+      "parameters": 19201,
+      "metadata": {
+        "model_type": "mlp",
+        "model_config": {
+          "in_dim": 41,
+          "hidden_dim": 8,
+          "grid_size": 4,
+          "dropout": 0.1,
+          "use_feature_encoder": true
+        },
+        "train_indices": [
+          2,
+          8,
+          5,
+          6,
+          9,
+          4,
+          0,
+          1
+        ],
+        "val_indices": [
+          7,
+          3
+        ],
+        "seed": 42,
+        "best_val_acc": 0.5,
+        "history": [
+          {
+            "epoch": 1,
+            "train_loss": 0.7174803540110588,
+            "train_acc": 0.375,
+            "val_loss": 0.7972822725772857,
+            "val_acc": 0.5
+          }
+        ],
+        "training_config": {
+          "epochs": 1,
+          "val_ratio": 0.2,
+          "lr": 0.001,
+          "weight_decay": 0.0001,
+          "patience": 10,
+          "lambda_aux": 0.1,
+          "loss_alpha": 0.15,
+          "loss_beta": 0.15,
+          "loss_gamma": 0.25,
+          "loss_rank_power": 1.0
+        },
+        "reference_kan": {
+          "source_path": "C:\\Users\\FPT SHOP\\CODING PROBLEM\\LLM via FSCIL\\artifacts\\model_modul_validation\\kan\\kan.pth",
+          "checkpoint_sha256": "91bb32d166d5f54795e0b29186ebd970087a2d98edd6415398c760eb8afd1fc4",
+          "model_state_sha256": "a7bbe375ef600518a8095e9d6b5c18e434996677b2012fa584bd255c12395a4a",
+          "checkpoint_format": "model",
+          "kan_frozen": true,
+          "kan_trained_in_this_run": false,
+          "training_budget_overrides": {}
+        },
+        "query_input_mapping": [
+          {
+            "reference_path": "e:\\dataset-fscil\\cub_200_2011\\building model\\train\\001.black_footed_albatross\\black_footed_albatross_0009_34.jpg",
+            "supplied_path": "e:\\dataset-fscil\\cub_200_2011\\building model\\train\\001.black_footed_albatross\\black_footed_albatross_0009_34.jpg",
+            "sha256": "2b05c5f8832170db0a9b1a591413d5f07aee72aa2702fa0ead9c0f03d500890a"
+          },
+          {
+            "reference_path": "e:\\dataset-fscil\\cub_200_2011\\building model\\train\\001.black_footed_albatross\\black_footed_albatross_0010_796097.jpg",
+            "supplied_path": "e:\\dataset-fscil\\cub_200_2011\\building model\\train\\001.black_footed_albatross\\black_footed_albatross_0010_796097.jpg",
+            "sha256": "f95c432e413ad6686203e36c972f39640aea88ae96e3caf6706a41617403327a"
+          },
+          {
+            "reference_path": "e:\\dataset-fscil\\cub_200_2011\\building model\\train\\001.black_footed_albatross\\black_footed_albatross_0014_89.jpg",
+            "supplied_path": "e:\\dataset-fscil\\cub_200_2011\\building model\\train\\001.black_footed_albatross\\black_footed_albatross_0014_89.jpg",
+            "sha256": "8e05a84e734097f16e83693edf60743bd1e7422157d79771332516cf3632a49d"
+          },
+          {
+            "reference_path": "e:\\dataset-fscil\\cub_200_2011\\building model\\train\\001.black_footed_albatross\\black_footed_albatross_0017_796098.jpg",
+            "supplied_path": "e:\\dataset-fscil\\cub_200_2011\\building model\\train\\001.black_footed_albatross\\black_footed_albatross_0017_796098.jpg",
+            "sha256": "13cc1d75e2be100802c299a957ee37b1ce078691b37a6d85d08e77bbdf1bd035"
+          },
+          {
+            "reference_path": "e:\\dataset-fscil\\cub_200_2011\\building model\\train\\001.black_footed_albatross\\black_footed_albatross_0019_796104.jpg",
+            "supplied_path": "e:\\dataset-fscil\\cub_200_2011\\building model\\train\\001.black_footed_albatross\\black_footed_albatross_0019_796104.jpg",
+            "sha256": "daaef6d0a808ceeed17f9f11172c8c2bf6cca34f0dccbb32b97c2a6759329fbd"
+          },
+          {
+            "reference_path": "e:\\dataset-fscil\\cub_200_2011\\building model\\train\\002.laysan_albatross\\laysan_albatross_0005_565.jpg",
+            "supplied_path": "e:\\dataset-fscil\\cub_200_2011\\building model\\train\\002.laysan_albatross\\laysan_albatross_0005_565.jpg",
+            "sha256": "2bbc0fc945e00be333715aef66754de6357d2ee10aea3e70296be7088b8f0f3a"
+          },
+          {
+            "reference_path": "e:\\dataset-fscil\\cub_200_2011\\building model\\train\\002.laysan_albatross\\laysan_albatross_0006_702.jpg",
+            "supplied_path": "e:\\dataset-fscil\\cub_200_2011\\building model\\train\\002.laysan_albatross\\laysan_albatross_0006_702.jpg",
+            "sha256": "32b6bccd9d2a05bd428f7df5ac1082283c9f194a0d962c48662e19ad207e8bd3"
+          },
+          {
+            "reference_path": "e:\\dataset-fscil\\cub_200_2011\\building model\\train\\002.laysan_albatross\\laysan_albatross_0013_910.jpg",
+            "supplied_path": "e:\\dataset-fscil\\cub_200_2011\\building model\\train\\002.laysan_albatross\\laysan_albatross_0013_910.jpg",
+            "sha256": "8844406195d0872125b41d3ddc6196f89165f2808b28b947b2d9516f3c2bc6e3"
+          },
+          {
+            "reference_path": "e:\\dataset-fscil\\cub_200_2011\\building model\\train\\002.laysan_albatross\\laysan_albatross_0018_492.jpg",
+            "supplied_path": "e:\\dataset-fscil\\cub_200_2011\\building model\\train\\002.laysan_albatross\\laysan_albatross_0018_492.jpg",
+            "sha256": "69f1d36879596b9ea6319f47c2872861873e2a7358a9c82b9a612b3f5849e2bc"
+          },
+          {
+            "reference_path": "e:\\dataset-fscil\\cub_200_2011\\building model\\train\\002.laysan_albatross\\laysan_albatross_0025_571.jpg",
+            "supplied_path": "e:\\dataset-fscil\\cub_200_2011\\building model\\train\\002.laysan_albatross\\laysan_albatross_0025_571.jpg",
+            "sha256": "addd508dd40f81dee20878d714450eb9414f46f08dd35eac53e21c5a20fbd0cd"
+          }
+        ],
+        "label_provenance": "Labels supplied for MLP training; KAN checkpoint has no per-query labels to verify their historical values"
+      },
+      "trained": true
+    }
+  }
+}

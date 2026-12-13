@@ -1,0 +1,159 @@
+{
+  "class_name": "060.Glaucous_winged_Gull",
+  "class_idx": 59,
+  "num_images_in_class": 30,
+  "ec_size_requested": 30,
+  "ec_size_actual": 30,
+  "Ec": [
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\060.Glaucous_winged_Gull\\Glaucous_Winged_Gull_0073_44253.jpg",
+      "mean_similarity": 0.9598649740219116,
+      "rank": 1
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\060.Glaucous_winged_Gull\\Glaucous_Winged_Gull_0012_44264.jpg",
+      "mean_similarity": 0.9592267870903015,
+      "rank": 2
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\060.Glaucous_winged_Gull\\Glaucous_Winged_Gull_0023_45090.jpg",
+      "mean_similarity": 0.9572664499282837,
+      "rank": 3
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\060.Glaucous_winged_Gull\\Glaucous_Winged_Gull_0132_44435.jpg",
+      "mean_similarity": 0.9572538137435913,
+      "rank": 4
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\060.Glaucous_winged_Gull\\Glaucous_Winged_Gull_0091_44848.jpg",
+      "mean_similarity": 0.9542387127876282,
+      "rank": 5
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\060.Glaucous_winged_Gull\\Glaucous_Winged_Gull_0087_44550.jpg",
+      "mean_similarity": 0.9533600807189941,
+      "rank": 6
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\060.Glaucous_winged_Gull\\Glaucous_Winged_Gull_0127_44258.jpg",
+      "mean_similarity": 0.9528372287750244,
+      "rank": 7
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\060.Glaucous_winged_Gull\\Glaucous_Winged_Gull_0129_44742.jpg",
+      "mean_similarity": 0.9521020650863647,
+      "rank": 8
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\060.Glaucous_winged_Gull\\Glaucous_Winged_Gull_0081_45223.jpg",
+      "mean_similarity": 0.951798141002655,
+      "rank": 9
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\060.Glaucous_winged_Gull\\Glaucous_Winged_Gull_0060_44215.jpg",
+      "mean_similarity": 0.9517230987548828,
+      "rank": 10
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\060.Glaucous_winged_Gull\\Glaucous_Winged_Gull_0078_44461.jpg",
+      "mean_similarity": 0.9515875577926636,
+      "rank": 11
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\060.Glaucous_winged_Gull\\Glaucous_Winged_Gull_0045_44906.jpg",
+      "mean_similarity": 0.9513872265815735,
+      "rank": 12
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\060.Glaucous_winged_Gull\\Glaucous_Winged_Gull_0110_44377.jpg",
+      "mean_similarity": 0.9507218599319458,
+      "rank": 13
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\060.Glaucous_winged_Gull\\Glaucous_Winged_Gull_0057_44807.jpg",
+      "mean_similarity": 0.9487757086753845,
+      "rank": 14
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\060.Glaucous_winged_Gull\\Glaucous_Winged_Gull_0138_44694.jpg",
+      "mean_similarity": 0.9487353563308716,
+      "rank": 15
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\060.Glaucous_winged_Gull\\Glaucous_Winged_Gull_0096_45012.jpg",
+      "mean_similarity": 0.9487296938896179,
+      "rank": 16
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\060.Glaucous_winged_Gull\\Glaucous_Winged_Gull_0032_44594.jpg",
+      "mean_similarity": 0.947772741317749,
+      "rank": 17
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\060.Glaucous_winged_Gull\\Glaucous_Winged_Gull_0126_44761.jpg",
+      "mean_similarity": 0.9456771016120911,
+      "rank": 18
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\060.Glaucous_winged_Gull\\Glaucous_Winged_Gull_0028_44628.jpg",
+      "mean_similarity": 0.9449832439422607,
+      "rank": 19
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\060.Glaucous_winged_Gull\\Glaucous_Winged_Gull_0049_45065.jpg",
+      "mean_similarity": 0.944330632686615,
+      "rank": 20
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\060.Glaucous_winged_Gull\\Glaucous_Winged_Gull_0002_44612.jpg",
+      "mean_similarity": 0.9431399703025818,
+      "rank": 21
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\060.Glaucous_winged_Gull\\Glaucous_Winged_Gull_0067_45156.jpg",
+      "mean_similarity": 0.942974328994751,
+      "rank": 22
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\060.Glaucous_winged_Gull\\Glaucous_Winged_Gull_0034_44625.jpg",
+      "mean_similarity": 0.9418303370475769,
+      "rank": 23
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\060.Glaucous_winged_Gull\\Glaucous_Winged_Gull_0133_44738.jpg",
+      "mean_similarity": 0.9380998015403748,
+      "rank": 24
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\060.Glaucous_winged_Gull\\Glaucous_Winged_Gull_0014_44832.jpg",
+      "mean_similarity": 0.9380844831466675,
+      "rank": 25
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\060.Glaucous_winged_Gull\\Glaucous_Winged_Gull_0005_44860.jpg",
+      "mean_similarity": 0.9369549751281738,
+      "rank": 26
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\060.Glaucous_winged_Gull\\Glaucous_Winged_Gull_0093_44724.jpg",
+      "mean_similarity": 0.9345361590385437,
+      "rank": 27
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\060.Glaucous_winged_Gull\\Glaucous_Winged_Gull_0134_44743.jpg",
+      "mean_similarity": 0.932857096195221,
+      "rank": 28
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\060.Glaucous_winged_Gull\\Glaucous_Winged_Gull_0051_44543.jpg",
+      "mean_similarity": 0.9304587244987488,
+      "rank": 29
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\060.Glaucous_winged_Gull\\Glaucous_Winged_Gull_0086_44268.jpg",
+      "mean_similarity": 0.9200213551521301,
+      "rank": 30
+    }
+  ]
+}

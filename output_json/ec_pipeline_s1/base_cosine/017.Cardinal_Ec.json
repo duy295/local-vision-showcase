@@ -1,0 +1,159 @@
+{
+  "class_name": "017.Cardinal",
+  "class_idx": 16,
+  "num_images_in_class": 30,
+  "ec_size_requested": 30,
+  "ec_size_actual": 30,
+  "Ec": [
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\017.Cardinal\\Cardinal_0085_19162.jpg",
+      "mean_similarity": 0.9674052596092224,
+      "rank": 1
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\017.Cardinal\\Cardinal_0104_17122.jpg",
+      "mean_similarity": 0.9668993353843689,
+      "rank": 2
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\017.Cardinal\\Cardinal_0092_17591.jpg",
+      "mean_similarity": 0.9656354784965515,
+      "rank": 3
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\017.Cardinal\\Cardinal_0025_17239.jpg",
+      "mean_similarity": 0.9652746915817261,
+      "rank": 4
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\017.Cardinal\\Cardinal_0083_18042.jpg",
+      "mean_similarity": 0.9645470976829529,
+      "rank": 5
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\017.Cardinal\\Cardinal_0075_17946.jpg",
+      "mean_similarity": 0.964522659778595,
+      "rank": 6
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\017.Cardinal\\Cardinal_0057_17128.jpg",
+      "mean_similarity": 0.9641972184181213,
+      "rank": 7
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\017.Cardinal\\Cardinal_0052_18334.jpg",
+      "mean_similarity": 0.9640145301818848,
+      "rank": 8
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\017.Cardinal\\Cardinal_0012_18638.jpg",
+      "mean_similarity": 0.9636785984039307,
+      "rank": 9
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\017.Cardinal\\Cardinal_0056_18352.jpg",
+      "mean_similarity": 0.9633193016052246,
+      "rank": 10
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\017.Cardinal\\Cardinal_0097_17396.jpg",
+      "mean_similarity": 0.9630908966064453,
+      "rank": 11
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\017.Cardinal\\Cardinal_0081_17291.jpg",
+      "mean_similarity": 0.963066577911377,
+      "rank": 12
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\017.Cardinal\\Cardinal_0053_17541.jpg",
+      "mean_similarity": 0.961279034614563,
+      "rank": 13
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\017.Cardinal\\Cardinal_0066_17803.jpg",
+      "mean_similarity": 0.9604765772819519,
+      "rank": 14
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\017.Cardinal\\Cardinal_0045_18021.jpg",
+      "mean_similarity": 0.9603188633918762,
+      "rank": 15
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\017.Cardinal\\Cardinal_0037_18092.jpg",
+      "mean_similarity": 0.9596841335296631,
+      "rank": 16
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\017.Cardinal\\Cardinal_0019_17368.jpg",
+      "mean_similarity": 0.9588260054588318,
+      "rank": 17
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\017.Cardinal\\Cardinal_0084_17576.jpg",
+      "mean_similarity": 0.9587087631225586,
+      "rank": 18
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\017.Cardinal\\Cardinal_0002_18424.jpg",
+      "mean_similarity": 0.9585197567939758,
+      "rank": 19
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\017.Cardinal\\Cardinal_0054_19334.jpg",
+      "mean_similarity": 0.9583194851875305,
+      "rank": 20
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\017.Cardinal\\Cardinal_0089_18005.jpg",
+      "mean_similarity": 0.9570184946060181,
+      "rank": 21
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\017.Cardinal\\Cardinal_0094_17165.jpg",
+      "mean_similarity": 0.9556132555007935,
+      "rank": 22
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\017.Cardinal\\Cardinal_0029_17297.jpg",
+      "mean_similarity": 0.954801082611084,
+      "rank": 23
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\017.Cardinal\\Cardinal_0060_17139.jpg",
+      "mean_similarity": 0.9512264132499695,
+      "rank": 24
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\017.Cardinal\\Cardinal_0051_17223.jpg",
+      "mean_similarity": 0.9510548710823059,
+      "rank": 25
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\017.Cardinal\\Cardinal_0079_19044.jpg",
+      "mean_similarity": 0.9442927837371826,
+      "rank": 26
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\017.Cardinal\\Cardinal_0007_18537.jpg",
+      "mean_similarity": 0.9432949423789978,
+      "rank": 27
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\017.Cardinal\\Cardinal_0020_18664.jpg",
+      "mean_similarity": 0.9427902102470398,
+      "rank": 28
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\017.Cardinal\\Cardinal_0039_17597.jpg",
+      "mean_similarity": 0.9425841569900513,
+      "rank": 29
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\017.Cardinal\\Cardinal_0028_18054.jpg",
+      "mean_similarity": 0.9404529929161072,
+      "rank": 30
+    }
+  ]
+}

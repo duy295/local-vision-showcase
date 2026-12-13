@@ -1,0 +1,109 @@
+{
+  "class_name": "018.Spotted_Catbird",
+  "class_idx": 17,
+  "num_images_in_class": 30,
+  "ec_size_requested": 20,
+  "ec_size_actual": 20,
+  "Ec": [
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\018.Spotted_Catbird\\Spotted_Catbird_0006_796823.jpg",
+      "mean_similarity": 0.9587681889533997,
+      "rank": 1
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\018.Spotted_Catbird\\Spotted_Catbird_0020_796794.jpg",
+      "mean_similarity": 0.9571579098701477,
+      "rank": 2
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\018.Spotted_Catbird\\Spotted_Catbird_0005_19411.jpg",
+      "mean_similarity": 0.9570198059082031,
+      "rank": 3
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\018.Spotted_Catbird\\Spotted_Catbird_0029_796825.jpg",
+      "mean_similarity": 0.9561826586723328,
+      "rank": 4
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\018.Spotted_Catbird\\Spotted_Catbird_0019_796788.jpg",
+      "mean_similarity": 0.9543784260749817,
+      "rank": 5
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\018.Spotted_Catbird\\Spotted_Catbird_0041_796807.jpg",
+      "mean_similarity": 0.9542569518089294,
+      "rank": 6
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\018.Spotted_Catbird\\Spotted_Catbird_0008_796789.jpg",
+      "mean_similarity": 0.9538207054138184,
+      "rank": 7
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\018.Spotted_Catbird\\Spotted_Catbird_0001_796797.jpg",
+      "mean_similarity": 0.9531347155570984,
+      "rank": 8
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\018.Spotted_Catbird\\Spotted_Catbird_0023_796793.jpg",
+      "mean_similarity": 0.9529888033866882,
+      "rank": 9
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\018.Spotted_Catbird\\Spotted_Catbird_0047_19400.jpg",
+      "mean_similarity": 0.9515926837921143,
+      "rank": 10
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\018.Spotted_Catbird\\Spotted_Catbird_0031_796806.jpg",
+      "mean_similarity": 0.9509676098823547,
+      "rank": 11
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\018.Spotted_Catbird\\Spotted_Catbird_0011_796815.jpg",
+      "mean_similarity": 0.9505866169929504,
+      "rank": 12
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\018.Spotted_Catbird\\Spotted_Catbird_0039_796811.jpg",
+      "mean_similarity": 0.9500441551208496,
+      "rank": 13
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\018.Spotted_Catbird\\Spotted_Catbird_0036_19406.jpg",
+      "mean_similarity": 0.9497197866439819,
+      "rank": 14
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\018.Spotted_Catbird\\Spotted_Catbird_0037_796810.jpg",
+      "mean_similarity": 0.9497089982032776,
+      "rank": 15
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\018.Spotted_Catbird\\Spotted_Catbird_0027_796796.jpg",
+      "mean_similarity": 0.9454101920127869,
+      "rank": 16
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\018.Spotted_Catbird\\Spotted_Catbird_0024_796791.jpg",
+      "mean_similarity": 0.9441816210746765,
+      "rank": 17
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\018.Spotted_Catbird\\Spotted_Catbird_0004_796804.jpg",
+      "mean_similarity": 0.9440085291862488,
+      "rank": 18
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\018.Spotted_Catbird\\Spotted_Catbird_0030_796801.jpg",
+      "mean_similarity": 0.9439492225646973,
+      "rank": 19
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\018.Spotted_Catbird\\Spotted_Catbird_0028_796813.jpg",
+      "mean_similarity": 0.942038893699646,
+      "rank": 20
+    }
+  ]
+}

@@ -1,0 +1,2 @@
+run_id,scope,includes_image_decode,includes_feature_extraction,includes_matching,includes_io_in_timing,device,precision,batch_size,warmup_passes,repeat_passes,n_samples,latency_mean_ms,latency_p50_ms,latency_p95_ms,latency_std_ms,throughput_images_per_second,model_weight_bytes,cached_input_bytes,gpu_resident_bytes,gpu_peak_bytes,ram_measurement_method
+final_E00_20,cached_candidate_refiner_only,False,False,False,False,cpu,float32,1,2,5,20,1.774415000109002,1.7950900000869296,1.8200110003817827,0.04757494063728462,563.5660203157493,117764,38868,,,

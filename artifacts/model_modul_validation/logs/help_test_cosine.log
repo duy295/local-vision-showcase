@@ -1,0 +1,33 @@
+usage: test_cosine.py [-h] --ec_json_dir EC_JSON_DIR
+                      [--novel_ec_dir NOVEL_EC_DIR]
+                      [--ec_class_limit EC_CLASS_LIMIT]
+                      (--test_image TEST_IMAGE | --test_dir TEST_DIR | --test_manifest TEST_MANIFEST)
+                      [--labeled] [--backbone_pth BACKBONE_PTH]
+                      [--image_per_ec IMAGE_PER_EC]
+                      [--num_segments NUM_SEGMENTS] [--top_k TOP_K]
+                      [--class_limit CLASS_LIMIT]
+                      [--images_per_class IMAGES_PER_CLASS]
+                      [--device {cpu,cuda}] [--cpu_threads CPU_THREADS]
+                      [--output_json OUTPUT_JSON]
+
+Rank/select EC with cosine and predict query classes using cosine only.
+
+options:
+  -h, --help            show this help message and exit
+  --ec_json_dir EC_JSON_DIR
+                        Candidate EC input; old rankings are ignored
+  --novel_ec_dir NOVEL_EC_DIR
+  --ec_class_limit EC_CLASS_LIMIT
+  --test_image TEST_IMAGE
+  --test_dir TEST_DIR
+  --test_manifest TEST_MANIFEST
+  --labeled
+  --backbone_pth BACKBONE_PTH
+  --image_per_ec IMAGE_PER_EC
+  --num_segments NUM_SEGMENTS
+  --top_k TOP_K
+  --class_limit CLASS_LIMIT
+  --images_per_class IMAGES_PER_CLASS
+  --device {cpu,cuda}
+  --cpu_threads CPU_THREADS
+  --output_json OUTPUT_JSON

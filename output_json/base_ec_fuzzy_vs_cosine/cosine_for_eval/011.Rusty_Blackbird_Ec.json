@@ -1,0 +1,109 @@
+{
+  "class_name": "011.Rusty_Blackbird",
+  "class_idx": 10,
+  "num_images_in_class": 30,
+  "ec_size_requested": 20,
+  "ec_size_actual": 20,
+  "Ec": [
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\011.Rusty_Blackbird\\Rusty_Blackbird_0087_6727.jpg",
+      "mean_similarity": 0.9305664300918579,
+      "rank": 1
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\011.Rusty_Blackbird\\Rusty_Blackbird_0102_6590.jpg",
+      "mean_similarity": 0.9303704500198364,
+      "rank": 2
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\011.Rusty_Blackbird\\Rusty_Blackbird_0016_6684.jpg",
+      "mean_similarity": 0.9284281730651855,
+      "rank": 3
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\011.Rusty_Blackbird\\Rusty_Blackbird_0019_6704.jpg",
+      "mean_similarity": 0.9279935956001282,
+      "rank": 4
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\011.Rusty_Blackbird\\Rusty_Blackbird_0031_6699.jpg",
+      "mean_similarity": 0.9270447492599487,
+      "rank": 5
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\011.Rusty_Blackbird\\Rusty_Blackbird_0114_6760.jpg",
+      "mean_similarity": 0.9226004481315613,
+      "rank": 6
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\011.Rusty_Blackbird\\Rusty_Blackbird_0054_6676.jpg",
+      "mean_similarity": 0.9223126173019409,
+      "rank": 7
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\011.Rusty_Blackbird\\Rusty_Blackbird_0091_6695.jpg",
+      "mean_similarity": 0.9216417670249939,
+      "rank": 8
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\011.Rusty_Blackbird\\Rusty_Blackbird_0033_6879.jpg",
+      "mean_similarity": 0.9215769171714783,
+      "rank": 9
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\011.Rusty_Blackbird\\Rusty_Blackbird_0085_6713.jpg",
+      "mean_similarity": 0.9213967323303223,
+      "rank": 10
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\011.Rusty_Blackbird\\Rusty_Blackbird_0074_6585.jpg",
+      "mean_similarity": 0.9197690486907959,
+      "rank": 11
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\011.Rusty_Blackbird\\Rusty_Blackbird_0048_6632.jpg",
+      "mean_similarity": 0.9196875691413879,
+      "rank": 12
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\011.Rusty_Blackbird\\Rusty_Blackbird_0001_6548.jpg",
+      "mean_similarity": 0.919625461101532,
+      "rank": 13
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\011.Rusty_Blackbird\\Rusty_Blackbird_0122_6736.jpg",
+      "mean_similarity": 0.9168739318847656,
+      "rank": 14
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\011.Rusty_Blackbird\\Rusty_Blackbird_0009_6853.jpg",
+      "mean_similarity": 0.9156093001365662,
+      "rank": 15
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\011.Rusty_Blackbird\\Rusty_Blackbird_0006_6633.jpg",
+      "mean_similarity": 0.9142456650733948,
+      "rank": 16
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\011.Rusty_Blackbird\\Rusty_Blackbird_0036_6550.jpg",
+      "mean_similarity": 0.9134519100189209,
+      "rank": 17
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\011.Rusty_Blackbird\\Rusty_Blackbird_0076_6716.jpg",
+      "mean_similarity": 0.9126591086387634,
+      "rank": 18
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\011.Rusty_Blackbird\\Rusty_Blackbird_0101_6880.jpg",
+      "mean_similarity": 0.9121615886688232,
+      "rank": 19
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\011.Rusty_Blackbird\\Rusty_Blackbird_0032_6611.jpg",
+      "mean_similarity": 0.909614622592926,
+      "rank": 20
+    }
+  ]
+}

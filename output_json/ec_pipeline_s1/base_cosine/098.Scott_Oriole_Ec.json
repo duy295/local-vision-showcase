@@ -1,0 +1,159 @@
+{
+  "class_name": "098.Scott_Oriole",
+  "class_idx": 97,
+  "num_images_in_class": 30,
+  "ec_size_requested": 30,
+  "ec_size_actual": 30,
+  "Ec": [
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\098.Scott_Oriole\\Scott_Oriole_0019_795815.jpg",
+      "mean_similarity": 0.9436601996421814,
+      "rank": 1
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\098.Scott_Oriole\\Scott_Oriole_0068_795804.jpg",
+      "mean_similarity": 0.9424527883529663,
+      "rank": 2
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\098.Scott_Oriole\\Scott_Oriole_0025_92207.jpg",
+      "mean_similarity": 0.9423177242279053,
+      "rank": 3
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\098.Scott_Oriole\\Scott_Oriole_0067_795858.jpg",
+      "mean_similarity": 0.942051112651825,
+      "rank": 4
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\098.Scott_Oriole\\Scott_Oriole_0043_795828.jpg",
+      "mean_similarity": 0.9406757950782776,
+      "rank": 5
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\098.Scott_Oriole\\Scott_Oriole_0001_795826.jpg",
+      "mean_similarity": 0.940015971660614,
+      "rank": 6
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\098.Scott_Oriole\\Scott_Oriole_0056_795816.jpg",
+      "mean_similarity": 0.939644992351532,
+      "rank": 7
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\098.Scott_Oriole\\Scott_Oriole_0078_795833.jpg",
+      "mean_similarity": 0.9394363760948181,
+      "rank": 8
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\098.Scott_Oriole\\Scott_Oriole_0051_795807.jpg",
+      "mean_similarity": 0.9387412071228027,
+      "rank": 9
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\098.Scott_Oriole\\Scott_Oriole_0012_795837.jpg",
+      "mean_similarity": 0.9382846355438232,
+      "rank": 10
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\098.Scott_Oriole\\Scott_Oriole_0045_92237.jpg",
+      "mean_similarity": 0.9374954104423523,
+      "rank": 11
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\098.Scott_Oriole\\Scott_Oriole_0042_795844.jpg",
+      "mean_similarity": 0.9373149275779724,
+      "rank": 12
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\098.Scott_Oriole\\Scott_Oriole_0016_92398.jpg",
+      "mean_similarity": 0.9338958859443665,
+      "rank": 13
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\098.Scott_Oriole\\Scott_Oriole_0075_795817.jpg",
+      "mean_similarity": 0.93330317735672,
+      "rank": 14
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\098.Scott_Oriole\\Scott_Oriole_0031_90270.jpg",
+      "mean_similarity": 0.9314319491386414,
+      "rank": 15
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\098.Scott_Oriole\\Scott_Oriole_0040_795839.jpg",
+      "mean_similarity": 0.9305510520935059,
+      "rank": 16
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\098.Scott_Oriole\\Scott_Oriole_0085_92206.jpg",
+      "mean_similarity": 0.9252098202705383,
+      "rank": 17
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\098.Scott_Oriole\\Scott_Oriole_0058_795849.jpg",
+      "mean_similarity": 0.9234980940818787,
+      "rank": 18
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\098.Scott_Oriole\\Scott_Oriole_0024_92302.jpg",
+      "mean_similarity": 0.9233274459838867,
+      "rank": 19
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\098.Scott_Oriole\\Scott_Oriole_0008_795814.jpg",
+      "mean_similarity": 0.9207146763801575,
+      "rank": 20
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\098.Scott_Oriole\\Scott_Oriole_0030_795830.jpg",
+      "mean_similarity": 0.9203824400901794,
+      "rank": 21
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\098.Scott_Oriole\\Scott_Oriole_0064_92321.jpg",
+      "mean_similarity": 0.9196800589561462,
+      "rank": 22
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\098.Scott_Oriole\\Scott_Oriole_0069_92271.jpg",
+      "mean_similarity": 0.9188895225524902,
+      "rank": 23
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\098.Scott_Oriole\\Scott_Oriole_0003_92247.jpg",
+      "mean_similarity": 0.9188528060913086,
+      "rank": 24
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\098.Scott_Oriole\\Scott_Oriole_0005_92362.jpg",
+      "mean_similarity": 0.9169145822525024,
+      "rank": 25
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\098.Scott_Oriole\\Scott_Oriole_0083_795821.jpg",
+      "mean_similarity": 0.9110742807388306,
+      "rank": 26
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\098.Scott_Oriole\\Scott_Oriole_0023_795835.jpg",
+      "mean_similarity": 0.910833477973938,
+      "rank": 27
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\098.Scott_Oriole\\Scott_Oriole_0022_92356.jpg",
+      "mean_similarity": 0.9009547829627991,
+      "rank": 28
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\098.Scott_Oriole\\Scott_Oriole_0077_795831.jpg",
+      "mean_similarity": 0.8946459293365479,
+      "rank": 29
+    },
+    {
+      "path": "E:\\DATASET-FSCIL\\CUB_200_2011\\building model\\train\\098.Scott_Oriole\\Scott_Oriole_0032_795810.jpg",
+      "mean_similarity": 0.8925426006317139,
+      "rank": 30
+    }
+  ]
+}

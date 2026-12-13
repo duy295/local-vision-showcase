@@ -1,0 +1,8 @@
+run_id,dataset,seed,variant,artifact,can_reuse,reason
+historical_kan_s9,cub200_unverified,unknown,KAN,weights/kan_fusion_ranker_real_s9_all.pth,smoke_only,Checkpoint loads; support IDs and train cache provenance unknown
+historical_kan_s1_to_s8,cub200_unverified,unknown,KAN,weights/kan_fusion_ranker_real_s1_all.pth through s8,not_for_paired_benchmark,Per-session checkpoints exist but lineage and seed not verified
+historical_kan_eval,cub200_unverified,unknown,KAN,output_json/kan_fusion_eval.json,legacy_regression_only,5494 rows and 62.63% historical metric with forced true candidate
+historical_s9_ec,cub200_unverified,unknown,Full_candidate_input,output_json/session/test/test_s9_10_3.json,smoke_only,Query JSON has no verified support/protocol hash
+historical_cifar_kan,cifar100,unknown,KAN,weights/cifar100/kan_fusion_cifar100.pth,not_yet,No matching candidate cache/seed verified
+historical_memory_ablation,cub200_unverified,unknown,EC_budget,output_json/test_ablation_s0_original.json,not_yet,Variants exist but paired conditions need audit
+historical_mlp,unknown,unknown,MLP,not_found,no,No paired MLP checkpoint or run manifest found
