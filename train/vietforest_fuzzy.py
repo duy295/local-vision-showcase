@@ -229,6 +229,8 @@ def train(args):
             "batch_size", "support_per_class", "lr", "freeze_backbone",
         )},
     }
+    if "train_fraction" in splits:
+        report["train_fraction"] = splits["train_fraction"]
     for epoch in range(args.epochs):
         print(f"Epoch {epoch + 1}/{args.epochs} | training {args.steps_per_epoch} batches", flush=True)
         if epoch < args.warmup_epochs:
@@ -277,9 +279,14 @@ def main():
                 "--drop-cross-label-duplicates", action="store_true",
                 help="Exclude every copy of identical images assigned to different classes.",
             )
-            cmd.add_argument(
+            split_mode = cmd.add_mutually_exclusive_group()
+            split_mode.add_argument(
                 "--train-images-per-class", type=positive_int, default=TRAIN_IMAGES_PER_CLASS,
                 help="Select the first N training images per class before merging validation (default: 50).",
+            )
+            split_mode.add_argument(
+                "--train-fraction", type=float,
+                help="Split each class by this fraction, using the remaining images for test (e.g. 0.6).",
             )
         else:
             cmd.add_argument("--run-dir", type=Path, required=True)
@@ -300,7 +307,7 @@ def main():
         if args.command == "prepare":
             manifest = prepare_splits(
                 args.dataset_root, args.classes, args.class_ids, args.seed, args.train_images_per_class,
-                drop_cross_label_duplicates=args.drop_cross_label_duplicates,
+                drop_cross_label_duplicates=args.drop_cross_label_duplicates, train_fraction=args.train_fraction,
             )
             args.manifest.parent.mkdir(parents=True, exist_ok=True)
             write_json(args.manifest, manifest)

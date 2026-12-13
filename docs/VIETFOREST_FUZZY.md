@@ -6,9 +6,9 @@
 
 Notebook mặc định đọc `/content/drive/MyDrive/anh-co-Lan`. Các thư mục `0001`, `0002`, `0003` tương ứng với ID `00001`, `00002`, `00003` trong [plants_by_class](../LLM-description/plants_by_class/). Ví dụ `0001/` được đọc theo `class_id` của [00001.json](../LLM-description/plants_by_class/00001.json), tên khoa học `Fokienia hodginsii`. Embedding được tra bằng cùng ID, ví dụ `00001_final.json`.
 
-- `prepare` tạo hai tập `train` và `test`. Train gồm tối đa 50 ảnh đầu mỗi lớp theo thứ tự tự nhiên của tên file, cộng các ảnh trước đây dành cho validation. Vì vậy số ảnh train thực tế có thể vượt 50. Điều chỉnh mức ban đầu bằng `TRAIN_IMAGES_PER_CLASS` trong Colab.
-- `prepare` giữ phân bổ ảnh test cũ nếu dữ liệu và cấu hình giống nhau. Với dữ liệu chia sẵn, ảnh từ `val` hoặc `validation` vào tập train, còn ảnh từ `test` tiếp tục dùng để đánh giá. Trainer cũng tự gộp validation vào train khi đọc manifest ba tập từ lượt cũ.
-- Manifest lưu giới hạn ảnh trước khi gộp, số ảnh gộp theo lớp, ánh xạ ID sang tên khoa học, đường dẫn tương đối và SHA-256 của từng ảnh. Mỗi lớp cần ít nhất 2 ảnh train và 1 ảnh test sau khi bỏ bản sao chính xác. Nếu có ảnh chụp liên tiếp của cùng cây, dùng split được nhóm theo cây hoặc buổi chụp.
+- Notebook dùng `TRAIN_FRACTION = 0.60` để chia khoảng **60% train và 40% test trong từng lớp** sau khi lọc trùng. Với ảnh chưa chia sẵn, train lấy ảnh đầu theo thứ tự tự nhiên của tên file. Với ảnh đã chia sẵn, chế độ tỷ lệ lấy theo thứ tự train, validation, test rồi chia lại. Có thể dùng cùng chế độ từ dòng lệnh với `--train-fraction 0.6`.
+- Chế độ dòng lệnh mặc định `--train-images-per-class 50` giữ phân bổ test cũ và gộp ảnh validation vào tập train. Trainer cũng tự gộp validation vào train khi đọc manifest ba tập từ lượt cũ.
+- Manifest lưu đường dẫn tương đối và SHA-256 của từng ảnh. Với chế độ tỷ lệ, manifest lưu tỷ lệ yêu cầu và số ảnh train lớn nhất quan sát được ở một lớp. Mỗi lớp cần ít nhất 2 ảnh train và 1 ảnh test sau khi bỏ bản sao chính xác. Nếu có ảnh chụp liên tiếp của cùng cây, dùng split được nhóm theo cây hoặc buổi chụp.
 - Dòng lệnh mặc định chọn **100 lớp đầu theo ID `00001`–`00100`**. Notebook bỏ thêm `00008` theo `EXCLUDED_BASE_IDS`. Các lớp `00101`–`00156` dành cho những session sau. Muốn chọn một danh sách base khác, đặt `BASE_IDS_FILE` thành đường dẫn file TXT có tối đa 100 ID, mỗi dòng một ID. Có thể ghi `0001` hoặc `00001`.
 
 ## Chạy bằng dòng lệnh
@@ -19,7 +19,7 @@ Các lệnh dùng Python 3.11+, torch/torchvision có CUDA tương thích và Pi
 python -m train.vietforest_fuzzy prepare \
   --dataset-root "/content/drive/MyDrive/anh-co-Lan" \
   --manifest "/content/drive/MyDrive/VietForest_runs/splits.json" \
-  --train-images-per-class 50
+  --train-fraction 0.6
 
 python -m train.vietforest_fuzzy train \
   --dataset-root "/content/drive/MyDrive/anh-co-Lan" \

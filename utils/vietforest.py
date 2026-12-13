@@ -113,9 +113,11 @@ def merge_validation_into_train(manifest):
 
 def prepare_splits(
     root, classes_path, class_ids_path, seed, train_images_per_class=TRAIN_IMAGES_PER_CLASS,
-    *, drop_cross_label_duplicates=False,
+    *, drop_cross_label_duplicates=False, train_fraction=None,
 ):
-    if train_images_per_class < 2:
+    if train_fraction is not None and not 0 < train_fraction < 1:
+        raise ValueError("Train fraction must be between 0 and 1.")
+    if train_fraction is None and train_images_per_class < 2:
         raise ValueError("Train image limit must be at least 2 per class.")
     root = root.resolve(strict=True)
     classes = read_classes(classes_path)
@@ -139,13 +141,24 @@ def prepare_splits(
         for name, directory in source_dirs.items()
     }
     excluded = exclude_cross_label_duplicates(groups) if drop_cross_label_duplicates else []
-    duplicates = unique_rows(groups, keep_split=bool(supplied), split_aliases={"val": "train"})
-    splits = {split: [] for split in LEGACY_SPLITS}
+    duplicates = unique_rows(
+        groups, keep_split=bool(supplied) and train_fraction is None, split_aliases={"val": "train"},
+    )
+    split_names = LEGACY_SPLITS if train_fraction is None else SPLITS
+    splits = {split: [] for split in split_names}
     for class_id in class_ids:
         source_train, validation, testing = (
             sorted(groups.get(split, {}).get(class_id, []), key=natural_path_key)
             for split in LEGACY_SPLITS
         )
+        if train_fraction is not None:
+            rows = source_train + validation + testing
+            if len(rows) < 3:
+                raise ValueError(f"Class {class_id} needs at least 3 unique source images.")
+            train_count = max(2, min(len(rows) - 1, round(len(rows) * train_fraction)))
+            splits["train"].extend(rows[:train_count])
+            splits["test"].extend(rows[train_count:])
+            continue
         training = source_train[:train_images_per_class]
         if "val" not in supplied:
             if not supplied and len(source_train) < 3:
@@ -178,6 +191,9 @@ def prepare_splits(
         },
         "splits": splits,
     }
+    if train_fraction is not None:
+        manifest["train_fraction"] = train_fraction
+        manifest["train_images_per_class"] = max(Counter(row["class_id"] for row in splits["train"]).values())
     if drop_cross_label_duplicates:
         manifest["cross_label_duplicates_excluded"] = excluded
     return merge_validation_into_train(manifest)
