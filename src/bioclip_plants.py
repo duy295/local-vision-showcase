@@ -11,6 +11,7 @@ PROJECT_ROOT = Path(__file__).resolve().parents[1]
 IMAGE_SUFFIXES = {".bmp", ".jpeg", ".jpg", ".png", ".tif", ".tiff", ".webp"}
 CLASS_ID_PATTERN = re.compile(r"[0-9]{5}")
 CLASS_FOLDER_PATTERN = re.compile(r"([0-9]{4,5})(?:[\s:._-].*)?")
+UPPER_TAXONOMIC_RANKS = ("kingdom", "phylum", "class", "order", "family")
 
 
 def class_id_from_folder(folder_name):
@@ -31,6 +32,7 @@ def read_split_classes(directory):
             "prompts": [entry.get("clip_prompt")],
         }
         if "taxonomy" in entry:
+            class_record["taxonomy"] = entry["taxonomy"]
             class_record["bioclip_name"] = entry.get("clip_prompt")
         classes[path.stem] = class_record
     return classes
@@ -70,6 +72,20 @@ def text_prompts(entry, templates):
     if "bioclip_name" in entry:
         return [template(entry["bioclip_name"]) for template in templates]
     return entry["prompts"]
+
+
+def exemplar_taxonomy_prompt(entry):
+    taxonomy = entry["taxonomy"]
+    ranks = [taxonomy[rank] for rank in UPPER_TAXONOMIC_RANKS]
+    name = taxonomy["family"]
+    if genus := taxonomy.get("genus"):
+        name = genus
+        ranks.append(name)
+    if species := taxonomy.get("species"):
+        separator = " × " if "×" in entry["scientific_name"] else " "
+        name = f"{genus}{separator}{species}"
+        ranks.append(name)
+    return " ".join(ranks) + f" ({name.lower()})"
 
 
 def find_images(path):
@@ -136,10 +152,24 @@ def encode_class_text(classes, model, tokenizer, device, batch_size):
     return class_ids, text_features
 
 
-def classify(classes, images, image_root, model_dir, device_name, batch_size, top_k):
+def encode_image_batch(images, model, preprocess, device):
     import torch
     from PIL import Image, ImageOps
     from torch.nn.functional import normalize
+
+    pixels = []
+    for image in images:
+        try:
+            with Image.open(image) as photo:
+                pixels.append(preprocess(ImageOps.exif_transpose(photo).convert("RGB")))
+        except OSError as error:
+            raise ValueError(f"Could not decode image {image}: {error}") from error
+    with torch.inference_mode():
+        return normalize(model.encode_image(torch.stack(pixels).to(device)))
+
+
+def classify(classes, images, image_root, model_dir, device_name, batch_size, top_k):
+    import torch
 
     model, preprocess, tokenizer, device = load_bioclip(model_dir, device_name)
     class_ids, text_features = encode_class_text(classes, model, tokenizer, device, batch_size)
@@ -148,14 +178,7 @@ def classify(classes, images, image_root, model_dir, device_name, batch_size, to
     with torch.inference_mode():
         for start in range(0, len(images), batch_size):
             batch = images[start:start + batch_size]
-            pixels = []
-            for image in batch:
-                try:
-                    with Image.open(image) as photo:
-                        pixels.append(preprocess(ImageOps.exif_transpose(photo).convert("RGB")))
-                except OSError as error:
-                    raise ValueError(f"Could not decode image {image}: {error}") from error
-            image_features = normalize(model.encode_image(torch.stack(pixels).to(device)))
+            image_features = encode_image_batch(batch, model, preprocess, device)
             scores, indices = (image_features @ text_features.T).topk(top_k, dim=1)
             for image, image_scores, image_indices in zip(batch, scores.tolist(), indices.tolist()):
                 ranked = []

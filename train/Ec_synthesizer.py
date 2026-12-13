@@ -33,24 +33,11 @@ import torch.nn.functional as F
 from tqdm import tqdm
 sys.path.append(os.path.dirname(os.path.dirname(__file__)))
 from backbone.feature_extract import HybridResNetBackbone
-from backbone.relation_net import BilinearRelationNet
-class ScoreCombinerNet(torch.nn.Module):
+from Model.FuzzyModel import FuzzyModel, ScoreCombinerNet as _ScoreCombinerNet
+class ScoreCombinerNet(_ScoreCombinerNet):
+    """Compatibility name for the original synthesizer combiner profile."""
     def __init__(self, hidden_dim=64):
-        super().__init__()
-        self.net = torch.nn.Sequential(
-            torch.nn.Linear(3, hidden_dim),
-            torch.nn.ReLU(),
-            torch.nn.Dropout(0.2),
-            torch.nn.Linear(hidden_dim, hidden_dim // 2),
-            torch.nn.ReLU(),
-            torch.nn.Linear(hidden_dim // 2, 1),
-        )
-        self.temperature = 0.5
-
-    def forward(self, scores1, scores2, scores3):
-        combined_input = torch.stack([scores1, scores2, scores3], dim=1)
-        output = self.net(combined_input)
-        return torch.sigmoid(output.squeeze(-1) / self.temperature) * 0.98
+        super().__init__(hidden_dim=hidden_dim, dropout=0.2, temperature=0.5)
 
 
 # ──────────────────────────────────────────────────────────
@@ -223,20 +210,15 @@ class ECScorer:
         self.relation  = None
         self.combiner  = None
         self._loaded   = False
+        self.fuzzy     = None
 
     def load(self):
         if self._loaded:
             return
-        self.backbone = HybridResNetBackbone().to(self.device)
-        self.relation = BilinearRelationNet().to(self.device)
-        self.combiner = ScoreCombinerNet().to(self.device)
-        for name, attr in [("backbone_full.pth", "backbone"),
-                            ("relation_full.pth", "relation"),
-                            ("score_combiner_full.pth", "combiner")]:
-            getattr(self, attr).load_state_dict(torch.load(
-                os.path.join(self.weights_dir, name),
-                map_location=self.device, weights_only=False))
-            getattr(self, attr).eval()
+        self.fuzzy = FuzzyModel.load(self.weights_dir, device=self.device, profile="predict")
+        self.backbone = self.fuzzy.backbone
+        self.relation = self.fuzzy.relation
+        self.combiner = self.fuzzy.combiner
         self._loaded = True
         print(f"Loaded EC models from: {self.weights_dir}")
 
@@ -290,10 +272,8 @@ class ECScorer:
         q_f = q_feat.repeat(k, 1)
         q_g = q_global.repeat(k, 1)
         q_p = q_patch.repeat(k, 1)
-        s1  = self.relation(q_f, s_feat)
-        s2  = self.relation(q_g, s_global)
-        s3  = self.relation(q_p, s_patch)
-        out = self.combiner(s1, s2, s3)
+        out = self.fuzzy.score_features(
+            (q_f, q_g, q_p), (s_feat, s_global, s_patch))
         return float(out.mean()), float(out.sum()), out
 
 
@@ -338,7 +318,7 @@ class BaseClassEC:
     class_key:   str
     image_paths: List[str]
     image_feats: torch.Tensor
-    text_feat:   torch.Tensor
+    text_feat:   Optional[torch.Tensor]
     ec_feat:     Optional[torch.Tensor] = None
     ec_global:   Optional[torch.Tensor] = None
     ec_patch:    Optional[torch.Tensor] = None
@@ -347,7 +327,7 @@ class BaseClassEC:
 def load_base_ec(
     base_ec_dir: str,
     base_classes: List[str],
-    clip_extractor: CLIPExtractor,
+    clip_extractor: Optional[CLIPExtractor],
     ec_scorer: Optional[ECScorer] = None,
 ) -> Dict[str, BaseClassEC]:
     """
@@ -423,12 +403,15 @@ def load_base_ec(
 
         cls_key = normalize_name(class_name_for_text)
 
-        img_feats = clip_extractor.get_batch_image_feats(img_paths)
-        text_feat = clip_extractor.get_text_feat(class_name_for_text)
-
         ec_feat = ec_global = ec_patch = None
         if ec_scorer is not None:
             ec_feat, ec_global, ec_patch = ec_scorer.extract_batch(img_paths)
+
+        if clip_extractor is None:
+            img_feats, text_feat = ec_feat, None
+        else:
+            img_feats = clip_extractor.get_batch_image_feats(img_paths)
+            text_feat = clip_extractor.get_text_feat(class_name_for_text)
 
         ec_dict[cls_key] = BaseClassEC(
             class_name=class_name_for_text,
@@ -442,11 +425,11 @@ def load_base_ec(
     print(f"Loaded {len(ec_dict)} base classes EC")
     return ec_dict
 
-def find_related_full_clip(
+def find_related_classes(
     novel_class_name: str,
     few_shot_feats: torch.Tensor,
     ec_dict: Dict[str, BaseClassEC],
-    clip_extractor: CLIPExtractor,
+    clip_extractor: Optional[CLIPExtractor],
     top_n: int = 10,
     top_k_per_img: int = 20,
     consensus_threshold: int = 3,
@@ -459,23 +442,22 @@ def find_related_full_clip(
     N       = few_shot_feats.shape[0]
     cls_keys = list(ec_dict.keys())
 
-    # Ensure everything on same device
-    text_feats = torch.cat([ec_dict[k].text_feat for k in cls_keys], dim=0).to(device)
     mean_feats = torch.stack([ec_dict[k].image_feats.mean(0) for k in cls_keys], dim=0).to(device)
     mean_feats = F.normalize(mean_feats, p=2, dim=1)
 
-    novel_feat = clip_extractor.get_text_feat(novel_class_name).to(device)
-    text_sim   = cosine_sim(novel_feat, text_feats).squeeze(0)     # (C,)
-    img_sim    = cosine_sim(few_shot_feats, mean_feats)            # (N, C)
-
-    fuzzy   = 0.4 * text_sim.unsqueeze(0) + 0.6 * img_sim          # (N, C)
-    _, topk = torch.topk(fuzzy, k=min(top_k_per_img, len(cls_keys)), dim=1)
+    scores = cosine_sim(few_shot_feats, mean_feats)
+    if clip_extractor is not None:
+        text_feats = torch.cat([ec_dict[k].text_feat for k in cls_keys], dim=0).to(device)
+        novel_feat = clip_extractor.get_text_feat(novel_class_name).to(device)
+        text_sim = cosine_sim(novel_feat, text_feats)
+        scores = 0.4 * text_sim + 0.6 * scores
+    _, topk = torch.topk(scores, k=min(top_k_per_img, len(cls_keys)), dim=1)
 
     votes = torch.zeros(len(cls_keys), device=device)
     for i in range(N):
         votes.scatter_add_(0, topk[i], torch.ones_like(topk[i], dtype=votes.dtype, device=device))
 
-    total = fuzzy.sum(dim=0)  # (C,)
+    total = scores.sum(dim=0)  # (C,)
 
     mask = votes >= consensus_threshold
     if mask.sum() == 0:
@@ -489,7 +471,7 @@ def find_related_full_clip(
     top_i = fi[order][:top_n].detach().cpu().tolist()   # <-- avoid cuda->list issue
     result = [(cls_keys[i], float(total[i].item())) for i in top_i]
 
-    print(f"Step 1+2 (FULL): {len(result)} related (T={consensus_threshold})")
+    print(f"Step 1+2: {len(result)} related (T={consensus_threshold})")
     for k, s in result[:5]:
         print(f"  {ec_dict[k].class_name:<30} score={s:.4f}")
     return result
@@ -887,6 +869,7 @@ class ECSynthesizer:
         ec_feat_cache_dir:      Optional[str]   = None,
         clip_topk_map:          Optional[Dict[str, dict]] = None,
         clip_topk_field:        str = "final_topk",
+        no_clip:                bool = False,
     ):
         self.top_n_classes           = top_n_classes
         self.top_k_per_img           = top_k_per_img
@@ -900,7 +883,10 @@ class ECSynthesizer:
         self.clip_topk_map           = clip_topk_map
         self.clip_topk_field         = clip_topk_field
 
-        self.clip = CLIPExtractor(clip_model, clip_pretrained, device, cache_dir)
+        if no_clip and (clip_topk_map is not None or not ec_weights_dir
+                        or not os.path.isdir(ec_weights_dir)):
+            raise ValueError("No-CLIP construction requires EC weights and no CLIP top-k input")
+        self.clip = None if no_clip else CLIPExtractor(clip_model, clip_pretrained, device, cache_dir)
 
         self.ec_scorer: Optional[ECScorer] = None
         if ec_weights_dir and os.path.isdir(ec_weights_dir):
@@ -948,9 +934,9 @@ class ECSynthesizer:
                 self.top_n_classes, self.top_k_per_img, self.consensus_threshold)
 
         if not related:
-            print("  → fallback FULL CLIP")
-            fsf = self.clip.get_batch_image_feats(few_shot_paths).to(self.device)
-            related = find_related_full_clip(
+            fsf = (few_shot_ec_feats[0] if self.clip is None
+                   else self.clip.get_batch_image_feats(few_shot_paths).to(self.device))
+            related = find_related_classes(
                 novel_class_name, fsf, self.ec_dict, self.clip,
                 self.top_n_classes, self.top_k_per_img, self.consensus_threshold)
 
@@ -1064,6 +1050,8 @@ class ECSynthesizer:
             "ec_size_actual":      len(ec_list),
             "num_fewshot":         N,
             "num_synthesized":     len(selected_paths),
+            "donor_cap":           self.max_exemplars,
+            "construction_clip":   self.clip is not None,
             "fewshot_emphasis_weight": emphasis,
             "hybrid_lambda":       self.hybrid_lambda,
             "related_base_classes": [
@@ -1196,6 +1184,10 @@ def sample_fewshot_images(
 
 
 def main(args):
+    if args.no_clip and args.clip_topk_json:
+        raise ValueError("--no_clip cannot be combined with --clip_topk_json")
+    if args.n_shots <= 0 or args.max_exemplars < 0:
+        raise ValueError("Require positive --n_shots and nonnegative --max_exemplars")
     device = "cuda" if torch.cuda.is_available() and not args.cpu else "cpu"
     print(f"Device: {device} | Session: {args.session}")
 
@@ -1228,6 +1220,7 @@ def main(args):
         ec_feat_cache_dir=args.ec_feat_cache_dir,
         clip_topk_map=clip_topk_map,
         clip_topk_field=args.clip_topk_field,
+        no_clip=args.no_clip,
     )
 
     session_classes = auto_detect_incremental_classes(
@@ -1245,9 +1238,8 @@ def main(args):
         few_shot_paths = sample_fewshot_images(
             cls_dir, args.n_shots, seed=args.seed, sampling=sampling_mode
         )
-        if not few_shot_paths:
-            print(f"  Bỏ qua {cls_folder}: không có ảnh")
-            continue
+        if len(few_shot_paths) != args.n_shots:
+            raise ValueError(f"{cls_folder} needs {args.n_shots} support images")
         print(f"\n[{cls_folder}]  few-shot: {len(few_shot_paths)} ảnh")
         for fp in few_shot_paths:
             print(f"    {os.path.basename(fp)}")
@@ -1256,7 +1248,7 @@ def main(args):
             class_folder_name=cls_folder,
             class_idx=cls_idx,
             few_shot_paths=few_shot_paths,
-            ec_size_requested=args.max_exemplars,
+            ec_size_requested=len(few_shot_paths) + args.max_exemplars,
             output_dir=args.output_dir,
         )
         res["session"] = args.session
@@ -1273,6 +1265,8 @@ def main(args):
     save_json({
         "session":       args.session,
         "hybrid_lambda": args.hybrid_lambda,
+        "construction_clip": not args.no_clip,
+        "donor_cap": args.max_exemplars,
         "n_classes":     len(all_results),
         "classes":       list(all_results.keys()),
         "results": {k: {
@@ -1300,6 +1294,8 @@ if __name__ == "__main__":
     p.add_argument("--ec_weights_dir",    type=str, default=None)
     p.add_argument("--ec_feat_cache_dir", type=str, default=None)
     p.add_argument("--clip_topk_json",    type=str, default=None)
+    p.add_argument("--no_clip", action="store_true",
+                   help="Use backbone features instead of CLIP during novel EC construction.")
     p.add_argument("--clip_topk_field",   type=str, default="final_topk",
                    choices=["final_topk", "global_topk"])
     p.add_argument("--clip_model",        type=str, default="ViT-B-32")
@@ -1319,7 +1315,8 @@ if __name__ == "__main__":
     p.add_argument("--top_k_per_img",     type=int,   default=20)
     p.add_argument("--consensus_t",       type=int,   default=3)
     p.add_argument("--dedup_thresh",      type=float, default=0.90)
-    p.add_argument("--max_exemplars",     type=int,   default=30)
+    p.add_argument("--max_exemplars", type=int, default=30,
+                   help="Maximum number of transferred exemplars, excluding support.")
     p.add_argument("--top_per_seg",       type=int,   default=5)
     p.add_argument("--emphasis",          type=float, default=3.0)
     p.add_argument("--hybrid_lambda",     type=float, default=0.6,

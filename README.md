@@ -1,5 +1,9 @@
 # README
 
+## Checklist ablation FCET FSCIL
+
+Ablation CUB-200 5-shot chạy trực tiếp bằng các script gốc trong `train/`. Đọc [README cho từng phần](fcet_fscil_revised/docs/ablation/README.md).
+
 ## Overview
 
 This project follows a three-stage pipeline:
@@ -165,3 +169,10 @@ python kan_fusion.py [arguments]
 * Make sure the similarity model is trained before generating `Ec`.
 * Ensure all intermediate JSON or top-k files are generated before moving to the next stage.
 * The testing stage must be executed session by session.
+
+## Model and Modul entry points
+
+The integrated image-to-KAN workflow and comparison modules are documented in
+[docs/MODEL_MODUL_USAGE.md](docs/MODEL_MODUL_USAGE.md). It provides a shared
+FuzzyModel API and a `Model/Kan-model.py` train/test entry point that creates
+CLIP/fuzzy top-k signals internally. The original scripts remain available.

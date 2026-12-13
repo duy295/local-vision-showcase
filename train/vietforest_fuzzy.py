@@ -242,6 +242,7 @@ def train(args):
         )
         train_loader = DataLoader(train_images, batch_sampler=sampler, **loader_options)
         loss = fit_epoch(model, train_loader, loss_fn, optimizer, scaler, ranks, args.freeze_backbone)
+        print(f"Epoch {epoch + 1}/{args.epochs} | train loss {loss:.6f}", flush=True)
         val = evaluate(model, support_loader, val_loader, len(class_ids))
         if epoch >= args.warmup_epochs and val["macro_top1"] > best_val:
             best_val = val["macro_top1"]
@@ -249,7 +250,7 @@ def train(args):
             save_best(model, best_path)
         report["history"].append({"epoch": epoch + 1, "train_loss": loss, "val": val})
         write_json(args.run_dir / "metrics.json", report)
-        print(f"Epoch {epoch + 1}/{args.epochs} | loss {loss:.4f} | val macro top-1 {val['macro_top1']:.4f}", flush=True)
+        print(f"Epoch {epoch + 1}/{args.epochs} | val macro top-1 {val['macro_top1']:.4f}", flush=True)
 
     model.load_state_dict(torch.load(best_path, map_location=device, weights_only=True))
     for filename, component in (
@@ -274,6 +275,10 @@ def main():
         if command == "prepare":
             cmd.add_argument("--class-ids", type=Path, help="Optional base ID list instead of the first 100 VietForest IDs.")
             cmd.add_argument(
+                "--drop-cross-label-duplicates", action="store_true",
+                help="Exclude every copy of identical images assigned to different classes.",
+            )
+            cmd.add_argument(
                 "--train-images-per-class", type=positive_int, default=TRAIN_IMAGES_PER_CLASS,
                 help="Cap training at the first N naturally ordered images per class (default: 50).",
             )
@@ -296,10 +301,13 @@ def main():
         if args.command == "prepare":
             manifest = prepare_splits(
                 args.dataset_root, args.classes, args.class_ids, args.seed, args.train_images_per_class,
+                drop_cross_label_duplicates=args.drop_cross_label_duplicates,
             )
             args.manifest.parent.mkdir(parents=True, exist_ok=True)
             write_json(args.manifest, manifest)
             counts = {name: len(rows) for name, rows in manifest["splits"].items()}
+            if args.drop_cross_label_duplicates:
+                counts["cross_label_images_excluded"] = len(manifest["cross_label_duplicates_excluded"])
             print(json.dumps({"class_count": len(manifest["class_ids"]), **counts}, indent=2))
         else:
             train(args)

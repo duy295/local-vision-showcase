@@ -78,7 +78,26 @@ def unique_rows(groups, keep_split):
     return duplicates
 
 
-def prepare_splits(root, classes_path, class_ids_path, seed, train_images_per_class=TRAIN_IMAGES_PER_CLASS):
+def exclude_cross_label_duplicates(groups):
+    by_digest = defaultdict(list)
+    for by_id in groups.values():
+        for rows in by_id.values():
+            for row in rows:
+                by_digest[row["sha256"]].append(row)
+    conflicts = {
+        digest: rows for digest, rows in by_digest.items()
+        if len({row["class_id"] for row in rows}) > 1
+    }
+    for by_id in groups.values():
+        for class_id, rows in by_id.items():
+            by_id[class_id] = [row for row in rows if row["sha256"] not in conflicts]
+    return [row for rows in conflicts.values() for row in rows]
+
+
+def prepare_splits(
+    root, classes_path, class_ids_path, seed, train_images_per_class=TRAIN_IMAGES_PER_CLASS,
+    *, drop_cross_label_duplicates=False,
+):
     if train_images_per_class < 2:
         raise ValueError("Train image limit must be at least 2 per class.")
     root = root.resolve(strict=True)
@@ -102,6 +121,7 @@ def prepare_splits(root, classes_path, class_ids_path, seed, train_images_per_cl
         name: scan_split(directory, root, classes, selected)
         for name, directory in source_dirs.items()
     }
+    excluded = exclude_cross_label_duplicates(groups) if drop_cross_label_duplicates else []
     duplicates = unique_rows(groups, keep_split=bool(supplied))
     splits = {split: [] for split in SPLITS}
     for class_id in class_ids:
@@ -126,11 +146,11 @@ def prepare_splits(root, classes_path, class_ids_path, seed, train_images_per_cl
             raise ValueError(f"Class {class_id} needs at least 2 train, 1 val and 1 test image.")
         for split, rows in zip(SPLITS, (training, validation, testing)):
             splits[split].extend(rows)
-    return {
+    manifest = {
         "seed": seed,
         "image_order": IMAGE_ORDER,
         "train_images_per_class": train_images_per_class,
-        "duplicates_removed": duplicates,
+        "duplicates_removed": duplicates + len(excluded),
         "class_ids": class_ids,
         "class_mapping": {
             class_id: {
@@ -141,6 +161,9 @@ def prepare_splits(root, classes_path, class_ids_path, seed, train_images_per_cl
         },
         "splits": splits,
     }
+    if drop_cross_label_duplicates:
+        manifest["cross_label_duplicates_excluded"] = excluded
+    return manifest
 
 
 class PlantImages(Dataset):

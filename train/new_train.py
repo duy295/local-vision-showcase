@@ -111,7 +111,7 @@ def _extract_clip_topk_from_section(section: dict) -> List[dict]:
 
 def _extract_all_sources(item: dict) -> Tuple[List, List, List, List]:
     """Trả về (ec_final, ec_global, clip_final, clip_global) từ 1 item"""
-    final_sec  = item.get("final_topk",  {}) or {}
+    final_sec  = item.get("final_topk") or {"top_k": item.get("top_k", [])}
     global_sec = item.get("global_topk", {}) or {}
     return (
         _extract_ec_topk_from_section(final_sec),
@@ -142,7 +142,7 @@ def _best_label(rows: List[dict]) -> str:
 
 def _build_candidate_keys(
     ec_f_rows, ec_g_rows, clip_f_rows, clip_g_rows,
-    candidate_pool_k: int, force_include_key: str = "",
+    candidate_pool_k: int,
 ) -> List[str]:
     buckets = {}
 
@@ -156,15 +156,10 @@ def _build_candidate_keys(
 
     _acc(ec_f_rows); _acc(ec_g_rows); _acc(clip_f_rows); _acc(clip_g_rows)
 
-    if force_include_key and force_include_key not in buckets:
-        buckets[force_include_key] = {"best_rank": 10**6, "best_score": -1e9, "class_raw": force_include_key}
-
     sorted_keys = sorted(buckets, key=lambda k: (buckets[k]["best_rank"], -buckets[k]["best_score"], k))
 
     if candidate_pool_k > 0:
         sorted_keys = sorted_keys[:candidate_pool_k]
-        if force_include_key and force_include_key not in sorted_keys:
-            sorted_keys[-1] = force_include_key
 
     return sorted_keys
 
@@ -209,7 +204,6 @@ def _build_group_sample(item: dict, candidate_pool_k: int) -> Optional[GroupSamp
     candidate_keys = _build_candidate_keys(
         ec_f, ec_g, clip_f, clip_g,
         candidate_pool_k=candidate_pool_k,
-        force_include_key=true_key,
     )
     if not candidate_keys:
         return None
@@ -310,7 +304,7 @@ def _build_group_sample(item: dict, candidate_pool_k: int) -> Optional[GroupSamp
         )
 
     X     = np.asarray(feats, dtype=np.float32)
-    y_idx = candidate_keys.index(true_key)
+    y_idx = candidate_keys.index(true_key) if true_key in candidate_keys else -1
 
     true_ecf_rank, _ = _find_rank_score(ec_f,   true_key)
     true_ecg_rank, _ = _find_rank_score(ec_g,   true_key)
@@ -525,8 +519,10 @@ def build_model(model_type, in_dim, hidden_dim=64, grid_size=16, dropout=0.1,
     elif model_type == "mlp":
         return MLPRanker(in_dim, hidden_dim, dropout,
                          use_feature_encoder, modality_embed_dim, attention_heads)
+    elif model_type == "linear":
+        return nn.Sequential(nn.Linear(in_dim, 1), nn.Flatten(start_dim=0))
     else:
-        raise ValueError(f"Unknown model_type: {model_type!r} (expected 'kan' or 'mlp')")
+        raise ValueError(f"Unknown model_type: {model_type!r}")
 
 
 # ─────────────────────────────────────────────
@@ -601,8 +597,10 @@ def train_kan_ranker(groups, epochs, val_ratio, lr, weight_decay,
                      loss_alpha=0.15, loss_beta=0.15, loss_gamma=0.25,
                      loss_rank_power=1.0, use_feature_encoder=True, lambda_aux=0.1,
                      model_type="kan"):
+    groups = [g for g in groups if g.y_idx >= 0]
+    use_feature_encoder = use_feature_encoder and model_type != "linear"
     if len(groups) < 5:
-        raise ValueError("Need >= 5 samples.")
+        raise ValueError("Need at least five samples with the correct class among the candidates.")
 
     train_idx, val_idx = _split_train_val(len(groups), val_ratio, seed)
     X_mean, X_std = _compute_norm_stats(groups, train_idx)
@@ -708,9 +706,8 @@ def run_evaluation(model, data_list, X_mean, X_std, candidate_pool_k=20,
     for item in tqdm(data_list, desc="Eval"):
         pred, probs, cands = predict_with_kan(model, item, X_mean, X_std,
                                                candidate_pool_k, top_k_out, device)
-        if not cands: continue
         true_raw  = item.get("true_class_raw") or item.get("true_class") or ""
-        is_correct = normalize_name(pred) == normalize_name(true_raw)
+        is_correct = bool(cands) and normalize_name(pred) == normalize_name(true_raw)
         if is_correct: correct += 1
         total += 1
 
@@ -770,8 +767,8 @@ def main(args):
     groups = [g for item in ec_results
               if (g := _build_group_sample(item, args.candidate_pool_k)) is not None]
     print(f"Groups built: {len(groups)}")
-    if len(groups) < 5:
-        raise RuntimeError("Too few valid groups.")
+    if not groups:
+        raise RuntimeError("No valid candidate groups.")
 
     # Debug check
     g0 = groups[0]
@@ -800,7 +797,7 @@ def main(args):
                "candidate_pool_k": int(args.candidate_pool_k),
                "loss_alpha": float(args.loss_alpha), "loss_beta": float(args.loss_beta),
                "loss_gamma": float(args.loss_gamma), "loss_rank_power": float(args.loss_rank_power),
-               "use_feature_encoder": bool(args.use_feature_encoder),
+               "use_feature_encoder": args.use_feature_encoder and args.model_type != "linear",
                "lambda_aux": float(args.lambda_aux),
                "model_type": args.model_type}
         _save_checkpoint(args.model_path, model, X_mean, X_std, cfg)
@@ -808,11 +805,14 @@ def main(args):
 
     eval_out = run_evaluation(model, ec_results, X_mean, X_std,
                                args.candidate_pool_k, args.top_k_out, device, args.flip_log_limit)
+    covered = sum(g.y_idx >= 0 for g in groups)
+    eval_out["candidate_recall"] = 100 * covered / len(ec_results)
+    eval_out["accuracy_given_candidate"] = 100 * eval_out["correct"] / covered if covered else None
 
     os.makedirs(os.path.dirname(args.output_json) or ".", exist_ok=True)
     with open(args.output_json, "w", encoding="utf-8") as f:
         json.dump({"ec_json": os.path.abspath(args.ec_json), "num_groups": len(groups),
-                   "model_type": args.model_type,
+                   "model_type": cfg.get("model_type", args.model_type),
                    "train_info": train_info, "evaluation": eval_out}, f, ensure_ascii=False, indent=2)
     print(f"Saved eval: {args.output_json}")
 
@@ -823,8 +823,7 @@ if __name__ == "__main__":
                    help="EC JSON file (contains EC + CLIP scores for final & global)")
     p.add_argument("--model_path",  type=str, default="weights/fusion_ranker.pth")
     p.add_argument("--output_json", type=str, default="output_json/fusion_eval.json")
-    p.add_argument("--model_type",  type=str, default="kan", choices=["kan", "mlp"],
-                   help="Which ranker head to train/eval: 'kan' (spline-based) or 'mlp' (plain MLP).")
+    p.add_argument("--model_type", type=str, default="kan", choices=["kan", "mlp", "linear"])
     p.add_argument("--candidate_pool_k", type=int,   default=12)
     p.add_argument("--top_k_out",        type=int,   default=5)
     p.add_argument("--epochs",           type=int,   default=150)

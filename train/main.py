@@ -19,31 +19,12 @@ sys.path.append(parent_dir)
 # --- IMPORT CUSTOM MODULES ---
 import backbone
 from backbone.feature_extract import HybridResNetBackbone
-from backbone.relation_net import BilinearRelationNet
+from Model.FuzzyModel import FuzzyModel, ScoreCombinerNet
 from backbone.loss import StructureAwareClipLoss
 from utils.samplers import ClassSpecificBatchSampler, HybridHardRelationSampler, load_hard_negatives_from_json
 from torchvision import transforms
 
 # --- SCORE COMBINER NEURAL NETWORK ---
-class ScoreCombinerNet(torch.nn.Module):
-    def __init__(self, hidden_dim=64):
-        super().__init__()
-        self.net = torch.nn.Sequential(
-            torch.nn.Linear(3, hidden_dim),
-            torch.nn.ReLU(),
-            torch.nn.Dropout(0.3),              # Tăng Dropout để chống học vẹt
-            torch.nn.Linear(hidden_dim, hidden_dim // 2),
-            torch.nn.ReLU(),
-            torch.nn.Linear(hidden_dim // 2, 1)
-        )
-    
-    def forward(self, scores1, scores2, scores3):
-        combined_input = torch.stack([scores1, scores2, scores3], dim=1)
-        output = self.net(combined_input).squeeze(-1)
-        
-        # THAY THẾ CLAMP BẰNG SIGMOID CÓ GIỚI HẠN (SCALING)
-        # 0.98 là "trần" thực tế, giúp model luôn còn dư địa để học
-        return torch.sigmoid(output) * 0.98
 # --- DATASET IMPORT HOẶC FALLBACK ---
 try:
     from utils.data_loader import CUB200_First10, CUB200_Full
@@ -171,13 +152,20 @@ def get_args():
     parser.add_argument('--lr', type=float, default=1e-4, help='Learning rate')
     
     # Chọn số lượng classes
-    parser.add_argument('--num_classes', type=int, default=200, help='Số lượng classes: 10 hoặc 200 (default: 200)')
+    parser.add_argument('--num_classes', type=int, default=200,
+                        help='Số lớp train, dùng 100 để train trên CUB base classes.')
     parser.add_argument('--test_10_classes', action='store_true', help='[DEPRECATED] Dùng --num_classes 10 thay vào đó')
     
     # Loss params
     parser.add_argument('--alpha', type=float, default=0.05)
     parser.add_argument('--alpha_soft', type=float, default=0.2)
     parser.add_argument('--beta', type=float, default=0.9)
+    parser.add_argument('--dataset', choices=['cifar100', 'cub200', 'imagenetr'], default='cifar100')
+    parser.add_argument('--seed', type=int)
+    parser.add_argument('--target_mode', choices=['soft', 'hard'], default='soft')
+    parser.add_argument('--no_margin', action='store_true')
+    parser.add_argument('--negative_margin', choices=['alpha', 'alpha_max'], default='alpha')
+    parser.add_argument('--freeze_backbone', action='store_true')
     
     parser.add_argument('--p1_epochs', type=int, default=5, help='Phase 1 epochs (default: 20)')
     parser.add_argument('--p2_epochs', type=int, default=20, help='Phase 2 epochs (default: 40)')
@@ -190,6 +178,10 @@ def get_args():
 
 def main():
     args = get_args()
+    if args.seed is not None:
+        random.seed(args.seed)
+        np.random.seed(args.seed)
+        torch.manual_seed(args.seed)
     
     # Handle deprecated --test_10_classes flag
     if args.test_10_classes:
@@ -207,8 +199,7 @@ def main():
         except Exception:
             pass
     
-    #dataset_name = 'CUB200' # Tên dataset chuẩn
-    dataset_name = 'cifar100'
+    dataset_name = args.dataset
     # 1. Data Setup
     transform = transforms.Compose([
     transforms.RandomResizedCrop(224, scale=(0.7, 1.0)),
@@ -229,6 +220,16 @@ def main():
         else:
             print(f"    Mode: Training tất cả {args.num_classes} classes")
             train_set = CUB200_Full(args.root, train=True, transform=transform)
+
+        if dataset_name == 'cub200':
+            if train_set.use_fake:
+                raise FileNotFoundError(train_set.image_folder)
+            if not 1 <= args.num_classes <= len(train_set.classes):
+                raise ValueError("--num_classes exceeds the available CUB class range")
+            train_set.samples = [(path, label) for path, label in train_set.samples
+                                 if label < args.num_classes]
+            train_set.img_paths, train_set.targets = map(list, zip(*train_set.samples))
+            train_set.data = {'label': train_set.targets}
         
         # --- LẤY DANH SÁCH CLASS NAMES (Bắt buộc cho Loss mới) ---
         if hasattr(train_set, 'classes'):
@@ -247,7 +248,8 @@ def main():
         
         # Cố gắng extract class names từ files trong output_json nếu tồn tại
         # (để match với tên file thực tế nếu khác với dataset.classes)
-        extracted_class_names = extract_class_names_from_files(args.output_json_path, dataset_name)
+        extracted_class_names = (extract_class_names_from_files(args.output_json_path, dataset_name)
+                                 if dataset_name != 'cub200' else None)
         if extracted_class_names:
             print(f" Found {len(extracted_class_names)} classes từ output_json folder")
             class_names = extracted_class_names  # Use extracted names
@@ -266,9 +268,11 @@ def main():
             train_labels = [y for _, y, _ in train_set]
             
         print(f"Đã load {len(train_set)} ảnh training.")
-        print(f"Số lượng Class: {len(class_names)}")
+        print(f"Số lượng class đang train: {len(set(train_labels))}")
         
     except Exception as e:
+        if dataset_name == 'cub200':
+            raise
         print(f"Lỗi load data: {e}")
         return
 
@@ -300,13 +304,14 @@ def main():
 
     # 3. Model & Loss Setup
     print("🛠️ Khởi tạo Model & Loss...")
-    backbone = HybridResNetBackbone().to(device)
-    relation = BilinearRelationNet().to(device)
-    score_combiner = ScoreCombinerNet(hidden_dim=64).to(device)  # ← ScoreCombinerNet
+    fuzzy = FuzzyModel(profile="train", pretrained=True).to(device)
+    backbone, relation, score_combiner = fuzzy.backbone, fuzzy.relation, fuzzy.combiner
     
     for name, param in backbone.backbone.named_parameters():
         if "layer4" in name: # Mở khóa layer cuối cùng của ResNet
             param.requires_grad = True
+    if args.freeze_backbone:
+        backbone.requires_grad_(False)
 
 # Cập nhật lại Optimizer (thêm linear_combiner vào)
     trainable_params = [
@@ -353,7 +358,13 @@ def main():
     
     # --- KHỞI TẠO LOSS và TẠO DUMMY CLIPS NẾU THIẾU ---
     # Auto-generate dummy CLIP embeddings nếu files bị thiếu
-    gen_dummy_clip_structure(args.output_json_path, dataset_name, class_names)
+    if dataset_name != 'cub200' and args.target_mode == 'soft':
+        gen_dummy_clip_structure(args.output_json_path, dataset_name, class_names)
+    if dataset_name == 'cub200' and args.target_mode == 'soft':
+        for label in sorted(set(train_labels)):
+            embedding = os.path.join(args.output_json_path, 'CUB200', f"{class_names[label]}_final.json")
+            if not os.path.isfile(embedding):
+                raise FileNotFoundError(embedding)
     loss_fn = StructureAwareClipLoss(
         output_json_path=args.output_json_path, # Đường dẫn thư mục gốc
         dataset_name=dataset_name,              # 'CUB200'
@@ -362,7 +373,10 @@ def main():
         alpha_soft=args.alpha_soft,
         beta=args.beta,
         max_rank_diff=args.max_rank_diff,      # Từ argument
-        device=device
+        device=device,
+        target_mode=args.target_mode,
+        use_margin=not args.no_margin,
+        negative_margin=args.negative_margin,
     )
     # loss = loss_fn(scores, feat1, feat2, rank1, rank2, lbl1, lbl2
     #optimizer = optim.Adam(list(backbone.parameters()) + list(relation.parameters()), lr=args.lr)
@@ -399,9 +413,13 @@ def main():
     patience = args.patience
     min_delta = args.min_delta
     sim_matrix = load_hard_negatives_from_json(json_path, train_set)
+    if dataset_name == 'cub200':
+        seen_labels = set(train_labels)
+        sim_matrix = {label: [other for other in related if other in seen_labels and other != label]
+                      for label, related in sim_matrix.items()}
     for epoch in range(args.epochs):
         epoch_start = time.time()
-        backbone.train()
+        backbone.train(not args.freeze_backbone)
         relation.train()
         score_combiner.train()  # ← Set score_combiner to training mode
         '''
@@ -500,10 +518,9 @@ def main():
                 print("img1 và img2 giống hệt nhau")
             feat1, global_feat1, combined_patch_feat1 = backbone(img1)
             feat2, global_feat2, combined_patch_feat2 = backbone(img2)
-            scores1=relation(feat1, feat2)
-            scores2 = relation(global_feat1, global_feat2)
-            score3 = relation(combined_patch_feat1, combined_patch_feat2)
-            scores = score_combiner(scores1, scores2, score3)  # ← Kết hợp 3 scores bằng neural network
+            scores = fuzzy.score_features(
+                (feat1, global_feat1, combined_patch_feat1),
+                (feat2, global_feat2, combined_patch_feat2))
             # Build rank tensors by looking up idx -> rank from sorted json (default 0)
             rank_vals1 = [_get_rank_for_index(i) for i in idx1]
             rank_vals2 = [_get_rank_for_index(i) for i in idx2]

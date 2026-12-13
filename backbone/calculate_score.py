@@ -1,4 +1,11 @@
 import torch
+from torch.nn.functional import cosine_similarity
+
+
+def cosine_triplet(first, second):
+    """Average cosine across final, global, and patch features on a [0, 1] scale."""
+    scores = [cosine_similarity(a, b, dim=1) for a, b in zip(first, second)]
+    return (torch.stack(scores).mean(dim=0) + 1) / 2
 
 def calculate_exemplar_priority(memory_bank, dataset_indices, labels):
     """

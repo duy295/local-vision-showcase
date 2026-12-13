@@ -12,7 +12,8 @@ class CUB200_First10(Dataset):
         
         # --- FIX 1: Xử lý đường dẫn thông minh ---
         # Nếu đường dẫn nhập vào đã kết thúc bằng 'images', thì không cộng thêm nữa
-        if root.replace('\\', '/').endswith('images'):
+        folder = os.path.basename(os.path.normpath(root))
+        if folder == 'train' or folder.endswith('images'):
             self.image_folder = root
         else:
             self.image_folder = os.path.join(root, 'images')
@@ -92,7 +93,8 @@ class CUB200_Full(Dataset):
         self.train = train
         
         # --- Xử lý đường dẫn thông minh ---
-        if root.replace('\\', '/').endswith('images'):
+        folder = os.path.basename(os.path.normpath(root))
+        if folder == 'train' or folder.endswith('images'):
             self.image_folder = root
         else:
             self.image_folder = os.path.join(root, 'images')

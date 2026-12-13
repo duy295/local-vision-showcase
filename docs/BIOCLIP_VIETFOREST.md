@@ -2,6 +2,8 @@
 
 Để dùng các embedding BioCLIP huấn luyện fuzzy, xem [hướng dẫn train trên Colab](VIETFOREST_FUZZY.md).
 
+Để chọn lớp donor bằng cosine BioCLIP và sinh exemplar bằng fuzzy, xem [luồng sinh exemplar](VIETFOREST_FUZZY.md#sinh-exemplar-sau-khi-train).
+
 [plants.json](../LLM-description/plants.json) dùng ID gốc `00001`–`00156` làm khóa. `bioclip_name` là chuỗi đầu vào theo thứ tự `Kingdom Phylum Class Order Family Genus species (English common name)`. Ví dụ với ID `00014`, chuỗi là `Plantae Tracheophyta Magnoliopsida Sapindales Anacardiaceae Mangifera indica (mango)`.
 
 Phần trong ngoặc xuất hiện khi có tên thường gọi tiếng Anh trong nguồn tham khảo. Với nhãn xác định đến cấp chi hoặc họ, chuỗi dừng ở cấp đó. Phân loài dùng tên loài trong chuỗi 7 bậc và giữ tên phân loài ở `scientific_name`. Các bậc cao dựa trên [GBIF Species API](https://techdocs.gbif.org/en/openapi/v1/species). Tên thường gọi được đối chiếu với GBIF, [bảng tên của BioCLIP Demo](https://huggingface.co/spaces/imageomics/bioclip-demo/blob/main/txt_emb_species.json) và [từ điển tên thực vật Việt–Anh](https://ftp.edrdg.org/pub/Nihongo/A_Translator%2Cs_Vietnamese_English_Dictionary_of_Plant_Names.pdf).

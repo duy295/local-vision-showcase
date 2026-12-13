@@ -41,6 +41,39 @@ Checkpoint được chọn theo macro top-1 validation sau giai đoạn warm-up.
 
 Thư mục run chứa `splits.json`, `ranks.json`, `support.json`, `metrics.json`, `best.pth`, `backbone_full.pth`, `relation_full.pth` và `score_combiner_full.pth`. Ba tệp cuối tương thích với `FuzzyModel.load`. Mỗi lần chạy chọn một `--run-dir` mới.
 
+## Sinh exemplar sau khi train
+
+Chạy [train.vietforest_exemplars](../train/vietforest_exemplars.py) từ terminal sau khi notebook đã lưu `splits.json` và ba checkpoint fuzzy. Dùng `--run-dir` trỏ tới thư mục lượt train đã hoàn tất. Các lệnh dưới đây minh họa đường dẫn khi dữ liệu Drive đã được mount. Trên Windows, dùng `.\env\Scripts\python.exe` và đường dẫn cục bộ của bộ ảnh, thư mục run và thư mục support.
+
+1. Sinh exemplar base từ các ảnh trong phần `train` của manifest. Fuzzy xếp hạng ảnh theo độ tương đồng trung bình với các ảnh khác cùng lớp.
+
+   ```bash
+   python -m train.vietforest_exemplars base \
+     --dataset-root "/content/drive/MyDrive/anh-co-Lan" \
+     --run-dir "/content/drive/MyDrive/VietForest_runs/fuzzy-run-01" \
+     --output-dir "output_json/vietforest/ec_base" \
+     --ec-size 20 --device cuda
+   ```
+
+2. Sinh exemplar novel từ các ảnh support. Đặt `--fewshot-root` tới thư mục chứa ảnh support theo ID, ví dụ `0101/` hoặc `00101/`. Lệnh dưới đây chọn 5 ảnh đầu theo tên file trong mỗi lớp yêu cầu. Ảnh test của các lớp novel cần đặt riêng khỏi thư mục support khi chuẩn bị dữ liệu.
+
+   ```bash
+   python -m train.vietforest_exemplars novel \
+     --dataset-root "/content/drive/MyDrive/anh-co-Lan" \
+     --run-dir "/content/drive/MyDrive/VietForest_runs/fuzzy-run-01" \
+     --base-ec-dir "output_json/vietforest/ec_base" \
+     --fewshot-root "/content/drive/MyDrive/VietForest_support" \
+     --novel-ids 00101 00102 \
+     --output-dir "output_json/vietforest/ec_novel_session_1" \
+     --shots 5 --donor-classes 10 --donor-exemplars 30 --device cuda
+   ```
+
+   Lệnh `novel` dùng bộ BioCLIP cục bộ ở `weights/bioclip/`. Xem [lệnh tải checkpoint](BIOCLIP_VIETFOREST.md#chạy-trên-google-colab) nếu cần tải trên máy chạy exemplar.
+
+BioCLIP đọc đúng bậc `family`, `genus` và `species` từ JSON theo ID lớp base. Chuỗi được đưa thẳng vào tokenizer theo kiểu mẫu, ví dụ `Plantae Tracheophyta Pinopsida Pinales Cupressaceae Fokienia Fokienia hodginsii (fokienia hodginsii)`. Cấp chi hoặc họ là điểm dừng khi JSON thiếu định danh loài. Cosine gốc giữa ảnh few-shot và các prompt lớp base được lấy trung bình để chọn donor. Các đoạn exemplar của donor sau đó được chấm bởi fuzzy, xếp hạng và lọc trùng bằng luồng EC của repo.
+
+Mỗi thư mục output chứa `<ID>_Ec.json`, `Ec_all_classes.json` và `ec_config.json`. JSON lớp novel lưu danh sách lớp donor, prompt đã dùng, cosine và `donor_class_id` cho từng ảnh lấy từ base.
+
 ## Xuất lại vector BioCLIP khi thay đổi prompt
 
 Repo chứa sẵn **156 vector 512 chiều** theo ID và file `metadata.json` về prompt và checkpoint. Notebook sẽ xuất lại nếu thiếu các vector. Có thể chạy thủ công với:

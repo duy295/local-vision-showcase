@@ -17,29 +17,18 @@ if PROJECT_ROOT not in sys.path:
     sys.path.insert(0, PROJECT_ROOT)
 
 from backbone.feature_extract import HybridResNetBackbone
-from backbone.relation_net import BilinearRelationNet
+from Model.FuzzyModel import FuzzyModel, ScoreCombinerNet as _ScoreCombinerNet
+from backbone.calculate_score import cosine_triplet
+from train.Ec_generate import load_state_dict_flexible
 
 
 SUPPORTED_IMAGE_EXTS = {".jpg", ".jpeg", ".png", ".bmp", ".webp"}
 
 
-class ScoreCombinerNet(torch.nn.Module):
+class ScoreCombinerNet(_ScoreCombinerNet):
+    """Compatibility name for the original prediction combiner profile."""
     def __init__(self, hidden_dim=64):
-        super().__init__()
-        self.net = torch.nn.Sequential(
-            torch.nn.Linear(3, hidden_dim),
-            torch.nn.ReLU(),
-            torch.nn.Dropout(0.2),
-            torch.nn.Linear(hidden_dim, hidden_dim // 2),
-            torch.nn.ReLU(),
-            torch.nn.Linear(hidden_dim // 2, 1),
-        )
-        self.temperature = 0.5
-
-    def forward(self, scores1, scores2, scores3):
-        combined_input = torch.stack([scores1, scores2, scores3], dim=1)
-        output = self.net(combined_input)
-        return torch.sigmoid(output.squeeze(-1) / self.temperature) * 0.98
+        super().__init__(hidden_dim=hidden_dim, dropout=0.2, temperature=0.5)
 
 
 device = torch.device("cuda" if torch.cuda.is_available() else "cpu")
@@ -141,6 +130,8 @@ def _select_segment_representatives(paths, num_segments=5):
     """
     if not paths:
         return []
+    if num_segments == 0:
+        return paths
 
     segment_count = max(1, int(num_segments))
     segment_count = min(segment_count, len(paths))
@@ -165,26 +156,15 @@ def _select_segment_representatives(paths, num_segments=5):
     return reps
 
 
-def load_models(weights_dir):
+def load_models(weights_dir, cosine_backbone=None):
+    if cosine_backbone is not None:
+        backbone = HybridResNetBackbone(pretrained=False).to(device)
+        load_state_dict_flexible(backbone, cosine_backbone, "Backbone", allow_partial=False)
+        return backbone.eval(), None, None
     print(f"Loading weights from: {weights_dir}")
-    backbone = HybridResNetBackbone().to(device)
-    relation = BilinearRelationNet().to(device)
-    combiner = ScoreCombinerNet().to(device)
-
-    backbone.load_state_dict(
-        torch.load(os.path.join(weights_dir, "backbone_full.pth"), map_location=device)
-    )
-    relation.load_state_dict(
-        torch.load(os.path.join(weights_dir, "relation_full.pth"), map_location=device)
-    )
-    combiner.load_state_dict(
-        torch.load(os.path.join(weights_dir, "score_combiner_full.pth"), map_location=device)
-    )
-
-    backbone.eval()
-    relation.eval()
-    combiner.eval()
-    return backbone, relation, combiner
+    fuzzy = FuzzyModel.load(weights_dir, device=device, profile="predict")
+    # Preserve the legacy tuple API; fuzzy owns all learned score computation.
+    return fuzzy.backbone, fuzzy, None
 
 
 def _apply_image_per_ec_limit(paths, image_per_ec=0):
@@ -215,7 +195,7 @@ def get_class_exemplars(support_dir, num_segments=5, image_per_ec=0):
     return class_exemplars
 
 
-def _extract_paths_from_ec_items(ec_items, image_per_ec=0):
+def _extract_paths_from_ec_items(ec_items, image_per_ec=0, strict=False):
     """
     Read valid image paths from Ec items.
     Supports dict item {'path': ..., 'rank': ...} or string path.
@@ -232,10 +212,13 @@ def _extract_paths_from_ec_items(ec_items, image_per_ec=0):
             p = str(item)
         if p and os.path.exists(p):
             paths.append(p)
+        elif strict:
+            raise FileNotFoundError(f"Selected EC image not found: {p}")
     return _apply_image_per_ec_limit(paths, image_per_ec=image_per_ec)
 
 
-def get_class_exemplars_from_ec_json(ec_json_dir, num_segments=5, image_per_ec=0):
+def get_class_exemplars_from_ec_json(ec_json_dir, num_segments=5, image_per_ec=0,
+                                    novel=False, strict=False):
     """
     Load exemplars from Ec JSON, then pick representative images by segments.
     Supports:
@@ -245,12 +228,12 @@ def get_class_exemplars_from_ec_json(ec_json_dir, num_segments=5, image_per_ec=0
     class_exemplars = {}
     merged_path = os.path.join(ec_json_dir, "Ec_all_classes.json")
 
-    if os.path.isfile(merged_path):
+    if not novel and os.path.isfile(merged_path):
         with open(merged_path, "r", encoding="utf-8") as f:
             merged = json.load(f)
 
         for class_name, ec_items in merged.items():
-            paths = _extract_paths_from_ec_items(ec_items, image_per_ec=image_per_ec)
+            paths = _extract_paths_from_ec_items(ec_items, image_per_ec, strict)
             class_exemplars[class_name] = _select_segment_representatives(paths, num_segments)
         return class_exemplars
 
@@ -262,25 +245,27 @@ def get_class_exemplars_from_ec_json(ec_json_dir, num_segments=5, image_per_ec=0
         class_name = payload.get("class_name") or os.path.basename(jf).replace(
             "_Ec.json", ""
         )
+        if novel:
+            class_name = payload.get("class_folder") or class_name
+            if class_name in class_exemplars:
+                raise ValueError(f"Duplicate novel EC class: {class_name}")
         ec_items = payload.get("Ec", [])
-        paths = _extract_paths_from_ec_items(ec_items, image_per_ec=image_per_ec)
+        paths = _extract_paths_from_ec_items(ec_items, image_per_ec, strict)
         class_exemplars[class_name] = _select_segment_representatives(paths, num_segments)
 
     return class_exemplars
 
 
-def _load_exemplars(args):
+def _load_exemplars(args, cosine=False):
     if args.ec_json_dir:
         if not os.path.isdir(args.ec_json_dir):
             print(f"Ec json dir not found: {args.ec_json_dir}")
             return {}
         exemplars = get_class_exemplars_from_ec_json(
-            args.ec_json_dir, num_segments=args.num_segments, image_per_ec=args.image_per_ec
+            args.ec_json_dir, num_segments=0 if cosine else args.num_segments,
+            image_per_ec=args.image_per_ec, strict=cosine
         )
-        print(
-            f"Using Ec json from: {args.ec_json_dir} "
-            f"(image_per_ec={args.image_per_ec}, segment reps/class: up to {args.num_segments * 3})"
-        )
+        print(f"Using EC JSON from: {args.ec_json_dir}")
     elif args.support_dir:
         if not os.path.isdir(args.support_dir):
             print(f"Support dir not found: {args.support_dir}")
@@ -296,6 +281,17 @@ def _load_exemplars(args):
         print("Please provide --ec_json_dir (preferred) or --support_dir")
         return {}
 
+    novel_dir = getattr(args, "novel_ec_dir", "")
+    if novel_dir:
+        novel = get_class_exemplars_from_ec_json(
+            novel_dir, args.num_segments, args.image_per_ec, novel=True, strict=cosine)
+        if not novel:
+            raise ValueError(f"No novel EC JSON found in {novel_dir}")
+        base_keys = {_canonical_class_key(name) for name in exemplars}
+        if base_keys.intersection(_canonical_class_key(name) for name in novel):
+            raise ValueError("Base and novel EC contain overlapping classes")
+        exemplars.update(novel)
+
     exemplars = _filter_classes(exemplars, args.ec_classes)
     if args.ec_classes:
         print(f"Filtering classes from args: {', '.join(args.ec_classes)}")
@@ -305,7 +301,7 @@ def _load_exemplars(args):
     return exemplars
 
 
-def _build_support_cache(exemplars, backbone):
+def _build_support_cache(exemplars, backbone, strict=False):
     support_cache = {}
     print(f"Preparing support features for {len(exemplars)} classes...")
 
@@ -315,12 +311,12 @@ def _build_support_cache(exemplars, backbone):
 
         support_imgs = []
         for p in img_paths:
-            if not os.path.exists(p):
-                continue
             try:
-                img = transform(Image.open(p).convert("RGB"))
-                support_imgs.append(img)
+                with Image.open(p) as img:
+                    support_imgs.append(transform(img.convert("RGB")))
             except Exception as exc:
+                if strict:
+                    raise RuntimeError(f"Cannot read selected EC image: {p}") from exc
                 print(f"[WARN] Skip support image {p}: {exc}")
 
         if not support_imgs:
@@ -341,34 +337,9 @@ def _build_support_cache(exemplars, backbone):
 
 
 def _score_query_features(q_feat, q_global, q_patch, support_cache, relation, combiner):
-    results = []
-    all_scores_sum = 0.0
-    all_scores_count = 0
-
-    for class_name, cache_item in support_cache.items():
-        s_feat = cache_item["s_feat"]
-        s_global = cache_item["s_global"]
-        s_patch = cache_item["s_patch"]
-        k = cache_item["k"]
-
-        curr_q_feat = q_feat.repeat(k, 1)
-        curr_q_global = q_global.repeat(k, 1)
-        curr_q_patch = q_patch.repeat(k, 1)
-
-        scores1 = relation(curr_q_feat, s_feat)
-        scores2 = relation(curr_q_global, s_global)
-        score3 = relation(curr_q_patch, s_patch)
-
-        final_scores = combiner(scores1, scores2, score3)
-        class_total_score = torch.sum(final_scores).item()
-        class_mean_score = torch.mean(final_scores).item()
-        results.append((class_name, class_mean_score, class_total_score, k))
-
-        all_scores_sum += class_total_score
-        all_scores_count += k
-
-    results.sort(key=lambda x: x[1], reverse=True)
-    return results, all_scores_sum, all_scores_count
+    return _score_query_features_subset(
+        q_feat, q_global, q_patch, support_cache, relation, combiner, list(support_cache)
+    )
 
 
 def _score_query_features_subset(
@@ -398,11 +369,15 @@ def _score_query_features_subset(
         curr_q_global = q_global.repeat(k, 1)
         curr_q_patch = q_patch.repeat(k, 1)
 
-        scores1 = relation(curr_q_feat, s_feat)
-        scores2 = relation(curr_q_global, s_global)
-        score3 = relation(curr_q_patch, s_patch)
-
-        final_scores = combiner(scores1, scores2, score3)
+        query = (curr_q_feat, curr_q_global, curr_q_patch)
+        support = (s_feat, s_global, s_patch)
+        if relation is None:
+            final_scores = cosine_triplet(query, support)
+        elif isinstance(relation, FuzzyModel):
+            final_scores = relation.score_features(query, support)
+        else:
+            # Retained for callers supplying already-created legacy components.
+            final_scores = combiner(*(relation(q, s) for q, s in zip(query, support)))
         class_total_score = torch.sum(final_scores).item()
         class_mean_score = torch.mean(final_scores).item()
         results.append((class_name, class_mean_score, class_total_score, k))
@@ -740,6 +715,8 @@ def _predict_on_test_dir(args, backbone, relation, combiner, support_cache):
         "weights_dir": os.path.abspath(args.weights),
         "ec_json_dir": args.ec_json_dir or None,
         "support_dir": args.support_dir or None,
+        "novel_ec_dir": getattr(args, "novel_ec_dir", "") or None,
+        "matching_scorer": "cosine" if relation is None else "fuzzy",
         "clip_topk_json": os.path.abspath(args.clip_topk_json) if args.clip_topk_json else None,
         "image_per_ec": args.image_per_ec,
         "ec_class_limit": args.ec_class_limit,
@@ -792,14 +769,25 @@ def predict(args):
         else:
             print("[INFO] --k_shot is deprecated and ignored because --image_per_ec is set.")
 
-    backbone, relation, combiner = load_models(args.weights)
+    cosine_backbone = None
+    if args.ec_json_dir:
+        config_path = os.path.join(args.ec_json_dir, "ec_config.json")
+        if os.path.isfile(config_path):
+            with open(config_path, encoding="utf-8") as stream:
+                config = json.load(stream)
+            if config.get("selection") == "cosine":
+                cosine_backbone = config["backbone"]
+                if args.image_per_ec:
+                    raise ValueError("Cosine matching uses the full selected base EC; omit --image_per_ec")
+                print(f"Cosine matching with the selected base EC and backbone {cosine_backbone}")
 
-    exemplars = _load_exemplars(args)
+    exemplars = _load_exemplars(args, cosine=cosine_backbone is not None)
     if not exemplars:
         print("No class exemplars loaded.")
         return
 
-    support_cache = _build_support_cache(exemplars, backbone)
+    backbone, relation, combiner = load_models(args.weights, cosine_backbone)
+    support_cache = _build_support_cache(exemplars, backbone, strict=cosine_backbone is not None)
     if not support_cache:
         print("No valid support features were prepared.")
         return
@@ -858,11 +846,13 @@ if __name__ == "__main__":
         help="Fallback directory containing class folders",
     )
     parser.add_argument("--weights", type=str, default="weights", help="Directory containing .pth")
+    parser.add_argument("--novel_ec_dir", default="",
+                        help="Directory containing cumulative per-class novel EC JSON files.")
     parser.add_argument(
         "--num_segments",
         type=int,
         default=5,
-        help="Number of ordered segments per class; each segment uses head/middle/tail reps",
+        help="Ordered segments per class, or 0 to use every stored exemplar.",
     )
     parser.add_argument(
         "--image_per_ec",
@@ -924,8 +914,8 @@ if __name__ == "__main__":
         parser.error("Please provide one of --test_image or --test_dir")
     if args.test_image and args.test_dir:
         parser.error("Please provide only one of --test_image or --test_dir")
-    if args.num_segments <= 0:
-        parser.error("--num_segments must be > 0")
+    if args.num_segments < 0:
+        parser.error("--num_segments must be >= 0")
     if args.image_per_ec < 0:
         parser.error("--image_per_ec must be >= 0")
     if args.ec_class_limit < 0:
