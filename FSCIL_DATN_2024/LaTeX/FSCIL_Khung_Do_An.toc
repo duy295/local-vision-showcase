@@ -1,0 +1,77 @@
+\contentsline {chapter}{DANH MỤC KÝ HIỆU VÀ TỪ VIẾT TẮT}{i}{chapter*.6}%
+\contentsline {chapter}{MỞ ĐẦU}{iii}{chapter*.8}%
+\contentsline {section}{1. Lý do chọn đề tài}{iii}{section*.10}%
+\contentsline {section}{2. Mục tiêu và câu hỏi nghiên cứu}{iii}{section*.12}%
+\contentsline {section}{3. Đối tượng và phạm vi nghiên cứu}{iv}{section*.14}%
+\contentsline {section}{4. Phương pháp nghiên cứu và bố cục đồ án}{iv}{section*.16}%
+\contentsline {chapter}{\numberline {1}TỔNG QUAN VÀ CƠ SỞ LÝ THUYẾT}{1}{chapter.1}%
+\contentsline {section}{\numberline {1.1}Cơ sở học có giám sát, học liên tục và học liên tục lớp}{1}{section.1.1}%
+\contentsline {subsection}{\numberline {1.1.1}Mô hình hóa rủi ro kỳ vọng, tách biệt biểu diễn và bộ phân loại softmax}{1}{subsection.1.1.1}%
+\contentsline {subsection}{\numberline {1.1.2}Phân loại ba kịch bản học liên tục và đặc thù của học liên tục lớp}{1}{subsection.1.1.2}%
+\contentsline {subsection}{\numberline {1.1.3}Cơ chế gây quên kiến thức cũ}{1}{subsection.1.1.3}%
+\contentsline {subsection}{\numberline {1.1.4}Các chiến lược chống quên kinh điển trong học liên tục lớp}{2}{subsection.1.1.4}%
+\contentsline {section}{\numberline {1.2}Học với ít mẫu và học biểu diễn thị giác sâu}{2}{section.1.2}%
+\contentsline {subsection}{\numberline {1.2.1}Thiết lập học với ít mẫu và ba hướng tiếp cận chính}{2}{subsection.1.2.1}%
+\contentsline {subsection}{\numberline {1.2.2}Hạn chế của dữ liệu ít mẫu và rủi ro khi tinh chỉnh mô hình}{3}{subsection.1.2.2}%
+\contentsline {subsection}{\numberline {1.2.3}Mạng tích chập sâu, kiến trúc phần dư ResNet và ý nghĩa backbone đóng băng}{4}{subsection.1.2.3}%
+\contentsline {subsection}{\numberline {1.2.4}Đặc trưng toàn cục, đặc trưng cục bộ và dịch chuyển miền thị giác}{4}{subsection.1.2.4}%
+\contentsline {section}{\numberline {1.3}Hình học không gian đặc trưng và giới hạn của nguyên mẫu đơn tâm}{4}{section.1.3}%
+\contentsline {subsection}{\numberline {1.3.1}Khoảng cách Euclid và độ tương đồng cosine}{4}{subsection.1.3.1}%
+\contentsline {subsection}{\numberline {1.3.2}Sự đa dạng hình ảnh trong cùng một lớp và hạn chế của một nguyên mẫu duy nhất}{5}{subsection.1.3.2}%
+\contentsline {section}{\numberline {1.4}Bài toán học liên tục lớp với ít mẫu (FSCIL) và tổng quan các công trình liên quan}{5}{section.1.4}%
+\contentsline {subsection}{\numberline {1.4.1}Phát biểu toán học theo chuỗi phiên và sự khác biệt với FSL độc lập}{5}{subsection.1.4.1}%
+\contentsline {subsection}{\numberline {1.4.2}Các thách thức đặc thù của bài toán FSCIL}{6}{subsection.1.4.2}%
+\contentsline {subsection}{\numberline {1.4.3}Tổng quan các hướng nghiên cứu FSCIL tiêu biểu}{7}{subsection.1.4.3}%
+\contentsline {subsection}{\numberline {1.4.4}Bộ dữ liệu chuẩn và hệ thống chỉ số đánh giá FSCIL}{7}{subsection.1.4.4}%
+\contentsline {section}{\numberline {1.5}Lý thuyết tập mờ, lý thuyết exemplar và học quan hệ cặp ảnh}{10}{section.1.5}%
+\contentsline {subsection}{\numberline {1.5.1}Tập mờ, hàm thuộc và ngưỡng lựa chọn}{10}{subsection.1.5.1}%
+\contentsline {subsection}{\numberline {1.5.2}Phân biệt giữa mức độ thuộc mờ và xác suất phân loại}{10}{subsection.1.5.2}%
+\contentsline {subsection}{\numberline {1.5.3}Lý thuyết exemplar và cân bằng giữa đại diện, bao phủ và không dư thừa}{11}{subsection.1.5.3}%
+\contentsline {subsection}{\numberline {1.5.4}Học tương đồng trên cặp ảnh và huấn luyện với đích mềm}{11}{subsection.1.5.4}%
+\contentsline {section}{\numberline {1.6}Mô hình thị giác--ngôn ngữ CLIP và mạng Kolmogorov--Arnold (KAN)}{11}{section.1.6}%
+\contentsline {subsection}{\numberline {1.6.1}Không gian biểu diễn chung ảnh--văn bản của CLIP và vai trò mô tả lớp}{11}{subsection.1.6.1}%
+\contentsline {subsection}{\numberline {1.6.2}Truy hồi lớp liên quan theo độ tương đồng cosine và nguyên tắc chuyển giao mẫu}{12}{subsection.1.6.2}%
+\contentsline {subsection}{\numberline {1.6.3}Mạng Kolmogorov--Arnold (KAN) với hàm B-spline trên cạnh}{12}{subsection.1.6.3}%
+\contentsline {subsection}{\numberline {1.6.4}Tinh chỉnh cục bộ trên nhóm ứng viên có kích thước cố định}{13}{subsection.1.6.4}%
+\contentsline {section}{\numberline {1.7}Tổng kết chương}{13}{section.1.7}%
+\contentsline {chapter}{\numberline {2}PHƯƠNG PHÁP ĐỀ XUẤT VÀ THIẾT KẾ HỆ THỐNG}{15}{chapter.2}%
+\contentsline {section}{\numberline {2.1}Phát biểu bài toán, giả thiết và nguyên tắc thiết kế}{15}{section.2.1}%
+\contentsline {section}{\numberline {2.2}Hệ thống các phương pháp đối chứng}{15}{section.2.2}%
+\contentsline {section}{\numberline {2.3}Kiến trúc chi tiết phương pháp đề xuất FCET-FSCIL}{16}{section.2.3}%
+\contentsline {subsection}{\numberline {2.3.1}Sơ đồ tổng thể và luồng xử lý ba giai đoạn}{16}{subsection.2.3.1}%
+\contentsline {subsection}{\numberline {2.3.2}Học hàm tương đồng mờ với hàm mất mát đích mềm FRL}{17}{subsection.2.3.2}%
+\contentsline {subsection}{\numberline {2.3.3}Lựa chọn bộ nhớ exemplar cho lớp cơ sở}{18}{subsection.2.3.3}%
+\contentsline {subsection}{\numberline {2.3.4}Chuyển giao exemplar hai cấp có lọc đa dạng cho lớp mới}{19}{subsection.2.3.4}%
+\contentsline {subsection}{\numberline {2.3.5}Suy luận trên các lớp đã học và tinh chỉnh điểm bằng KAN}{20}{subsection.2.3.5}%
+\contentsline {subsection}{\numberline {2.3.6}Thiết kế gọn nhẹ các thành phần học được và lưu đệm đặc trưng}{21}{subsection.2.3.6}%
+\contentsline {section}{\numberline {2.4}Đặc tả thuật toán tổng thể theo từng giai đoạn}{22}{section.2.4}%
+\contentsline {section}{\numberline {2.5}Độ phức tạp tính toán và tổ chức bộ nhớ}{24}{section.2.5}%
+\contentsline {subsection}{\numberline {2.5.1}Độ phức tạp tính toán của ba giai đoạn}{24}{subsection.2.5.1}%
+\contentsline {subsection}{\numberline {2.5.2}Tổ chức bộ nhớ exemplar và chi phí lưu trữ}{24}{subsection.2.5.2}%
+\contentsline {section}{\numberline {2.6}Tổng kết chương}{24}{section.2.6}%
+\contentsline {chapter}{\numberline {3}THỰC NGHIỆM VÀ ĐÁNH GIÁ}{25}{chapter.3}%
+\contentsline {section}{\numberline {3.1}Thiết lập thực nghiệm và giao thức tái lập}{25}{section.3.1}%
+\contentsline {subsection}{\numberline {3.1.1}Môi trường thực nghiệm và cấu hình cài đặt}{25}{subsection.3.1.1}%
+\contentsline {subsection}{\numberline {3.1.2}Kiểm soát rò rỉ dữ liệu và điều kiện đối chứng công bằng}{25}{subsection.3.1.2}%
+\contentsline {section}{\numberline {3.2}Phương pháp luận đánh giá và kiểm soát thực nghiệm}{25}{section.3.2}%
+\contentsline {subsection}{\numberline {3.2.1}Phân tách các nguyên nhân làm giảm độ chính xác}{25}{subsection.3.2.1}%
+\contentsline {subsection}{\numberline {3.2.2}Theo dõi lớp cũ--lớp mới và các nhóm lỗi nhầm lẫn}{26}{subsection.3.2.2}%
+\contentsline {section}{\numberline {3.3}Kết quả phân loại theo từng phiên và đối sánh chuẩn}{27}{section.3.3}%
+\contentsline {subsection}{\numberline {3.3.1}Kết quả trên tập dữ liệu CIFAR-100}{27}{subsection.3.3.1}%
+\contentsline {subsection}{\numberline {3.3.2}Kết quả trên tập dữ liệu phân loại tinh CUB-200}{27}{subsection.3.3.2}%
+\contentsline {subsection}{\numberline {3.3.3}Tổng hợp và so sánh trực quan hiệu năng trên ba bộ dữ liệu chuẩn}{28}{subsection.3.3.3}%
+\contentsline {section}{\numberline {3.4}Phân tích kết quả, so sánh kích thước mô hình và khả năng triển khai}{30}{section.3.4}%
+\contentsline {subsection}{\numberline {3.4.1}Nhận xét hành vi của từng thành phần theo loại dữ liệu}{30}{subsection.3.4.1}%
+\contentsline {subsection}{\numberline {3.4.2}Ảnh hưởng của CLIP và các dạng lỗi nhận dạng chính}{30}{subsection.3.4.2}%
+\contentsline {subsection}{\numberline {3.4.3}So sánh kích thước mô hình và số lượng tham số}{30}{subsection.3.4.3}%
+\contentsline {subsection}{\numberline {3.4.4}Khả năng triển khai thực tế}{32}{subsection.3.4.4}%
+\contentsline {section}{\numberline {3.5}Tổng kết chương}{32}{section.3.5}%
+\contentsline {chapter}{KẾT LUẬN VÀ HƯỚNG PHÁT TRIỂN}{33}{chapter*.34}%
+\contentsline {section}{1. Kết quả đạt được}{33}{section*.36}%
+\contentsline {section}{2. Hạn chế còn tồn tại}{33}{section*.38}%
+\contentsline {section}{3. Hướng phát triển tiếp theo}{34}{section*.40}%
+\contentsline {chapter}{TÀI LIỆU THAM KHẢO}{35}{section*.41}%
+\renewcommand {\NhanChuong }{PHỤ LỤC}
+\contentsline {chapter}{\numberline {A}MÃ NGUỒN THỰC NGHIỆM\newline VÀ MÔ TẢ NGỮ NGHĨA LỚP}{38}{appendix.A}%
+\contentsline {section}{\numberline {A.1}Tổ chức mã nguồn và hướng dẫn thực thi}{38}{section.A.1}%
+\contentsline {section}{\numberline {A.2}Ví dụ mô tả ngữ nghĩa lớp phục vụ truy hồi CLIP}{40}{section.A.2}%

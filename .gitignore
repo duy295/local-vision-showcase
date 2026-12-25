@@ -6,14 +6,17 @@ E:/DATASET-FSCIL/
 #Ec_result/
 #weights/
 /weights/bioclip/
-# Không đẩy Dataset nặng (Sửa tên theo folder của sư đệ)
+# Không đẩy Dataset & cache/output nặng (vượt giới hạn GitHub 100MB/file, 2GB/push)
 CUB_200_2011/
 images/
 *.jpg
 *.png
-#output_json
-# Không đẩy các file lưu model
-#*.pth
+artifacts/
+output_json/
+# Giữ lại các file .pth (<100MB) trong weights/, chỉ bỏ model pretrained >100MB (tự tải từ HuggingFace)
+*.safetensors
+*.bin
+*.pt
 *.h5
 
 #LLM-description

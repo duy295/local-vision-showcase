@@ -19,6 +19,7 @@ Output JSON khớp base class Ec:
 
 import argparse
 import json
+import math
 import os
 import sys
 import re
@@ -34,6 +35,10 @@ from tqdm import tqdm
 sys.path.append(os.path.dirname(os.path.dirname(__file__)))
 from backbone.feature_extract import HybridResNetBackbone
 from Model.FuzzyModel import FuzzyModel, ScoreCombinerNet as _ScoreCombinerNet
+from src.bioclip_plants import (
+    class_id_from_folder, encode_class_text, encode_image_batch, exemplar_taxonomy_prompt,
+    load_bioclip, read_classes,
+)
 class ScoreCombinerNet(_ScoreCombinerNet):
     """Compatibility name for the original synthesizer combiner profile."""
     def __init__(self, hidden_dim=64):
@@ -196,6 +201,28 @@ class CLIPExtractor:
             dim=0)
 
 
+class VietForestBioCLIP:
+    def __init__(self, model_dir: Path, catalog: dict, device: str):
+        self.catalog = catalog
+        self.model, self.preprocess, self.tokenizer, self.device = load_bioclip(model_dir.resolve(), device)
+        self.text_features = {}
+
+    def get_text_feat(self, class_id: str) -> torch.Tensor:
+        if class_id not in self.text_features:
+            prompt = exemplar_taxonomy_prompt(self.catalog[class_id])
+            _, features = encode_class_text(
+                {class_id: {"prompts": [prompt]}}, self.model, self.tokenizer, self.device, 8,
+            )
+            self.text_features[class_id] = features
+        return self.text_features[class_id]
+
+    def get_batch_image_feats(self, image_paths: List[str]) -> torch.Tensor:
+        return torch.cat([
+            encode_image_batch(image_paths[start:start + 8], self.model, self.preprocess, self.device)
+            for start in range(0, len(image_paths), 8)
+        ])
+
+
 # ──────────────────────────────────────────────────────────
 #  EC Scorer — Backbone + Relation + Combiner
 # ──────────────────────────────────────────────────────────
@@ -327,8 +354,10 @@ class BaseClassEC:
 def load_base_ec(
     base_ec_dir: str,
     base_classes: List[str],
-    clip_extractor: Optional[CLIPExtractor],
+    clip_extractor: Optional[CLIPExtractor | VietForestBioCLIP],
     ec_scorer: Optional[ECScorer] = None,
+    *,
+    keep_class_ids: bool = False,
 ) -> Dict[str, BaseClassEC]:
     """
     Support 2 layouts:
@@ -401,7 +430,9 @@ def load_base_ec(
         if not img_paths:
             continue
 
-        cls_key = normalize_name(class_name_for_text)
+        if keep_class_ids and class_name_for_text != cls_folder:
+            raise ValueError(f"VietForest base EC class name must match ID {cls_folder}")
+        cls_key = cls_folder if keep_class_ids else normalize_name(class_name_for_text)
 
         ec_feat = ec_global = ec_patch = None
         if ec_scorer is not None:
@@ -481,19 +512,23 @@ def find_related_from_topk(
     novel_class_name: str,
     few_shot_paths: List[str],
     ec_dict: Dict[str, BaseClassEC],
-    clip_extractor: CLIPExtractor,
+    clip_extractor: CLIPExtractor | VietForestBioCLIP,
     clip_topk_map: Dict[str, dict],
     topk_field: str = "final_topk",
     top_n: int = 10,
     top_k_per_img: int = 20,
     consensus_threshold: int = 3,
     alpha: float = 0.4,
+    *,
+    keep_class_ids: bool = False,
 ) -> List[Tuple[str, float]]:
     if not ec_dict:
         return []
 
     novel_feat = clip_extractor.get_text_feat(novel_class_name)   # FIX-1
-    print(f"  Novel: '{novel_class_name}' → '{preprocess_for_clip(novel_class_name)}'")
+    prompt = (exemplar_taxonomy_prompt(clip_extractor.catalog[novel_class_name])
+              if keep_class_ids else preprocess_for_clip(novel_class_name))
+    print(f"  Novel: '{novel_class_name}' → '{prompt}'")
 
     votes:  Dict[str, int]   = {}
     scores: Dict[str, float] = {}
@@ -501,24 +536,31 @@ def find_related_from_topk(
 
     for img_path in few_shot_paths:
         # FIX-2: abs path then basename fallback
-        item = (clip_topk_map.get(os.path.normpath(os.path.abspath(img_path)))
-                or clip_topk_map.get(os.path.basename(img_path)))
+        item = clip_topk_map.get(os.path.normpath(os.path.abspath(img_path)))
+        if item is None and not keep_class_ids:
+            item = clip_topk_map.get(os.path.basename(img_path))
         if item is None:
+            if keep_class_ids:
+                raise ValueError(f"Missing exact support path in BioCLIP top-K: {img_path}")
             continue
 
         topk_list = item.get(topk_field, [])[:max(1, top_k_per_img)]
-        if not topk_list:
-            continue
 
         cands: List[Tuple[str, float]] = []
         for c in topk_list:
             ck = c.get("class_key", "") or c.get("class_name", "") or c.get("class_display", "")
-            ck = normalize_name(ck)   # "100.Brown_Pelican" -> "brown_pelican"
+            ck = ck if keep_class_ids else normalize_name(ck)
             sim = c.get("similarity")
             if sim is None or ck not in ec_dict:
+                if keep_class_ids:
+                    raise ValueError(f"Invalid BioCLIP top-K candidate {ck!r} for {img_path}")
                 continue
+            if keep_class_ids and (not math.isfinite(float(sim)) or not -1.000001 <= float(sim) <= 1.000001):
+                raise ValueError(f"Invalid BioCLIP cosine for {ck!r} and {img_path}")
             cands.append((ck, float(sim)))
         if not cands:
+            if keep_class_ids:
+                raise ValueError(f"No BioCLIP top-K candidates for {img_path}")
             continue
         n_used += 1
 
@@ -870,6 +912,7 @@ class ECSynthesizer:
         clip_topk_map:          Optional[Dict[str, dict]] = None,
         clip_topk_field:        str = "final_topk",
         no_clip:                bool = False,
+        bioclip:                Optional[VietForestBioCLIP] = None,
     ):
         self.top_n_classes           = top_n_classes
         self.top_k_per_img           = top_k_per_img
@@ -886,7 +929,8 @@ class ECSynthesizer:
         if no_clip and (clip_topk_map is not None or not ec_weights_dir
                         or not os.path.isdir(ec_weights_dir)):
             raise ValueError("No-CLIP construction requires EC weights and no CLIP top-k input")
-        self.clip = None if no_clip else CLIPExtractor(clip_model, clip_pretrained, device, cache_dir)
+        self.bioclip = bioclip
+        self.clip = None if no_clip else bioclip or CLIPExtractor(clip_model, clip_pretrained, device, cache_dir)
 
         self.ec_scorer: Optional[ECScorer] = None
         if ec_weights_dir and os.path.isdir(ec_weights_dir):
@@ -896,7 +940,9 @@ class ECSynthesizer:
             print("ECScorer không có → fallback cosine CLIP")
 
         self.ec_dict = load_base_ec(
-            base_ec_dir, base_classes, self.clip, self.ec_scorer)
+            base_ec_dir, base_classes, self.clip, self.ec_scorer, keep_class_ids=bioclip is not None)
+        if bioclip is not None and set(self.ec_dict) != set(base_classes):
+            raise ValueError(f"Missing base EC for VietForest IDs {sorted(set(base_classes) - self.ec_dict.keys())}")
 
         print("Pre-segmenting base class EC...")
         self.segments: Dict[str, List[Segment]] = {}
@@ -914,6 +960,8 @@ class ECSynthesizer:
         # FIX-5: class_name sạch
         m = re.match(r"^\d+\.(.*)", class_folder_name)
         novel_class_name = m.group(1).replace("_", " ") if m else class_folder_name
+        if self.bioclip is not None:
+            novel_class_name = class_id_from_folder(class_folder_name)
 
         N = len(few_shot_paths)
         print(f"\n{'='*60}")
@@ -931,8 +979,11 @@ class ECSynthesizer:
             related = find_related_from_topk(
                 novel_class_name, few_shot_paths, self.ec_dict, self.clip,
                 self.clip_topk_map, self.clip_topk_field,
-                self.top_n_classes, self.top_k_per_img, self.consensus_threshold)
+                self.top_n_classes, self.top_k_per_img, self.consensus_threshold,
+                keep_class_ids=self.bioclip is not None)
 
+        if self.bioclip is not None and not related:
+            raise ValueError(f"No BioCLIP top-K donor classes passed for {novel_class_name}")
         if not related:
             fsf = (few_shot_ec_feats[0] if self.clip is None
                    else self.clip.get_batch_image_feats(few_shot_paths).to(self.device))
@@ -973,8 +1024,17 @@ class ECSynthesizer:
                                  for ep in ss.top_exemplar_paths})
         syn_backbone_cache: Dict[
             str, Tuple[torch.Tensor, torch.Tensor, torch.Tensor]] = {}
+        donor_ids = {}
 
-        if self.ec_scorer is not None and candidate_paths:
+        if self.bioclip is not None:
+            candidates = set(candidate_paths)
+            for class_id, _ in related:
+                ec = self.ec_dict[class_id]
+                for i, path in enumerate(ec.image_paths):
+                    if path in candidates:
+                        donor_ids[path] = class_id
+                        syn_backbone_cache[path] = (ec.ec_feat[i:i+1], ec.ec_global[i:i+1], ec.ec_patch[i:i+1])
+        elif self.ec_scorer is not None and candidate_paths:
             c_f, c_g, c_p = self.ec_scorer.extract_batch(candidate_paths)
             for i, p in enumerate(candidate_paths):
                 syn_backbone_cache[p] = (c_f[i:i+1], c_g[i:i+1], c_p[i:i+1])
@@ -1030,6 +1090,8 @@ class ECSynthesizer:
                 "source":          "synthesized",
                 "weight":          1.0,
             }
+            if self.bioclip is not None:
+                entry["donor_class_id"] = donor_ids[p]
             # FIX-3: score thực
             if (self.ec_scorer is not None
                     and fs_triplet is not None
@@ -1060,6 +1122,23 @@ class ECSynthesizer:
             "Ec":    ec_list,
             "debug": debug,
         }
+        if self.bioclip is not None:
+            catalog = self.bioclip.catalog
+            E_inc.update(vietforest_class_metadata(novel_class_name, catalog))
+            image_scores = [
+                self.clip_topk_map[os.path.normpath(os.path.abspath(path))]["base_cosine"]
+                for path in few_shot_paths
+            ]
+            E_inc["related_base_classes"] = [
+                {
+                    **vietforest_class_metadata(class_id, catalog),
+                    "class_key": class_id,
+                    "prompt": exemplar_taxonomy_prompt(catalog[class_id]),
+                    "cosine_similarity": sum(scores[class_id] for scores in image_scores) / N,
+                    "relevance_score": round(float(score), 4),
+                }
+                for class_id, score in related
+            ]
 
         print(f"\nEc = {N} few-shot + {len(selected_paths)} synthesized "
               f"= {len(ec_list)} (requested {ec_size_requested})")
@@ -1067,7 +1146,8 @@ class ECSynthesizer:
         if output_dir:
             os.makedirs(output_dir, exist_ok=True)
             # FIX-5: "101.geococcyx_ec.json"
-            fname = f"{class_idx:03d}.{normalize_name(novel_class_name)}_Ec.json"
+            fname = (f"{novel_class_name}_Ec.json" if self.bioclip is not None
+                     else f"{class_idx:03d}.{normalize_name(novel_class_name)}_Ec.json")
             save_json(E_inc, os.path.join(output_dir, fname))
             print(f"Saved: {os.path.join(output_dir, fname)}")
 
@@ -1079,6 +1159,41 @@ class ECSynthesizer:
 # ──────────────────────────────────────────────────────────
 
 IMG_EXTS = (".jpg", ".jpeg", ".png", ".bmp", ".webp")
+
+
+def vietforest_class_metadata(class_id: str, catalog: dict) -> dict:
+    entry = catalog[class_id]
+    return {
+        "class_id": class_id,
+        "class_name": class_id,
+        "scientific_name": entry["scientific_name"],
+        "family": entry["family"],
+    }
+
+
+def load_vietforest_topk(topk_path: str, catalog: dict) -> List[str]:
+    data = load_json(topk_path)
+    base_ids = data.get("base_class_ids")
+    if not isinstance(base_ids, list) or not base_ids or len(base_ids) != len(set(base_ids)):
+        raise ValueError("BioCLIP top-K JSON must contain a unique list of base_class_ids")
+    expected_prompts = {class_id: exemplar_taxonomy_prompt(catalog[class_id]) for class_id in base_ids}
+    if data.get("clip_model") != "imageomics/bioclip" or data.get("base_prompts") != expected_prompts:
+        raise ValueError("BioCLIP top-K model or base prompts do not match the VietForest taxonomy")
+    items = data.get("results")
+    if not isinstance(items, list) or not items:
+        raise ValueError("BioCLIP top-K JSON must contain support image results")
+    paths = set()
+    for item in items:
+        path = item["image_path"]
+        scores = item.get("base_cosine")
+        if (not os.path.isabs(path) or path in paths or not isinstance(scores, dict)
+                or scores.keys() != expected_prompts.keys()
+                or any(not math.isfinite(score) or not -1.000001 <= score <= 1.000001
+                       for score in scores.values())):
+            raise ValueError(f"Invalid BioCLIP ranking record for {path}")
+        paths.add(path)
+    return base_ids
+
 
 def _is_img(f: str) -> bool:
     return f.lower().endswith(IMG_EXTS)
@@ -1150,14 +1265,21 @@ def auto_detect_base_classes(base_ec_dir: str, n_base: int = 100) -> List[str]:
 def auto_detect_incremental_classes(
     inc_root_dir: str, session: int,
     n_base: int = 100, n_per_session: int = 10,
+    *, vietforest: bool = False,
 ) -> List[Tuple[str, str, int]]:
     start = n_base + (session - 1) * n_per_session + 1
     end   = n_base + session * n_per_session
+    def session_index(folder: str) -> Optional[int]:
+        if not vietforest:
+            return _get_class_index(folder)
+        class_id = class_id_from_folder(folder)
+        return int(class_id) if class_id is not None else None
+
     result = sorted(
-        [(f, os.path.join(inc_root_dir, f), _get_class_index(f))
+        [(f, os.path.join(inc_root_dir, f), idx)
          for f in os.listdir(inc_root_dir)
          if os.path.isdir(os.path.join(inc_root_dir, f))
-         and (idx := _get_class_index(f)) is not None and start <= idx <= end],
+         and (idx := session_index(f)) is not None and start <= idx <= end],
         key=lambda x: x[2])
     print(f"Session {session}: {start}–{end} → {len(result)} classes")
     for n, _, _ in result:
@@ -1191,13 +1313,36 @@ def main(args):
     device = "cuda" if torch.cuda.is_available() and not args.cpu else "cpu"
     print(f"Device: {device} | Session: {args.session}")
 
-    base_classes = auto_detect_base_classes(args.base_ec_dir, n_base=args.n_base)
+    bioclip_dir = getattr(args, "bioclip_model_dir", None)
+    vietforest_classes = getattr(args, "vietforest_classes", None)
+    vietforest = bioclip_dir is not None or vietforest_classes is not None
+    catalog = None
+    if vietforest:
+        if not all([bioclip_dir, vietforest_classes, args.clip_topk_json, args.ec_weights_dir]):
+            raise ValueError("VietForest requires --bioclip_model_dir, --vietforest_classes, "
+                             "--clip_topk_json and --ec_weights_dir")
+        if args.clip_topk_field != "final_topk" or not os.path.isdir(args.ec_weights_dir):
+            raise ValueError("VietForest requires final_topk input and an existing EC weights directory")
+        catalog = read_classes(vietforest_classes)
+        base_classes = load_vietforest_topk(args.clip_topk_json, catalog)
+    else:
+        base_classes = auto_detect_base_classes(args.base_ec_dir, n_base=args.n_base)
     if not base_classes:
         raise RuntimeError(f"Không tìm thấy base class nào trong {args.base_ec_dir}")
 
     clip_topk_map = None
     if args.clip_topk_json:
         clip_topk_map = load_clip_topk_json(args.clip_topk_json)
+
+    session_classes = auto_detect_incremental_classes(
+        args.inc_root_dir, args.session, args.n_base, args.n_per_session, vietforest=vietforest)
+    if not session_classes:
+        raise RuntimeError(f"Không tìm thấy class nào cho session {args.session}")
+    if vietforest:
+        sorted_ids = [class_id_from_folder(folder) for folder, _, _ in session_classes]
+        if (len(set(sorted_ids)) != len(sorted_ids) or not set(sorted_ids) <= catalog.keys()
+                or set(sorted_ids).intersection(base_classes)):
+            raise ValueError("VietForest session requires distinct, known classes outside the base EC")
 
     synth = ECSynthesizer(
         base_ec_dir=args.base_ec_dir,
@@ -1221,12 +1366,8 @@ def main(args):
         clip_topk_map=clip_topk_map,
         clip_topk_field=args.clip_topk_field,
         no_clip=args.no_clip,
+        bioclip=VietForestBioCLIP(bioclip_dir, catalog, device) if vietforest else None,
     )
-
-    session_classes = auto_detect_incremental_classes(
-        args.inc_root_dir, args.session, args.n_base, args.n_per_session)
-    if not session_classes:
-        raise RuntimeError(f"Không tìm thấy class nào cho session {args.session}")
 
     sampling_mode = args.fewshot_sampling
     if sampling_mode == "auto":
@@ -1252,7 +1393,7 @@ def main(args):
             output_dir=args.output_dir,
         )
         res["session"] = args.session
-        all_results[cls_folder] = res
+        all_results[res["class_id"] if vietforest else cls_folder] = res
 
     print(f"\n{'='*60}\nSESSION {args.session} — Tổng kết:\n{'='*60}")
     for cf, res in all_results.items():
@@ -1262,7 +1403,7 @@ def main(args):
               f"total={res.get('ec_size_actual',0)}")
 
     summary_path = os.path.join(args.output_dir, f"session_{args.session}_summary.json")
-    save_json({
+    summary = {
         "session":       args.session,
         "hybrid_lambda": args.hybrid_lambda,
         "construction_clip": not args.no_clip,
@@ -1275,10 +1416,17 @@ def main(args):
             "num_fewshot":     v.get("num_fewshot"),
             "num_synthesized": v.get("num_synthesized"),
             "ec_size_actual":  v.get("ec_size_actual"),
-            "output_file":     f"{v.get('class_idx',0):03d}."
-                               f"{normalize_name(v.get('class_name',''))}_ec.json",
+            "output_file":     (f"{k}_Ec.json" if vietforest else
+                               f"{v.get('class_idx',0):03d}.{normalize_name(v.get('class_name',''))}_ec.json"),
         } for k, v in all_results.items()}
-    }, summary_path)
+    }
+    if vietforest:
+        summary["clip_topk_json"] = os.path.abspath(args.clip_topk_json)
+        merged_path = os.path.join(args.output_dir, "Ec_all_classes.json")
+        merged = load_json(merged_path) if os.path.isfile(merged_path) else {}
+        merged.update({class_id: result["Ec"] for class_id, result in all_results.items()})
+        save_json(merged, merged_path)
+    save_json(summary, summary_path)
     print(f"\nSummary: {summary_path}")
 
 
@@ -1300,6 +1448,8 @@ if __name__ == "__main__":
                    choices=["final_topk", "global_topk"])
     p.add_argument("--clip_model",        type=str, default="ViT-B-32")
     p.add_argument("--clip_pretrained",   type=str, default="laion2b_s34b_b79k")
+    p.add_argument("--bioclip_model_dir", type=Path, default=None)
+    p.add_argument("--vietforest_classes", type=Path, default=None)
     p.add_argument("--session",           type=int, required=True)
     p.add_argument("--n_base",            type=int, default=100)
     p.add_argument("--n_per_session",     type=int, default=10)

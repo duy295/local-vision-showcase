@@ -4,6 +4,7 @@ import os
 import re
 import sys
 from datetime import datetime
+from pathlib import Path
 from typing import Dict, List, Optional, Tuple, Set
 
 import torch
@@ -343,8 +344,84 @@ def _predict_single_item(
     return item
 
 
+@torch.inference_mode()
+def _run_vietforest(args: argparse.Namespace, device: torch.device) -> dict:
+    if __name__ == "__main__" and not __package__:
+        sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
+    from Model.kan_model import collect_samples, load_bioclip_bank
+    from src.bioclip_plants import encode_image_batch, load_bioclip
+    from utils.vietforest import write_json
+
+    manifest = Path(args.test_manifest).resolve(strict=True)
+    ec_dir = Path(args.ec_json_dir).resolve(strict=True)
+    merged = json.loads((ec_dir / "Ec_all_classes.json").read_text(encoding="utf-8"))
+    if not isinstance(merged, dict) or not merged or any(
+        not re.fullmatch(r"[0-9]{5}", class_id) or not isinstance(items, list) or not items
+        for class_id, items in merged.items()
+    ):
+        raise ValueError(f"Expected nonempty base Ec groups keyed by five-digit VietForest IDs in {ec_dir}")
+    class_ids = sorted(merged)
+    samples = collect_samples(manifest=manifest, labeled=True)
+    sample_labels = [row.get("true_class_raw") or row["true_class"] for row in samples]
+    if any(not isinstance(label, str) or not re.fullmatch(r"[0-9]{5}", label) for label in sample_labels):
+        raise ValueError("VietForest query labels must be five-digit class IDs")
+
+    model_dir = Path(args.bioclip_model_dir).resolve(strict=True)
+    embeddings_dir = Path(args.embeddings_dir).resolve(strict=True)
+    bank = load_bioclip_bank(embeddings_dir, model_dir, class_ids, device)
+    model, preprocess, _, device = load_bioclip(model_dir, str(device))
+    batch_size = 8
+    print(f"Ranking {len(samples)} VietForest queries against {len(class_ids)} base classes on {device}", flush=True)
+
+    results = []
+    for start in tqdm(range(0, len(samples), batch_size), desc="Ranking with BioCLIP"):
+        batch = samples[start:start + batch_size]
+        vectors = encode_image_batch([row["image_path"] for row in batch], model, preprocess, device)
+        if vectors.shape[1] != bank["matrix"].shape[1] or not torch.isfinite(vectors).all():
+            raise ValueError(f"Invalid BioCLIP image features for query batch at index {start}")
+        for row, label, vector in zip(batch, sample_labels[start:start + batch_size], vectors):
+            final_topk = _rank_with_bank(vector, bank, args.top_k)
+            guess = final_topk[0]["class_name"]
+            results.append({
+                "image_path": row["image_path"],
+                "true_class_raw": label,
+                "true_class": label,
+                "pred_final_top1_raw": guess,
+                "pred_final_top1": guess,
+                "is_correct_final_top1": guess == label,
+                "final_topk": final_topk,
+                "global_topk": [],
+            })
+
+    correct = sum(row["is_correct_final_top1"] for row in results)
+    output = {
+        "mode": "test_manifest",
+        "test_manifest": str(manifest),
+        "ec_json_dir": str(ec_dir),
+        "embeddings_dir": str(embeddings_dir),
+        "clip_model": "imageomics/bioclip",
+        "bioclip_model_dir": str(model_dir),
+        "device": str(device),
+        "top_k": args.top_k,
+        "base_class_ids": class_ids,
+        "num_images": len(results),
+        "num_skipped": 0,
+        "skipped": [],
+        "num_correct_final_top1": correct,
+        "final_top1_accuracy": correct / len(results),
+        "results": results,
+    }
+    path = Path(args.output_json)
+    path.parent.mkdir(parents=True, exist_ok=True)
+    write_json(path, output)
+    return output
+
+
 def run(args: argparse.Namespace) -> dict:
     device = torch.device("cuda" if torch.cuda.is_available() and not args.cpu else "cpu")
+
+    if getattr(args, "bioclip_model_dir", None):
+        return _run_vietforest(args, device)
 
     if not os.path.isdir(args.embeddings_dir):
         raise FileNotFoundError(f"Embeddings dir not found: {args.embeddings_dir}")
@@ -531,7 +608,7 @@ def build_parser() -> argparse.ArgumentParser:
     parser = argparse.ArgumentParser(
         description=(
             "Encode image(s) with CLIP and rank top classes by cosine similarity "
-            "against *_final.json and *_global.json embeddings."
+            "against *_final.json and *_global.json embeddings, or use the VietForest BioCLIP bank."
         )
     )
     parser.add_argument(
@@ -546,6 +623,9 @@ def build_parser() -> argparse.ArgumentParser:
         default="",
         help="Path to test root dir containing class folders (batch mode)",
     )
+    parser.add_argument("--test_manifest", help="Labeled query JSON for VietForest BioCLIP mode")
+    parser.add_argument("--ec_json_dir", help="Base Ec directory defining the VietForest candidate classes")
+    parser.add_argument("--bioclip_model_dir", help="Local BioCLIP checkpoint directory for VietForest")
     parser.add_argument(
         "--embeddings_dir",
         type=str,
@@ -601,10 +681,15 @@ if __name__ == "__main__":
     parser = build_parser()
     cli_args = parser.parse_args()
 
-    if not cli_args.test_image and not cli_args.test_dir:
-        parser.error("Please provide one of --test_image or --test_dir")
-    if cli_args.test_image and cli_args.test_dir:
-        parser.error("Please provide only one of --test_image or --test_dir")
+    vietforest_options = (cli_args.test_manifest, cli_args.ec_json_dir, cli_args.bioclip_model_dir)
+    if any(vietforest_options):
+        if not all(vietforest_options) or cli_args.test_image or cli_args.test_dir:
+            parser.error("VietForest requires --test_manifest, --ec_json_dir, and --bioclip_model_dir")
+    else:
+        if not cli_args.test_image and not cli_args.test_dir:
+            parser.error("Please provide one of --test_image or --test_dir")
+        if cli_args.test_image and cli_args.test_dir:
+            parser.error("Please provide only one of --test_image or --test_dir")
     if cli_args.top_k <= 0:
         parser.error("--top_k must be > 0")
     if cli_args.embedding_class_limit < 0:
@@ -618,7 +703,10 @@ if __name__ == "__main__":
 
     print("=" * 80)
     print(f"Saved result JSON: {cli_args.output_json}")
-    if output_data["mode"] == "single_image":
+    if output_data["mode"] == "test_manifest":
+        print(f"Processed VietForest queries: {output_data['num_images']}")
+        print(f"Final top1 accuracy:  {output_data['final_top1_accuracy']:.4f}")
+    elif output_data["mode"] == "single_image":
         top_final = output_data["final_topk"][0]["class_name"] if output_data["final_topk"] else "N/A"
         top_global = output_data["global_topk"][0]["class_name"] if output_data["global_topk"] else "N/A"
         print(f"Top final class:  {top_final}")

@@ -1,4 +1,50 @@
-# t-SNE for ranked EC sizes and few-shot averages
+# t-SNE for ranked EC sizes
+
+## Compare synthesized EC with original images of the same class
+
+```cmd
+python "%CD%\Modul\Tsne\plot_exemplars.py" --synth_ec_dir "%CD%\Ec_result\120.fox_sparrow_Ec.json" --original_data "E:\DATASET-FSCIL\CUB_200_2011\building model\test\120.Fox_Sparrow" --weights "%CD%\weights" --feature final --perplexity 10 --output_dir "%CD%\output_json\tsne_fox_sparrow_original_vs_synth"
+```
+
+`--original_data` takes the original image folder of the selected class or
+the parent directory that contains it. Use one EC class at a time. For tagged
+EC, Top K counts only `source="synthesized"` entries, in rank order. For a legacy
+untagged EC JSON, the listed images are treated as the method's selection.
+The two plotted groups must have separate image files, including by content.
+
+Orange diamonds show selected EC images and blue circles show all supplied
+original images of that class. All points use the same L2-normalized backbone
+feature branch. One joint t-SNE fit on the largest EC prefix and the original
+images supplies the coordinates for every view.
+
+The horizontal coordinate $z_x$ and vertical coordinate $z_y$ are positions
+in the fitted 2D embedding, in arbitrary units. Their orientation has no
+intrinsic feature meaning. The shading marks positions where the sum of the
+distances to the nearest orange and blue points is at most $r$. The radius
+$r$ is the median distance to the third non-self neighbor in the joint
+embedding, capped at the last available neighbor for smaller inputs. The same
+radius is used for all views. `metadata.json` records it and the number of EC
+points within that radius of an original point for each view.
+
+## Compare the distributions with DINOv2 and PCA
+
+```cmd
+python "%CD%\Modul\Tsne\compare_distribution.py" --synth_ec_dir "%CD%\Ec_result\120.fox_sparrow_Ec.json" --original_data "E:\DATASET-FSCIL\CUB_200_2011\building model\test\120.Fox_Sparrow" --device cuda --output_dir "%CD%\output_json\ec_distribution_dinov2\cub_fox_sparrow"
+```
+
+The script uses pretrained DINOv2 ViT-S/14 in the existing `timm` environment.
+It encodes each image at 224 × 224, L2-normalizes the 384-dimensional output,
+and fits PCA on the original images. Every Top K reuses those axes. The ellipse
+encloses at least 90% of the observed original points in the PCA plane.
+
+`metadata.json` reports the empirical energy statistic in the full feature
+space. For each Top K, 500 draws compare EC versus original A and original B
+versus original A. The subsets have equal size and A and B are disjoint. The
+95th percentile summarizes the real-versus-real draws. Four PNGs and per-image
+PCA coordinates are saved alongside the metadata for inputs with at least
+20 ranked EC entries.
+
+## Ranked EC and mean features
 
 ```cmd
 python "%CD%\Modul\Tsne\plot_exemplars.py" --synth_ec_dir "%CD%\Ec_result\003.Sooty_Albatross_Ec.json" --weights "%CD%\weights" --feature final
@@ -17,9 +63,8 @@ point appears at the same coordinates in each view that includes it.
 
 An orange star marks the arithmetic mean feature of the five highest-ranked
 EC images for each class with at least five entries. The same star appears
-in every view. Blue circles mark the exemplars. Each view outlines the
-closest displayed exemplar per class using Euclidean distance in the original
-feature space. For each star, CSV and metadata record the five source paths.
+in every view. Blue circles mark the exemplars. For each star, CSV and metadata
+record the five source paths.
 
 When an EC provides `source: "fewshot"` labels, an X marks the arithmetic
 mean of all labeled few-shot image features for that class, including those

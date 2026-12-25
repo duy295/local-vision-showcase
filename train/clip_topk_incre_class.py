@@ -4,6 +4,7 @@ import os
 import re
 import sys
 from datetime import datetime
+from pathlib import Path
 from typing import Dict, List, Optional, Tuple
 
 import torch
@@ -335,8 +336,89 @@ def _predict_single_item(
     return item
 
 
+def _run_vietforest(args: argparse.Namespace, device: torch.device) -> dict:
+    if not __package__:
+        sys.path.append(str(Path(__file__).resolve().parents[1]))
+    from src.bioclip_plants import (
+        class_id_from_folder,
+        encode_class_text,
+        encode_image_batch,
+        exemplar_taxonomy_prompt,
+        load_bioclip,
+        read_classes,
+    )
+    from utils.vietforest import write_json
+
+    catalog = read_classes(args.vietforest_classes)
+    manifest = json.loads(args.base_manifest.read_text(encoding="utf-8"))
+    base_ids = manifest.get("class_ids")
+    if not isinstance(base_ids, list) or not base_ids or any(
+        not isinstance(class_id, str) or class_id not in catalog for class_id in base_ids
+    ) or base_ids != sorted(set(base_ids)):
+        raise ValueError("Expected ordered, unique VietForest class IDs in --base_manifest")
+
+    root = Path(args.test_dir).resolve(strict=True)
+    samples, folders = _collect_test_samples(str(root), args.test_class_limit, args.test_images_per_class)
+    folder_ids = {folder: class_id_from_folder(folder) for folder in folders}
+    novel_ids = set(folder_ids.values())
+    if len(novel_ids) != len(folders) or not novel_ids <= catalog.keys() or novel_ids.intersection(base_ids):
+        raise ValueError("Expected distinct novel VietForest class folders outside the base manifest")
+    if not samples or set(folder for _, folder in samples) != folder_ids.keys():
+        raise ValueError(f"Every selected VietForest support class needs an image under {root}")
+
+    prompts = {class_id: exemplar_taxonomy_prompt(catalog[class_id]) for class_id in base_ids}
+    classes = {class_id: {"prompts": [prompt]} for class_id, prompt in prompts.items()}
+    model, preprocess, tokenizer, device = load_bioclip(args.bioclip_model_dir.resolve(), str(device))
+    batch_size = 8
+    class_ids, vectors = encode_class_text(classes, model, tokenizer, device, batch_size)
+    print(f"Ranking {len(samples)} VietForest support images against {len(class_ids)} base classes on {device}")
+
+    results = []
+    for start in range(0, len(samples), batch_size):
+        batch = samples[start:start + batch_size]
+        image_vectors = encode_image_batch([Path(path) for path, _ in batch], model, preprocess, device)
+        scores = image_vectors @ vectors.T
+        if not torch.isfinite(scores).all():
+            raise ValueError(f"Non-finite BioCLIP scores for VietForest support batch at index {start}")
+        indices = scores.argsort(dim=1, descending=True, stable=True)[:, :args.top_k].tolist()
+        for (path, folder), row, order in zip(batch, scores.tolist(), indices):
+            results.append({
+                "image_path": path,
+                "true_class_raw": folder,
+                "true_class": folder_ids[folder],
+                "final_topk": [
+                    {"rank": rank, "class_name": class_ids[index], "similarity": row[index]}
+                    for rank, index in enumerate(order, 1)
+                ],
+                "base_cosine": dict(zip(class_ids, row)),
+            })
+
+    output = {
+        "mode": "test_dir",
+        "clip_model": "imageomics/bioclip",
+        "bioclip_model_dir": str(args.bioclip_model_dir.resolve()),
+        "base_manifest": str(args.base_manifest.resolve()),
+        "base_class_ids": class_ids,
+        "base_prompts": prompts,
+        "device": str(device),
+        "top_k": args.top_k,
+        "test_dir": str(root),
+        "selected_test_classes": list(folder_ids.values()),
+        "num_images": len(results),
+        "num_skipped": 0,
+        "results": results,
+    }
+    path = Path(args.output_json)
+    path.parent.mkdir(parents=True, exist_ok=True)
+    write_json(path, output)
+    return output
+
+
 def run(args: argparse.Namespace) -> dict:
     device = torch.device("cuda" if torch.cuda.is_available() and not args.cpu else "cpu")
+
+    if getattr(args, "bioclip_model_dir", None):
+        return _run_vietforest(args, device)
 
     if not os.path.isdir(args.embeddings_dir):
         raise FileNotFoundError(f"Embeddings dir not found: {args.embeddings_dir}")
@@ -475,13 +557,16 @@ def run(args: argparse.Namespace) -> dict:
 def build_parser() -> argparse.ArgumentParser:
     parser = argparse.ArgumentParser(
         description=(
-            "Base100-only CLIP ranking: compare images only against embeddings "
-            "of the fixed first 100 CUB classes (001-100), for both *_final.json and *_global.json."
+            "Rank related base classes for each image using a CLIP embedding bank "
+            "or the VietForest BioCLIP taxonomy prompts."
         )
     )
     parser.add_argument("--test_image", type=str, default="", help="Path to one test image (single-image mode)")
     parser.add_argument("--test_dir", type=str, default="", help="Path to test root dir containing class folders (batch mode)")
-    parser.add_argument("--embeddings_dir", type=str, required=True, help="Root folder containing class embedding JSON files")
+    parser.add_argument("--embeddings_dir", type=str, help="Root folder containing class embedding JSON files")
+    parser.add_argument("--bioclip_model_dir", type=Path, help="Local BioCLIP checkpoint directory for VietForest")
+    parser.add_argument("--vietforest_classes", type=Path, help="VietForest class catalog for taxonomy prompts")
+    parser.add_argument("--base_manifest", type=Path, help="Fuzzy training manifest providing the VietForest base IDs")
     parser.add_argument("--top_k", type=int, default=10, help="Top-K classes to keep")
     parser.add_argument("--test_class_limit", type=int, default=0, help="Number of first test class folders (0=all)")
     parser.add_argument("--test_images_per_class", type=int, default=0, help="Number of first images per test class (0=all)")
@@ -507,11 +592,20 @@ if __name__ == "__main__":
     if args.test_images_per_class < 0:
         parser.error("--test_images_per_class must be >= 0")
 
+    vietforest_options = (args.bioclip_model_dir, args.vietforest_classes, args.base_manifest)
+    if any(vietforest_options):
+        if not all(vietforest_options) or not args.test_dir or args.embeddings_dir:
+            parser.error("VietForest requires --bioclip_model_dir, --vietforest_classes, --base_manifest and --test_dir")
+    elif not args.embeddings_dir:
+        parser.error("--embeddings_dir is required for CLIP embedding-bank mode")
+
     out = run(args)
 
     print("=" * 80)
     print(f"Saved result JSON: {args.output_json}")
-    if out["mode"] == "single_image":
+    if args.bioclip_model_dir:
+        print(f"Processed support images: {out['num_images']}")
+    elif out["mode"] == "single_image":
         r = out.get("result") or {}
         ft = (r.get("final_topk") or [{}])[0].get("class_name", "N/A")
         gt = (r.get("global_topk") or [{}])[0].get("class_name", "N/A")

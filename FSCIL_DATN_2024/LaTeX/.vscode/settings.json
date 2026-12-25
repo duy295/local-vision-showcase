@@ -1,0 +1,204 @@
+{
+  "workbench.colorTheme": "Dark+",
+  "workbench.editorAssociations": {
+    "*.pdf": "latex-workshop-pdf-hook"
+  },
+  "workbench.editor.showTabs": "multiple",
+  "workbench.editor.enablePreview": false,
+  "workbench.editor.decorations.badges": false,
+  "workbench.editor.decorations.colors": false,
+  "workbench.sideBar.location": "left",
+  "workbench.tree.indent": 14,
+  "workbench.startupEditor": "none",
+  "breadcrumbs.enabled": false,
+  "explorer.compactFolders": false,
+  "explorer.openEditors.visible": 0,
+  "explorer.decorations.badges": false,
+  "explorer.decorations.colors": false,
+  "files.exclude": {
+    ".vscode": true,
+    "**/*.aux": true,
+    "**/*.log": true,
+    "**/*.lof": true,
+    "**/*.lot": true,
+    "**/*.out": true,
+    "**/*.toc": true,
+    "**/*.synctex.gz": true,
+    "**/*.fls": true,
+    "**/*.fdb_latexmk": true
+  },
+  "[latex]": {
+    "files.autoSave": "afterDelay",
+    "files.autoSaveDelay": 800,
+    "editor.wordWrap": "on",
+    "editor.wrappingIndent": "none",
+    "editor.fontFamily": "'Consolas', 'Cascadia Mono', monospace",
+    "editor.fontSize": 15,
+    "editor.lineHeight": 22,
+    "editor.lineNumbers": "on",
+    "editor.lineNumbersMinChars": 4,
+    "editor.guides.indentation": false,
+    "editor.bracketPairColorization.enabled": false,
+    "editor.renderWhitespace": "none",
+    "editor.scrollBeyondLastLine": false,
+    "editor.padding.top": 10,
+    "editor.padding.bottom": 16,
+    "editor.renderLineHighlight": "all",
+    "editor.semanticHighlighting.enabled": false
+  },
+  "editor.minimap.enabled": false,
+  "editor.stickyScroll.enabled": false,
+  "workbench.colorCustomizations": {
+    "titleBar.activeBackground": "#1D2C40",
+    "titleBar.activeForeground": "#FFFFFF",
+    "titleBar.inactiveBackground": "#293D55",
+    "titleBar.inactiveForeground": "#E1E8EF",
+    "activityBar.background": "#23364D",
+    "activityBar.foreground": "#FFFFFF",
+    "activityBar.inactiveForeground": "#C3CEDB",
+    "activityBar.activeBorder": "#45CF8A",
+    "activityBarBadge.background": "#13794C",
+    "activityBarBadge.foreground": "#FFFFFF",
+    "sideBar.background": "#F5F7FA",
+    "sideBar.foreground": "#23364D",
+    "sideBar.border": "#CDD6E0",
+    "sideBarTitle.foreground": "#24354B",
+    "sideBarSectionHeader.background": "#E9EEF4",
+    "sideBarSectionHeader.foreground": "#20334B",
+    "list.activeSelectionBackground": "#D8F0E3",
+    "list.activeSelectionForeground": "#115C37",
+    "list.inactiveSelectionBackground": "#E0F1E8",
+    "list.inactiveSelectionForeground": "#175C3A",
+    "list.hoverBackground": "#E8EDF3",
+    "editorGroupHeader.tabsBackground": "#EDF1F5",
+    "editorGroup.border": "#AFBCCD",
+    "tab.activeBackground": "#FFFFFF",
+    "tab.activeBorderTop": "#138A53",
+    "tab.activeForeground": "#183348",
+    "tab.inactiveBackground": "#EDF1F5",
+    "tab.inactiveForeground": "#4E6177",
+    "editor.background": "#FFFFFF",
+    "editor.foreground": "#192A40",
+    "editorGutter.background": "#F5F7F9",
+    "editorLineNumber.foreground": "#6E7C8E",
+    "editorLineNumber.activeForeground": "#105C3A",
+    "editor.lineHighlightBackground": "#F0F6FC",
+    "editor.selectionBackground": "#C8E0FF",
+    "editorCursor.foreground": "#152432",
+    "focusBorder": "#198754",
+    "button.background": "#138A53",
+    "button.hoverBackground": "#0B693B",
+    "button.foreground": "#FFFFFF",
+    "statusBar.background": "#23364D",
+    "statusBar.foreground": "#F2F6FA",
+    "statusBar.noFolderBackground": "#23364D",
+    "statusBarItem.remoteBackground": "#13794C"
+  },
+  "editor.tokenColorCustomizations": {
+    "textMateRules": [
+      {
+        "scope": ["text.tex.latex support.class", "text.tex.latex variable.parameter", "text.tex.latex meta.parameter.optional", "text.tex.latex entity.name.function"],
+        "settings": {"foreground": "#295883"}
+      },
+      {
+        "scope": ["text.tex.latex markup.italic", "text.tex.latex markup.bold"],
+        "settings": {"foreground": "#65376F"}
+      },
+      {
+        "scope": ["text.tex.latex meta.math", "text.tex.latex support.class.math", "text.tex.latex punctuation.section.embedded", "text.tex.latex punctuation.math", "text.tex.latex meta.math support.function", "text.tex.latex meta.math punctuation.definition.function"],
+        "settings": {"foreground": "#086452"}
+      },
+      {
+        "scope": [
+          "text.tex.latex keyword.control",
+          "text.tex.latex support.function",
+          "text.tex.latex storage.type.function",
+          "text.tex.latex punctuation.definition.function",
+          "text.tex.latex punctuation.definition.keyword"
+        ],
+        "settings": {
+          "foreground": "#1554AB"
+        }
+      },
+      {
+        "scope": [
+          "text.tex.latex comment",
+          "text.tex.latex punctuation.definition.comment"
+        ],
+        "settings": {
+          "foreground": "#287943",
+          "fontStyle": "italic"
+        }
+      },
+      {
+        "scope": [
+          "text.tex.latex support.function.section",
+          "text.tex.latex entity.name.section"
+        ],
+        "settings": {
+          "foreground": "#104C9E",
+          "fontStyle": "bold"
+        }
+      },
+      {
+        "scope": [
+          "text.tex.latex constant.other.math",
+          "text.tex.latex constant.numeric.math",
+          "text.tex.latex string.other.math"
+        ],
+        "settings": {
+          "foreground": "#8A308C"
+        }
+      },
+      {
+        "scope": [
+          "text.tex.latex keyword.control.cite",
+          "text.tex.latex keyword.control.ref",
+          "text.tex.latex keyword.control.label"
+        ],
+        "settings": {
+          "foreground": "#8655B2"
+        }
+      }
+    ]
+  },
+  "latex.linter.enabled": false,
+  "latex-workshop.view.outline.commands": ["mucdau"],
+  "latex-workshop.view.outline.floats.enabled": false,
+  "latex-workshop.view.outline.sync.viewer": true,
+  "latex-workshop.view.pdf.viewer": "tab",
+  "latex-workshop.view.pdf.tab.editorGroup": "right",
+  "latex-workshop.view.pdf.zoom": "page-width",
+  "latex-workshop.view.pdf.toolbar.hide.timeout": 0,
+  "latex-workshop.view.pdf.invertMode.enabled": "never",
+  "latex-workshop.view.pdf.color.light.backgroundColor": "#DCE2E9",
+  "latex-workshop.view.pdf.color.light.pageBorderColor": "#B4BFCD",
+  "latex-workshop.view.pdf.internal.synctex.keybinding": "double-click",
+  "latex-workshop.synctex.afterBuild.enabled": true,
+  "latex-workshop.latex.autoBuild.run": "onFileChange",
+  "latex-workshop.latex.autoBuild.interval": 550,
+  "latex-workshop.latex.build.enableMagicComments": true,
+  "latex-workshop.latex.recipe.default": "tectonic",
+  "latex-workshop.latex.tools": [
+    {
+      "name": "tectonic",
+      "command": "tectonic",
+      "args": [
+        "--untrusted",
+        "--synctex",
+        "--keep-logs",
+        "--keep-intermediates",
+        "--print",
+        "%DOC%.tex"
+      ]
+    }
+  ],
+  "latex-workshop.latex.recipes": [
+    {
+      "name": "tectonic",
+      "tools": [
+        "tectonic"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,120 @@
+% Requires \usepackage{tabularx,booktabs,multirow} in the preamble.
+
+\begin{table*}[pos=!htp]
+  \caption{Incremental learning results on CUB-200-2011~\cite{wah2011cub} across Sessions 0--10. Best PD is shown in \textbf{bold}.}
+  \label{tab:cub200_results}
+  \centering
+  \scriptsize
+  \setlength{\tabcolsep}{1.5pt}
+  \renewcommand{\arraystretch}{1.15}
+
+  \begin{tabularx}{\linewidth}{@{}>{\raggedright\arraybackslash}X*{11}{c}rr@{}}
+    \toprule
+    \multirow{2}{*}{\textbf{Method}} 
+    & \multicolumn{11}{c}{\textbf{Accuracy in each session (\%) $\uparrow$}} 
+    & \multirow{2}{*}{\textbf{Avg$\uparrow$}} 
+    & \multirow{2}{*}{\textbf{PD$\downarrow$}} \\
+    \cmidrule(lr){2-12}
+    & \textbf{0} & \textbf{1} & \textbf{2} & \textbf{3} & \textbf{4} & \textbf{5} 
+    & \textbf{6} & \textbf{7} & \textbf{8} & \textbf{9} & \textbf{10} 
+    &  &  \\
+    \midrule
+    TOPIC \cite{tao2020fscil} 
+    & 68.68 & 62.49 & 54.81 & 49.99 & 45.25 & 41.40 & 38.35 & 35.36 & 32.22 & 28.31 & 26.26
+    & 43.92 & 42.42 \\
+    F2M \cite{shi2021flat}
+    & 81.07 & \textbf{78.16} & 75.57 & \textbf{72.89} & \textbf{70.86} & \textbf{68.17} & \textbf{67.01} & 65.26 & 63.36 & 61.76 & 60.26
+    & 69.49 & 20.81 \\
+    CEC \cite{zhang2021cec}
+    & 75.85 & 71.94 & 68.50 & 63.50 & 62.43 & 58.27 & 57.73 & 55.81 & 54.83 & 53.52 & 52.28
+    & 61.33 & 23.57 \\
+    IDLVQ-C \cite{chen2021incremental}
+    & 77.37 & 74.72 & 70.28 & 67.13 & 65.34 & 63.52 & 62.10 & 61.54 & 59.04 & 58.68 & 57.81
+    & 65.23 & 19.56 \\
+    ALICE \cite{peng2022opensetfscil}
+    & 77.40 & 72.70 & 70.60 & 67.20 & 65.90 & 63.40 & 62.90 & 61.90 & 60.50 & 60.60 & 60.10
+    & 65.75 & 17.30 \\
+    CLOM \cite{clom2022}
+    & 79.57 & 76.07 & 72.94 & 69.82 & 67.80 & 65.56 & 63.94 & 62.59 & 60.62 & 60.34 & 59.58
+    & 67.17 & 19.99 \\
+    EntropyReg \cite{liu2022entropyreplay}
+    & 75.90 & 72.14 & 68.64 & 63.76 & 62.58 & 59.11 & 57.82 & 55.89 & 54.92 & 53.58 & 52.39
+    & 61.34 & 23.51 \\
+    LIMIT \cite{zhou2022multiphase}
+    & 75.89 & 73.55 & 71.99 & 68.14 & 67.42 & 63.61 & 62.40 & 61.35 & 59.91 & 58.66 & 57.41
+    & 65.48 & 18.48 \\
+    MetaFSCIL \cite{metafscil2022}
+    & 75.90 & 72.41 & 68.78 & 64.78 & 62.96 & 59.99 & 58.30 & 56.85 & 54.78 & 53.82 & 52.64
+    & 61.83 & 23.26 \\
+    FACT \cite{zhou2022forward} 
+    & 75.90 & 73.23 & 70.84 & 66.13 & 65.56 & 62.15 & 61.74 & 59.83 & 58.41 & 57.89 & 56.94
+    & 64.78 & 18.96 \\
+    S3C \cite{kalla2022s3c}
+    & 80.62 & 77.55 & 73.19 & 68.54 & 68.05 & 64.33 & 63.58 & 62.07 & 60.61 & 59.79 & 58.95
+    & 67.57 & 21.67 \\
+    SAVC \cite{song2023learningwithfantasy}
+    & \textbf{81.85} & 77.92 & \textbf{74.95} & 70.21 & 69.96 & 67.02 & 66.16 & 65.30 & 63.84 & 63.15 & 62.50
+    & 69.35 & 19.35 \\
+    NC-FSCIL \cite{yang2023neuralcollapsefscil}
+    & 80.45 & 75.98 & 72.30 & 70.28 & 68.17 & 65.16 & 64.43 & 63.25 & 60.66 & 60.01 & 59.44
+    & 67.10 & 21.01 \\
+    GKEAL \cite{zhuang2023gkeal}
+    & 78.88 & 75.62 & 72.32 & 68.62 & 67.23 & 64.26 & 62.98 & 61.89 & 60.20 & 59.21 & 58.67
+    & 65.46 & 20.21 \\
+    CABD \cite{cabd2023}
+    & 79.12 & 75.37 & 72.80 & 69.05 & 67.53 & 65.12 & 64.00 & 63.51 & 61.87 & 61.47 & 60.93
+    & 67.34 & 18.19 \\
+    CLOSER \cite{closer2024}
+    & 79.40 & 75.92 & 73.50 & 70.47 & 69.24 & 67.22 & 66.73 & \textbf{65.69} & \textbf{64.00} & \textbf{64.02} & \textbf{63.58}
+    & 68.52 & 15.82 \\
+    \midrule
+    \textbf{FCET-FSCIL}
+    & 71.23 & 68.41 & 67.46 & 67.01 & 65.50 & 63.54 & 62.59 & 61.16 & 60.35 & 60.36 & 60.30
+    & 64.72 & \textbf{10.93} \\
+    \bottomrule
+  \end{tabularx}
+\end{table*}
+
+\begin{table*}[pos=!t]
+  \caption{Incremental learning results on CIFAR-100~\cite{krizhevsky2009learning} across Sessions 0--8. Best PD is shown in \textbf{bold}.}
+  \label{tab:cifar_results}
+  \centering
+  \scriptsize
+  \setlength{\tabcolsep}{1.5pt}
+  \renewcommand{\arraystretch}{1.15}
+
+  \begin{tabularx}{\linewidth}{@{}>{\raggedright\arraybackslash}X*{9}{c}r@{}}
+    \toprule
+    \multirow{2}{*}{\textbf{Method}}
+    & \multicolumn{9}{c}{\textbf{Accuracy in each session (\%) $\uparrow$}}
+    & \multicolumn{1}{c@{}}{\multirow{2}{*}{\textbf{PD$\downarrow$}}} \\
+    \cmidrule(lr){2-10}
+    & \textbf{0} & \textbf{1} & \textbf{2} & \textbf{3} & \textbf{4}
+    & \textbf{5} & \textbf{6} & \textbf{7} & \textbf{8} &  \\
+    \midrule
+    ERDIL~\cite{erdil2021}
+    & 73.62 & 68.22 & 65.14 & 61.84 & 58.35 & 55.54 & 52.51 & 50.16 & 48.23 & 25.39 \\
+    CEC \cite{zhang2021cec}
+    & 73.07 & 68.88 & 65.26 & 61.19 & 58.09 & 55.57 & 53.22 & 51.34 & 49.14 & 23.93 \\
+    CLOM \cite{clom2022}
+    & 74.20 & 69.83 & 66.17 & 62.39 & 59.26 & 56.48 & 54.36 & 52.16 & 50.25 & 23.95 \\
+    EntropyReg \cite{liu2022entropyreplay}
+    & 74.40 & 70.20 & 66.54 & 62.51 & 59.71 & 56.58 & 54.52 & 52.39 & 50.14 & 24.26 \\
+    FACT \cite{zhou2022forward}
+    & 74.60 & 72.09 & 67.56 & 63.52 & 61.38 & 58.36 & 56.28 & 54.24 & 52.10 & 22.50 \\
+    LIMIT \cite{zhou2022multiphase}
+    & 73.81 & 72.09 & 67.87 & 63.89 & 60.70 & 57.77 & 55.67 & 53.52 & 51.23 & 22.58 \\
+    MetaFSCIL~\cite{metafscil2022}
+    & 74.50 & 70.10 & 66.84 & 62.77 & 59.48 & 56.52 & 54.36 & 52.56 & 49.97 & 24.53 \\
+    GKEAL \cite{zhuang2023gkeal} 
+    & 74.01 & 70.45 & 67.01 & 63.08 & 60.01 & 57.30 & 55.50 & 53.39 & 51.40 & 22.61 \\
+    CLOSER \cite{closer2024}
+    & 75.72 & 71.83 & 68.32 & 64.62 & 61.91 & 59.25 & 57.53 & 55.43 & 53.32 & 22.40 \\
+    Flexi-FSCIL \cite{Xie_2025_ICCV}
+    & 79.54 & 76.35 & 73.89 & 70.07 & 68.51 & 66.43 & 63.17 & 61.33 & 59.78 & 19.76 \\
+    \midrule
+    \textbf{FCET-FSCIL}
+    & \textbf{84.32} & \textbf{82.87} & \textbf{81.79} & \textbf{79.86} & \textbf{79.26} & \textbf{79.21} & \textbf{79.01} & \textbf{78.51} & \textbf{76.97} & \textbf{7.35} \\
+    \bottomrule
+  \end{tabularx}
+\end{table*}

@@ -247,6 +247,89 @@ class TSNEExemplarTests(unittest.TestCase):
                 with Image.open(output / name) as plot:
                     plot.verify()
 
+    def test_joint_comparison_projects_selected_ec_and_original_images_together(self):
+        with tempfile.TemporaryDirectory() as folder:
+            root = Path(folder)
+            train = root / "train"
+            originals = train / "120.Fox_Sparrow"
+            originals.mkdir(parents=True)
+            (train / "119.Other_sparrow").mkdir()
+            original_paths = [originals / f"original_{number}.png" for number in range(3)]
+            for number, path in enumerate(original_paths):
+                Image.new("RGB", (4, 4), color=(0, 20 + number, 190)).save(path)
+
+            donation_paths = [root / f"donor_{rank:02d}.png" for rank in range(2, 23)]
+            for rank, path in enumerate(donation_paths, 2):
+                Image.new("RGB", (4, 4), color=(190, rank, 0)).save(path)
+            entries = [dict(path=path.name, rank=rank, source="synthesized")
+                       for rank, path in enumerate(donation_paths, 2)]
+            entries.append(dict(path=str(original_paths[0]), rank=1, source="fewshot"))
+            source = root / "120.fox_sparrow_Ec.json"
+            source.write_text(json.dumps(dict(class_folder="120.Fox_Sparrow", Ec=entries[::-1])),
+                              encoding="utf-8")
+            output = root / "output"
+            points = np.random.default_rng(9).normal(size=(23, 2)).astype(np.float32)
+            with patch.object(api.FuzzyModel, "load") as load, \
+                 patch.object(api, "project_joint", return_value=(points, 4.)) as project:
+                load.return_value.extract.return_value = (torch.ones((1, 3)),) * 3
+                api.main(["--synth_ec_dir", str(source), "--original_data", str(train),
+                          "--output_dir", str(output)])
+
+            project.assert_called_once()
+            self.assertEqual(project.call_args.args[0].shape, (23, 3))
+            self.assertEqual(load.return_value.extract.call_count, 23)
+            with (output / "coordinates.csv").open(encoding="utf-8", newline="") as stream:
+                rows = list(csv.DictReader(stream))
+            self.assertEqual({row["method"] for row in rows}, {"synthesizer_ec", "original_data"})
+            self.assertEqual({row["class_key"] for row in rows}, {"fox_sparrow"})
+            synthetic_rows = [row for row in rows if row["method"] == "synthesizer_ec"]
+            original_rows = [row for row in rows if row["method"] == "original_data"]
+            self.assertEqual([Path(row["image_path"]) for row in synthetic_rows],
+                             [path.resolve() for path in donation_paths[:20]])
+            self.assertEqual({Path(row["image_path"]) for row in original_rows},
+                             {path.resolve() for path in original_paths})
+            self.assertEqual([int(row["rank"]) for row in synthetic_rows], list(range(2, 22)))
+            self.assertEqual(json.loads(synthetic_rows[5]["ec_sizes"]), [10, 15, 20])
+            self.assertTrue(all(json.loads(row["ec_sizes"]) == [5, 10, 15, 20] for row in original_rows))
+            names = {f"exemplars_tsne_top{size}.png" for size in (5, 10, 15, 20)}
+            self.assertEqual({path.name for path in output.glob("*.png")}, names)
+            for name in names:
+                with Image.open(output / name) as plot:
+                    plot.verify()
+
+    def test_shared_local_region_only_draws_where_both_groups_are_nearby(self):
+        synthetic = np.array([[0., 0.], [.5, 0.]])
+        nearby_original = synthetic + [0., .3]
+        distant_original = synthetic + [0., 4.]
+        axis = Figure().subplots()
+        self.assertFalse(api.draw_shared_local_region(axis, synthetic, distant_original, 1., (0., 2.), 3.))
+        self.assertEqual(len(axis.collections), 0)
+        self.assertTrue(api.draw_shared_local_region(axis, synthetic, nearby_original, 1., (0., 2.), 3.))
+        self.assertGreater(len(axis.collections), 0)
+
+    def test_joint_comparison_rejects_a_selected_image_shared_with_original_data(self):
+        with tempfile.TemporaryDirectory() as folder:
+            root = Path(folder)
+            originals = root / "120.Fox_Sparrow"
+            originals.mkdir()
+            original_paths = [originals / f"original_{number}.png" for number in range(3)]
+            for number, path in enumerate(original_paths):
+                Image.new("RGB", (4, 4), color=(0, number, 200)).save(path)
+            Image.new("RGB", (4, 4), color="orange").save(root / "donor.png")
+            copied_original = root / "copied_original.png"
+            copied_original.write_bytes(original_paths[0].read_bytes())
+            source = root / "120.fox_sparrow_Ec.json"
+            for shared_image in (original_paths[0], copied_original):
+                with self.subTest(shared_image=shared_image.name):
+                    source.write_text(json.dumps(dict(class_folder="120.Fox_Sparrow", Ec=[
+                        dict(path=str(shared_image), source="synthesized"),
+                        dict(path="donor.png", source="synthesized")])), encoding="utf-8")
+                    with patch.object(api.FuzzyModel, "load") as load:
+                        with self.assertRaisesRegex(ValueError, "Image appears in both"):
+                            api.main(["--synth_ec_dir", str(source), "--original_data", str(originals),
+                                      "--output_dir", str(root / "output")])
+                        load.assert_not_called()
+
     def test_missing_fewshot_default_and_explicit_donor_sources_fail(self):
         with tempfile.TemporaryDirectory() as folder:
             root = Path(folder)

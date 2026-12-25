@@ -19,6 +19,8 @@ def normalize_name(name: Optional[str]) -> str:
     if not name:
         return ""
     s = str(name).strip()
+    if re.fullmatch(r"[0-9]{5}", s):
+        return s
     s = re.sub(r"^\s*\d+\s*[\.\-_]*\s*", "", s)
     s = s.replace("-", "_").replace(" ", "_")
     s = re.sub(r"_+", "_", s)

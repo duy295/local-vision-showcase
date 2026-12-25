@@ -1,0 +1,1761 @@
+% !TeX program = tectonic
+% !TeX options = --untrusted --synctex --keep-logs --keep-intermediates --print "%DOC%.tex"
+% =============================================================================
+% ĐỒ ÁN TỐT NGHIỆP ĐẠI HỌC BÁCH KHOA HÀ NỘI - TRƯỜNG ĐIỆN - ĐIỆN TỬ
+% Đề tài: Nghiên cứu bài toán học liên tục lớp với ít mẫu (FSCIL)
+% Phương pháp đề xuất: FCET-FSCIL
+% Biên dịch bằng: XeLaTeX (chạy 3 lần để cập nhật đầy đủ Mục lục & Liên kết)
+% =============================================================================
+\documentclass[12pt,a4paper,oneside]{extreport}
+
+% Mẫu ĐATN 2024, in một mặt. Dùng bp để khớp đơn vị point của Word.
+\usepackage[left=3.5cm,right=2.5cm,top=2cm,bottom=2cm,footskip=1.32cm]{geometry}
+\usepackage{fontspec}
+\IfFontExistsTF{Times New Roman}{\setmainfont{Times New Roman}}{%
+  \setmainfont{texgyretermes-regular.otf}[BoldFont=texgyretermes-bold.otf,
+    ItalicFont=texgyretermes-italic.otf,BoldItalicFont=texgyretermes-bolditalic.otf]}
+\IfFontExistsTF{Calibri}{\setsansfont{Calibri}}{%
+  \setsansfont{texgyreheros-regular.otf}[BoldFont=texgyreheros-bold.otf,
+    ItalicFont=texgyreheros-italic.otf,BoldItalicFont=texgyreheros-bolditalic.otf]}
+\IfFontExistsTF{Consolas}{\setmonofont{Consolas}[Scale=0.90]}{%
+  \setmonofont{texgyrecursor-regular.otf}[Scale=0.88]}
+\usepackage{amsmath,amssymb,amsthm,mathtools}
+\usepackage{graphicx,array,booktabs,longtable,multirow}
+\usepackage{setspace,xcolor,caption,tikz}
+\usetikzlibrary{calc}
+\usepackage[unicode,hidelinks,bookmarksnumbered]{hyperref}
+
+\makeatletter
+\renewcommand{\normalsize}{%
+  \@setfontsize\normalsize{13bp}{16.45bp}%
+  \abovedisplayskip 8bp plus 2bp minus 3bp
+  \belowdisplayskip \abovedisplayskip
+  \abovedisplayshortskip 3bp plus 2bp
+  \belowdisplayshortskip 5bp plus 2bp
+  \let\@listi\@listI}
+\normalsize
+\setlength{\parindent}{1cm}
+\setlength{\parskip}{3bp plus .3bp minus .3bp}
+\setlength{\emergencystretch}{3em}
+\setlength{\topskip}{13bp}
+\raggedbottom
+\widowpenalty=5000
+\clubpenalty=5000
+\def\@listI{\leftmargin\leftmargini \topsep 3bp \parsep 0pt \itemsep 1bp}
+\setlength{\leftmargini}{1.3cm}
+\renewcommand{\@makechapterhead}[1]{\@makeschapterhead{\@chapapp~\thechapter.\ #1}}
+\renewcommand{\@makeschapterhead}[1]{%
+  {\centering\normalfont\normalsize\bfseries\interlinepenalty\@M
+  #1\par\nobreak\vskip 9bp}}
+\renewcommand{\section}{\@startsection{section}{1}{0pt}{3bp}{.1bp}%
+  {\normalfont\normalsize\bfseries\raggedright}}
+\renewcommand{\subsection}{\@startsection{subsection}{2}{1.5cm}{3bp}{.1bp}%
+  {\normalfont\normalsize\bfseries\raggedright}}
+\renewcommand{\@seccntformat}[1]{\csname the#1\endcsname\hspace{.65em}}
+% Số trang ở chân phải, kể cả đầu chương. Phần bìa và mục lục ẩn số.
+\newif\ifdanhso
+\def\ps@plain{\let\@oddhead\@empty\let\@evenhead\@empty
+  \def\@oddfoot{\hfil\ifdanhso\normalfont\fontsize{12bp}{14bp}\selectfont\thepage\fi}%
+  \let\@evenfoot\@oddfoot}
+\pagestyle{plain}
+\setcounter{tocdepth}{2}
+\renewcommand{\@dotsep}{2.5}
+\newcommand{\NhanChuong}{CHƯƠNG}
+\renewcommand*\l@chapter[2]{\par\addpenalty{-200}\begingroup
+  \bfseries\def\numberline##1{\NhanChuong~##1.\ }%
+  \@dottedtocline{0}{0pt}{0pt}{#1}{\textbf{#2}}\endgroup\nobreak}
+\renewcommand*\l@section{\@dottedtocline{1}{0pt}{1.35cm}}
+\renewcommand*\l@subsection{\@dottedtocline{2}{1.4cm}{1.65cm}}
+\renewcommand*\l@figure[2]{\begingroup\def\numberline##1{Hình~##1\enspace}%
+  \@dottedtocline{1}{0pt}{0pt}{#1}{#2}\endgroup}
+\renewcommand*\l@table[2]{\begingroup\def\numberline##1{Bảng~##1\enspace}%
+  \@dottedtocline{1}{0pt}{0pt}{#1}{#2}\endgroup}
+\makeatother
+\definecolor{mauchuthich}{HTML}{404040}
+\DeclareCaptionFont{chuthich}{\fontsize{12bp}{14bp}\selectfont\itshape\color{mauchuthich}}
+\captionsetup{font=chuthich,labelsep=space,justification=centering,skip=6bp}
+\captionsetup[table]{position=top}
+\captionsetup[figure]{position=bottom}
+\renewcommand{\appendixname}{PHỤ LỤC}
+% ----- Việt hóa tên chương mục, danh mục và định lý -----
+\renewcommand{\chaptername}{CHƯƠNG}
+\renewcommand{\contentsname}{MỤC LỤC}
+\renewcommand{\listfigurename}{DANH MỤC HÌNH VẼ}
+\renewcommand{\listtablename}{DANH MỤC BẢNG BIỂU}
+\renewcommand{\bibname}{TÀI LIỆU THAM KHẢO}
+\renewcommand{\figurename}{Hình}
+\renewcommand{\tablename}{Bảng}
+\renewcommand{\proofname}{Chứng minh}
+
+\theoremstyle{plain}
+\newtheorem{dinhnghia}{Định nghĩa}[chapter]
+\newtheorem{menhde}{Mệnh đề}[chapter]
+\newtheorem{hequa}{Hệ quả}[chapter]
+\theoremstyle{remark}
+\newtheorem{nhanxet}{Nhận xét}[chapter]
+
+% =============================================================================
+% THÔNG TIN HÀNH CHÍNH TRANG BÌA (Kiểm tra và chỉnh lại nếu cần trước khi in)
+% =============================================================================
+\newcommand{\Truong}{ĐẠI HỌC BÁCH KHOA HÀ NỘI}
+\newcommand{\DonVi}{TRƯỜNG ĐIỆN -- ĐIỆN TỬ}
+\newcommand{\TenDeTai}{NGHIÊN CỨU BÀI TOÁN HỌC~LIÊN~TỤC~LỚP VỚI ÍT MẪU (FSCIL)}
+\newcommand{\TenDeTaiEN}{FEW-SHOT CLASS-INCREMENTAL LEARNING VIA FUZZY CONCEPT AND EXEMPLAR THEORY}
+\newcommand{\HoTen}{PHẠM HOÀNG DUY LINH}
+\newcommand{\MSSV}{20221891}
+\newcommand{\Email}{linh.phd221891@sis.hust.edu.vn}
+\newcommand{\Nganh}{Kỹ thuật điều khiển và Tự động hóa}
+\newcommand{\HeDaoTao}{Đại học chính quy}
+\newcommand{\GiangVienA}{PGS. TS. Nguyễn Thu Hà}
+\newcommand{\GiangVienB}{PGS. TS. Lê Thị Lan}
+
+\newcommand{\ThangNam}{12/2026}
+\newcommand{\Khoa}{Tự động hóa} % Theo mẫu Word, cần xác nhận trước khi in.
+\newcommand{\TenTruong}{Điện -- Điện tử}
+\newcommand{\KhoaHoc}{\makebox[2.2cm]{\dotfill}}
+\newcommand{\NgayGiao}{\makebox[6cm]{\dotfill}}
+\newcommand{\NgayXong}{\makebox[6cm]{\dotfill}}
+% Để trống để viết tay, hoặc nhập nội dung phiếu đã được duyệt ở đây.
+\newcommand{\NoiDungNhiemVu}{}
+\newcount\demdong
+% Đổi thành \bannganfalse để in nguyên văn lời cảm ơn và tóm tắt dài.
+\newif\ifbanngan
+\banngantrue
+% Đổi thành \incamdoanfalse nếu không cần trang cam đoan bổ sung.
+\newif\ifincamdoan
+\incamdoantrue
+\newcommand{\NgayKyCamDoan}{Hà Nội, ngày \dots\dots\ tháng 12 năm 2026}
+
+\hypersetup{
+    pdftitle={\TenDeTai},
+    pdfauthor={\HoTen}
+}
+
+% =============================================================================
+% CÁC LỆNH HỖ TRỢ ĐỊNH DẠNG, MỤC LỤC, KHUNG THUẬT TOÁN VÀ Ô CHỜ
+% =============================================================================
+\newcommand{\mucdau}[1]{%
+    \clearpage\phantomsection\chapter*{#1}%
+    \addcontentsline{toc}{chapter}{#1}%
+}
+\newcommand{\muckhongso}[1]{%
+    \phantomsection\section*{#1}%
+    \addcontentsline{toc}{section}{#1}%
+}
+
+% Ô chờ số liệu ngắn gọn trong bảng / cấu hình (thay bằng con số thực tế khi có)
+\newcommand{\socho}[1]{\texttt{[#1]}}
+
+% Khung giữ chỗ cho hình vẽ (thay \khunghinh{...}{...} bằng \includegraphics khi chèn ảnh)
+\newcommand{\khunghinh}[2]{%
+    \begin{center}
+    \fcolorbox{gray!70}{gray!6}{%
+        \begin{minipage}[c][#1][c]{0.72\textwidth}
+            \centering\small\color{black!70}
+            \textbf{[VỊ TRÍ CHÈN HÌNH ẢNH]}\\[4pt]
+            \itshape #2
+        \end{minipage}%
+    }
+    \end{center}
+}
+
+% Khung trình bày thuật toán hình thức sạch đẹp không phụ thuộc gói ngoài
+\newcounter{thuattoan}[chapter]
+\renewcommand{\thethuattoan}{\thechapter.\arabic{thuattoan}}
+\newenvironment{khungthuattoan}[2]{%
+    \par\vspace{0.4\baselineskip}\noindent
+    \begin{minipage}{\textwidth}
+    \hrule height 1.0pt\vspace{4pt}
+    \refstepcounter{thuattoan}\noindent\textbf{Thuật toán \thethuattoan:} #1\label{#2}\par
+    \vspace{3pt}\hrule height 0.5pt\vspace{5pt}
+    \small\setstretch{1.12}\raggedright
+}{%
+    \vspace{4pt}\hrule height 1.0pt
+    \end{minipage}\par\vspace{0.5\baselineskip}
+}
+
+\begin{document}
+\pagenumbering{Roman}
+% Bìa theo mẫu Word. Logo lấy từ chính tệp mẫu.
+\begingroup
+\centering\parindent=0pt\parskip=0pt
+{\bfseries\fontsize{15bp}{18bp}\selectfont \Truong\par}
+\nointerlineskip\vspace{2bp}\rule{3.8cm}{.6bp}\par
+\vspace{21bp}
+\includegraphics[height=39.42mm]{image/logo-hust.png}\par
+\vspace{38bp}
+{\sffamily\bfseries\fontsize{21bp}{26bp}\selectfont ĐỒ ÁN TỐT NGHIỆP\par}
+\vspace{26bp}
+{\sffamily\bfseries\fontsize{17bp}{22bp}\selectfont \parbox{.68\linewidth}{\centering\TenDeTai}\par}
+\vspace{18bp}
+{\bfseries\fontsize{11bp}{14bp}\selectfont \HoTen\par}
+\vspace{3bp}
+{\fontsize{14bp}{17bp}\selectfont \Email\par}
+\vspace{12bp}
+{\bfseries\fontsize{14bp}{17bp}\selectfont Ngành \Nganh\par}
+\vfill
+\newcommand{\dongky}{\shortstack{\rule{3.7cm}{.5pt}\\[-1pt]\fontsize{10bp}{12bp}\selectfont Chữ ký của GVHD}}
+\begin{tabular}{@{}l@{\hspace{9bp}}l@{\hspace{8bp}}c@{}}
+\textbf{Giảng viên hướng dẫn:} & \GiangVienA & \raisebox{-11bp}{\dongky}\\[16bp]
+                                & \GiangVienB & \raisebox{-11bp}{\dongky}\\[10bp]
+\textbf{Khoa:} & \Khoa &\\[3bp]
+\textbf{Trường:} & \TenTruong &
+\end{tabular}\par
+\vfill
+{\bfseries HÀ NỘI, \ThangNam\par}
+\clearpage
+\endgroup
+
+% Trang nhiệm vụ. Giữ trống các mục cần xác nhận chính thức.
+\begingroup
+\setlength{\parindent}{0pt}
+\begin{minipage}[t]{.36\linewidth}\centering
+\fontsize{12bp}{18bp}\selectfont
+BỘ GIÁO DỤC \& ĐÀO TẠO\\
+\textbf{ĐH BÁCH KHOA HÀ NỘI}
+\end{minipage}%
+\begin{minipage}[t]{.64\linewidth}\centering
+\fontsize{12bp}{18bp}\selectfont\bfseries
+CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM\\
+Độc lập -- Tự do -- Hạnh phúc
+\end{minipage}\par
+\vspace{24bp}
+{\centering\bfseries\fontsize{14bp}{19bp}\selectfont NHIỆM VỤ\\ĐỒ ÁN TỐT NGHIỆP\par}
+\vspace{19bp}
+Họ và tên sinh viên: \textbf{\HoTen}\hfill MSSV: \MSSV\par
+Khóa: \KhoaHoc\hfill Trường: \TenTruong\par
+Ngành: \Nganh\par
+\begin{list}{\arabic{enumi}.}{\usecounter{enumi}\setlength{\leftmargin}{1.25cm}
+  \setlength{\itemsep}{6bp}\setlength{\parsep}{3bp}}
+\item \textit{Tên đề tài:}\par \TenDeTai
+\item \textit{Nội dung đề tài:}\par
+\if\relax\expandafter\detokenize\expandafter{\NoiDungNhiemVu}\relax
+\demdong=0
+\loop\noindent\makebox[\linewidth]{\dotfill}\par
+\advance\demdong by 1 \ifnum\demdong<11\repeat
+\else\NoiDungNhiemVu\par\fi
+\item \textit{Thời gian giao đề tài:} \NgayGiao
+\item \textit{Thời gian hoàn thành:} \NgayXong
+\end{list}
+\vspace{18bp}
+\hfill\begin{minipage}{7.5cm}\centering
+\textit{Ngày \ldots\ tháng \ldots\ năm \ldots\ldots}\par
+\textbf{CÁN BỘ HƯỚNG DẪN}
+\end{minipage}\par
+\clearpage
+\endgroup
+
+\ifbanngan
+\pdfbookmark[0]{Lời cảm ơn và tóm tắt nội dung đồ án}{tomtat}
+\begingroup
+\setlength{\parindent}{0pt}
+{\centering\bfseries Lời cảm ơn\par}
+Em xin chân thành cảm ơn \GiangVienA\ và \GiangVienB\ đã hướng dẫn em trong suốt quá trình thực hiện đồ án. Hai cô đã giúp em xác định câu hỏi nghiên cứu, lựa chọn phương pháp và phân tích kết quả thực nghiệm. Những góp ý của hai cô giúp em nhận ra các hạn chế của mô hình và trình bày kết quả rõ ràng hơn.
+
+Em xin cảm ơn các thầy cô Trường Điện -- Điện tử, Đại học Bách khoa Hà Nội đã trang bị cho em kiến thức và kỹ năng cần thiết để thực hiện đề tài. Em cũng xin cảm ơn gia đình, bạn bè và các thành viên trong nhóm nghiên cứu đã động viên, chia sẻ kinh nghiệm và hỗ trợ em trong quá trình hoàn thành đồ án.
+
+\vspace{26bp}
+{\centering\bfseries Tóm tắt nội dung đồ án\par}
+Trong bài toán học liên tục lớp với ít mẫu (\textit{Few-Shot Class-Incremental Learning} -- FSCIL), mô hình phân loại ảnh phải học thêm các lớp mới chỉ từ vài ảnh có nhãn, nhưng vẫn giữ được độ chính xác trên những lớp đã học trước đó. Phần lớn các phương pháp hiện nay đại diện cho mỗi lớp bằng một nguyên mẫu (\textit{prototype}) duy nhất, thường là vectơ đặc trưng trung bình của lớp. Cách làm này gọn nhẹ nhưng khó nắm bắt được trường hợp các ảnh cùng lớp có nhiều góc chụp, hình dáng hoặc phong cách khác nhau, nhất là khi mỗi lớp mới chỉ có 5 ảnh.
+
+Đồ án tìm hiểu bài toán FSCIL và xây dựng phương pháp FCET-FSCIL theo hướng dùng một tập ảnh điển hình (\textit{exemplar}) kết hợp lý thuyết tập mờ để đại diện cho từng lớp. Ở phiên cơ sở, bộ trích đặc trưng ResNet-50 được giữ cố định; hệ thống chỉ huấn luyện thêm một mạng quan hệ mờ nhỏ để chấm độ tương đồng giữa các cặp ảnh, từ đó chọn ra tập exemplar cho từng lớp cơ sở. Khi thêm lớp mới ở các phiên sau, mô hình CLIP hỗ trợ tìm các lớp cơ sở gần về ngữ nghĩa, sau đó hệ thống lọc thêm một số exemplar vừa tương đồng vừa không trùng lặp để bổ sung cho lớp mới mà không cần huấn luyện lại mạng. Lúc suy luận, ảnh kiểm tra được so với tập exemplar của tất cả các lớp đã học, rồi mạng Kolmogorov--Arnold (KAN) tinh chỉnh lại điểm số của nhóm lớp ứng viên cao nhất trước khi chốt nhãn dự đoán.
+
+Hệ thống được cài đặt bằng Python với PyTorch và chạy thử nghiệm trên GPU NVIDIA GeForce RTX 3090 trên ba bộ dữ liệu là CIFAR-100, CUB-200 và ImageNet-R. Độ chính xác ở phiên cuối đạt lần lượt 76,97\%; 60,30\% và 62,80\%, tương ứng với mức giảm so với phiên cơ sở là 7,35; 10,93 và 7,70 điểm phần trăm. So với các phương pháp đối chiếu, FCET-FSCIL giữ được mức suy giảm thấp nhất trên cả ba bộ dữ liệu, cho thấy khả năng duy trì tri thức ổn định qua các phiên học.
+\par\vfill
+\hfill\begin{minipage}{7.5cm}\centering
+Sinh viên thực hiện\\[-3bp]
+{\fontsize{10bp}{12bp}\selectfont Ký và ghi rõ họ tên\par}
+\vspace{2.6cm}
+\end{minipage}\par
+\vspace*{1cm}
+\clearpage
+\endgroup
+\else
+% Bản đầy đủ (dùng khi bật \bannganfalse).
+\chapter*{LỜI CẢM ƠN}
+Trước hết, em xin chân thành cảm ơn \textbf{\GiangVienA} và \textbf{\GiangVienB} đã trực tiếp định hướng đề tài, tận tình hướng dẫn phương pháp nghiên cứu, đóng góp nhiều ý kiến chuyên môn và tạo điều kiện thuận lợi để em hoàn thành Đồ án tốt nghiệp này.
+
+Em xin gửi lời cảm ơn tới quý Thầy, Cô thuộc \DonVi, \Truong\ đã truyền đạt cho em nền tảng kiến thức kỹ thuật và phương pháp làm việc nghiêm túc trong suốt thời gian học tập tại trường.
+
+Cuối cùng, em xin gửi lời cảm ơn gia đình, bạn bè và các thành viên trong nhóm nghiên cứu đã luôn động viên, chia sẻ kinh nghiệm và hỗ trợ em trong quá trình thực hiện đồ án. Do thời gian và kiến thức còn hạn chế, đồ án khó tránh khỏi những thiếu sót; em rất mong nhận được ý kiến đóng góp của quý Thầy, Cô trong Hội đồng chấm đồ án để tiếp tục hoàn thiện hơn.
+
+\chapter*{TÓM TẮT ĐỒ ÁN}
+Trong các hệ thống thị giác máy tính ứng dụng cho tự động hóa công nghiệp, robot di động và phân loại đối tượng thực tế, danh mục đối tượng cần nhận dạng thường mở rộng theo thời gian trong khi chi phí thu thập và gán nhãn nhiều dữ liệu cho từng lớp mới rất lớn. Bài toán học liên tục lớp với ít mẫu (\textit{Few-Shot Class-Incremental Learning} -- FSCIL) đặt ra yêu cầu học tuần tự các lớp mới qua nhiều phiên chỉ từ một số ít ảnh có nhãn (\(K\)-shot), đồng thời giữ ổn định độ chính xác trên tất cả các lớp đã học mà không biết trước chỉ số phiên của ảnh kiểm tra. Khi dữ liệu khan hiếm và các ảnh cùng lớp có ngoại hình khác nhau, cách biểu diễn phổ biến bằng một nguyên mẫu (\textit{prototype}) trung bình duy nhất dễ bỏ sót sự đa dạng nội lớp và nhạy với các mẫu ngoại lai.
+
+Đồ án nghiên cứu cơ sở lý thuyết của bài toán FSCIL và đề xuất phương pháp \textbf{FCET-FSCIL} (\textit{Fuzzy Concept and Exemplar Theory for Few-Shot Class-Incremental Learning}), kết hợp lý thuyết tập mờ với cách biểu diễn lớp bằng tập mẫu điển hình (\textit{exemplar}). Thay vì tóm gọn mỗi lớp bằng một vectơ trung bình, hệ thống lưu một tập exemplar đại diện và đánh giá mức độ tương thích của ảnh truy vấn dựa trên điểm tương đồng mờ trung bình với tập đó. Ở phiên cơ sở, bộ trích đặc trưng ResNet-50 tiền huấn luyện được giữ cố định để duy trì không gian đặc trưng ổn định qua các phiên; hệ thống chỉ huấn luyện một mạng quan hệ mờ dạng MLP với hàm mất mát quan hệ mờ (\textit{Fuzzy Relation Loss} -- FRL) nhằm học thang điểm tương đồng mềm và chọn lọc các exemplar cơ sở đại diện.
+
+Ở các phiên liên tục, để bù đắp sự thiếu hụt dữ liệu của \(K\) ảnh mẫu, phương pháp áp dụng quy trình chuyển giao exemplar hai cấp: trước hết dùng mô hình thị giác--ngôn ngữ CLIP (kết hợp mô tả văn bản của lớp) để truy hồi các lớp cơ sở gần về ngữ nghĩa, sau đó dùng mạng tương đồng mờ cấp ảnh kết hợp bộ lọc đa dạng tham lam để chọn thêm các exemplar bổ trợ không trùng lặp cho lớp mới. Khi suy luận, điểm thuộc mờ của \(K_{\mathrm{cls}}\) lớp ứng viên cao nhất được đưa qua mạng Kolmogorov--Arnold (KAN) có kích thước đầu vào cố định nhằm tinh chỉnh quyết định giữa các lớp sát điểm nhau mà không cần huấn luyện lại qua các phiên.
+
+Hệ thống được đánh giá theo giao thức FSCIL chuẩn trên ba bộ dữ liệu \textbf{CIFAR-100}, \textbf{CUB-200} và \textbf{ImageNet-R}, đối chiếu với các phương pháp TOPIC, CEC, FACT, CLOM, GKEAL và CLOSER. Kết quả cho thấy FCET-FSCIL đạt mức suy giảm hiệu năng thấp nhất trên cả ba bộ dữ liệu, cho thấy tính ổn định của cách biểu diễn lớp theo tập exemplar mờ.
+
+\par\vspace{0.3cm}
+\noindent\textbf{Từ khóa:} Học liên tục lớp với ít mẫu (FSCIL); Tập mờ; Lý thuyết exemplar; Hàm mất mát quan hệ mờ (FRL); Mô hình thị giác--ngôn ngữ (CLIP); Mạng Kolmogorov--Arnold (KAN).
+
+\par\vspace{0.3cm}
+\noindent\textbf{Keywords:} Few-Shot Class-Incremental Learning (FSCIL); Fuzzy Concept; Exemplar Theory; Fuzzy Relation Loss (FRL); Vision--Language Model (CLIP); Kolmogorov--Arnold Network (KAN).
+
+
+\fi
+\ifincamdoan
+\clearpage
+\pdfbookmark[0]{Lời cam đoan}{camdoan}
+\chapter*{LỜI CAM ĐOAN}
+Em là \textbf{\HoTen}, mã số sinh viên \textbf{\MSSV}, sinh viên ngành \Nganh, \DonVi, \Truong. Em xin cam đoan toàn bộ nội dung trình bày trong Đồ án tốt nghiệp với đề tài \textit{``\TenDeTai''} là kết quả học tập, nghiên cứu và triển khai nghiêm túc của bản thân dưới sự hướng dẫn khoa học của \GiangVienA\ và \GiangVienB.
+
+Mọi cơ sở lý thuyết, phương pháp đối chứng, tập dữ liệu chuẩn và công trình nghiên cứu liên quan được sử dụng trong đồ án đều được trích dẫn đầy đủ, trung thực và chính xác nguồn gốc theo đúng quy định học thuật. Các thiết lập thực nghiệm, công thức biến đổi và quy trình đánh giá trình bày trong quyển đồ án được thực hiện khách quan, không sao chép trái phép từ bất kỳ đồ án, luận văn hay công trình nào khác. Em xin hoàn toàn chịu trách nhiệm trước Nhà trường và Hội đồng chấm đồ án về lời cam đoan này.
+
+\vspace{1.2cm}
+\begin{flushright}
+\begin{minipage}{7.4cm}
+    \centering
+    \textit{\NgayKyCamDoan}\\[0.2cm]
+    \textbf{Sinh viên thực hiện}\\[2.2cm]
+    \textbf{\HoTen}
+\end{minipage}
+\end{flushright}
+
+
+\clearpage
+\fi
+\begingroup
+\setlength{\parskip}{5bp}
+\clearpage
+\pdfbookmark[0]{\contentsname}{mucluc}
+\tableofcontents
+\clearpage
+\setlength{\parskip}{3bp}
+\pdfbookmark[0]{\listfigurename}{danhsachhinh}
+\listoffigures
+\clearpage
+\pdfbookmark[0]{\listtablename}{danhsachbang}
+\listoftables
+\clearpage
+\endgroup
+% Danh mục ký hiệu và Mở đầu đánh số La Mã từ i.
+\pagenumbering{roman}
+\danhsotrue
+% =============================================================================
+% DANH MỤC KÝ HIỆU VÀ TỪ VIẾT TẮT
+% =============================================================================
+\mucdau{DANH MỤC KÝ HIỆU VÀ TỪ VIẾT TẮT}
+
+\begingroup\fontsize{11.25bp}{13.35bp}\selectfont
+\noindent\textbf{1. Danh mục từ viết tắt}
+\begin{longtable}{@{}p{3.25cm}>{\raggedright\arraybackslash}p{11.25cm}@{}}
+\toprule
+\textbf{Từ viết tắt} & \textbf{Giải thích thuật ngữ tiếng Anh và tiếng Việt}\\
+\midrule
+\endhead
+BiC & Bias Correction (Phương pháp hiệu chỉnh thiên lệch phân loại).\\
+CIL & Class-Incremental Learning (Học liên tục lớp).\\
+CLIP & Contrastive Language--Image Pre-training (Mô hình tiền huấn luyện thị giác--ngôn ngữ đối chiếu).\\
+DIL & Domain-Incremental Learning (Học liên tục miền).\\
+EWC & Elastic Weight Consolidation (Phương pháp củng cố trọng số đàn hồi).\\
+FCET-FSCIL & Fuzzy Concept and Exemplar Theory for Few-Shot Class-Incremental Learning (Phương pháp đề xuất trong đồ án).\\
+FRL & Fuzzy Relation Loss (Hàm mất mát quan hệ mờ).\\
+FSCIL & Few-Shot Class-Incremental Learning (Học liên tục lớp với ít mẫu).\\
+FSL & Few-Shot Learning (Học với ít mẫu).\\
+GAP & Global Average Pooling (Gộp trung bình toàn cục).\\
+GAT & Graph Attention Network (Mạng chú ý đồ thị).\\
+GEM & Gradient Episodic Memory (Bộ nhớ tình tiết dựa trên chiếu gradient).\\
+HM & Harmonic Mean (Trung bình điều hòa độ chính xác lớp cơ sở và lớp mới).\\
+iCaRL & Incremental Classifier and Representation Learning (Học bộ phân loại và biểu diễn liên tục).\\
+KAN & Kolmogorov--Arnold Network (Mạng nơ-ron Kolmogorov--Arnold).\\
+LLM & Large Language Model (Mô hình ngôn ngữ lớn).\\
+LwF & Learning without Forgetting (Học không quên).\\
+MAML & Model-Agnostic Meta-Learning (Học siêu thích nghi không phụ thuộc mô hình).\\
+MLP & Multilayer Perceptron (Mạng nơ-ron truyền thẳng nhiều lớp).\\
+NG & Neural Gas (Mạng đồ thị khí nơ-ron).\\
+PD & Performance Drop (Mức suy giảm độ chính xác tổng thể từ \(S_0\) đến \(S_T\)).\\
+SI & Synaptic Intelligence (Cơ chế ràng buộc trọng số theo trí tuệ khớp thần kinh).\\
+TIL & Task-Incremental Learning (Học liên tục tác vụ).\\
+VLM & Vision--Language Model (Mô hình thị giác--ngôn ngữ).\\
+\bottomrule
+\end{longtable}
+
+\clearpage
+\noindent\textbf{2. Danh mục ký hiệu toán học chính}
+\begin{longtable}{@{}p{3.25cm}>{\raggedright\arraybackslash}p{11.25cm}@{}}
+\toprule
+\textbf{Ký hiệu} & \textbf{Ý nghĩa toán học}\\
+\midrule
+\endhead
+\(S_0, S_1, \ldots, S_T\) & Phiên học cơ sở \(S_0\) và chuỗi \(T\) phiên học liên tục kế tiếp.\\
+\(\mathcal{D}_t, \mathcal{Q}_t\) & Tập huấn luyện phiên \(t\) và tập ảnh kiểm tra tích lũy đến phiên \(t\).\\
+\(\mathcal{C}_0, \mathcal{C}_t, \mathcal{C}_{\leq t}\) & Tập lớp cơ sở (\(|\mathcal{C}_0|=B\)), tập lớp mới phiên \(t\) và hợp toàn bộ lớp đến phiên \(t\) (\(L_t=|\mathcal{C}_{\leq t}|\)).\\
+\(N, K\) & Số lớp mới ở mỗi phiên liên tục (\(N\)-way) và số ảnh mẫu cho mỗi lớp mới (\(K\)-shot).\\
+\(f_\theta, \tilde{z}_i\) & Bộ trích đặc trưng ảnh ResNet-50 đóng băng và vectơ đặc trưng chuẩn hóa \(\ell_2\) trong \(\mathbb{R}^d\).\\
+\(\Pi(\cdot,\cdot), \mathbf{z}_{ij}\) & Toán tử ghép cặp đặc trưng và vectơ biểu diễn của cặp ảnh \((x_i,x_j)\).\\
+\(r_\omega, \eta_\omega\) & Mạng quan hệ mờ MLP và hàm chấm điểm tương đồng mờ \(\eta_\omega(x_i,x_j)\in(0,1)\).\\
+\(\mathcal{P}, \mathcal{N}\) & Tập các cặp ảnh huấn luyện cùng lớp (dương) và khác lớp (âm) ở phiên cơ sở.\\
+\(\varphi_{ij}, \rho_{ij}, \kappa_{ij}\) & Độ tương đồng thị giác, độ gần cấu trúc nội lớp và độ liên quan ngữ nghĩa liên lớp trong \([0,1]\).\\
+\(\alpha, \alpha_{\max}, \beta, \gamma\) & Bốn ngưỡng biên xác định miền giá trị đích mềm \(t^-_{ij}\in[\alpha,\alpha_{\max}]\) và \(t^+_{ij}\in[\beta,\gamma]\).\\
+\(Q^{(c)}_{ij}\) & Phần tử ma trận nhất quán khái niệm nội lớp giữa hai ảnh huấn luyện lớp cơ sở \(c\).\\
+\(\operatorname{Rep}_c, \operatorname{Sup}_c, \operatorname{Sel}_c\) & Độ đại diện trung bình, tỷ lệ hỗ trợ vượt ngưỡng \(\tau\) và điểm lựa chọn exemplar cơ sở.\\
+\(E_c, M_c\) & Tập bộ nhớ exemplar đại diện và ngân sách kích thước bộ nhớ của lớp cơ sở \(c\).\\
+\(\mathcal{X}_n, \widetilde{E}_n, E_n\) & Tập ảnh hỗ trợ ít mẫu (\(|\mathcal{X}_n|=K\)), tập exemplar chuyển giao (\(|\widetilde{E}_n|\leq M_{\mathrm{tr}}\)) và bộ nhớ hợp nhất của lớp mới \(n\).\\
+\(\Phi^{\mathrm{CLIP}}_{\mathrm{img}}, \Phi^{\mathrm{CLIP}}_{\mathrm{text}}\) & Bộ mã hóa ảnh và bộ mã hóa văn bản của mô hình CLIP tiền huấn luyện.\\
+\(d_c, \mu(x,c), U_n(c)\) & Mô tả văn bản lớp \(c\), điểm ngữ nghĩa chuẩn hóa và mức hỗ trợ ngữ nghĩa trung bình cho lớp mới \(n\).\\
+\(K_{\mathrm{rel}}, \mathcal{B}_{K_{\mathrm{rel}}}(n)\) & Số lượng và tập các lớp cơ sở liên quan nhất về ngữ nghĩa được truy hồi cho lớp mới \(n\).\\
+\(R_n(e), \operatorname{Tr}_n(e)\) & Độ nhất quán thị giác cấp ảnh và điểm chuyển giao hai cấp của exemplar ứng viên \(e\).\\
+\(\tau, \tau_{\mathrm{div}}\) & Ngưỡng đồng thuận khi chọn exemplar cơ sở và ngưỡng lọc đa dạng khi chuyển giao exemplar.\\
+\(m_c(q)\) & Mức độ thuộc khái niệm mờ của ảnh truy vấn \(q\) đối với lớp \(c\).\\
+\(K_{\mathrm{cls}}, \mathcal{C}_{K_{\mathrm{cls}}}(q)\) & Số lượng và danh sách có thứ tự \(K_{\mathrm{cls}}\) lớp ứng viên có điểm cao nhất.\\
+\(\mathbf{s}_{K_{\mathrm{cls}}}(q), h_\psi\) & Vectơ điểm ứng viên đã sắp hạng và bộ phân loại tinh chỉnh dựa trên mạng KAN.\\
+\(\Psi_t(q), \widehat{y}\) & Quy tắc phân loại tổng thể sau phiên \(t\) và nhãn dự đoán cuối cùng trong \(\mathcal{C}_{\leq t}\).\\
+\(A_t, A_t^{\mathrm{base}}, A_t^{\mathrm{inc}}\) & Độ chính xác Top-1 tổng thể, trên nhóm lớp cơ sở và trên nhóm lớp mới tại phiên \(t\).\\
+\(A_{\mathrm{avg}}, \mathrm{PD}, \mathrm{HM}_t\) & Độ chính xác trung bình qua \(T+1\) phiên, mức suy giảm hiệu năng \(A_0-A_T\) và trung bình điều hòa.\\
+\(F_t^{\mathrm{base}}\) & Độ quên trên nhóm lớp cơ sở tại phiên \(t\).\\
+\bottomrule
+\end{longtable}
+\endgroup
+\mucdau{MỞ ĐẦU}
+
+\muckhongso{1. Lý do chọn đề tài}
+Các mô hình học sâu (\textit{deep learning}), đặc biệt là mạng tích chập sâu, hiện cho độ chính xác rất cao trong bài toán phân loại ảnh khi được huấn luyện trên tập dữ liệu tĩnh có đủ ảnh gán nhãn. Nhưng khi đem vào ứng dụng thực tế như kiểm tra sản phẩm trên dây chuyền, robot di động hay hệ thống giám sát, tập đối tượng cần nhận dạng hiếm khi cố định mãi. Các mã sản phẩm mới, dạng lỗi mới hoặc vật thể chưa có trong dữ liệu ban đầu sẽ xuất hiện dần theo thời gian.
+
+Nếu muốn hệ thống nhận dạng thêm các lớp mới này, hai cách làm thông thường đều bộc lộ nhược điểm rõ rệt. Cách thứ nhất là gom thêm hàng trăm đến hàng nghìn ảnh cho mỗi lớp mới, trộn vào tập dữ liệu cũ rồi huấn luyện lại toàn bộ mô hình từ đầu. Cách này rất tốn thời gian gán nhãn, tốn dung lượng lưu trữ và gần như không làm được với các lỗi hiếm. Cách thứ hai là giữ mô hình cũ và tinh chỉnh trực tiếp bằng vài ảnh mới thu thập. Khi đó, do thiếu dữ liệu cũ để cân bằng và lượng mẫu mới quá ít, mạng rất dễ bị quá khớp (\textit{overfitting}) vào vài ảnh mẫu mới, đồng thời quên mất các lớp đã học trước đó (\textit{catastrophic forgetting}).
+
+Bài toán học liên tục lớp với ít mẫu (\textit{Few-Shot Class-Incremental Learning} -- FSCIL) ra đời để mô tả đúng tình huống này. Mô hình được học nền tảng ở phiên cơ sở với nhiều dữ liệu, sau đó học thêm từng đợt lớp mới mà mỗi lớp chỉ có một vài ảnh có nhãn (thường là 5 ảnh). Ở mỗi lần kiểm tra, hệ thống phải phân loại trên toàn bộ các lớp đã học từ đầu đến thời điểm đó mà không biết trước ảnh đầu vào thuộc đợt nào. Phần lớn các phương pháp FSCIL hiện nay khóa cố định bộ trích đặc trưng sau phiên cơ sở và đại diện mỗi lớp bằng một nguyên mẫu (\textit{prototype}) duy nhất là vectơ đặc trưng trung bình. Cách này đơn giản và hạn chế hiện tượng trôi trọng số, nhưng lại kém hiệu quả khi các ảnh trong cùng một lớp khác nhau nhiều về góc chụp, hình dạng hay phong cách. Với 5 ảnh của lớp mới, vectơ trung bình cũng dễ bị lệch nếu có một hai ảnh nhiễu.
+
+Từ vấn đề đó, đồ án chọn nghiên cứu bài toán FSCIL và cài đặt phương pháp \textbf{FCET-FSCIL}. Ý tưởng chính là thay một nguyên mẫu trung bình bằng một tập ảnh điển hình (\textit{exemplar}) kết hợp lý thuyết tập mờ, cho phép đánh giá mức độ gần giống của một ảnh với nhiều lớp khác nhau thay vì phân chia rạch ròi. Ngoài ra, hệ thống mượn thêm thông tin ngữ nghĩa từ mô hình CLIP để hỗ trợ các lớp ít mẫu và dùng mạng Kolmogorov--Arnold (KAN) để tinh chỉnh lại quyết định giữa các lớp có điểm số gần nhau. Hướng làm này vừa giúp tìm hiểu sâu hơn về bài toán học liên tục ít mẫu, vừa phù hợp với các bài toán nhận dạng thực tế cần mở rộng lớp mới nhanh với chi phí cập nhật thấp.
+
+\muckhongso{2. Mục tiêu và câu hỏi nghiên cứu}
+Đồ án đặt ra bốn mục tiêu cụ thể:
+\begin{enumerate}
+    \item Hệ thống hóa kiến thức nền về học liên tục, học với ít mẫu, đặc trưng ResNet đóng băng, lý thuyết tập mờ, mô hình exemplar, CLIP và mạng KAN.
+    \item Xây dựng mô hình biểu diễn lớp bằng tập exemplar mờ cùng hàm mất mát quan hệ mờ FRL, giúp phân biệt tốt các lớp mà không phải huấn luyện lại bộ trích đặc trưng ở các phiên mở rộng.
+    \item Thiết kế quy trình chuyển giao exemplar hai cấp từ lớp cơ sở sang lớp mới dựa trên CLIP, điểm tương đồng cấp ảnh và lọc đa dạng, kết hợp tầng tinh chỉnh KAN có kích thước đầu vào cố định khi số lớp tăng dần.
+    \item Cài đặt, chạy thực nghiệm đối chiếu trên CIFAR-100, CUB-200 và ImageNet-R, đồng thời phân tích ưu nhược điểm và các dạng lỗi chính của mô hình trên từng miền dữ liệu.
+\end{enumerate}
+
+Các nội dung trong đồ án xoay quanh ba câu hỏi chính:
+\begin{itemize}
+    \item Khi bộ trích đặc trưng bị giữ cố định và mỗi lớp mới chỉ có 5 ảnh, biểu diễn lớp bằng tập exemplar kết hợp chuyển giao mẫu từ lớp cơ sở có cải thiện được độ ổn định so với nguyên mẫu trung bình hay không?
+    \item Độ chính xác và mức suy giảm hiệu năng qua 8 đến 10 phiên thay đổi ra sao trên các loại dữ liệu khác nhau (ảnh tự nhiên, phân loại tinh và ảnh đa phong cách)?
+    \item Những yếu tố nào chi phối hành vi của FCET-FSCIL trên từng miền dữ liệu và đang giới hạn hiệu năng hiện tại của mô hình?
+\end{itemize}
+
+\muckhongso{3. Đối tượng và phạm vi nghiên cứu}
+Đồ án tập trung vào bài toán phân loại ảnh tĩnh đơn nhãn theo chế độ học liên tục lớp với ít mẫu. Các tập lớp giữa các phiên hoàn toàn rời nhau (\(\mathcal{C}_t \cap \mathcal{C}_{t'} = \emptyset\)). Khi kiểm tra, hệ thống không được biết chỉ số phiên của ảnh đầu vào; trong quá trình mở rộng lớp mới cũng tuyệt đối không truy cập tập kiểm tra hay dữ liệu của các phiên sau.
+
+Để đánh giá trên nhiều kiểu dữ liệu khác nhau, đồ án sử dụng ba bộ dữ liệu quen thuộc của bài toán FSCIL:
+\begin{itemize}
+    \item \textbf{CIFAR-100}: 100 lớp ảnh tự nhiên độ phân giải thấp, chia thành 60 lớp cơ sở ở \(S_0\) và 40 lớp mới qua 8 phiên \(S_1 \ldots S_8\) (5-way 5-shot).
+    \item \textbf{CUB-200}: 200 loài chim có hình dáng rất gần nhau (phân loại tinh -- \textit{fine-grained}), chia thành 100 lớp cơ sở ở \(S_0\) và 100 lớp mới qua 10 phiên \(S_1 \ldots S_{10}\) (10-way 5-shot).
+    \item \textbf{ImageNet-R}: 200 lớp ảnh có sự thay đổi mạnh về phong cách thể hiện như tranh vẽ, phác họa, hoạt hình hay tượng điêu khắc; chia thành 100 lớp cơ sở ở \(S_0\) và 100 lớp mới qua 10 phiên \(S_1 \ldots S_{10}\) (10-way 5-shot).
+\end{itemize}
+Các bài toán mở rộng khác như phát hiện đối tượng liên tục, phân đoạn ảnh liên tục hay nhận dạng tập mở có từ chối lớp lạ nằm ngoài phạm vi cài đặt chính và chỉ được nhắc tới ở phần hướng phát triển.
+
+\muckhongso{4. Phương pháp nghiên cứu và bố cục đồ án}
+Quá trình thực hiện đồ án kết hợp đọc tài liệu lý thuyết về các công trình FSCIL tiêu biểu, cài đặt mô hình FCET-FSCIL theo từng mô-đun trên PyTorch, rồi chạy thực nghiệm so sánh với sáu phương pháp là \textbf{TOPIC}, \textbf{CEC}, \textbf{FACT}, \textbf{CLOM}, \textbf{GKEAL} và \textbf{CLOSER} trên cùng lịch chia phiên. Kết quả được đánh giá qua độ chính xác từng phiên, đường cong suy giảm hiệu năng, mức suy giảm \(\mathrm{PD}\) và phân tích các nhóm lỗi thường gặp.
+
+Ngoài phần Mở đầu, Kết luận, Tài liệu tham khảo và Phụ lục, quyển đồ án gồm ba chương:
+\begin{itemize}
+    \item \textbf{Chương 1 -- Tổng quan và cơ sở lý thuyết}: Trình bày nền tảng học liên tục, học với ít mẫu, đặc trưng ResNet đóng băng, bài toán FSCIL cùng các công trình liên quan, và các cơ sở dùng cho phương pháp đề xuất gồm tập mờ, lý thuyết exemplar, CLIP và mạng KAN.
+    \item \textbf{Chương 2 -- Phương pháp đề xuất và thiết kế hệ thống}: Phát biểu bài toán, điểm qua các phương pháp đối chứng, trình bày kiến trúc FCET-FSCIL, các thuật toán theo từng giai đoạn, độ phức tạp tính toán và tổ chức bộ nhớ.
+    \item \textbf{Chương 3 -- Thực nghiệm và đánh giá}: Mô tả môi trường cài đặt, quy trình kiểm soát dữ liệu, báo cáo kết quả trên CIFAR-100, CUB-200 và ImageNet-R, trực quan hóa đường cong độ chính xác, phân tích lỗi và khả năng triển khai thực tế.
+\end{itemize}
+
+% =============================================================================
+% CHƯƠNG 1: TỔNG QUAN VÀ CƠ SỞ LÝ THUYẾT
+% =============================================================================
+\clearpage
+\pagenumbering{arabic}
+\chapter{TỔNG QUAN VÀ CƠ SỞ LÝ THUYẾT}
+
+\section{Cơ sở học có giám sát, học liên tục và học liên tục lớp}
+
+\subsection{Mô hình hóa rủi ro kỳ vọng, tách biệt biểu diễn và bộ phân loại softmax}
+Trong bài toán phân loại ảnh có giám sát, một hệ thống học máy được cấu thành từ hai khối nối tiếp nhau: bộ trích đặc trưng \(f_\theta : \mathcal{X} \to \mathbb{R}^d\) ánh xạ ảnh đầu vào \(x \in \mathbb{R}^{H\times W\times C}\) thành vectơ \(z = f_\theta(x)\), và bộ phân loại \(h_\phi : \mathbb{R}^d \to \mathcal{C}\) đưa ra nhãn dự đoán. Tách bạch hai khối này cho phép xác định rõ nguồn gốc sai số giữa \textit{sai số biểu diễn} (không gian \(f_\theta\) chưa phân tách được dấu hiệu phân biệt) và \textit{sai số quyết định} (thông tin đã có trong \(z\) nhưng quy tắc phân hoạch \(h_\phi\) chưa khai thác hiệu quả).
+
+Dưới phân bố xác suất chưa biết \(P(x, y)\) và hàm mất mát \(\ell\), mục tiêu học là cực tiểu hóa rủi ro kỳ vọng \(R(g) = \mathbb{E}_{(x,y)\sim P}[\ell(g(x), y)]\) thông qua rủi ro thực nghiệm trên tập dữ liệu hữu hạn \(\mathcal{D}\):
+\begin{equation}
+    \widehat{R}(g_\vartheta)
+    = \frac{1}{|\mathcal{D}|}\sum_{(x_i,y_i)\in\mathcal{D}} \ell\bigl(g_\vartheta(x_i), y_i\bigr).
+\end{equation}
+Ở tầng quyết định tuyến tính truyền thống với logit \(a_c(x) = w_c^\top f_\theta(x) + b_c\), hàm softmax chuẩn hóa đầu ra thành phân bố dương trên tập lớp \(\mathcal{C}\):
+\begin{equation}
+    p_c(x) = \frac{\exp\bigl(a_c(x)\bigr)}{\sum_{j\in\mathcal{C}}\exp\bigl(a_j(x)\bigr)},
+    \qquad
+    \ell_{\mathrm{CE}}(x, y) = -\log p_y(x).
+\end{equation}
+Khi tập lớp \(\mathcal{C}\) mở rộng tuần tự trong học liên tục, mẫu số \(\sum_{j\in\mathcal{C}}\exp(a_j(x))\) liên tục tăng thêm các số hạng mới; ngay cả khi logit lớp cũ không đổi, xác suất chuẩn hóa của lớp cũ vẫn suy giảm do cạnh tranh từ các lớp mới.
+
+\subsection{Phân loại ba kịch bản học liên tục và đặc thù của học liên tục lớp}
+Khác với giả thiết dữ liệu tĩnh \textit{i.i.d.}, học liên tục (\textit{continual learning}) yêu cầu mô hình học qua một chuỗi phiên \(S_0, S_1, \ldots, S_T\), trong đó ở mỗi phiên hệ thống chỉ được tiếp cận tập dữ liệu cục bộ \(\mathcal{D}_t\). Theo phân loại của Van de Ven và Tolias~\cite{vandeven2019scenarios}, bài toán này có ba kịch bản chính. Trong \textit{học liên tục tác vụ} (TIL), lúc kiểm tra mô hình biết trước ảnh thuộc tác vụ \(t\) nào nên chỉ cần phân biệt nội bộ trong \(\mathcal{C}_t\). Trong \textit{học liên tục miền} (DIL), tập nhãn giữ nguyên nhưng phân bố ảnh đầu vào \(P_t(x \mid y)\) thay đổi dần theo thời gian. Khó nhất là \textit{học liên tục lớp} (CIL): mỗi phiên đưa thêm một nhóm lớp mới rời nhau \(\mathcal{C}_t\), nhưng khi kiểm tra hệ thống không có chỉ dẫn phiên và phải phân loại trên toàn bộ tập lớp tích lũy \(\mathcal{C}_{\leq t} = \bigcup_{j=0}^{t} \mathcal{C}_j\). Chính sự chênh lệch giữa phạm vi huấn luyện cục bộ (\(\mathcal{C}_t\)) và phạm vi đánh giá toàn cục (\(\mathcal{C}_{\leq t}\)) khiến CIL trở thành bài toán khó và là nền tảng trực tiếp của FSCIL.
+
+\subsection{Cơ chế gây quên kiến thức cũ}
+Hiện tượng quên kiến thức cũ (\textit{catastrophic forgetting})~\cite{mccloskey1989catastrophic} xảy ra do hai nguyên nhân chính. Thứ nhất là \textit{sự thay đổi tham số mô hình}: khi mạng được cập nhật để tối ưu cho dữ liệu của các lớp mới, các trọng số từng giúp phân biệt tốt các lớp cũ bị dịch chuyển, làm độ chính xác trên lớp cũ giảm xuống. Do đó, mô hình luôn phải đối mặt với sự đánh đổi giữa việc giữ ổn định tri thức cũ và khả năng thích nghi với tri thức mới.
+
+Thứ hai là \textit{sự cạnh tranh khi số lượng lớp tăng lên}: ngay cả khi đặc trưng và điểm số của các lớp cũ được giữ nguyên hoàn toàn, việc bổ sung thêm nhiều lớp mới vẫn làm tăng nguy cơ nhầm lẫn. Nếu một lớp mới có ngoại hình gần giống lớp cũ và đạt điểm cao hơn, ảnh thuộc lớp cũ vẫn có thể bị dự đoán sai. Vì vậy, ngoài việc giữ ổn định bộ trích đặc trưng, hệ thống cần có cơ chế so sánh và phân biệt tốt giữa các lớp dễ nhầm lẫn.
+\subsection{Các chiến lược chống quên kinh điển trong học liên tục lớp}
+Các nghiên cứu về CIL thường phát triển theo bốn nhóm kỹ thuật chống quên (tổng hợp tại Bảng~\ref{tab:cil-strategies}): (i) ràng buộc tham số như EWC~\cite{kirkpatrick2017ewc} phạt theo ma trận Fisher \(L_{\mathrm{EWC}}(\vartheta) = L_{\mathrm{new}}(\vartheta) + \frac{\lambda}{2}\sum_{j} F_j(\vartheta_j - \vartheta_j^*)^2\) và SI~\cite{zenke2017si}; (ii) lưu giữ đầu ra chức năng như LwF~\cite{li2017lwf}; (iii) phát lại mẫu cũ và hiệu chỉnh thiên lệch như iCaRL~\cite{rebuffi2017icarl}, GEM~\cite{lopezpaz2017gem} và BiC~\cite{wu2019bic}; và (iv) đóng băng bộ trích đặc trưng kết hợp bộ nhớ exemplar phi tham số.
+
+\begin{table}[!htbp]
+    \centering
+    \small
+    \caption{So sánh tổng quan các nhóm chiến lược chống quên kinh điển trong học liên tục lớp.}
+    \label{tab:cil-strategies}
+    \setlength{\tabcolsep}{3.4pt}
+    \begin{tabular}{@{}>{\raggedright\arraybackslash}p{3.0cm}>{\raggedright\arraybackslash}p{3.1cm}>{\raggedright\arraybackslash}p{4.0cm}>{\raggedright\arraybackslash}p{4.1cm}@{}}
+        \toprule
+        \textbf{Nhóm chiến lược} & \textbf{Công trình tiêu biểu} & \textbf{Ưu điểm chính} & \textbf{Hạn chế khi dữ liệu ít mẫu} \\
+        \midrule
+        Ràng buộc tham số & EWC~\cite{kirkpatrick2017ewc}, SI~\cite{zenke2017si} & Không lưu ảnh cũ; bộ nhớ phụ thuộc tuyến tính số tham số & Khó chọn \(\lambda\); tinh chỉnh bằng 5 ảnh vẫn dễ quá khớp hoặc quên ranh giới liên phiên \\
+        Lưu trữ tri thức & LwF~\cite{li2017lwf} & Bảo toàn tốt hàm ánh xạ cũ ở không gian đầu ra & Phụ thuộc độ tương đồng miền giữa ảnh mới ít ỏi với lớp cũ \\
+        Phát lại mẫu / Chiếu gradient & iCaRL~\cite{rebuffi2017icarl}, GEM~\cite{lopezpaz2017gem}, BiC~\cite{wu2019bic} & Hiệu quả cao trong CIL truyền thống khi dữ liệu lớp mới nhiều & Huấn luyện lại mạng sâu dễ thiên vị mạnh do mất cân bằng mẫu cũ--mới \\
+        Biểu diễn đóng băng + Bộ nhớ exemplar & Khung định hướng đồ án & Loại bỏ quên do trôi backbone; cập nhật rất nhẹ & Phụ thuộc chất lượng đặc trưng đóng băng và cách chọn mẫu trong bộ nhớ \\
+        \bottomrule
+    \end{tabular}
+\end{table}
+
+\section{Học với ít mẫu và học biểu diễn thị giác sâu}
+
+\subsection{Thiết lập học với ít mẫu và ba hướng tiếp cận chính}
+Học với ít mẫu (\textit{Few-Shot Learning} -- FSL) hướng tới việc giúp mô hình nhận dạng các lớp đối tượng mới khi mỗi lớp chỉ có rất ít ảnh gán nhãn. Một bài toán FSL tiêu chuẩn thường được gọi là tác vụ \(N\)-way \(K\)-shot, tức cần phân biệt \(N\) lớp và mỗi lớp chỉ cung cấp \(K\) ảnh mẫu. Các ảnh mẫu dùng để học lớp mới được gọi là \textit{tập hỗ trợ} (\textit{support set}), còn các ảnh dùng để kiểm tra khả năng nhận dạng của mô hình được gọi là \textit{tập truy vấn} (\textit{query set}).
+
+Để mô hình thích nghi nhanh với dữ liệu ít, nhiều phương pháp sử dụng cách huấn luyện theo từng tác vụ nhỏ (gọi là \textit{episode}): từ dữ liệu cơ sở ban đầu, hệ thống liên tục tạo ra nhiều bài toán ít mẫu giả lập để rèn cho mô hình cách học nhanh từ vài ảnh. Các phương pháp FSL kinh điển thường chia thành ba hướng chính:
+\begin{itemize}
+    \item \textbf{Hướng so sánh theo khoảng cách (\textit{metric-based})}: Học một không gian đặc trưng sao cho ảnh cùng lớp nằm gần nhau và ảnh khác lớp nằm xa nhau, sau đó phân loại ảnh mới bằng cách đo khoảng cách mà không cần huấn luyện lại mạng. Tiêu biểu là Matching Networks~\cite{vinyals2016matching} (so sánh có trọng số với từng mẫu hỗ trợ) và Prototypical Networks~\cite{snell2017proto} -- biểu diễn mỗi lớp \(c\) bằng trung bình đặc trưng (nguyên mẫu) của \(K\) ảnh hỗ trợ:
+    \begin{equation}
+        \mathbf{p}_c = \frac{1}{K}\sum_{i=1}^{K} f_\theta(x_{c,i}),
+    \end{equation}
+    rồi gán ảnh truy vấn vào lớp có nguyên mẫu gần nhất.
+    \item \textbf{Hướng tối ưu hóa nhanh (\textit{optimization-based})}: Tìm một bộ tham số khởi tạo tốt sao cho khi gặp lớp mới, mô hình chỉ cần cập nhật thêm vài bước nhỏ trên tập hỗ trợ là có thể phân loại tốt, tiêu biểu là MAML~\cite{finn2017maml}.
+    \item \textbf{Hướng học mạng so sánh quan hệ (\textit{relation-based})}: Thay vì dùng công thức khoảng cách cố định như Euclid hay cosine, Relation Network~\cite{sung2018relation} ghép đặc trưng của hai ảnh và đưa qua một mạng nơ-ron nhỏ để tự học điểm tương đồng trong đoạn \([0,1]\).
+\end{itemize}
+
+Ngoài ra, khảo sát thực nghiệm của Chen và cộng sự~\cite{chen2019closerfsl} cho thấy một kết quả đáng chú ý: khi ảnh lớp mới khác biệt nhiều so với tập cơ sở, một bộ trích đặc trưng tốt kết hợp phép đo tương đồng đơn giản (như khoảng cách cosine chuẩn hóa) thường đạt hiệu quả ngang bằng hoặc cao hơn nhiều thuật toán meta-learning phức tạp. Nhận định này ủng hộ hướng giữ cố định đặc trưng thị giác kết hợp cơ chế so sánh cặp gọn nhẹ.
+\subsection{Hạn chế của dữ liệu ít mẫu và rủi ro khi tinh chỉnh mô hình}
+Khi một lớp mới chỉ có \(K\) ảnh mẫu (ví dụ \(K = 5\)), tập ảnh này rất khó bao quát hết sự đa dạng ngoài thực tế của đối tượng về góc chụp, ánh sáng, kích thước, phông nền hay tình trạng che khuất. Chẳng hạn, nếu cả 5 ảnh hỗ trợ của một loài chim đều chụp trên cùng nền cành cây xanh, mô hình khi tinh chỉnh trực tiếp trên 5 ảnh này sẽ rất dễ nhầm lẫn phông nền là đặc trưng của loài chim đó, dẫn đến hiện tượng quá khớp (\textit{overfitting}) và dự đoán kém trên các ảnh kiểm tra có bối cảnh khác.
+
+Ngay cả khi không tinh chỉnh mạng mà chỉ lấy trung bình đặc trưng của \(K\) ảnh làm đại diện cho lớp, ước lượng này vẫn có sai số rất lớn so với giá trị đại diện thực tế của cả lớp. Về mặt trực giác thống kê, độ lệch của trung bình mẫu tỷ lệ nghịch với số lượng ảnh \(K\): một lớp mới chỉ có 5 ảnh sẽ có độ biến động đại diện lớn hơn rất nhiều so với lớp cơ sở được ước lượng từ hàng trăm ảnh, và sai lệch càng nặng hơn nếu 5 ảnh mẫu vô tình có góc chụp quá giống nhau. Vì vậy, việc cập nhật thêm nhiều tham số trên vài ảnh ít ỏi không thể bù đắp cho sự thiếu hụt dữ liệu; hướng đi hợp lý hơn là giữ ổn định bộ trích đặc trưng đã học tốt và bổ sung thêm mẫu đại diện từ các lớp liên quan.
+
+\subsection{Mạng tích chập sâu, kiến trúc phần dư ResNet và ý nghĩa backbone đóng băng}
+Mạng tích chập hai chiều trích xuất đặc trưng phân cấp nhờ bộ lọc trượt chia sẻ trọng số \(v_{u,v,o} = b_o + \sum_{i,j,k} W_{i,j,k,o}\, x_{u+i, v+j, k}\) kết hợp chuẩn hóa theo lô và các tầng gộp không gian. Để khắc phục suy thoái gradient ở mạng rất sâu, kiến trúc ResNet~\cite{he2016resnet} sử dụng khối kết nối phần dư:
+\begin{equation}
+    z_{l+1} = z_l + F_l(z_l; W_l).
+\end{equation}
+ResNet-50 tiền huấn luyện trên tập dữ liệu ImageNet-1K~\cite{deng2009imagenet} (1,28 triệu ảnh, 1.000 lớp) cho vectơ đặc trưng toàn cục \(d = 2048\) chiều có khả năng tổng quát hóa tốt. Khi giữ cố định trọng số \(\theta\), mọi ảnh ở phiên cơ sở, phiên liên tục và tập kiểm tra đều được chiếu vào cùng một không gian đặc trưng ổn định theo thời gian.
+
+\subsection{Đặc trưng toàn cục, đặc trưng cục bộ và dịch chuyển miền thị giác}
+Phép gộp trung bình toàn cục (GAP) ở cuối ResNet-50 giúp lưu trữ gọn nhẹ nhưng dễ làm mờ các chi tiết cục bộ nhỏ vốn rất quan trọng trong phân loại tinh (như hình dáng mỏ hay vệt lông trên CUB-200). Khi phân tích sai số, cần phân biệt hai nguyên nhân: \textit{thiếu thông tin đặc trưng} (hai lớp khác nhau bị chiếu gần nhau trong \(\mathbb{R}^d\)) và \textit{thiếu dữ liệu đại diện} (5 ảnh mẫu chưa phủ hết các biến thể của lớp). Ngoài ra, sự dịch chuyển miền (\textit{domain shift}) sang tranh vẽ, phác họa hay tượng điêu khắc trên ImageNet-R làm các ảnh cùng lớp phân tán thành nhiều cụm phong cách riêng biệt, khiến một tâm trung bình duy nhất khó mô tả hết.
+
+\section{Hình học không gian đặc trưng và giới hạn của nguyên mẫu đơn tâm}
+
+\subsection{Khoảng cách Euclid và độ tương đồng cosine}
+Để phân loại dựa trên đặc trưng ảnh \(z = f_\theta(x)\), hệ thống cần một phép đo để so sánh mức độ giống nhau giữa hai vectơ đặc trưng \(z\) và \(u\). Hai độ đo phổ biến nhất là khoảng cách Euclid \(\|z - u\|_2\) và độ tương đồng cosine:
+\begin{equation}
+    \cos(z, u) = \frac{z^\top u}{\|z\|_2 \|u\|_2}, \qquad \|z\|_2 \|u\|_2 > 0.
+\end{equation}
+
+Khoảng cách Euclid phụ thuộc vào cả hướng lẫn độ lớn của vectơ. Trong học liên tục, độ lớn vectơ của các lớp nhiều mẫu và lớp ít mẫu thường bị chênh lệch nhau, dễ gây thiên lệch khi so sánh~\cite{wu2019bic}. Vì vậy, các vectơ đặc trưng thường được chuẩn hóa về độ lớn bằng \(1\) (\(\tilde{z} = z / \|z\|_2\)) để chỉ so sánh góc giữa chúng. Khi cả hai vectơ đã chuẩn hóa (\(\|\tilde{z}\|_2 = \|\tilde{u}\|_2 = 1\)), hai độ đo có quan hệ trực tiếp:
+\begin{equation}
+    \|\tilde{z} - \tilde{u}\|_2^2 = 2 - 2\cos(\tilde{z}, \tilde{u}).
+\end{equation}
+
+Như vậy, sau khi chuẩn hóa, hai vectơ càng gần nhau theo khoảng cách Euclid thì độ tương đồng cosine giữa chúng càng lớn. Tuy nhiên, cả hai phép đo này đều cố định và xem mọi chiều đặc trưng có vai trò như nhau. Trong thực tế, một số đặc trưng mang thông tin phân biệt quan trọng hơn các đặc trưng khác; do đó việc dùng thêm một mạng nơ-ron học hàm tương đồng phi tuyến trên cặp vectơ chuẩn hóa sẽ linh hoạt và chính xác hơn phép so sánh cosine đơn thuần.
+
+\subsection{Sự đa dạng hình ảnh trong cùng một lớp và hạn chế của một nguyên mẫu duy nhất}
+Cách biểu diễn mỗi lớp bằng một nguyên mẫu duy nhất (trung bình đặc trưng của cả lớp) chỉ hoạt động tốt khi các ảnh cùng lớp có ngoại hình khá đồng nhất và tập trung gọn quanh một điểm. Tuy nhiên, trong thực tế, cùng một lớp đối tượng thường có nhiều hình thái rất khác nhau, chẳng hạn chim trống và chim mái khác màu lông, vật thể chụp từ góc chính diện khác góc nghiêng, hay cùng một loài vật nhưng được thể hiện dưới dạng tranh phác họa và tượng gỗ trên ImageNet-R.
+
+Khi một lớp tách thành hai hoặc nhiều nhóm hình ảnh khác biệt rõ rệt, điểm trung bình cộng của toàn lớp có thể rơi vào khoảng trống ở giữa, không thực sự giống với hình thái nào của lớp đó. Hệ quả là một ảnh kiểm tra hợp lệ có thể lại nằm gần tâm của một lớp khác hơn là gần nguyên mẫu trung bình của chính lớp mình, dẫn đến dự đoán sai.
+
+Vì vậy, dù nguyên mẫu đơn lẻ giúp tiết kiệm bộ nhớ khi lớp dữ liệu đồng nhất, cách biểu diễn này chưa đủ bao quát các lớp có nhiều biến thể thị giác. Thay vào đó, việc lưu trữ một tập gồm nhiều mẫu điển hình (\textit{exemplar}) đại diện cho các hình thái khác nhau của lớp, đồng thời loại bỏ các mẫu nhiễu ngoại lai, giúp mô tả lớp linh hoạt và chính xác hơn.
+
+\section{Bài toán học liên tục lớp với ít mẫu (FSCIL) và tổng quan các công trình liên quan}
+
+\subsection{Phát biểu toán học theo chuỗi phiên và sự khác biệt với FSL độc lập}
+Bài toán học liên tục lớp với ít mẫu (FSCIL), được Tao và cộng sự~\cite{tao2020fscil} đề xuất lần đầu, kết hợp đồng thời yêu cầu học tuần tự không quên của CIL và ràng buộc dữ liệu ít mẫu của FSL.
+
+\begin{dinhnghia}[Thiết lập bài toán FSCIL theo chuỗi phiên]
+Quá trình học gồm một phiên cơ sở \(S_0\) và chuỗi \(T\) phiên liên tục kế tiếp \(S_1, \ldots, S_T\). Tại phiên \(t \in \{0, 1, \ldots, T\}\), hệ thống tiếp nhận tập dữ liệu huấn luyện \(\mathcal{D}_t = \{(x_{t,i}, y_{t,i})\}_{i=1}^{N_t}\) với nhãn thuộc tập lớp \(\mathcal{C}_t\). Các tập lớp thỏa mãn điều kiện rời nhau từng đôi một:
+\begin{equation}
+    \mathcal{C}_i \cap \mathcal{C}_j = \emptyset, \qquad \forall i \neq j \in \{0, 1, \ldots, T\}.
+\end{equation}
+Ở phiên cơ sở \(S_0\), mỗi lớp \(c \in \mathcal{C}_0\) (\(|\mathcal{C}_0| = B\)) có số mẫu huấn luyện đầy đủ \(N_c \gg K\). Ở mỗi phiên liên tục \(S_t\) (\(t \geq 1\)), số lớp mới là \(|\mathcal{C}_t| = N\) và mỗi lớp mới chỉ có đúng \(K\) mẫu gán nhãn (\(N\)-way \(K\)-shot):
+\begin{equation}
+    \bigl|\{(x, y) \in \mathcal{D}_t : y = c\}\bigr| = K, \qquad \forall c \in \mathcal{C}_t,\; t \in \{1, \ldots, T\}.
+\end{equation}
+Sau khi hoàn tất cập nhật phiên \(t\), mô hình phải định nghĩa quy tắc phân loại thống nhất \(\Psi_t : \mathcal{X} \to \mathcal{C}_{\leq t}\) trên hợp toàn bộ các lớp đã xuất hiện:
+\begin{equation}
+    \mathcal{C}_{\leq t} = \bigcup_{j=0}^{t} \mathcal{C}_j, \qquad L_t = |\mathcal{C}_{\leq t}| = B + tN,
+\end{equation}
+và được đánh giá trên tập kiểm tra tích lũy \(\mathcal{Q}_t\) bao gồm ảnh của toàn bộ \(L_t\) lớp mà không cung cấp chỉ số phiên.
+\end{dinhnghia}
+
+Sự khác biệt cốt lõi giữa một tác vụ FSL độc lập và một chuỗi FSCIL nằm ở \textit{tính tích lũy dài hạn của không gian nhãn}. Trong FSL chuẩn, bộ phân loại xây dựng từ tập hỗ trợ 5-way 5-shot chỉ cần phân biệt 5 lớp trong nội bộ tác vụ đó rồi không dùng lại; mọi phép chuẩn hóa điểm cục bộ trên 5 lớp đều hợp lệ. Trái lại, trong FSCIL, 5 lớp mới của phiên \(S_1\) phải cạnh tranh trực tiếp với 60 lớp cơ sở của \(S_0\), rồi tiếp tục cạnh tranh với 35 lớp tiếp theo ở \(S_2 \ldots S_8\). Vì vậy, một quy tắc phân loại hoạt động tốt trên từng tác vụ 5-way độc lập vẫn có thể giảm mạnh độ chính xác trong FSCIL nếu thang điểm giữa các lớp học ở những phiên khác nhau không đồng nhất. Hình~\ref{fig:paradigm-compare} tóm tắt trực quan sự khác biệt giữa phân loại ảnh truyền thống, FSL, CIL và FSCIL.
+\begin{figure}[!htbp]
+    \centering
+    \setstretch{1.0}
+    \resizebox{\textwidth}{!}{%
+    \begin{tikzpicture}[
+        x=1cm, y=1cm, >=stealth,
+        title/.style={font=\footnotesize\bfseries, align=center},
+        box/.style={rounded corners=3pt, draw=black!60, inner sep=4pt, align=center, font=\scriptsize},
+        note/.style={rounded corners=2pt, draw=gray!50, fill=white, inner sep=4pt, align=center, font=\scriptsize, text width=7.0cm, minimum height=0.92cm}
+    ]
+
+        % ===== (a) Phân loại ảnh tĩnh truyền thống =====
+        \draw[rounded corners=4pt, draw=black!50, fill=gray!4, line width=0.7pt] (0, 5.5) rectangle (7.8, 10.4);
+        \node[title] at (3.9, 10.02) {(a) Phân loại ảnh tĩnh truyền thống};
+
+        \node[box, fill=blue!8, text width=3.1cm, minimum height=1.85cm] (a_train) at (1.95, 8.35) {%
+            \textbf{Tập huấn luyện lớn}\\[2pt]
+            (Nhiều mẫu mỗi lớp)\\[0.70cm]
+        };
+
+        \node[box, fill=green!10, text width=2.75cm, minimum height=1.85cm] (a_test) at (5.95, 8.35) {%
+            \textbf{Kiểm tra cố định}\\[4pt]
+            Dự đoán trên cùng\\
+            tập lớp ban đầu \(\mathcal{C}_0\)
+        };
+        \draw[->, line width=0.9pt] (a_train.east) -- (a_test.west)
+            node[midway, above=2pt, align=center, font=\scriptsize] {Học\\1 lần};
+
+        \node[note] at (3.9, 6.22) {%
+            \textbf{Đặc điểm:} Dữ liệu huấn luyện dồi dào, danh mục lớp cố định, không bổ sung lớp mới sau khi huấn luyện.
+        };
+
+        % ===== (b) Học với ít mẫu (FSL) =====
+        \draw[rounded corners=4pt, draw=black!50, fill=gray!4, line width=0.7pt] (8.4, 5.5) rectangle (16.2, 10.4);
+        \node[title] at (12.3, 10.02) {(b) Học với ít mẫu (FSL)};
+
+        \node[box, fill=orange!14, text width=3.2cm, minimum height=0.82cm] (b_e1) at (10.35, 8.92) {%
+            \textbf{Tác vụ 1} (\(N\)-way \(K\)-shot)\\
+            Chỉ vài mẫu mỗi lớp
+        };
+        \node[box, fill=green!10, text width=2.85cm, minimum height=0.82cm] (b_r1) at (14.40, 8.92) {%
+            Phân loại \(N\) lớp\\
+            (đánh giá độc lập)
+        };
+        \draw[->, line width=0.85pt] (b_e1.east) -- (b_r1.west);
+
+        \node[box, fill=orange!14, text width=3.2cm, minimum height=0.82cm] (b_e2) at (10.35, 7.75) {%
+            \textbf{Tác vụ 2} (\(N\)-way \(K\)-shot)\\
+            Nhóm lớp mới khác
+        };
+        \node[box, fill=green!10, text width=2.85cm, minimum height=0.82cm] (b_r2) at (14.40, 7.75) {%
+            Phân loại \(N\) lớp mới\\
+            (không giữ lớp cũ)
+        };
+        \draw[->, line width=0.85pt] (b_e2.east) -- (b_r2.west);
+
+        \node[note] at (12.3, 6.22) {%
+            \textbf{Đặc điểm:} Mỗi lớp mới chỉ có rất ít ảnh mẫu, nhưng các tác vụ được đánh giá độc lập nhau, không cần nhớ lớp cũ.
+        };
+
+        % ===== (c) Học liên tục lớp (CIL) =====
+        \draw[rounded corners=4pt, draw=black!50, fill=gray!4, line width=0.7pt] (0, 0) rectangle (7.8, 4.9);
+        \node[title] at (3.9, 4.52) {(c) Học liên tục lớp (CIL)};
+
+        \node[box, fill=blue!10, text width=1.80cm, minimum height=1.10cm] (c_s0) at (1.30, 3.45) {%
+            \textbf{Phiên \(S_0\)}\\Lớp \(\mathcal{C}_0\)\\(Nhiều mẫu)
+        };
+        \node[box, fill=blue!10, text width=1.80cm, minimum height=1.10cm] (c_s1) at (3.85, 3.45) {%
+            \textbf{Phiên \(S_1\)}\\Lớp \(\mathcal{C}_1\)\\(Nhiều mẫu)
+        };
+        \node[box, fill=blue!10, text width=1.80cm, minimum height=1.10cm] (c_st) at (6.50, 3.45) {%
+            \textbf{Phiên \(S_T\)}\\Lớp \(\mathcal{C}_T\)\\(Nhiều mẫu)
+        };
+        \draw[->, line width=0.85pt] (c_s0.east) -- (c_s1.west);
+        \draw[->, line width=0.85pt] (c_s1.east) -- (c_st.west) node[midway, above=1pt, font=\scriptsize] {\(\cdots\)};
+
+        \node[box, fill=green!10, text width=7.0cm, minimum height=0.72cm] (c_eval) at (3.9, 1.98) {%
+            \textbf{Đánh giá tích lũy:} Phân loại trên toàn bộ \(\mathcal{C}_{\leq T} = \mathcal{C}_0 \cup \cdots \cup \mathcal{C}_T\) (không biết phiên)
+        };
+        \draw[->, line width=0.75pt] (c_s0.south) -- (c_s0.south |- c_eval.north);
+        \draw[->, line width=0.75pt] (c_s1.south) -- (c_s1.south |- c_eval.north);
+        \draw[->, line width=0.75pt] (c_st.south) -- (c_st.south |- c_eval.north);
+
+        \node[note] at (3.9, 0.72) {%
+            \textbf{Đặc điểm:} Bổ sung lớp mới qua nhiều phiên và phải nhớ lớp cũ; mỗi lớp mới vẫn có nhiều dữ liệu huấn luyện.
+        };
+
+        % ===== (d) Học liên tục lớp với ít mẫu (FSCIL) =====
+        \draw[rounded corners=4pt, draw=blue!75!black, fill=blue!3, line width=1.1pt] (8.4, 0) rectangle (16.2, 4.9);
+        \node[title, text=blue!75!black] at (12.3, 4.52) {(d) Học liên tục lớp với ít mẫu (FSCIL)};
+
+        \node[box, draw=blue!65!black, fill=blue!12, text width=1.80cm, minimum height=1.10cm] (d_s0) at (9.70, 3.45) {%
+            \textbf{Cơ sở \(S_0\)}\\Lớp \(\mathcal{C}_0\)\\(Nhiều mẫu)
+        };
+        \node[box, draw=orange!80!black, fill=orange!18, text width=1.88cm, minimum height=1.10cm] (d_s1) at (12.25, 3.45) {%
+            \textbf{Phiên \(S_1\)}\\Lớp mới \(\mathcal{C}_1\)\\\textbf{(\(K = 5\) ảnh)}
+        };
+        \node[box, draw=orange!80!black, fill=orange!18, text width=1.88cm, minimum height=1.10cm] (d_st) at (14.90, 3.45) {%
+            \textbf{Phiên \(S_T\)}\\Lớp mới \(\mathcal{C}_T\)\\\textbf{(\(K = 5\) ảnh)}
+        };
+        \draw[->, line width=0.85pt] (d_s0.east) -- (d_s1.west);
+        \draw[->, line width=0.85pt] (d_s1.east) -- (d_st.west) node[midway, above=1pt, font=\scriptsize] {\(\cdots\)};
+
+        \node[box, draw=blue!65!black, fill=blue!14, text width=7.0cm, minimum height=0.72cm] (d_eval) at (12.3, 1.98) {%
+            \textbf{Đánh giá tích lũy:} Phân loại thống nhất trên toàn bộ \(\mathcal{C}_{\leq T}\) (không biết chỉ số phiên)
+        };
+        \draw[->, line width=0.75pt] (d_s0.south) -- (d_s0.south |- d_eval.north);
+        \draw[->, line width=0.75pt] (d_s1.south) -- (d_s1.south |- d_eval.north);
+        \draw[->, line width=0.75pt] (d_st.south) -- (d_st.south |- d_eval.north);
+
+        \node[note, draw=blue!40] at (12.3, 0.72) {%
+            \textbf{Thách thức kép:} Vừa chống \textit{quên lớp cũ}, vừa chống \textit{quá khớp ít mẫu} và thiên lệch giữa lớp cơ sở với lớp mới.
+        };
+
+    \end{tikzpicture}%
+    }
+    \caption{So sánh trực quan thiết lập giữa phân loại ảnh truyền thống, FSL, CIL và FSCIL.}
+    \label{fig:paradigm-compare}
+\end{figure}
+
+\subsection{Các thách thức đặc thù của bài toán FSCIL}
+Từ định nghĩa trên, có thể thấy bài toán FSCIL vướng phải bốn khó khăn đan xen nhau. Thứ nhất là nguy cơ quên lớp cơ sở: nếu tiếp tục cập nhật mạnh trọng số mạng ở các phiên mới, không gian đặc trưng đã học tốt cho \(B\) lớp ban đầu sẽ nhanh chóng bị phá vỡ. Thứ hai là quá khớp trên dữ liệu 5-shot: khi mỗi lớp mới chỉ có 5 ảnh, mô hình rất dễ học nhầm nền ảnh hoặc các chi tiết ngẫu nhiên thay vì đặc trưng thật của đối tượng.
+
+Thứ ba là sự mất cân bằng điểm số giữa lớp cơ sở và lớp mới. Các lớp cơ sở có hàng trăm ảnh huấn luyện nên vùng đặc trưng ổn định và dễ đạt điểm cao, còn lớp mới chỉ có 5 ảnh nên ảnh kiểm tra thuộc lớp mới rất hay bị kéo nhầm về các lớp cơ sở gần kề. Cuối cùng, kết quả 5-shot khá nhạy với việc chọn 5 ảnh hỗ trợ nào và thứ tự đưa các lớp vào học; vì vậy các thí nghiệm so sánh bắt buộc phải cố định lịch chia lớp và tập mẫu hỗ trợ để bảo đảm công bằng.
+
+\subsection{Tổng quan các hướng nghiên cứu FSCIL tiêu biểu}
+Từ sau công trình đầu tiên của Tao và cộng sự~\cite{tao2020fscil}, các nghiên cứu về FSCIL chủ yếu phát triển theo năm hướng:
+
+\textbf{1. Giữ cấu trúc tô-pô của không gian đặc trưng}: Phương pháp mở đầu \textbf{TOPIC}~\cite{tao2020fscil} dùng mạng đồ thị \textit{neural gas} (NG) để biểu diễn cấu trúc phân bố đặc trưng. Khi thêm lớp mới, TOPIC thêm ràng buộc giữ vị trí các nút và cạnh cũ nhằm hạn chế quên, đồng thời chèn nút mới cho các lớp ít mẫu. Dù mở ra chuẩn đánh giá cho FSCIL, việc vừa tinh chỉnh mạng sâu vừa cập nhật đồ thị vẫn khiến độ chính xác giảm khá nhanh sau nhiều phiên.
+
+\textbf{2. Học biểu diễn tiền tương thích (\textit{forward-compatible learning})}: Vì tinh chỉnh backbone bằng 5 ảnh dễ làm hỏng đặc trưng cũ, nhiều nhóm nghiên cứu chọn tối ưu không gian đặc trưng ngay từ phiên cơ sở \(S_0\) rồi khóa cố định sau đó. \textbf{FACT}~\cite{zhou2022fact} tạo các nguyên mẫu ảo (\textit{virtual prototypes}) bằng kỹ thuật pha trộn đặc trưng (\textit{manifold mixup}) để nén gọn các lớp cơ sở và chừa khoảng trống cho lớp mới. \textbf{C-FSCIL}~\cite{hersche2022cfscil} sử dụng các vectơ gần trực giao trong không gian siêu chiều kết hợp bộ nhớ tường minh nhằm giảm chồng lấn. Trong khi đó, \textbf{CLOM}~\cite{zou2022clom} phân tích ảnh hưởng của biên góc (\textit{cosine margin}) và dùng kiến trúc hai nhánh kèm biên thích ứng để lớp cơ sở không bị quá khớp quá chặt, từ đó dễ tổng quát sang lớp mới hơn.
+
+\textbf{3. Tiến hóa bộ phân loại (\textit{classifier evolution})}: \textbf{CEC}~\cite{zhang2021cec} khóa hoàn toàn backbone sau phiên cơ sở và chuyển việc thích nghi lên tầng phân loại. Phương pháp dùng một mạng chú ý đồ thị (GAT) huấn luyện trên các phiên giả lập rút từ tập cơ sở để tự động điều chỉnh lại toàn bộ trọng số phân loại mỗi khi thêm nguyên mẫu lớp mới.
+
+\textbf{4. Học giải tích và chỉnh thiên lệch logit}: Để tránh hoàn toàn bước lan truyền ngược ở các phiên sau, \textbf{GKEAL}~\cite{zhuang2023gkeal} đưa đặc trưng đóng băng qua không gian nhân Gauss rồi cập nhật trọng số phân loại bằng nghiệm giải tích bình phương tối thiểu đệ quy. Khác với GKEAL, \textbf{CLOSER}~\cite{wang2024closer} đi theo hướng chỉnh trực tiếp độ lệch phân bố điểm giữa lớp cũ và lớp mới bằng chiến lược dịch chuyển logit theo từng lớp (\textit{class-specific logit-shifting}).
+
+\textbf{5. Kết hợp thông tin đa phương thức và biểu diễn đa mẫu}: Các mô hình thị giác--ngôn ngữ tiền huấn luyện như CLIP~\cite{radford2021clip} cho phép mượn thông tin ngữ nghĩa từ tên lớp và mô tả văn bản để bù cho sự thiếu ảnh ở các lớp 5-shot. Dù vậy, phần lớn phương pháp FSCIL hiện nay vẫn biểu diễn mỗi lớp bằng đúng một nguyên mẫu trung bình. Bảng~\ref{tab:fscil-survey} đối chiếu nhanh các phương pháp trên với hướng thiết kế của đồ án.
+\begin{table}[!htbp]
+    \centering
+    \small
+    \setstretch{1.1}
+    \setlength{\tabcolsep}{4pt}
+    \caption{Đối chiếu đặc điểm kỹ thuật của các phương pháp FSCIL tiêu biểu trong các công trình trước đây.}
+    \label{tab:fscil-survey}
+    \begin{tabular}{@{}
+        >{\raggedright\arraybackslash}p{2.2cm}
+        >{\raggedright\arraybackslash}p{2.0cm}
+        >{\raggedright\arraybackslash}p{2.9cm}
+        >{\raggedright\arraybackslash}p{3.2cm}
+        >{\raggedright\arraybackslash}p{3.5cm}@{}}
+        \toprule
+        \textbf{Phương pháp} & \textbf{Backbone sau \(S_0\)} & \textbf{Biểu diễn lớp} & \textbf{Cơ chế thích nghi \(S_t\)} & \textbf{Hạn chế chính} \\
+        \midrule
+        TOPIC~\cite{tao2020fscil} & Tinh chỉnh có ràng buộc & Nút đồ thị Neural Gas & Cập nhật mạng và neo tô-pô NG & Dễ suy giảm lớp cũ qua nhiều phiên \\
+        \addlinespace[4pt]
+        CEC~\cite{zhang2021cec} & Đóng băng & Nguyên mẫu đơn tâm & Mạng đồ thị điều chỉnh trọng số & Chỉ 1 tâm/lớp; không khai thác ngữ nghĩa \\
+        \addlinespace[4pt]
+        FACT~\cite{zhou2022fact} & Đóng băng & Nguyên mẫu và tâm ảo & Gán nguyên mẫu lớp mới trực tiếp & Khó mô tả lớp đa hình thái hoặc dịch chuyển miền \\
+        \addlinespace[4pt]
+        C-FSCIL~\cite{hersche2022cfscil} & Đóng băng & Siêu vectơ gần trực giao & Cập nhật bộ nhớ siêu chiều & Chưa có cơ chế chuyển giao mẫu liên lớp \\
+        \addlinespace[4pt]
+        CLOM~\cite{zou2022clom} & Đóng băng & Nguyên mẫu có biên & Chuẩn hóa biên từ phiên cơ sở & Vẫn dựa trên trung bình 5-shot phương sai cao \\
+        \addlinespace[4pt]
+        GKEAL~\cite{zhuang2023gkeal} & Đóng băng & Trọng số nhân Gauss & Nghiệm giải tích đệ quy dạng đóng & Không khai thác thông tin ngữ nghĩa đa phương thức \\
+        \addlinespace[4pt]
+        CLOSER~\cite{wang2024closer} & Đóng băng & Trọng số và dịch logit & Dịch chuyển logit đặc thù lớp & Biểu diễn đơn tâm nhạy với phân bố nhiều cụm \\
+        \midrule
+        \textbf{FCET-FSCIL (Đề xuất)} & \textbf{Đóng băng} & \textbf{Tập exemplar mờ} & \textbf{Chuyển giao CLIP + lọc đa dạng exemplar + KAN} & \textbf{Hạn chế chi tiết cục bộ khi dùng đặc trưng toàn cục} \\
+        \bottomrule
+    \end{tabular}
+\end{table}
+
+\subsection{Bộ dữ liệu chuẩn và hệ thống chỉ số đánh giá FSCIL}
+Để đánh giá các thuật toán FSCIL trên nhiều điều kiện ảnh khác nhau, các nghiên cứu trước đây thường dùng CIFAR-100~\cite{krizhevsky2009cifar}, miniImageNet, CUB-200~\cite{wah2011cub} và ImageNet-R~\cite{hendrycks2021imagenetr}. Trong đồ án này, ba bộ dữ liệu \textbf{CIFAR-100}, \textbf{CUB-200} và \textbf{ImageNet-R} được lựa chọn để kiểm chứng đồng thời trên ảnh tự nhiên tổng quát, phân loại tinh nhiều loài gần giống nhau và ảnh có dịch chuyển miền phong cách (tóm tắt giao thức tại Bảng~\ref{tab:fscil-protocol}).
+\begin{table}[!htbp]
+    \centering
+    \small
+    \setlength{\tabcolsep}{3.5pt}
+    \caption{Giao thức phân chia phiên FSCIL chuẩn và đặc trưng thị giác của ba bộ dữ liệu sử dụng trong đồ án.}
+    \label{tab:fscil-protocol}
+    \setlength{\tabcolsep}{3.4pt}
+    \begin{tabular}{@{}>{\raggedright\arraybackslash}p{2.6cm}>{\centering\arraybackslash}p{1.3cm}>{\centering\arraybackslash}p{1.8cm}>{\centering\arraybackslash}p{2.5cm}>{\centering\arraybackslash}p{2.2cm}>{\raggedright\arraybackslash}p{3.3cm}@{}}
+        \toprule
+        \textbf{Bộ dữ liệu} & \textbf{Tổng lớp} & \textbf{Lớp cơ sở (\(S_0\))} & \textbf{Phiên liên tục (\(T\))} & \textbf{Cấu hình mỗi phiên} & \textbf{Đặc trưng thách thức} \\
+        \midrule
+        CIFAR-100~\cite{krizhevsky2009cifar} & 100 & 60 lớp & 8 phiên (\(S_1\text{--}S_8\)) & 5-way 5-shot & Ảnh tự nhiên phân giải thấp \\
+        CUB-200~\cite{wah2011cub} & 200 & 100 lớp & 10 phiên (\(S_1\text{--}S_{10}\)) & 10-way 5-shot & Phân loại tinh 200 loài chim \\
+        ImageNet-R~\cite{hendrycks2021imagenetr} & 200 & 100 lớp & 10 phiên (\(S_1\text{--}S_{10}\)) & 10-way 5-shot & Dịch chuyển miền đa phong cách \\
+        \bottomrule
+    \end{tabular}
+\end{table}
+
+Về hệ thống thước đo định lượng, sau mỗi phiên \(t \in \{0, 1, \ldots, T\}\), độ chính xác phân loại Top-1 tổng thể trên tập kiểm tra tích lũy \(\mathcal{Q}_t\) (báo cáo theo đơn vị phần trăm) được tính bằng:
+\begin{equation}
+    A_t = \frac{100\%}{|\mathcal{Q}_t|} \sum_{(x,y)\in\mathcal{Q}_t} \mathbf{1}\bigl[\Psi_t(x) = y\bigr].
+\end{equation}
+Trong trường hợp số ảnh kiểm tra giữa các lớp không đồng đều (như trên CUB-200 và ImageNet-R), bên cạnh độ chính xác tổng thể (micro-accuracy) \(A_t\), có thể đối chiếu thêm độ chính xác trung bình theo lớp (macro-accuracy):
+\begin{equation}
+    A_{t,\mathrm{macro}} = \frac{100\%}{|\mathcal{C}_{\leq t}|}\sum_{c\in\mathcal{C}_{\leq t}} \frac{1}{|\mathcal{Q}_{t,c}|}\sum_{(x,y)\in\mathcal{Q}_{t,c}} \mathbf{1}\bigl[\Psi_t(x) = y\bigr],
+\end{equation}
+với \(\mathcal{Q}_{t,c} = \{(x,y)\in\mathcal{Q}_t : y = c\} \neq \emptyset\). Hai chỉ số này trùng nhau tuyệt đối khi mọi lớp có cùng số lượng ảnh kiểm tra như trên CIFAR-100.
+
+Để đánh giá tổng hợp quỹ đạo hiệu năng qua toàn bộ \(T+1\) phiên và mức độ bền vững trước hiện tượng quên, đồ án sử dụng đồng bộ hai chỉ số chính là độ chính xác trung bình theo phiên \(A_{\mathrm{avg}}\) và mức suy giảm hiệu năng tổng thể \(\mathrm{PD}\) (\textit{Performance Drop}):
+\begin{equation}
+    A_{\mathrm{avg}} = \frac{1}{T+1}\sum_{t=0}^{T} A_t,
+    \qquad
+    \mathrm{PD} = A_0 - A_T.
+\end{equation}
+Đồng thời, gọi \(n_b\) và \(n_i\) lần lượt là số lượng ảnh kiểm tra thuộc tập lớp cơ sở \(\mathcal{C}_0\) và tập lớp liên tục \(\mathcal{C}_{1:t} = \bigcup_{j=1}^{t} \mathcal{C}_j\) tại phiên \(t \geq 1\), độ chính xác tổng thể luôn thỏa mãn phép phân rã có trọng số:
+\begin{equation}
+    A_t = \frac{n_b A_t^{\mathrm{base}} + n_i A_t^{\mathrm{inc}}}{n_b + n_i}.
+\end{equation}
+Vì ở các phiên đầu \(n_b\) lớn hơn \(n_i\) nhiều lần, một phương pháp hoàn toàn bảo thủ -- chỉ giữ lớp cơ sở và gần như không dự đoán được lớp mới -- vẫn có thể tạo ra chỉ số \(A_t\) trông khá cao. Do đó, đồ án kết hợp theo dõi độ quên riêng trên lớp cơ sở \(F_t^{\mathrm{base}} = A_0^{\mathrm{base}} - A_t^{\mathrm{base}}\) cùng trung bình điều hòa (\textit{Harmonic Mean}):
+\begin{equation}
+    \mathrm{HM}_t = \frac{2 A_t^{\mathrm{base}} A_t^{\mathrm{inc}}}{A_t^{\mathrm{base}} + A_t^{\mathrm{inc}}}
+    \qquad (A_t^{\mathrm{base}} + A_t^{\mathrm{inc}} > 0),
+\end{equation}
+vốn lập tức giảm sâu nếu một trong hai nhóm lớp (cũ hoặc mới) có hiệu năng kém, qua đó đo lường trung thực sự cân bằng giữa ổn định và thích nghi.
+
+\section{Lý thuyết tập mờ, lý thuyết exemplar và học quan hệ cặp ảnh}
+\subsection{Tập mờ, hàm thuộc và ngưỡng lựa chọn}
+Trong lý thuyết tập hợp truyền thống (tập rõ), một phần tử chỉ có hai trạng thái: thuộc hoàn toàn (giá trị \(1\)) hoặc không thuộc (giá trị \(0\)). Tuy nhiên, trong nhận dạng hình ảnh, ranh giới giữa các lớp đối tượng hiếm khi rạch ròi như vậy -- một bức ảnh có thể giống từng phần về hình dáng hay màu sắc với nhiều lớp khác nhau. Lý thuyết tập mờ do Zadeh đề xuất~\cite{zadeh1965fuzzy,klir1995fuzzy} mở rộng khái niệm này bằng một \textit{hàm thuộc} liên tục:
+\begin{equation}
+    \mu_{\widetilde{A}} : \mathcal{X} \longrightarrow [0, 1],
+\end{equation}
+trong đó \(\mu_{\widetilde{A}}(x)\) cho biết mức độ phù hợp của ảnh \(x\) với khái niệm \(\widetilde{A}\), tăng dần từ \(0\) (không phù hợp) đến \(1\) (phù hợp hoàn toàn).
+
+Để kết hợp mức độ phù hợp giữa hai tiêu chí mờ \(a, b \in [0, 1]\), ngoài các phép toán cơ bản như phần bù (\(1 - a\)), lấy giá trị nhỏ nhất (\(\min\{a, b\}\)) hay lớn nhất (\(\max\{a, b\}\)), đồ án đặc biệt quan tâm đến phép nhân \(a \cdot b\). Vì \(a \cdot b \leq \min\{a, b\}\), điểm tích chỉ cao khi \textit{cả hai tiêu chí cùng đạt giá trị tốt}; nếu một trong hai tiêu chí quá thấp, điểm tổng hợp lập tức giảm mạnh. Đây là cơ sở trực tiếp cho quy tắc nhân hai tiêu chí khi lựa chọn ảnh đại diện (exemplar) ở Chương 2.
+
+Cuối cùng, để chọn ra những mẫu đạt chất lượng tối thiểu từ các giá trị mờ liên tục, ta sử dụng một ngưỡng \(\tau \in (0, 1]\) (tập cắt mức \(\alpha\)-cut):
+\begin{equation}
+    A_{\tau} = \bigl\{x \in \mathcal{X} : \mu_{\widetilde{A}}(x) \geq \tau\bigr\}.
+\end{equation}
+Khi tăng ngưỡng \(\tau\), tập mẫu được chọn sẽ hẹp và chặt chẽ hơn. Việc kết hợp giữa điểm tương đồng trung bình và tỷ lệ ảnh vượt ngưỡng \(\tau\) giúp phân biệt rõ một ảnh đại diện tốt cho số đông trong lớp với một ảnh nhiễu chỉ giống vài mẫu cá biệt.
+
+\subsection{Phân biệt giữa mức độ thuộc mờ và xác suất phân loại}
+Khi cài đặt thực tế, người mới làm dễ nhầm mọi điểm số nằm trong đoạn \([0, 1]\) đều là xác suất. Thực chất, hai đại lượng này có ý nghĩa khác nhau. \textit{Xác suất} đo khả năng xảy ra của các lớp loại trừ lẫn nhau nên tổng trên tất cả các lớp phải bằng \(1\): \(\sum_{c\in\mathcal{C}} P(y = c \mid x) = 1\). Ngược lại, \textit{mức độ thuộc mờ} đo mức độ phù hợp của ảnh với từng lớp một cách độc lập, vì vậy tổng \(\sum_{c\in\mathcal{C}} m_c(x)\) không bắt buộc bằng \(1\).
+
+Chính điểm khác biệt này tỏ ra hữu ích khi tập lớp liên tục mở rộng. Nếu hai lớp \(c\) và \(c'\) có nhiều nét giống ảnh đầu vào \(q\), cả hai điểm \(m_c(q)\) và \(m_{c'}(q)\) đều có thể cao mà không kéo nhau xuống. Còn nếu ảnh \(q\) không giống lớp nào đã học, tất cả các điểm \(m_c(q)\) đều thấp, thay vì bị hàm softmax chuẩn hóa đẩy một lớp bất kỳ lên sát \(1\). Khi cần chọn ra đúng một nhãn dự đoán, hệ thống dùng các điểm thuộc mờ này để lọc nhóm lớp ứng viên cao nhất trước khi qua bước tinh chỉnh cuối.
+
+\subsection{Lý thuyết exemplar và cân bằng giữa đại diện, bao phủ và không dư thừa}
+Lý thuyết exemplar trong khoa học nhận thức của Nosofsky~\cite{nosofsky1986exemplar} cho thấy việc nhận dạng khái niệm dựa trên so sánh độ tương đồng với nhiều ví dụ điển hình đã lưu \(E_c = \{e_1, \ldots, e_{M_c}\}\) thay vì một nguyên mẫu trừu tượng duy nhất. Biểu diễn bộ nhớ dưới dạng phân bố thực nghiệm \(\widehat{P}_c = \frac{1}{M_c}\sum_{j=1}^{M_c}\delta_{e_j}\) cho mức độ thuộc của ảnh truy vấn \(q\) đối với lớp \(c\):
+\begin{equation}
+    m_c(q) = \int \eta(q, e)\, d\widehat{P}_c(e) = \frac{1}{M_c}\sum_{j=1}^{M_c} \eta(q, e_j).
+\end{equation}
+Với kích thước bộ nhớ hữu hạn \(M_c\), việc chọn exemplar cần cân bằng ba tiêu chí: \textit{độ đại diện} (đồng thuận cao trong lớp), \textit{độ bao phủ} (giảm khoảng trống \(\mathcal{G}(E_c) = \frac{1}{|\mathcal{Z}_c|}\sum_{z\in\mathcal{Z}_c}\min_{e\in E_c} d(z,e)\)) và \textit{tính không dư thừa}. Phép lấy trung bình giúp loại bỏ thiên lệch về số lượng mẫu giữa các lớp, nhưng vẫn cần bước lọc trùng lặp để tránh nhiều mẫu gần giống nhau chiếm ưu thế trong tổng điểm.
+
+\subsection{Học tương đồng trên cặp ảnh và huấn luyện với đích mềm}
+Kế thừa hướng tiếp cận học máy mờ của Cui và Liang~\cite{cui2022flm}, thay vì huấn luyện bộ phân loại gắn cố định vào tên các lớp cơ sở, hệ thống học một hàm chấm điểm tương đồng mờ trên từng cặp ảnh \((x_i, x_j) \mapsto \eta_\omega(x_i, x_j) \in (0, 1)\). Nhờ chỉ học cách so sánh hai ảnh có cùng thuộc một lớp hay không, hàm \(\eta_\omega\) có thể dùng lại trực tiếp cho các lớp mới chưa từng xuất hiện ở phiên cơ sở. Khi ghép đặc trưng của hai ảnh, việc bổ sung hiệu tuyệt đối \(|\tilde{z}_i - \tilde{z}_j|\) và tích từng phần tử \(\tilde{z}_i \odot \tilde{z}_j\) giúp mạng nắm bắt trực tiếp sự giống và khác nhau giữa cặp ảnh.
+
+Khi tạo dữ liệu cặp từ tập cơ sở, số cặp ảnh khác lớp (cặp âm) luôn lớn hơn nhiều so với số cặp ảnh cùng lớp (cặp dương). Do đó, tập kiểm tra cần được tách riêng ngay từ trước khi ghép cặp để tránh rò rỉ dữ liệu, đồng thời mỗi lô huấn luyện cần lấy mẫu cân bằng giữa cặp dương và cặp âm.
+
+Bên cạnh đó, thay vì gán nhãn cứng \(1\) cho mọi cặp cùng lớp và \(0\) cho mọi cặp khác lớp, việc dùng \textit{đích mềm} (\textit{soft target}) trong khoảng \((0, 1)\) giúp mô hình phân biệt mức độ gần gũi chi tiết hơn và tránh hiện tượng bão hòa hàm kích hoạt sigmoid ở hai đầu \(0\) và \(1\). Tham số \(\omega\) của mạng quan hệ được cập nhật theo từng lô nhỏ bằng bộ tối ưu Adam~\cite{kingma2015adam}, giúp quá trình huấn luyện hội tụ ổn định.
+
+\section{Mô hình thị giác--ngôn ngữ CLIP và mạng Kolmogorov--Arnold (KAN)}
+
+\subsection{Không gian biểu diễn chung ảnh--văn bản của CLIP và vai trò mô tả lớp}
+Các mô hình thị giác--ngôn ngữ (VLM) cho phép kết nối trực tiếp thông tin ảnh với mô tả bằng ngôn ngữ tự nhiên. Một đại diện tiêu biểu là CLIP (\textit{Contrastive Language--Image Pre-training})~\cite{radford2021clip}, được tiền huấn luyện trên khoảng 400 triệu cặp ảnh--chú thích từ Internet. CLIP gồm bộ mã hóa ảnh \(\Phi^{\mathrm{CLIP}}_{\mathrm{img}}\) và bộ mã hóa văn bản \(\Phi^{\mathrm{CLIP}}_{\mathrm{text}}\), cùng ánh xạ đầu vào vào một không gian nhúng chuẩn hóa chung \(\mathbb{R}^{d_{\mathrm{clip}}}\).
+
+Trên mỗi lô gồm \(M_{\mathrm{b}}\) cặp ảnh--văn bản khớp nhau \(\{(I_i, T_i)\}_{i=1}^{M_{\mathrm{b}}}\), CLIP cực tiểu hóa hàm mất mát đối chiếu đối xứng InfoNCE hai chiều (ảnh\(\to\)văn bản và văn bản\(\to\)ảnh) với tham số nhiệt độ \(\tau_{\mathrm{clip}}\):
+\begin{equation}
+    \mathcal{L}_{\mathrm{CLIP}} = -\frac{1}{2 M_{\mathrm{b}}}\sum_{i=1}^{M_{\mathrm{b}}}
+    \left[
+    \begin{gathered}
+        \log \frac{\exp\bigl(\cos(v_i, w_i)/\tau_{\mathrm{clip}}\bigr)}{\sum_{j=1}^{M_{\mathrm{b}}}\exp\bigl(\cos(v_i, w_j)/\tau_{\mathrm{clip}}\bigr)}
+        \\[3bp]
+        + \log \frac{\exp\bigl(\cos(v_i, w_i)/\tau_{\mathrm{clip}}\bigr)}{\sum_{j=1}^{M_{\mathrm{b}}}\exp\bigl(\cos(v_j, w_i)/\tau_{\mathrm{clip}}\bigr)}
+    \end{gathered}
+    \right],
+\end{equation}
+với \(v_i = \Phi^{\mathrm{CLIP}}_{\mathrm{img}}(I_i)\) và \(w_i = \Phi^{\mathrm{CLIP}}_{\mathrm{text}}(T_i)\). Nhờ dữ liệu tiền huấn luyện lớn, không gian nhúng CLIP nắm bắt tốt quan hệ ngữ nghĩa, họ loài và thuộc tính thị giác mà một bộ phân loại chỉ huấn luyện trên 60--100 lớp cơ sở khó tự học được.
+
+Tuy nhiên, nếu chỉ đưa tên lớp ngắn gọn vào bộ mã hóa văn bản, mô hình dễ gặp hai hạn chế là tính đa nghĩa của từ và thiếu thông tin mô tả ngoại hình (đặc biệt với các tên loài chim chuyên ngành trên CUB-200). Việc dùng một mô hình ngôn ngữ lớn (LLM) với mẫu câu lệnh (\textit{prompt}) cố định để chuyển mỗi tên lớp \(c\) thành đoạn mô tả đặc trưng hình ảnh \(d_c\) giúp vectơ \(\Phi^{\mathrm{CLIP}}_{\mathrm{text}}(d_c)\) mang nhiều thông tin thị giác hơn. Vì thay đổi câu chữ của \(d_c\) sẽ làm thay đổi thứ hạng truy hồi, tập mô tả \(\{d_c\}\) cần được giữ cố định trong suốt các thí nghiệm.
+
+\subsection{Truy hồi lớp liên quan theo độ tương đồng cosine và nguyên tắc chuyển giao mẫu}
+Khi có một lớp mới ít mẫu, hệ thống so sánh các ảnh hỗ trợ với tập vectơ mô tả lớp cơ sở \(\{\Phi^{\mathrm{CLIP}}_{\mathrm{text}}(d_c)\}_{c\in\mathcal{C}_0}\) theo độ tương đồng cosine, sắp xếp giảm dần \(u_{(1)} \geq u_{(2)} \geq \cdots \geq u_{(B)}\) và chọn ra \(K_{\mathrm{rel}}\) lớp cơ sở gần nhất làm tập nguồn. Tham số \(K_{\mathrm{rel}}\) cần chọn ở mức hợp lý: quá nhỏ dễ bỏ sót lớp liên quan, còn quá lớn làm tăng chi phí tính toán và kéo thêm mẫu nhiễu.
+
+Cần phân biệt rõ \textit{chuyển giao mẫu bổ trợ} với việc gán nhãn cứng hay sinh ảnh nhân tạo. Exemplar mượn từ lớp cơ sở cho lớp mới \(n\) không bị đổi nhãn thật sang \(n\), mà đóng vai trò điểm neo về hình dạng hoặc thuộc tính chung nhằm bù đắp sự thiếu hụt của 5 ảnh hỗ trợ. Các mẫu này vẫn cần được lọc kỹ ở cấp ảnh để tránh kéo lệch ranh giới của lớp mới.
+
+\subsection{Mạng Kolmogorov--Arnold (KAN) với hàm B-spline trên cạnh}
+Trong mạng truyền thẳng đa tầng cổ điển (MLP), mỗi tầng nhân trọng số tuyến tính rồi áp dụng hàm kích hoạt cố định tại nút (như ReLU hay GELU):
+\begin{equation}
+    z^{(l+1)} = \sigma\bigl(W_l z^{(l)} + b_l\bigr).
+\end{equation}
+Dựa trên định lý biểu diễn Kolmogorov--Arnold -- khẳng định mọi hàm liên tục nhiều biến \(f(x_1, \ldots, x_n)\) trên miền đóng bị chặn đều biểu diễn được qua phép cộng và các hàm một biến:
+\begin{equation}
+    f(x_1, \ldots, x_n) = \sum_{q=1}^{2n+1} \Phi_q\!\left(\sum_{p=1}^{n} \phi_{q,p}(x_p)\right),
+\end{equation}
+Liu và cộng sự~\cite{liu2025kan} đề xuất kiến trúc mạng KAN mở rộng lên nhiều tầng. Thay vì đặt trọng số vô hướng trên cạnh, mỗi tầng KAN học trực tiếp các hàm phi tuyến một biến \(\phi^{(l)}_{j,i}\) trên từng cạnh nối và cộng tại nút đầu ra:
+\begin{equation}
+    z^{(l+1)}_j = \sum_{i=1}^{d_l} \phi^{(l)}_{j,i}\bigl(z^{(l)}_i\bigr), \qquad j = 1, \ldots, d_{l+1}.
+\end{equation}
+
+Để huấn luyện bằng lan truyền ngược, mỗi hàm cạnh \(\phi(u)\) được tham số hóa bằng tổng của hàm kích hoạt cơ sở \(b(u)\) (như \(\operatorname{SiLU}\)) và tổ hợp các hàm cơ sở B-spline bậc \(k_{\mathrm{sp}}\):
+\begin{equation}
+    \phi(u) = w_b\, b(u) + w_s \sum_{r=1}^{R} a_r B_r(u),
+\end{equation}
+trong đó \(w_b, w_s\) và các hệ số spline \(\{a_r\}_{r=1}^{R}\) là tham số học được. Có thể hình dung trục đầu vào \(u\) được chia thành một lưới gồm \(G_{\mathrm{grid}}\) khoảng nhỏ nối tiếp nhau; mỗi hàm cơ sở \(B_r(u)\) chỉ khác \(0\) trên một vài khoảng lân cận, nên khi điều chỉnh một hệ số \(a_r\), đồ thị hàm \(\phi(u)\) chỉ uốn đổi đúng vùng đó mà không làm lệch các vùng khác. Nhờ tính cục bộ này, KAN phù hợp để tinh chỉnh ranh giới giữa các lớp ứng viên sát điểm nhau trên vectơ điểm ít chiều (đối chiếu với MLP tại Bảng~\ref{tab:mlp-vs-kan}). Tuy nhiên, nếu chia lưới quá dày khiến số hệ số \(R\) quá lớn thì mô hình dễ quá khớp lên tập cơ sở, nên cần giữ cấu hình KAN gọn nhẹ.
+
+\begin{table}[!htbp]
+    \centering
+    \small
+    \setstretch{1.1}
+    \setlength{\tabcolsep}{4pt}
+    \caption{So sánh đặc trưng kiến trúc giữa mạng MLP truyền thống và mạng KAN khi tinh chỉnh vectơ điểm thấp chiều.}
+    \label{tab:mlp-vs-kan}
+    \begin{tabular}{@{}
+        >{\raggedright\arraybackslash}p{3.2cm}
+        >{\raggedright\arraybackslash}p{5.2cm}
+        >{\raggedright\arraybackslash}p{5.4cm}@{}}
+        \toprule
+        \textbf{Tiêu chí so sánh} & \textbf{Mạng MLP truyền thống} & \textbf{Mạng KAN~\cite{liu2025kan}} \\
+        \midrule
+        Tham số trên cạnh & Trọng số vô hướng tuyến tính \(W_{j,i}\) & Hàm một biến phi tuyến học được \(\phi_{j,i}(u)\) \\
+        \addlinespace[3pt]
+        Phép toán tại nút & Hàm kích hoạt cố định (\(\mathrm{ReLU}, \mathrm{GELU}\)) & Phép cộng tuyến tính thuần túy \(\sum_i\) \\
+        \addlinespace[3pt]
+        Tính cục bộ cập nhật & Đổi trọng số tác động toàn miền đầu vào & Hệ số B-spline \(a_r\) tinh chỉnh cục bộ theo khoảng lưới \\
+        \addlinespace[3pt]
+        Thế mạnh đầu vào & Hiệu quả cho vectơ chiều rất lớn (\(d = 2048\text{--}8192\)) & Phù hợp với vectơ thấp chiều (\(K_{\mathrm{cls}}\) ứng viên) \\
+        \addlinespace[3pt]
+        Kiểm soát quá khớp & Chiều ẩn và Dropout & Số nút lưới \(G_{\mathrm{grid}}\) và bậc spline \(k_{\mathrm{sp}}\) \\
+        \bottomrule
+    \end{tabular}
+\end{table}
+
+\subsection{Tinh chỉnh cục bộ trên nhóm ứng viên có kích thước cố định}
+Vì tổng số lớp \(L_t = |\mathcal{C}_{\leq t}|\) liên tục tăng qua các phiên, một bộ phân loại nhận toàn bộ \(L_t\) điểm làm đầu vào sẽ không giữ cố định được kiến trúc. Giải pháp là tách suy luận thành hai bước: \textit{đối sánh toàn cục} trên tất cả các lớp đã học và \textit{tinh chỉnh cục bộ} chỉ trên vectơ điểm của \(K_{\mathrm{cls}}\) lớp ứng viên cao nhất đã sắp xếp giảm dần. Khi đó, tọa độ thứ \(i\) biểu thị thứ hạng tương đối thay vì định danh lớp cố định, cho phép mô-đun tinh chỉnh học một lần ở phiên cơ sở và áp dụng trực tiếp cho mọi lớp mới, với điều kiện nhãn đúng của ảnh truy vấn nằm trong nhóm top-\(K_{\mathrm{cls}}\) ứng viên được giữ lại.
+
+\section{Tổng kết chương}
+Chương 1 đã điểm lại kiến thức nền của bài toán FSCIL, từ nguyên nhân gây quên kiến thức cũ, khó khăn của dữ liệu 5-shot, nhược điểm của nguyên mẫu trung bình đơn lẻ cho tới các công trình đối chứng tiêu biểu. Trên cơ sở đó, chương cũng trình bày bốn công cụ chính sẽ dùng để xây dựng phương pháp đề xuất ở Chương 2: lý thuyết tập mờ kết hợp học tương đồng đích mềm, bộ nhớ exemplar, mô hình CLIP để truy hồi ngữ nghĩa và mạng KAN cho tầng tinh chỉnh ứng viên.
+
+% =============================================================================
+% CHƯƠNG 2: PHƯƠNG PHÁP ĐỀ XUẤT VÀ THIẾT KẾ HỆ THỐNG FCET-FSCIL
+% =============================================================================
+\chapter{PHƯƠNG PHÁP ĐỀ XUẤT VÀ THIẾT KẾ HỆ THỐNG}
+
+\section{Phát biểu bài toán, giả thiết và nguyên tắc thiết kế}
+Quá trình học liên tục lớp với ít mẫu được đặt trên chuỗi \(1 + T\) phiên tuần tự \(S_0, S_1, \ldots, S_T\). Tại phiên thứ \(t \in \{0, 1, \ldots, T\}\), tập dữ liệu huấn luyện có nhãn được cung cấp là:
+\begin{equation}
+    \mathcal{D}_t = \bigl\{(x_{t,i}, y_{t,i})\bigr\}_{i=1}^{N_t},
+    \qquad N_t = |\mathcal{D}_t|, \qquad y_{t,i} \in \mathcal{C}_t,
+\end{equation}
+trong đó các tập nhãn giữa mọi cặp phiên phân biệt hoàn toàn rời nhau (\(\mathcal{C}_t \cap \mathcal{C}_{t'} = \emptyset\) với \(t \neq t'\)). Phiên cơ sở \(S_0\) cung cấp đầy đủ dữ liệu cho \(B = |\mathcal{C}_0|\) lớp ban đầu; mỗi phiên liên tục \(S_t\) (\(t \geq 1\)) bổ sung \(N = |\mathcal{C}_t|\) lớp mới theo thiết lập \(N\)-way \(K\)-shot (\(N_t = N \cdot K\)). Sau phiên \(S_t\), hệ thống phải thực hiện phân loại thống nhất \(\Psi_t : \mathcal{X} \to \mathcal{C}_{\leq t} = \bigcup_{j=0}^{t} \mathcal{C}_j\) trên tập kiểm tra tích lũy \(\mathcal{Q}_t\) chứa toàn bộ \(L_t = |\mathcal{C}_{\leq t}| = B + tN\) lớp đã học mà không biết chỉ số phiên của ảnh truy vấn.
+
+Khi xây dựng \textbf{FCET-FSCIL}, hệ thống bám theo bốn nguyên tắc đơn giản để tránh quên lớp cũ và giữ chi phí cập nhật ở mức thấp. Trước hết, bộ trích đặc trưng \(f_\theta : \mathcal{X} \to \mathbb{R}^d\) dùng ResNet-50 tiền huấn luyện trên ImageNet-1K~\cite{he2016resnet} và được khóa cố định xuyên suốt từ phiên cơ sở đến phiên cuối, giúp mọi ảnh huấn luyện, exemplar và ảnh kiểm tra nằm trên cùng một không gian đặc trưng không bị trôi. Tiếp theo, thay vì lưu ảnh gốc hay nén cả lớp thành một tâm trung bình, mỗi lớp \(c \in \mathcal{C}_{\leq t}\) được lưu bằng một tập đặc trưng exemplar \(E_c \neq \emptyset\) có kích thước giới hạn: lớp cơ sở \(c \in \mathcal{C}_0\) lưu \(M_c\) ảnh điển hình nhất, còn lớp mới \(n \in \mathcal{C}_t\) (\(t \geq 1\)) ghép \(K\) ảnh hỗ trợ thật \(\mathcal{X}_n\) với tập exemplar chuyển giao \(\widetilde{E}_n\) từ các lớp cơ sở liên quan.
+
+Hai nguyên tắc còn lại liên quan đến quy trình học và kiểm soát dữ liệu. Tại phiên \(t\), việc tạo bộ nhớ \(E_n\) chỉ dùng đúng \(K\) ảnh hỗ trợ \(\mathcal{X}_n\), bộ nhớ lớp cơ sở \(\{E_c\}_{c\in\mathcal{C}_0}\), bộ đệm mô tả văn bản lớp cơ sở và các mô-đun cố định từ \(S_0\), không đụng tới tập kiểm tra hay dữ liệu các phiên \(t' > t\). Cuối cùng, hệ thống chỉ huấn luyện hai khối tham số nhỏ tại phiên cơ sở \(S_0\) là mạng quan hệ mờ MLP \(r_\omega\) và bộ tinh chỉnh KAN \(h_\psi\), sau đó giữ nguyên toàn bộ tham số qua các phiên \(S_1 \ldots S_T\) mà không chạy lan truyền ngược thêm lần nào.
+
+\section{Hệ thống các phương pháp đối chứng}
+Để đánh giá khách quan hiệu quả của FCET-FSCIL theo nhiều hướng tiếp cận khác nhau trong FSCIL, đồ án sử dụng sáu phương pháp tiêu biểu làm mốc đối chiếu:
+\begin{itemize}
+    \item \textbf{TOPIC}~\cite{tao2020fscil}: Công trình đầu tiên đặt ra chuẩn đánh giá FSCIL, sử dụng mạng đồ thị \textit{neural gas} (NG) kết hợp ràng buộc giữ cấu trúc tô-pô của không gian đặc trưng cũ khi tinh chỉnh sang lớp mới.
+    \item \textbf{CEC}~\cite{zhang2021cec}: Giữ cố định bộ trích đặc trưng sau \(S_0\) và dùng mô-đun mạng chú ý đồ thị (GAT) huấn luyện theo các phiên giả lập trên lớp cơ sở để cập nhật đồng thời các trọng số phân loại khi thêm nguyên mẫu lớp mới.
+    \item \textbf{FACT}~\cite{zhou2022fact}: Tạo các nguyên mẫu ảo bằng kỹ thuật pha trộn đặc trưng ở phiên cơ sở để thu gọn cụm lớp cơ sở và chừa không gian cho lớp mới, sau đó đóng băng backbone ở các phiên liên tục.
+    \item \textbf{CLOM}~\cite{zou2022clom}: Tối ưu biên phân tách ở phiên cơ sở bằng cơ chế biên góc thích ứng kết hợp kiến trúc hai nhánh nhằm hạn chế quá khớp lớp cơ sở và cải thiện khả năng tổng quát sang các lớp 5-shot.
+    \item \textbf{GKEAL}~\cite{zhuang2023gkeal}: Chiếu đặc trưng từ backbone đóng băng sang không gian nhân Gauss nhiều chiều và cập nhật bộ phân loại tuyến tính qua từng phiên bằng nghiệm giải tích bình phương tối thiểu đệ quy.
+    \item \textbf{CLOSER}~\cite{wang2024closer}: Xử lý sự chênh lệch phân bố điểm giữa lớp cũ và lớp mới bằng chiến lược dịch chuyển logit theo từng lớp, đạt hiệu năng cao trên cả ba bộ dữ liệu chuẩn.
+\end{itemize}
+
+Bảng~\ref{tab:baselines-detail} tóm tắt đặc điểm kỹ thuật của sáu phương pháp đối chứng và phương pháp đề xuất FCET-FSCIL. Các so sánh ở Chương 3 được thực hiện trên cùng lịch chia phiên của CIFAR-100, CUB-200 và ImageNet-R với cùng các chỉ số \(A_t\), \(A_{\mathrm{avg}}\) và \(\mathrm{PD}\).
+
+\begin{table}[!htbp]
+    \centering
+    \small
+    \caption{So sánh cấu trúc thiết kế giữa các phương pháp đối chứng và phương pháp đề xuất FCET-FSCIL.}
+    \label{tab:baselines-detail}
+    \setlength{\tabcolsep}{3.4pt}
+    \begin{tabular}{@{}>{\raggedright\arraybackslash}p{2.3cm}>{\raggedright\arraybackslash}p{2.7cm}>{\raggedright\arraybackslash}p{2.7cm}>{\raggedright\arraybackslash}p{3.0cm}>{\raggedright\arraybackslash}p{3.3cm}@{}}
+        \toprule
+        \textbf{Phương pháp} & \textbf{Thành phần học tại \(S_0\)} & \textbf{Cập nhật tại \(S_t\) (\(t\geq 1\))} & \textbf{Dạng bộ nhớ lưu giữ} & \textbf{Quy tắc suy luận \(\Psi_t(q)\)} \\
+        \midrule
+        TOPIC~\cite{tao2020fscil} & Backbone + Đồ thị NG & Tinh chỉnh có ràng buộc neo NG & Nút và cạnh đồ thị NG & Phân loại tuyến tính / khoảng cách nút \\
+        CEC~\cite{zhang2021cec} & Backbone + GAT tiến hóa & Gán nguyên mẫu + chạy GAT & 1 nguyên mẫu / lớp & Tích vô hướng cosine với trọng số tiến hóa \\
+        FACT~\cite{zhou2022fact} & Backbone + nguyên mẫu ảo & Gán trực tiếp nguyên mẫu lớp mới & 1 nguyên mẫu / lớp & Tích vô hướng cosine với nguyên mẫu \\
+        CLOM~\cite{zou2022clom} & Backbone hai nhánh + biên & Gán nguyên mẫu chuẩn hóa & 1 nguyên mẫu / lớp & Cosine với trọng số lớp hiệu chỉnh biên \\
+        GKEAL~\cite{zhuang2023gkeal} & Backbone + ánh xạ nhân & Cập nhật giải tích đệ quy & Ma trận tương quan giải tích & Phép chiếu nhân Gauss tuyến tính \\
+        CLOSER~\cite{wang2024closer} & Backbone + dịch chuyển logit & Gán đại diện + hiệu chỉnh logit & 1 đại diện + tham số dịch & Argmax trên logit đã dịch chuyển lớp \\
+        \textbf{FCET-FSCIL} & \textbf{MLP \(r_\omega\) (FRL) + KAN \(h_\psi\)} & \textbf{Truy hồi CLIP + lọc \(\widetilde{E}_n\) (0 gradient)} & \textbf{Tập \(M_c\) / \((K+M_{\mathrm{tr}})\) exemplar} & \textbf{Điểm mờ \(m_c(q)\) + tinh chỉnh top-\(K_{\mathrm{cls}}\) KAN} \\
+        \bottomrule
+    \end{tabular}
+\end{table}
+
+\section{Kiến trúc chi tiết phương pháp đề xuất FCET-FSCIL}
+
+\subsection{Sơ đồ tổng thể và luồng xử lý ba giai đoạn}
+Phương pháp \textbf{FCET-FSCIL} (\textit{Fuzzy Concept and Exemplar Theory for Few-Shot Class-Incremental Learning}) biểu diễn mỗi lớp đối tượng như một \textit{khái niệm mờ} thông qua một tập các \textit{exemplar đại diện}, thay vì gom cả lớp về một tâm trung bình duy nhất. Cách làm này giúp giữ lại các biến thể hình thái khác nhau trong cùng một lớp và dùng trực tiếp cho phép so sánh phi tuyến khi suy luận.
+
+Như minh họa tại Hình~\ref{fig:fcet-overview}, quy trình vận hành của hệ thống gồm ba giai đoạn chính:
+\begin{enumerate}
+    \item \textbf{Giai đoạn 1 -- Học quan hệ tương đồng mờ và xây dựng bộ nhớ lớp cơ sở (Phiên \(S_0\))}: Giữ cố định ResNet-50 \(f_\theta\) và chỉ huấn luyện mạng quan hệ mờ \(r_\omega\) trên các cặp ảnh cùng lớp và khác lớp của \(\mathcal{D}_0\) bằng hàm mất mát FRL. Tiếp theo, hệ thống dùng \(\eta_\omega\) tính độ đại diện và tỷ lệ hỗ trợ trong lớp để chọn tập exemplar \(E_c\) cho từng lớp cơ sở \(c \in \mathcal{C}_0\), sau đó khớp mô-đun tinh chỉnh KAN \(h_\psi\) trên các vectơ điểm ứng viên theo cơ chế loại trừ tự khớp.
+    \item \textbf{Giai đoạn 2 -- Chuyển giao exemplar hai cấp có lọc đa dạng cho lớp mới (Phiên \(S_1 \ldots S_T\))}: Khi lớp mới \(n \in \mathcal{C}_t\) chỉ có \(K\) ảnh hỗ trợ \(\mathcal{X}_n\), mô hình CLIP đối chiếu các ảnh này với tập mô tả văn bản lớp cơ sở đã mã hóa sẵn để tìm \(K_{\mathrm{rel}}\) lớp cơ sở gần nhất về ngữ nghĩa. Sau đó, hàm \(\eta_\omega\) đánh giá độ tương đồng thị giác trực tiếp giữa từng exemplar ứng viên với \(\mathcal{X}_n\), kết hợp thành điểm chuyển giao và áp dụng lọc đa dạng tham lam theo ngưỡng \(\tau_{\mathrm{div}}\) để chọn tập bổ trợ \(\widetilde{E}_n\), tạo thành bộ nhớ lớp mới \(E_n = \mathcal{X}_n \cup \widetilde{E}_n\).
+    \item \textbf{Giai đoạn 3 -- Suy luận trên tập exemplar và tinh chỉnh điểm bằng KAN}: Với ảnh truy vấn \(q \in \mathcal{Q}_t\), hệ thống tính điểm thuộc mờ \(m_c(q) \in [0,1]\) cho mọi lớp đã học \(c \in \mathcal{C}_{\leq t}\), giữ lại \(K_{\mathrm{cls}}\) lớp có điểm cao nhất cùng vectơ điểm tương ứng, rồi đưa qua mạng KAN \(h_\psi\) để tinh chỉnh quyết định và trả về nhãn dự đoán \(\widehat{y}\).
+\end{enumerate}
+
+\begin{figure}[!htbp]
+    \centering
+    \includegraphics[width=.75\linewidth]{image/Picture_overal(2).png}
+    \caption{Kiến trúc tổng thể và ba giai đoạn xử lý của FCET-FSCIL.}
+    \label{fig:fcet-overview}
+\end{figure}
+\subsection{Học hàm tương đồng mờ với hàm mất mát đích mềm FRL}
+Bộ trích đặc trưng sử dụng ResNet-50 tiền huấn luyện trên ImageNet-1K~\cite{he2016resnet} và được giữ đóng băng hoàn toàn. Kế thừa hướng tiếp cận học máy mờ của Cui và Liang~\cite{cui2022flm}, mô-đun chấm điểm tương đồng gồm bộ trích đặc trưng \(f_\theta\) kết hợp một mạng quan hệ mờ gọn nhẹ dạng MLP ký hiệu \(r_\omega\). Sau khi chuẩn hóa đặc trưng \(\tilde{z}_i = f_\theta(x_i)/\|f_\theta(x_i)\|_2\) và đưa qua tầng chiếu chia sẻ để thu được \(h_i, h_j\), biểu diễn cặp và điểm tương đồng mờ của hai ảnh \((x_i, x_j)\) được tính như sau:
+\begin{align}
+    \mathbf{z}_{ij} &= \Pi(\tilde{z}_i, \tilde{z}_j) = \bigl[\, h_i \odot h_j,\;\; |h_i - h_j|,\;\; h_i + h_j \,\bigr], \\
+    s_{ij} = \eta_\omega(x_i, x_j) &= \sigma\bigl(r_\omega(\mathbf{z}_{ij})\bigr),
+\end{align}
+trong đó \(h_i \odot h_j\) nhấn mạnh những chiều đặc trưng cùng lớn ở cả hai ảnh, \(|h_i - h_j|\) đo sự sai khác giữa từng chiều và \(h_i + h_j\) giữ thông tin tổng hợp chung; cả ba thành phần đều đối xứng nên điểm \(s_{ij}\) không đổi khi đảo vị trí cặp ảnh \((x_i, x_j)\). Hàm sigmoid \(\sigma\) đưa đầu ra về khoảng \((0, 1)\), và ở giai đoạn này chỉ tham số \(\omega\) của mạng quan hệ được cập nhật.
+
+Thay vì gán nhãn cứng \(1\) cho mọi cặp cùng lớp và \(0\) cho mọi cặp khác lớp, phương pháp dùng các \textbf{đích tương đồng mềm} để phản ánh mức độ giống nhau tự nhiên giữa từng cặp ảnh. Gọi \(\mathcal{P}\) là tập cặp ảnh cùng lớp và \(\mathcal{N}\) là tập cặp ảnh khác lớp ở phiên cơ sở. Đích tương đồng mềm của từng cặp được tính theo công thức:
+\begin{align}
+    t^+_{ij} &= \beta + (\gamma - \beta)\frac{\rho_{ij} + \varphi_{ij}}{2}, \qquad (i,j) \in \mathcal{P}, \\
+    t^-_{ij} &= \alpha + (\alpha_{\max} - \alpha)\frac{\kappa_{ij} + \varphi_{ij}}{2}, \qquad (i,j) \in \mathcal{N}.
+\end{align}
+Ba đại lượng đầu vào đều nằm gọn trong đoạn \([0, 1]\) và có cách tính trực quan:
+\begin{align}
+    \varphi_{ij} &= \max\bigl(0,\; \cos(\tilde{z}_i, \tilde{z}_j)\bigr), \\
+    \rho_{ij} &= \max\!\left(0,\; 1 - \frac{|r_i - r_j|}{\Delta r_{\max}}\right), \\
+    \kappa_{ij} &= \max\!\left(0,\; \cos\bigl(\Phi^{\mathrm{CLIP}}_{\mathrm{text}}(d_{y_i}),\, \Phi^{\mathrm{CLIP}}_{\mathrm{text}}(d_{y_j})\bigr)\right).
+\end{align}
+Ở đây, \(\varphi_{ij}\) là độ tương đồng thị giác giữa hai ảnh trong không gian đặc trưng đóng băng (chặn dưới tại \(0\) để bỏ giá trị âm). Với cặp cùng lớp, các ảnh trong lớp \(c\) được xếp thứ hạng \(r_i\) theo khoảng cách tới tâm lớp \(\bar{\mu}_c\) (ảnh càng gần tâm thì thứ hạng càng nhỏ); hệ số \(\rho_{ij}\) (chuẩn hóa bởi độ lệch tối đa \(\Delta r_{\max}\)) sẽ gần \(1\) khi hai ảnh đều điển hình như nhau và giảm xuống khi một ảnh ở tâm còn ảnh kia nằm ở rìa xa. Với cặp khác lớp \(y_i \neq y_j\), \(\kappa_{ij}\) đo mức gần nghĩa giữa mô tả văn bản CLIP của hai lớp: hai lớp gần họ hàng (chẳng hạn hai loài chim giống nhau) có \(\kappa_{ij}\) cao hơn nên đích mềm \(t^-_{ij}\) tiến gần \(\alpha_{\max}\), còn hai lớp hoàn toàn khác biệt có đích sát \(\alpha\). Bốn ngưỡng biên được chọn theo thứ tự:
+\begin{equation}
+    0 \leq \alpha < \alpha_{\max} < \beta < \gamma \leq 1.
+\end{equation}
+Nhờ đó, mọi cặp cùng lớp luôn có đích thuộc \([\beta, \gamma]\), mọi cặp khác lớp có đích thuộc \([\alpha, \alpha_{\max}]\), tạo ra khoảng trống an toàn giữa hai nhóm mà vẫn phân biệt được mức gần--xa bên trong từng nhóm.
+
+Hàm mất mát quan hệ mờ (\textit{Fuzzy Relation Loss} -- FRL) để tối ưu tham số \(\omega\) được định nghĩa là:
+\begin{equation}
+    \mathcal{L}_{\mathrm{FRL}} = \mathcal{L}_{\mathrm{same}} + \mathcal{L}_{\mathrm{diff}},
+\end{equation}
+với hai thành phần cho cặp cùng lớp và cặp khác lớp:
+\begin{align}
+    \mathcal{L}_{\mathrm{same}}
+    &= \frac{1}{|\mathcal{P}|}\sum_{(i,j)\in\mathcal{P}}
+       \left[\bigl(s_{ij} - t^+_{ij}\bigr)^2 + \frac{1}{2}\max\bigl(0,\, \beta - s_{ij}\bigr)^2\right], \\
+    \mathcal{L}_{\mathrm{diff}}
+    &= \frac{1}{|\mathcal{N}|}\sum_{(i,j)\in\mathcal{N}}
+       \left[\bigl(s_{ij} - t^-_{ij}\bigr)^2 + \frac{1}{2}\max\bigl(0,\, s_{ij} - \alpha_{\max}\bigr)^2\right].
+\end{align}
+Về trực giác, số hạng đầu tiên \((s_{ij} - t)^2\) kéo điểm dự đoán bám sát đích mềm tương ứng. Số hạng thứ hai đóng vai trò phạt biên: nếu một cặp cùng lớp bị chấm điểm thấp hơn ngưỡng \(\beta\) hoặc một cặp khác lớp vượt quá ngưỡng \(\alpha_{\max}\), hàm mất mát sẽ tăng thêm lực phạt để đẩy điểm trở về đúng vùng phân tách. Nhờ đích mềm nằm gọn trong khoảng \((0, 1)\), quá trình tối ưu bằng Adam diễn ra mượt mà và tránh bão hòa hàm sigmoid. Bảng~\ref{tab:arch-modules} tóm tắt vai trò và trạng thái tham số của các khối chính trong hệ thống.
+
+\begin{table}[!htbp]
+    \centering
+    \small
+    \setstretch{1.1}
+    \setlength{\tabcolsep}{4pt}
+    \caption{Đặc tả kiến trúc chức năng và trạng thái tối ưu của các mô-đun trong hệ thống FCET-FSCIL.}
+    \label{tab:arch-modules}
+    \begin{tabular}{@{}
+        >{\raggedright\arraybackslash}p{2.9cm}
+        >{\raggedright\arraybackslash}p{3.9cm}
+        >{\raggedright\arraybackslash}p{3.7cm}
+        >{\raggedright\arraybackslash}p{3.4cm}@{}}
+        \toprule
+        \textbf{Mô-đun} & \textbf{Kiến trúc / Cấu hình chính} & \textbf{Đầu vào \(\to\) Đầu ra} & \textbf{Trạng thái tham số} \\
+        \midrule
+        Bộ trích đặc trưng \(f_\theta\) & ResNet-50 tiền huấn luyện trên ImageNet-1K & Ảnh \(224\times224\times3 \to f_\theta(x)\in\mathbb{R}^{d}\) & Đóng băng hoàn toàn ở \(S_0 \ldots S_T\) \\
+        \addlinespace[3pt]
+        Mạng quan hệ mờ \(r_\omega\) & Mạng MLP gọn nhẹ kết hợp hàm kích hoạt sigmoid & Cặp đặc trưng \(\mathbf{z}_{ij} \to s_{ij}\in(0,1)\) & Huấn luyện bằng FRL tại \(S_0\); đóng băng ở \(S_1 \ldots S_T\) \\
+        \addlinespace[3pt]
+        Nhánh ngữ nghĩa CLIP & Bộ mã hóa ảnh \(\Phi^{\mathrm{CLIP}}_{\mathrm{img}}\) và văn bản \(\Phi^{\mathrm{CLIP}}_{\mathrm{text}}\) & Ảnh hỗ trợ và mô tả \(d_c \to U_n(c)\) & Đóng băng; chỉ dùng khi mở rộng lớp mới \\
+        \addlinespace[3pt]
+        Bộ tinh chỉnh KAN \(h_\psi\) & Bộ phân loại dựa trên mạng KAN với hàm spline trên cạnh & Vectơ điểm \(\mathbf{s}_{K_{\mathrm{cls}}}(q) \to \mathbf{p}(q)\) & Khớp trên phiên cơ sở \(S_0\); đóng băng ở \(S_1 \ldots S_T\) \\
+        \bottomrule
+    \end{tabular}
+\end{table}
+\subsection{Lựa chọn bộ nhớ exemplar cho lớp cơ sở}
+Sau khi học xong hàm chấm điểm tương đồng mờ \(\eta_\omega\), với tập ảnh huấn luyện \(\mathcal{D}^{\mathrm{base}}_c = \{x_{c,1}, \ldots, x_{c,N_c}\}\) của từng lớp cơ sở \(c \in \mathcal{C}_0\), hệ thống tính ma trận nhất quán khái niệm giữa các cặp ảnh trong cùng lớp:
+\begin{equation}
+    Q^{(c)}_{ij} = \eta_\omega(x_{c,i}, x_{c,j}), \qquad i, j \in \{1, \ldots, N_c\}.
+\end{equation}
+Từ ma trận này, để đánh giá mức độ đại diện của từng ảnh \(x_{c,i}\) mà không tính tự so sánh với chính nó (\(j \neq i\)), phương pháp tính hai chỉ số là độ đại diện trung bình \(\operatorname{Rep}_c\) và tỷ lệ hỗ trợ \(\operatorname{Sup}_c\), rồi kết hợp thành điểm lựa chọn \(\operatorname{Sel}_c\):
+\begin{align}
+    \operatorname{Rep}_c(x_{c,i})
+    &= \frac{1}{N_c - 1}\sum_{j \neq i} \eta_\omega(x_{c,i}, x_{c,j}), \\
+    \operatorname{Sup}_c(x_{c,i})
+    &= \frac{1}{N_c - 1}\sum_{j \neq i} \mathbf{1}\bigl[\eta_\omega(x_{c,i}, x_{c,j}) \geq \tau\bigr], \\
+    \operatorname{Sel}_c(x_{c,i})
+    &= \operatorname{Rep}_c(x_{c,i}) \operatorname{Sup}_c(x_{c,i}),
+\end{align}
+trong đó \(\tau\) là ngưỡng nhất quán.
+
+Tập exemplar đại diện \(E_c\) của lớp cơ sở \(c\) gồm \(M_c\) ảnh (\(M_c \leq N_c\)) có điểm \(\operatorname{Sel}_c\) cao nhất. Nhờ phép nhân giữa hai chỉ số, những ảnh được chọn vừa có mức tương đồng trung bình cao với toàn bộ lớp, vừa được số đông ảnh cùng lớp hỗ trợ vượt ngưỡng \(\tau\), giúp loại bỏ các ảnh ngoại lai và giữ lại những mẫu đại diện tin cậy nhất trong bộ nhớ. Lưu ý rằng ngưỡng \(\tau\) cần chọn ở mức hợp lý (thường gần vùng ngưỡng dương của hàm FRL): nếu quá thấp thì hầu hết ảnh đều đạt tỷ lệ hỗ trợ gần bằng \(1\), còn nếu quá cao thì nhiều ảnh hợp lệ có thể bị loại do tỷ lệ hỗ trợ về \(0\).
+\subsection{Chuyển giao exemplar hai cấp có lọc đa dạng cho lớp mới}
+Khi bước sang phiên liên tục \(S_t\) (\(t \geq 1\)), mỗi lớp mới \(n \in \mathcal{C}_t\) chỉ có tập hỗ trợ gồm \(N_n = K = 5\) ảnh \(\mathcal{X}_n = \{x_i^{(n)}\}_{i=1}^{N_n}\). Nếu chỉ dùng trực tiếp \(E_n = \mathcal{X}_n\), số lượng mẫu đại diện của lớp mới sẽ kém xa lớp cơ sở. FCET-FSCIL bổ sung mẫu cho lớp mới bằng quy trình \textbf{chuyển giao exemplar hai cấp} (minh họa tại Hình~\ref{fig:two-stage-transfer}), chỉ khai thác kho exemplar cơ sở đã có mà không huấn luyện lại mạng.
+
+\textbf{Cấp 1 -- Truy hồi lớp cơ sở liên quan về ngữ nghĩa bằng CLIP}: Mỗi lớp cơ sở \(c \in \mathcal{C}_0\) có sẵn một đoạn mô tả đặc trưng ngoại hình \(d_c\) do LLM sinh từ tên lớp theo mẫu câu lệnh cố định, rồi được mã hóa lưu đệm thành vectơ \(\Phi^{\mathrm{CLIP}}_{\mathrm{text}}(d_c)\). Với từng ảnh hỗ trợ \(x_i^{(n)} \in \mathcal{X}_n\), độ phù hợp ngữ nghĩa không âm và điểm hỗ trợ ngữ nghĩa trung bình \(U_n(c)\) được tính theo công thức:
+\begin{align}
+    \mu\bigl(x_i^{(n)}, c\bigr) &= \max\!\left(0,\; \cos\Bigl(\Phi^{\mathrm{CLIP}}_{\mathrm{img}}\bigl(x_i^{(n)}\bigr),\, \Phi^{\mathrm{CLIP}}_{\mathrm{text}}(d_c)\Bigr)\right) \in [0, 1], \\
+    U_n(c) &= \frac{1}{N_n}\sum_{i=1}^{N_n} \mu\bigl(x_i^{(n)}, c\bigr) \in [0, 1].
+\end{align}
+Phép chặn dưới \(\max(0, \cdot)\) loại bỏ các giá trị cosine âm, giúp \(U_n(c)\) nằm gọn trong \([0, 1]\) để nhân trực tiếp ở bước sau. Hệ thống chọn ra \(K_{\mathrm{rel}}\) lớp cơ sở có điểm \(U_n(c)\) cao nhất lập thành tập nguồn \(\mathcal{B}_{K_{\mathrm{rel}}}(n) \subset \mathcal{C}_0\) (lưu ý \(K_{\mathrm{rel}}\) là siêu tham số số lớp truy hồi, độc lập với số ảnh mẫu \(K\)).
+
+\textbf{Cấp 2 -- Đánh giá tương đồng mờ cấp ảnh và lọc đa dạng tham lam}: Tập exemplar ứng viên được lấy từ bộ nhớ của \(K_{\mathrm{rel}}\) lớp cơ sở đã chọn:
+\begin{equation}
+    \mathcal{E}_{\mathrm{cand}}(n) = \bigcup_{c \in \mathcal{B}_{K_{\mathrm{rel}}}(n)} E_c.
+\end{equation}
+Do một lớp cơ sở gần về ngữ nghĩa vẫn có thể chứa những ảnh khác xa về góc nhìn hoặc bối cảnh, từng ứng viên \(e \in \mathcal{E}_{\mathrm{cand}}(n)\) (thuộc lớp gốc \(c(e)\)) tiếp tục được đánh giá ở cấp ảnh bằng mạng tương đồng mờ \(\eta_\omega\) để tính mức tương đồng thị giác \(R_n(e)\) và điểm chuyển giao tổng hợp \(\operatorname{Tr}_n(e)\):
+\begin{align}
+    R_n(e) &= \frac{1}{N_n}\sum_{i=1}^{N_n} \eta_\omega\bigl(x_i^{(n)}, e\bigr) \in (0, 1), \\
+    \operatorname{Tr}_n(e) &= U_n\bigl(c(e)\bigr) \cdot R_n(e) \in [0, 1].
+\end{align}
+Điểm \(\operatorname{Tr}_n(e)\) kết hợp đồng thời mức độ liên quan ngữ nghĩa cấp lớp và độ tương đồng thị giác cấp ảnh. Tuy nhiên, nếu chỉ lấy top-\(M_{\mathrm{tr}}\) ứng viên có \(\operatorname{Tr}_n(e)\) cao nhất, các mẫu được chọn dễ bị trùng lặp quanh cùng một ảnh hỗ trợ. Vì vậy, hệ thống sắp xếp \(\mathcal{E}_{\mathrm{cand}}(n)\) theo \(\operatorname{Tr}_n(e)\) giảm dần rồi duyệt tuần tự bằng bộ lọc đa dạng tham lam với ngưỡng \(\tau_{\mathrm{div}} \in (0, 1]\): ứng viên \(e\) chỉ được thêm vào \(\widetilde{E}_n\) khi \(|\widetilde{E}_n| < M_{\mathrm{tr}}\) và thỏa mãn:
+\begin{equation}
+    \max_{e' \in \mathcal{X}_n \cup \widetilde{E}_n} \eta_\omega(e, e') < \tau_{\mathrm{div}}.
+\end{equation}
+Điều kiện này loại bỏ những ứng viên quá giống các ảnh hỗ trợ hoặc các exemplar đã chọn trước đó, giúp tập chuyển giao bổ sung thêm góc nhìn và hình thái mới. Bộ nhớ hợp nhất của lớp mới \(n\) là:
+\begin{equation}
+    E_n = \mathcal{X}_n \cup \widetilde{E}_n,
+\end{equation}
+có kích thước \(|E_n| = K + |\widetilde{E}_n|\) và được nạp vào kho bộ nhớ chung mà không thay đổi bộ nhớ \(E_c\) của các phiên trước.
+
+\begin{figure}[!htbp]
+    \centering
+    % Sơ đồ nhiều bước có chữ nhỏ, dùng trọn khổ chữ.
+    \includegraphics[width=\linewidth]{image/hinh2_final_real.png}
+    \caption{Quy trình chuyển giao hai cấp và chọn exemplar cho lớp mới.}
+    \label{fig:two-stage-transfer}
+\end{figure}
+\subsection{Suy luận trên các lớp đã học và tinh chỉnh điểm bằng KAN}
+Sau khi hoàn tất phiên \(S_t\), cả lớp cơ sở lẫn lớp mới đều được lưu trữ thống nhất dưới dạng tập exemplar trong bộ nhớ \(\{E_c\}_{c \in \mathcal{C}_{\leq t}}\). Với một ảnh truy vấn \(q\), mô hình tính mức độ thuộc khái niệm mờ đối với từng lớp \(c \in \mathcal{C}_{\leq t}\) bằng trung bình điểm tương đồng trên toàn bộ tập exemplar của lớp đó:
+\begin{equation}
+    m_c(q) = \frac{1}{|E_c|}\sum_{e \in E_c} \eta_\omega(q, e).
+\end{equation}
+Vì hàm chấm điểm \(\eta_\omega\) trả về giá trị trong \([0, 1]\), điểm \(m_c(q)\) cũng nằm trong \([0, 1]\). Khi các lớp có đặc điểm thị giác gần giống nhau, một ảnh truy vấn có thể khớp ở mức cao với đồng thời nhiều khái niệm lớp.
+
+Để xử lý những trường hợp các lớp cạnh tranh sát điểm nhau, phương pháp giữ lại \(K_{\mathrm{cls}}\) lớp có điểm \(m_c(q)\) cao nhất, ký hiệu danh sách có thứ tự \(\mathcal{C}_{K_{\mathrm{cls}}}(q) = (c_1, \ldots, c_{K_{\mathrm{cls}}})\), cùng vectơ điểm tương ứng \(\mathbf{s}_{K_{\mathrm{cls}}}(q)\). Sau đó, bộ phân loại dựa trên mạng KAN~\cite{liu2025kan} ký hiệu \(h_\psi\) tinh chỉnh điểm của các lớp ứng viên này trước khi chọn nhãn dự đoán cuối cùng:
+\begin{equation}
+    \mathbf{p}(q) = h_\psi\bigl(\mathbf{s}_{K_{\mathrm{cls}}}(q)\bigr),
+    \qquad
+    \widehat{y} = c_{i^*},
+    \qquad
+    i^* = \underset{1 \leq i \leq K_{\mathrm{cls}}}{\operatorname{argmax}}\; [\mathbf{p}(q)]_i.
+\end{equation}
+Bộ phân loại \(h_\psi\) được huấn luyện một lần trên tập cơ sở \(S_0\), sau đó giữ cố định xuyên suốt các phiên tiếp theo. Khi tạo dữ liệu huấn luyện cho \(h_\psi\) từ ảnh \((x, y) \in \mathcal{D}_0\), nếu chính ảnh \(x\) lại nằm sẵn trong tập exemplar \(E_y\) thì điểm \(m_y(x)\) sẽ chứa số hạng tự so sánh \(\eta_\omega(x, x) \approx 1\), làm điểm của lớp đúng bị cao giả tạo so với lúc kiểm tra ảnh mới. Để tránh hiện tượng này, hệ thống áp dụng quy tắc \textit{loại trừ tự khớp} (\textit{leave-one-out}):
+\begin{equation}
+    \widetilde{m}_c(x) =
+    \begin{cases}
+        \dfrac{1}{|E_y| - 1}\sum\limits_{e \in E_y \setminus \{x\}} \eta_\omega(x, e), & \text{nếu } c = y \text{ và } x \in E_y, \\[8pt]
+        m_c(x), & \text{trong trường hợp còn lại.}
+    \end{cases}
+\end{equation}
+Từ các điểm \(\widetilde{m}_c(x)\), hệ thống chọn \(K_{\mathrm{cls}}\) lớp cao nhất xếp theo thứ tự giảm dần thành vectơ \(\mathbf{s}_{K_{\mathrm{cls}}}(x)\). Trên tập \(\mathcal{D}_0'\) gồm các ảnh huấn luyện mà nhãn thật \(y\) nằm trong danh sách top-\(K_{\mathrm{cls}}\) tại vị trí \(i_y \in \{1, \ldots, K_{\mathrm{cls}}\}\), tham số \(\psi\) được tối ưu bằng hàm mất mát cross-entropy:
+\begin{equation}
+    \mathcal{L}_{\mathrm{KAN}}(\psi)
+    = -\frac{1}{|\mathcal{D}_0'|}\sum_{(x, y) \in \mathcal{D}_0'}
+    \log \frac{\exp\bigl([\mathbf{p}(x)]_{i_y}\bigr)}{\sum_{k=1}^{K_{\mathrm{cls}}} \exp\bigl([\mathbf{p}(x)]_k\bigr)}.
+\end{equation}
+Nhờ đầu vào luôn là vectơ điểm của đúng \(K_{\mathrm{cls}}\) ứng viên xếp giảm dần và đầu ra dự đoán \textit{vị trí thứ hạng} \(i_y\) thay vì mã lớp cố định, mạng \(h_\psi\) học cách xử lý các tình huống sát điểm nhau (chẳng hạn khi nào nên giữ ứng viên hạng nhất và khi nào nên chọn ứng viên hạng hai). Vì vậy, kích thước đầu vào không đổi khi tổng số lớp tăng lên và cùng một bộ tinh chỉnh áp dụng được cho cả lớp cũ lẫn lớp mới.
+
+\subsection{Thiết kế gọn nhẹ các thành phần học được và lưu đệm đặc trưng}
+Khi thiết kế FCET-FSCIL, ưu tiên lớn nhất là tận dụng lại các mô hình đã tiền huấn luyện và giữ phần tham số phải học thêm càng gọn càng tốt. Vì ResNet-50 \(f_\theta\) được khóa cứng, ở phiên cơ sở hệ thống chỉ cần huấn luyện mạng quan hệ mờ \(r_\omega\) nhỏ gọn kèm hàm sigmoid, vừa giảm thời gian huấn luyện vừa đỡ bị quá khớp. Tương tự, bộ tinh chỉnh KAN \(h_\psi\) không nhận trực tiếp ảnh hay toàn bộ \(L_t\) lớp mà chỉ xử lý vectơ điểm kích thước cố định \(K_{\mathrm{cls}}\) thuộc \([0, 1]^{K_{\mathrm{cls}}}\), nên học một lần ở \(S_0\) là có thể dùng cho mọi phiên về sau.
+
+Về cách tạo dữ liệu và tính toán thực tế, vì số cặp ảnh khác lớp ở phiên cơ sở luôn nhiều hơn rất nhiều so với cặp cùng lớp, mỗi lô huấn luyện đều lấy cân bằng hai loại cặp để hàm mất mát FRL hội tụ ổn định. Do cả ResNet-50 lẫn bộ mã hóa văn bản CLIP đều cố định, toàn bộ đặc trưng ảnh cơ sở và vectơ mô tả \(d_c\) được trích trước một lần rồi lưu đệm, giúp tăng tốc đáng kể quá trình huấn luyện và đánh giá.
+
+\section{Đặc tả thuật toán tổng thể theo từng giai đoạn}
+Để làm rõ luồng xử lý và thuận tiện cho việc cài đặt, quy trình hoạt động của FCET-FSCIL được tóm tắt thành ba thuật toán tương ứng với phiên cơ sở (Thuật toán~\ref{alg:base-train}), phiên liên tục (Thuật toán~\ref{alg:inc-update}) và giai đoạn suy luận (Thuật toán~\ref{alg:inference}).
+
+\begin{khungthuattoan}{Huấn luyện mạng quan hệ mờ, xây dựng bộ nhớ cơ sở và khớp KAN tại phiên \(S_0\)}{alg:base-train}
+\textbf{Đầu vào:} Tập huấn luyện cơ sở \(\mathcal{D}_0\) với tập lớp \(\mathcal{C}_0\); backbone đóng băng \(f_\theta\); bộ đệm văn bản CLIP \(\{\Phi^{\mathrm{CLIP}}_{\mathrm{text}}(d_c)\}_{c\in\mathcal{C}_0}\); siêu tham số FRL \((\alpha, \alpha_{\max}, \beta, \gamma)\), ngưỡng \(\tau\), ngân sách \(M_c\), số ứng viên \(K_{\mathrm{cls}}\).\\
+\textbf{Đầu ra:} Mạng tương đồng mờ đã học \(\eta_\omega\); bộ nhớ cơ sở \(\{E_c\}_{c\in\mathcal{C}_0}\); bộ tinh chỉnh KAN \(h_\psi\).
+\begin{enumerate}
+    \item Trích xuất và lưu đệm đặc trưng chuẩn hóa \(\tilde{z}_i = f_\theta(x_i)/\|f_\theta(x_i)\|_2\) cho mọi \((x_i, y_i) \in \mathcal{D}_0\); tính tâm chuẩn hóa \(\bar{\mu}_c\) cho từng \(c \in \mathcal{C}_0\).
+    \item \textbf{Huấn luyện \(\eta_\omega\):} Với mỗi epoch \(e = 1, \ldots, E_{\max}\):
+    \begin{itemize}
+        \item Lấy mẫu các lô cặp cân bằng dương--âm \((\mathcal{P}_k, \mathcal{N}_k)\) từ \(\mathcal{D}_0\).
+        \item Tính \(\varphi_{ij}, \rho_{ij}, \kappa_{ij}\) và đích mềm \(t^+_{ij} \in [\beta,\gamma]\), \(t^-_{ij} \in [\alpha, \alpha_{\max}]\).
+        \item Tính \(s_{ij} = \sigma(r_\omega(\Pi(\tilde{z}_i, \tilde{z}_j)))\), tính \(\mathcal{L}_{\mathrm{FRL}}(\omega)\) và cập nhật \(\omega\) bằng bộ tối ưu Adam.
+    \end{itemize}
+    \item Đóng băng \(\omega\). Với mỗi lớp cơ sở \(c \in \mathcal{C}_0\) có \(N_c\) mẫu huấn luyện:
+    \begin{itemize}
+        \item Tính cộng dồn theo khối độ đại diện \(\operatorname{Rep}_c(x_{c,i})\) và tỷ lệ hỗ trợ \(\operatorname{Sup}_c(x_{c,i}; \tau)\) (loại trừ \(j = i\)).
+        \item Tính \(\operatorname{Sel}_c(x_{c,i}) = \operatorname{Rep}_c(x_{c,i})\cdot\operatorname{Sup}_c(x_{c,i}; \tau)\) và giữ top-\(M_c\) mẫu (phá hòa xác định) làm \(E_c\).
+    \end{itemize}
+    \item \textbf{Khớp \(h_\psi\):} Với từng \((x, y) \in \mathcal{D}_0\), tính \(m_c(x)\) trên \(\{E_c\}_{c\in\mathcal{C}_0}\) theo quy tắc loại trừ tự khớp \(E_y \setminus \{x\}\) nếu \(x \in E_y\); lập bộ ứng viên top-\(K_{\mathrm{cls}}\) sắp giảm dần và tối ưu \(\psi\) bằng \(\mathcal{L}_{\mathrm{KAN}}(\psi)\).
+    \item Đóng băng \(\psi\) và trả về \((\eta_\omega, \{E_c\}_{c\in\mathcal{C}_0}, h_\psi)\).
+\end{enumerate}
+\end{khungthuattoan}
+
+\begin{khungthuattoan}{Mở rộng bộ nhớ exemplar bằng chuyển giao hai cấp tại phiên liên tục \(S_t\) (\(t \geq 1\))}{alg:inc-update}
+\textbf{Đầu vào:} Tập hỗ trợ ít mẫu \(\mathcal{D}_t\) của tập lớp mới \(\mathcal{C}_t\) (\(N\)-way \(K\)-shot); kho bộ nhớ hiện hành \(\mathcal{M}_{t-1} = \{E_c\}_{c\in\mathcal{C}_{\leq t-1}}\); các mô-đun đóng băng \((f_\theta, \eta_\omega, \Phi^{\mathrm{CLIP}}_{\mathrm{img}})\); bộ đệm văn bản \(\{\Phi^{\mathrm{CLIP}}_{\mathrm{text}}(d_c)\}_{c\in\mathcal{C}_0}\); siêu tham số \(K_{\mathrm{rel}}, M_{\mathrm{tr}}, \tau_{\mathrm{div}}\).\\
+\textbf{Đầu ra:} Kho bộ nhớ mở rộng \(\mathcal{M}_t = \{E_c\}_{c\in\mathcal{C}_{\leq t}}\).
+\begin{enumerate}
+    \item Khởi tạo \(\mathcal{M}_t \leftarrow \mathcal{M}_{t-1}\).
+    \item Với mỗi lớp mới \(n \in \mathcal{C}_t\) có tập hỗ trợ \(\mathcal{X}_n = \{x_i^{(n)}\}_{i=1}^{K}\):
+    \begin{itemize}
+        \item Trích xuất đặc trưng chuẩn hóa \(f_\theta(x_i^{(n)})\) và nhúng ảnh CLIP \(\Phi^{\mathrm{CLIP}}_{\mathrm{img}}(x_i^{(n)})\).
+        \item Với mọi lớp cơ sở \(c \in \mathcal{C}_0\), tính mức hỗ trợ ngữ nghĩa \(U_n(c) = \frac{1}{K}\sum_{i=1}^{K}\max(0, \cos(\Phi^{\mathrm{CLIP}}_{\mathrm{img}}(x_i^{(n)}), \Phi^{\mathrm{CLIP}}_{\mathrm{text}}(d_c)))\).
+        \item Chọn top-\(K_{\mathrm{rel}}\) lớp cơ sở có \(U_n(c)\) cao nhất thành \(\mathcal{B}_{K_{\mathrm{rel}}}(n)\) và lập tập ứng viên \(\mathcal{E}_{\mathrm{cand}}(n) = \bigcup_{c\in\mathcal{B}_{K_{\mathrm{rel}}}(n)} E_c\).
+        \item Với mọi \(e \in \mathcal{E}_{\mathrm{cand}}(n)\), tính \(R_n(e) = \frac{1}{K}\sum_{i=1}^{K}\eta_\omega(x_i^{(n)}, e)\) và \(\operatorname{Tr}_n(e) = U_n(c(e)) R_n(e)\).
+        \item Sắp xếp \(\mathcal{E}_{\mathrm{cand}}(n)\) theo \(\operatorname{Tr}_n(e)\) giảm dần; khởi tạo \(\widetilde{E}_n \leftarrow \emptyset\).
+        \item Duyệt từng \(e\) trong danh sách đã sắp: nếu \(|\widetilde{E}_n| < M_{\mathrm{tr}}\) và \(\max_{e'\in\mathcal{X}_n \cup \widetilde{E}_n}\eta_\omega(e, e') < \tau_{\mathrm{div}}\), cập nhật \(\widetilde{E}_n \leftarrow \widetilde{E}_n \cup \{e\}\).
+        \item Tạo \(E_n \leftarrow \mathcal{X}_n \cup \widetilde{E}_n\) và bổ sung \(E_n\) vào \(\mathcal{M}_t\).
+    \end{itemize}
+    \item Trả về \(\mathcal{M}_t\) (không thay đổi bất kỳ tham số \(\theta, \omega, \psi\) hay bộ nhớ cũ nào).
+\end{enumerate}
+\end{khungthuattoan}
+
+\begin{khungthuattoan}{Suy luận phân loại thống nhất trên không gian lớp tích lũy \(\mathcal{C}_{\leq t}\)}{alg:inference}
+\textbf{Đầu vào:} Ảnh truy vấn \(q \in \mathcal{Q}_t\); kho bộ nhớ \(\mathcal{M}_t = \{E_c\}_{c\in\mathcal{C}_{\leq t}}\); các mô-đun đóng băng \((f_\theta, \eta_\omega, h_\psi)\); kích thước ứng viên \(K_{\mathrm{cls}}\).\\
+\textbf{Đầu ra:} Nhãn dự đoán toàn cục \(\widehat{y} \in \mathcal{C}_{\leq t}\).
+\begin{enumerate}
+    \item Trích xuất đặc trưng chuẩn hóa \(\tilde{z}_q = f_\theta(q) / \|f_\theta(q)\|_2\).
+    \item Với mọi lớp \(c \in \mathcal{C}_{\leq t}\), tính điểm thuộc khái niệm mờ \(m_c(q) = \frac{1}{|E_c|}\sum_{e\in E_c}\eta_\omega(q, e)\).
+    \item Chọn và sắp xếp đồng bộ \(K_{\mathrm{cls}}\) lớp đạt \(m_c(q)\) cao nhất thành danh sách nhãn \(\mathcal{C}_{K_{\mathrm{cls}}}(q) = (c_1, \ldots, c_{K_{\mathrm{cls}}})\) và vectơ điểm \(\mathbf{s}_{K_{\mathrm{cls}}}(q) = [m_{c_1}(q), \ldots, m_{c_{K_{\mathrm{cls}}}}(q)]^\top\).
+    \item Tính điểm tinh chỉnh \(\mathbf{p}(q) = h_\psi(\mathbf{s}_{K_{\mathrm{cls}}}(q))\) và xác định vị trí cực đại \(i^* = \arg\max_{1\leq i\leq K_{\mathrm{cls}}} [\mathbf{p}(q)]_i\).
+    \item Ánh xạ vị trí thắng về định danh lớp toàn cục \(\widehat{y} = c_{i^*}\) và trả về \(\widehat{y}\).
+\end{enumerate}
+\end{khungthuattoan}
+
+
+\section{Độ phức tạp tính toán và tổ chức bộ nhớ}
+
+\subsection{Độ phức tạp tính toán của ba giai đoạn}
+Do bộ trích đặc trưng \(f_\theta\) được đóng băng và đặc trưng ảnh được lưu đệm ngay từ đầu, chi phí tính toán của FCET-FSCIL ở ba giai đoạn tách biệt rõ ràng:
+\begin{itemize}
+    \item \textbf{Phiên cơ sở \(S_0\)}: Chi phí chính nằm ở việc trích đặc trưng cho \(|\mathcal{D}_0|\) ảnh một lần, huấn luyện mạng quan hệ mờ MLP \(r_\omega\) theo các lô cặp ảnh, và tính ma trận đồng thuận nội lớp cho từng lớp cơ sở \(c \in \mathcal{C}_0\) với độ phức tạp \(\mathcal{O}\bigl(\sum_{c\in\mathcal{C}_0} N_c^2\bigr)\) lượt gọi \(r_\omega\). Bước khớp bộ tinh chỉnh KAN \(h_\psi\) chỉ thao tác trên vectơ điểm kích thước nhỏ \(K_{\mathrm{cls}}\) nên tốn rất ít thời gian.
+    \item \textbf{Phiên liên tục \(S_t\) (\(t \geq 1\))}: Toàn bộ quá trình mở rộng không dùng lan truyền ngược. Với mỗi lớp mới \(n\) gồm \(K\) ảnh hỗ trợ, hệ thống chỉ cần trích \(K\) vectơ đặc trưng, tính \(K \cdot B\) phép tương đồng cosine với bộ đệm văn bản CLIP để chọn \(K_{\mathrm{rel}}\) lớp cơ sở liên quan, rồi chấm điểm quan hệ mờ cho tối đa \(|\mathcal{E}_{\mathrm{cand}}(n)| \leq K_{\mathrm{rel}} M_{\max}\) ứng viên và lọc đa dạng tham lam tối đa \(M_{\mathrm{tr}}\) mẫu (chi phí \(\mathcal{O}(K_{\mathrm{rel}} M_{\max}(K + M_{\mathrm{tr}}))\) lượt tính xuôi \(r_\omega\)).
+    \item \textbf{Giai đoạn suy luận}: Với mỗi ảnh truy vấn \(q\), hệ thống chạy \(f_\theta(q)\) một lần rồi tính độ tương đồng mờ với tổng số exemplar hiện có \(E_{\mathrm{tot}}(t) = \sum_{c \in \mathcal{C}_{\leq t}} |E_c|\). Do số lớp tích lũy \(L_t\) tăng dần theo phiên, chi phí đối sánh tăng tuyến tính theo \(L_t\) (tỷ lệ với \(E_{\mathrm{tot}}(t)\)); bước chọn top-\(K_{\mathrm{cls}}\) và chạy mạng KAN \(h_\psi\) có chi phí nhỏ và cố định qua mọi phiên.
+\end{itemize}
+
+\subsection{Tổ chức bộ nhớ exemplar và chi phí lưu trữ}
+Để bộ nhớ lưu trữ gọn nhẹ và dùng nhất quán qua nhiều phiên, mỗi exemplar được lưu thẳng dưới dạng vectơ đặc trưng \(d\) chiều rút từ backbone đóng băng \(f_\theta\) thay vì lưu ảnh gốc, nhờ đó giảm mạnh dung lượng đĩa và khỏi phải trích lại đặc trưng khi kiểm tra. Nếu một exemplar cơ sở được nhiều lớp mới cùng chọn làm mẫu bổ trợ, vectơ đặc trưng của nó chỉ cần lưu một lần rồi tham chiếu theo chỉ mục lớp, đồng thời ghi rõ đâu là ảnh hỗ trợ gốc và đâu là mẫu chuyển giao. Toàn bộ ảnh truy vấn và kho bộ nhớ đều đi qua đúng một phiên bản backbone và quy trình tiền xử lý để điểm số giữa các phiên so sánh được với nhau.
+
+\section{Tổng kết chương}
+Chương 2 đã mô tả chi tiết bài toán, sáu phương pháp đối chứng và kiến trúc \textbf{FCET-FSCIL}. Trên nền bộ trích đặc trưng ResNet-50 đóng băng, hệ thống kết hợp ba bước chính: huấn luyện mạng quan hệ mờ \(r_\omega\) bằng hàm mất mát đích mềm FRL để chọn exemplar cơ sở, chuyển giao exemplar hai cấp nhờ CLIP và lọc đa dạng cho lớp 5-shot, cuối cùng là suy luận bằng điểm thuộc mờ trung bình kết hợp mạng KAN \(h_\psi\) trên top-\(K_{\mathrm{cls}}\) lớp ứng viên. Phần thuật toán, phân tích độ phức tạp và cách lưu bộ nhớ trong chương này là cơ sở để cài đặt và đánh giá thực nghiệm ở Chương 3.
+% =============================================================================
+% CHƯƠNG 3: THỰC NGHIỆM VÀ ĐÁNH GIÁ
+% =============================================================================
+\chapter{THỰC NGHIỆM VÀ ĐÁNH GIÁ}
+
+\section{Thiết lập thực nghiệm và giao thức tái lập}
+
+\subsection{Môi trường thực nghiệm và cấu hình cài đặt}
+Toàn bộ quy trình huấn luyện, cập nhật bộ nhớ exemplar và đánh giá theo phiên của FCET-FSCIL được cài đặt bằng ngôn ngữ Python trên nền tảng PyTorch (vận hành trên hệ điều hành Windows) và thực thi trên máy trạm trang bị GPU NVIDIA GeForce RTX 3090 (24\,GB VRAM) có hỗ trợ tăng tốc tính toán CUDA.
+
+Để đảm bảo tính nhất quán của đặc trưng ảnh xuyên suốt các phiên học, bộ trích đặc trưng ResNet-50 tiền huấn luyện trên ImageNet-1K~\cite{he2016resnet,deng2009imagenet} (tải từ thư viện \texttt{torchvision}) được đặt cố định ở chế độ đánh giá (\texttt{eval}) và đóng băng hoàn toàn trọng số (\texttt{requires\_grad = False}) ngay từ phiên cơ sở đến phiên cuối cùng. Nhánh truy hồi ngữ nghĩa sử dụng mô hình CLIP tiền huấn luyện~\cite{radford2021clip} ở trạng thái đóng băng tương tự. Toàn bộ ảnh đầu vào trên cả ba bộ dữ liệu đều đi qua cùng một quy trình tiền xử lý thống nhất (đổi kích thước về \(224\times224\) và chuẩn hóa theo thống kê ImageNet-1K). Ngoài ra, để đảm bảo các thí nghiệm có thể kiểm chứng và tái lập ổn định, đồ án cố định đồng bộ hạt giống ngẫu nhiên cho các thư viện Python, NumPy và PyTorch, đồng thời giữ nguyên danh sách phân chia lớp và tập mẫu 5-shot giữa tất cả các lần chạy đối chiếu.
+\subsection{Kiểm soát rò rỉ dữ liệu và điều kiện đối chứng công bằng}
+Để đảm bảo kết quả đánh giá khách quan và tránh hiện tượng rò rỉ dữ liệu gián tiếp khi huấn luyện theo cặp ảnh và mở rộng bộ nhớ exemplar, quy trình thực nghiệm áp dụng ba nguyên tắc kiểm soát chính:
+\begin{enumerate}
+    \item \textbf{Tách tập kiểm tra trước khi tạo cặp}: Toàn bộ ảnh kiểm tra được tách riêng hoàn toàn ngay từ đầu, không tham gia vào quá trình huấn luyện mạng quan hệ mờ \(r_\omega\) hay lựa chọn exemplar cơ sở \(E_c\).
+    \item \textbf{Không truy cập dữ liệu tương lai}: Tại mỗi phiên liên tục \(S_t\), việc xây dựng bộ nhớ cho lớp mới chỉ sử dụng đúng \(K = 5\) ảnh hỗ trợ của lớp đó cùng kho exemplar cơ sở đã có, tuyệt đối không dùng ảnh kiểm tra hay dữ liệu các phiên sau.
+    \item \textbf{Cố định cấu hình và tài nguyên đầu vào}: Bộ mô tả văn bản lớp \(d_c\), thứ tự chia lớp và danh sách mẫu 5-shot được giữ cố định giữa các lần chạy. Bảng~\ref{tab:fairness-checklist} tóm tắt các điều kiện đối chứng công bằng giữa FCET-FSCIL và các phương pháp chuẩn.
+\end{enumerate}
+
+\begin{table}[!htbp]
+    \centering
+    \small
+    \setstretch{1.1}
+    \setlength{\tabcolsep}{4pt}
+    \caption{Các điều kiện đối chứng công bằng giữa FCET-FSCIL và các phương pháp chuẩn.}
+    \label{tab:fairness-checklist}
+    \begin{tabular}{@{}
+        >{\raggedright\arraybackslash}p{3.6cm}
+        >{\raggedright\arraybackslash}p{5.1cm}
+        >{\raggedright\arraybackslash}p{5.2cm}@{}}
+        \toprule
+        \textbf{Tiêu chí} & \textbf{Các phương pháp đối chứng (TOPIC, CEC, FACT, CLOM, GKEAL, CLOSER)} & \textbf{FCET-FSCIL (Đề xuất)} \\
+        \midrule
+        Lịch chia lớp và số phiên & Chuẩn 60+8\(\times\)5 (CIFAR-100); 100+10\(\times\)10 (CUB-200, ImageNet-R) & Đồng nhất hoàn toàn \\
+        \addlinespace[3pt]
+        Số mẫu lớp mới & Đúng \(K = 5\) ảnh/lớp theo cùng chỉ mục & Đồng nhất hoàn toàn \\
+        \addlinespace[3pt]
+        Chỉ dẫn phiên khi suy luận & Không sử dụng (thiết lập CIL) & Không sử dụng (thiết lập CIL) \\
+        \addlinespace[3pt]
+        Cập nhật ở phiên \(S_1 \ldots S_T\) & Không huấn luyện lại backbone (trừ TOPIC) & Không huấn luyện lại, chỉ mở rộng bộ nhớ \\
+        \addlinespace[3pt]
+        Thông tin đa phương thức & Không dùng mô hình thị giác--ngôn ngữ & Dùng CLIP truy hồi lớp cơ sở (phân tích ảnh hưởng ở Mục~\ref{sec:phan-tich}) \\
+        \addlinespace[3pt]
+        Chỉ số đánh giá & \(A_t\), \(A_{\mathrm{avg}}\), \(\mathrm{PD}\) trên toàn tập \(\mathcal{Q}_t\) & Đồng nhất trên cả ba bộ dữ liệu \\
+        \bottomrule
+    \end{tabular}
+\end{table}
+\section{Phương pháp luận đánh giá và kiểm soát thực nghiệm}
+
+\subsection{Phân tách các nguyên nhân làm giảm độ chính xác}
+Khi quan sát độ chính xác Top-1 giảm dần từ \(A_0\) đến \(A_T\), cần tách rõ ba nguyên nhân khác nhau để tránh hiểu nhầm kết quả. Nguyên nhân đầu tiên là sự thay đổi trọng số bên trong mạng khi học thêm lớp mới; trong FCET-FSCIL, nguồn gây quên này bị chặn ngay từ đầu nhờ khóa cố định \(f_\theta\) và cặp mô-đun \((\eta_\omega, h_\psi)\) sau phiên \(S_0\). Nguyên nhân thứ hai đến từ việc không gian lớp ngày càng chật hơn: dù đại diện các lớp cũ không thay đổi, khi tăng từ 60 lên 100 lớp hay từ 100 lên 200 lớp, khả năng có thêm lớp mới giống lớp cũ vẫn tăng lên. Nguyên nhân thứ ba là thành phần tập kiểm tra \(\mathcal{Q}_t\) thay đổi theo từng phiên, do mỗi phiên lại thêm ảnh kiểm tra của các lớp 5-shot vốn khó nhận dạng hơn lớp cơ sở, kéo điểm trung bình \(A_t\) đi xuống.
+
+Chính vì vậy, không nên nhìn riêng mức suy giảm \(\mathrm{PD} = A_0 - A_T\) mà bỏ qua mức khởi đầu \(A_0\) và trung bình \(A_{\mathrm{avg}}\). Một mô hình khởi đầu quá thấp ở \(S_0\) có thể có \(\mathrm{PD}\) nhỏ nhưng thực tế lại phân loại kém; ngược lại, mô hình có \(A_0\) cao nhưng tụt dốc mạnh về cuối lại không ổn định. Do đó, các bảng đối chứng ở phần sau luôn xem xét đồng thời bộ ba \((A_{\mathrm{avg}}, A_T, \mathrm{PD})\) cùng đường cong độ chính xác qua từng phiên.
+
+\subsection{Theo dõi lớp cũ--lớp mới và các nhóm lỗi nhầm lẫn}
+Ngoài độ chính xác chung \(A_t\), khi cần xem mô hình có thiên vị lớp nhiều mẫu hay không, có thể theo dõi riêng độ chính xác lớp cơ sở \(A_t^{\mathrm{base}}\), độ chính xác lớp mới \(A_t^{\mathrm{inc}}\) và trung bình điều hòa \(\mathrm{HM}_t\). Khi phân tích sai số dự đoán, các trường hợp nhận nhầm thường rơi vào bốn nhóm: nhầm lẫn giữa các lớp cơ sở với nhau (\(\mathrm{B} \to \mathrm{B}\), phản ánh độ khó sẵn có của dữ liệu), lớp cơ sở bị dự đoán nhầm sang lớp mới (\(\mathrm{B} \to \mathrm{N}\), cho thấy mức độ ảnh hưởng lên lớp cũ), lớp mới bị hút về lớp cơ sở (\(\mathrm{N} \to \mathrm{B}\), dấu hiệu thiên lệch về lớp nhiều mẫu) và nhầm lẫn giữa các lớp 5-shot với nhau (\(\mathrm{N} \to \mathrm{N}\)). Lưu ý thêm là điểm đầu ra sau bước tinh chỉnh chỉ dùng để xếp hạng chọn nhãn, không coi trực tiếp là xác suất tin cậy khi chưa kiểm định hiệu chuẩn~\cite{guo2017calibration}.
+\section{Kết quả phân loại theo từng phiên và đối sánh chuẩn}
+
+\subsection{Kết quả trên tập dữ liệu CIFAR-100}
+Bảng~\ref{tab:results-cifar100} trình bày độ chính xác Top-1 từ \(S_0\) đến \(S_8\), độ chính xác trung bình \(A_{\mathrm{avg}}\) và mức suy giảm \(\mathrm{PD}\) của FCET-FSCIL so với năm phương pháp đối chiếu là CEC~\cite{zhang2021cec}, CLOM~\cite{zou2022clom}, GKEAL~\cite{zhuang2023gkeal}, FACT~\cite{zhou2022fact} và CLOSER~\cite{wang2024closer} trên CIFAR-100.
+\begin{table}[!htbp]
+    \centering
+    \caption{So sánh độ chính xác Top-1 (\%) theo từng phiên trên bộ dữ liệu CIFAR-100 (60 lớp cơ sở, 8 phiên liên tục 5-way 5-shot). Kết quả tốt nhất được \textbf{in đậm}; \(\uparrow\) càng cao càng tốt, \(\downarrow\) càng thấp càng tốt.}
+    \label{tab:results-cifar100}
+    \setlength{\tabcolsep}{4pt}
+    \renewcommand{\arraystretch}{1.12}
+    \resizebox{\textwidth}{!}{%
+    \begin{tabular}{@{}lccccccccccc@{}}
+        \toprule
+        \multirow{2}{*}{\textbf{Phương pháp}} & \multicolumn{9}{c}{\textbf{Độ chính xác Top-1 qua các phiên (\%) \(\uparrow\)}} & \multirow{2}{*}{\textbf{\(A_{\mathrm{avg}}\) \(\uparrow\)}} & \multirow{2}{*}{\textbf{\(\mathrm{PD}\) \(\downarrow\)}} \\
+        \cmidrule(lr){2-10}
+        & \(S_0\) & \(S_1\) & \(S_2\) & \(S_3\) & \(S_4\) & \(S_5\) & \(S_6\) & \(S_7\) & \(S_8\) & & \\
+        \midrule
+        CEC~\cite{zhang2021cec}       & 73,07 & 68,88 & 65,26 & 61,19 & 58,09 & 55,57 & 53,22 & 51,34 & 49,14 & 59,53 & 23,93 \\
+        CLOM~\cite{zou2022clom}       & 74,20 & 69,83 & 66,17 & 62,39 & 59,26 & 56,48 & 54,36 & 52,16 & 50,25 & 60,57 & 23,95 \\
+        GKEAL~\cite{zhuang2023gkeal}  & 74,01 & 70,45 & 67,01 & 63,08 & 60,01 & 57,30 & 55,50 & 53,39 & 51,40 & 61,35 & 22,61 \\
+        FACT~\cite{zhou2022fact}      & 74,60 & 72,09 & 67,56 & 63,52 & 61,38 & 58,36 & 56,28 & 54,24 & 52,10 & 62,24 & 22,50 \\
+        CLOSER~\cite{wang2024closer}  & 75,72 & 71,83 & 68,32 & 64,62 & 61,91 & 59,25 & 57,53 & 55,43 & 53,32 & 63,10 & 22,40 \\
+        \midrule
+        \textbf{FCET-FSCIL (Đề xuất)} & \textbf{84,32} & \textbf{82,87} & \textbf{81,79} & \textbf{79,86} & \textbf{79,26} & \textbf{79,21} & \textbf{79,01} & \textbf{78,51} & \textbf{76,97} & \textbf{80,20} & \textbf{7,35} \\
+        \bottomrule
+    \end{tabular}%
+    }
+\end{table}
+
+Nhìn vào Bảng~\ref{tab:results-cifar100}, có thể thấy FCET-FSCIL giữ được độ chính xác rất ổn định từ đầu đến cuối trên CIFAR-100. Ngay ở phiên cơ sở \(S_0\) (60 lớp, 500 ảnh mỗi lớp), mạng quan hệ mờ \(r_\omega\) có nhiều cặp ảnh để huấn luyện nên chọn được tập exemplar khá đại diện, đạt \(A_0 = 84{,}32\%\), cao hơn phương pháp nền cao nhất là CLOSER (\(75{,}72\%\)) là \(8{,}60\) điểm phần trăm.
+
+Khi bước vào các phiên mở rộng \(S_1 \ldots S_4\) (lên tới 80 lớp), các lớp mới thuộc nhiều siêu lớp khác nhau tách biệt khá rõ trên đặc trưng ResNet-50 đóng băng, nên bước truy hồi ngữ nghĩa bằng CLIP tìm đúng nhóm lớp cơ sở liên quan. Nhờ vậy, độ chính xác chỉ giảm từ \(84{,}32\%\) xuống \(79{,}26\%\) (mất \(5{,}06\) điểm phần trăm), trong khi các phương pháp đối chiếu giảm từ \(13{,}22\) đến \(14{,}98\) điểm phần trăm. Sang bốn phiên cuối \(S_5 \ldots S_8\) khi mật độ các lớp gần nhau dày hơn, bộ tinh chỉnh KAN \(h_\psi\) trên top-\(K_{\mathrm{cls}}\) ứng viên tiếp tục giữ độ chính xác đi ngang khá tốt (\(79{,}21\% \to 79{,}01\% \to 78{,}51\% \to 76{,}97\%\)), chỉ giảm thêm \(2{,}29\) điểm phần trăm so với mức giảm \(8{,}59\text{--}9{,}28\) điểm phần trăm của nhóm đối chiếu.
+
+Tính chung cả 9 phiên, FCET-FSCIL đạt \(A_8 = 76{,}97\%\) và \(A_{\mathrm{avg}} = 80{,}20\%\), cao hơn CLOSER \(23{,}65\) điểm phần trăm tại \(S_8\) và \(17{,}10\) điểm phần trăm theo \(A_{\mathrm{avg}}\). Điểm đáng chú ý nhất là mức suy giảm \(\mathrm{PD}\) chỉ ở mức \(7{,}35\%\), thấp hơn trên 3 lần so với các phương pháp đối chiếu (\(22{,}40\%\text{--}23{,}95\%\)). Kết quả này cho thấy ưu thế của phương pháp không chỉ nằm ở điểm xuất phát \(A_0\) mà còn ở khả năng giữ ổn định độ chính xác khi số lớp tăng dần.
+
+\subsection{Kết quả trên tập dữ liệu phân loại tinh CUB-200}
+Bảng~\ref{tab:results-cub200} báo cáo kết quả qua 11 phiên (\(S_0\) đến \(S_{10}\)) trên bộ dữ liệu phân loại tinh 200 loài chim CUB-200.
+\begin{table}[!htbp]
+    \centering
+    \caption{So sánh độ chính xác Top-1 (\%) theo từng phiên trên bộ dữ liệu CUB-200 (100 lớp cơ sở, 10 phiên liên tục 10-way 5-shot; giá trị tốt nhất theo từng cột được in đậm).}
+    \label{tab:results-cub200}
+    \setlength{\tabcolsep}{3.5pt}
+    \renewcommand{\arraystretch}{1.15}
+    \resizebox{\textwidth}{!}{%
+    \begin{tabular}{@{}lccccccccccccc@{}}
+        \toprule
+        \multirow{2}{*}{\textbf{Phương pháp}} & \multicolumn{11}{c}{\textbf{Độ chính xác Top-1 qua các phiên (\%) (\(\uparrow\))}} & \multirow{2}{*}{\textbf{\(A_{\mathrm{avg}}\) (\(\uparrow\))}} & \multirow{2}{*}{\textbf{\(\mathrm{PD}\) (\(\downarrow\))}} \\
+        \cmidrule(lr){2-12}
+        & \(S_0\) & \(S_1\) & \(S_2\) & \(S_3\) & \(S_4\) & \(S_5\) & \(S_6\) & \(S_7\) & \(S_8\) & \(S_9\) & \(S_{10}\) & & \\
+        \midrule
+        TOPIC~\cite{tao2020fscil}    & 68,68 & 62,49 & 54,81 & 49,99 & 45,25 & 41,40 & 38,35 & 35,36 & 32,22 & 28,31 & 26,26 & 43,92 & 42,42 \\
+        CEC~\cite{zhang2021cec}      & 75,85 & 71,94 & 68,50 & 63,50 & 62,43 & 58,27 & 57,73 & 55,81 & 54,83 & 53,52 & 52,28 & 61,33 & 23,57 \\
+        FACT~\cite{zhou2022fact}     & 75,90 & 73,23 & 70,84 & 66,13 & 65,56 & 62,15 & 61,74 & 59,83 & 58,41 & 57,89 & 56,94 & 64,42 & 18,96 \\
+        CLOM~\cite{zou2022clom}      & \textbf{79,57} & \textbf{76,07} & 72,94 & 69,82 & 67,80 & 65,56 & 63,94 & 62,59 & 60,62 & 60,34 & 59,58 & 67,17 & 19,99 \\
+        GKEAL~\cite{zhuang2023gkeal} & 78,88 & 75,62 & 72,32 & 68,62 & 67,23 & 64,26 & 62,98 & 61,89 & 60,20 & 59,21 & 58,67 & 66,35 & 20,21 \\
+        CLOSER~\cite{wang2024closer} & 79,40 & 75,92 & \textbf{73,50} & \textbf{70,47} & \textbf{69,24} & \textbf{67,22} & \textbf{66,73} & \textbf{65,69} & \textbf{64,00} & \textbf{64,02} & \textbf{63,58} & \textbf{69,07} & 15,82 \\
+        \midrule
+        \textbf{FCET-FSCIL (Đề xuất)} & 71,23 & 68,41 & 67,46 & 67,01 & 65,50 & 63,54 & 62,59 & 61,16 & 60,35 & 60,36 & 60,30 & 64,36 & \textbf{10,93} \\
+        \bottomrule
+    \end{tabular}%
+    }
+\end{table}
+
+CUB-200 là bài toán khó hơn hẳn vì có tới 200 loài chim rất giống nhau và mỗi lớp cơ sở ở \(S_0\) chỉ có khoảng 30 ảnh huấn luyện. Ở Bảng~\ref{tab:results-cub200}, kết quả của FCET-FSCIL thể hiện rõ sự đánh đổi giữa điểm khởi đầu và độ ổn định lâu dài. Vì khóa cứng hoàn toàn đặc trưng gộp toàn cục của ResNet-50 mà không tinh chỉnh theo các chi tiết nhỏ (mỏ, mắt, vân lông), mô hình chỉ đạt \(A_0 = 71{,}23\%\) ở phiên cơ sở, thấp hơn khá rõ so với các phương pháp tối ưu đặc trưng trực tiếp trên tập cơ sở như CLOM (\(79{,}57\%\)), CLOSER (\(79{,}40\%\)) hay GKEAL (\(78{,}88\%\)). Điều này kéo độ chính xác trung bình \(A_{\mathrm{avg}}\) xuống mức \(64{,}36\%\), ngang với FACT (\(64{,}42\%\)).
+
+Bù lại, tốc độ suy giảm của FCET-FSCIL qua 10 phiên là thấp nhất bảng với \(\mathrm{PD} = 10{,}93\%\), thấp hơn CLOSER (\(15{,}82\%\)) là \(4{,}89\) điểm phần trăm, thấp hơn FACT, CLOM, GKEAL, CEC từ \(8{,}03\) đến \(12{,}64\) điểm phần trăm và chỉ bằng khoảng một phần tư so với TOPIC (\(42{,}42\%\)). Riêng ba phiên cuối \(S_8 \to S_9 \to S_{10}\), độ chính xác gần như giữ nguyên (\(60{,}35\% \to 60{,}36\% \to 60{,}30\%\)). Nhờ giảm chậm, đến phiên cuối \(S_{10}\) (đủ 200 loài), FCET-FSCIL vẫn vươn lên đứng thứ hai với \(60{,}30\%\), chỉ sau CLOSER (\(63{,}58\%\)) và cao hơn CLOM (\(59{,}58\%\)), GKEAL (\(58{,}67\%\)), FACT (\(56{,}94\%\)), CEC (\(52{,}28\%\)) cùng TOPIC (\(26{,}26\%\)).
+
+\subsection{Tổng hợp và so sánh trực quan hiệu năng trên ba bộ dữ liệu chuẩn}
+Để dễ quan sát xu hướng suy giảm độ chính xác qua từng phiên, Hình~\ref{fig:session-curves} trực quan hóa đường cong độ chính xác Top-1 của FCET-FSCIL cùng các phương pháp đối chiếu trên CIFAR-100 (từ Bảng~\ref{tab:results-cifar100}) và CUB-200 (từ Bảng~\ref{tab:results-cub200}).
+
+\begin{figure}[!htbp]
+    \centering
+    \setstretch{1.0}
+    \resizebox{\textwidth}{!}{%
+    \begin{tikzpicture}[x=1cm, y=1cm]
+        % ===== Chú giải chung phía trên =====
+        \draw[rounded corners=2.5pt, draw=gray!45, fill=gray!4] (0.90, 6.20) rectangle (16.00, 6.74);
+        \draw[blue!75!black, line width=1.6pt] (1.15, 6.47) -- (1.65, 6.47);
+        \fill[blue!75!black] (1.40, 6.47) circle (1.8pt);
+        \node[anchor=west, font=\scriptsize] at (1.70, 6.47) {\textbf{FCET-FSCIL (Đề xuất)}};
+
+        \draw[orange!85!black, line width=1.05pt] (5.00, 6.47) -- (5.45, 6.47);
+        \fill[orange!85!black] (5.225, 6.47) ++(-1.2pt,-1.2pt) rectangle ++(2.4pt,2.4pt);
+        \node[anchor=west, font=\scriptsize] at (5.50, 6.47) {CLOSER};
+
+        \draw[teal!80!black, line width=0.95pt] (6.95, 6.47) -- (7.40, 6.47);
+        \node[anchor=west, font=\scriptsize] at (7.45, 6.47) {CLOM};
+
+        \draw[violet!75!black, line width=0.95pt] (8.70, 6.47) -- (9.15, 6.47);
+        \node[anchor=west, font=\scriptsize] at (9.20, 6.47) {GKEAL};
+
+        \draw[green!55!black, line width=0.95pt] (10.60, 6.47) -- (11.05, 6.47);
+        \node[anchor=west, font=\scriptsize] at (11.10, 6.47) {FACT};
+
+        \draw[gray!80!black, line width=0.95pt, dashed] (12.25, 6.47) -- (12.70, 6.47);
+        \node[anchor=west, font=\scriptsize] at (12.75, 6.47) {CEC};
+
+        \draw[red!70!black, line width=1.0pt, densely dotted] (13.85, 6.47) -- (14.30, 6.47);
+        \node[anchor=west, font=\scriptsize] at (14.35, 6.47) {TOPIC};
+
+        % ===== (a) CIFAR-100: x = 1.10 + i*0.78 (i=0..8), y = 0.90 + (A-45)*0.10 =====
+        \node[font=\footnotesize\bfseries] at (4.22, 5.78) {(a) CIFAR-100 (5-way 5-shot)};
+        % Lưới ngang
+        \foreach \val/\yy in {50/1.40, 60/2.40, 70/3.40, 80/4.40, 90/5.40} {
+            \draw[gray!22, line width=0.45pt] (0.90, \yy) -- (7.58, \yy);
+            \draw[black!65, line width=0.5pt] (0.90, \yy) -- (0.82, \yy);
+            \node[anchor=east, font=\scriptsize] at (0.80, \yy) {\val};
+        }
+        % Khung trục
+        \draw[black!75, line width=0.7pt] (0.90, 0.90) rectangle (7.58, 5.40);
+        % Nhãn trục X
+        \foreach \i/\xx in {0/1.10, 1/1.88, 2/2.66, 3/3.44, 4/4.22, 5/5.00, 6/5.78, 7/6.56, 8/7.34} {
+            \draw[black!65, line width=0.5pt] (\xx, 0.90) -- (\xx, 0.82);
+            \node[anchor=north, font=\scriptsize] at (\xx, 0.78) {\(S_{\i}\)};
+        }
+        \node[font=\scriptsize] at (4.24, 0.25) {Phiên học};
+        \node[rotate=90, font=\scriptsize] at (0.18, 3.15) {Độ chính xác Top-1 (\%)};
+
+        % Các đường CIFAR-100
+        \draw[gray!80!black, line width=0.9pt, dashed]
+            (1.10, 3.71) -- (1.88, 3.29) -- (2.66, 2.93) -- (3.44, 2.52) -- (4.22, 2.21) -- (5.00, 1.96) -- (5.78, 1.72) -- (6.56, 1.53) -- (7.34, 1.31);
+        \draw[teal!80!black, line width=0.9pt]
+            (1.10, 3.82) -- (1.88, 3.38) -- (2.66, 3.02) -- (3.44, 2.64) -- (4.22, 2.33) -- (5.00, 2.05) -- (5.78, 1.84) -- (6.56, 1.62) -- (7.34, 1.43);
+        \draw[violet!75!black, line width=0.9pt]
+            (1.10, 3.80) -- (1.88, 3.45) -- (2.66, 3.10) -- (3.44, 2.71) -- (4.22, 2.40) -- (5.00, 2.13) -- (5.78, 1.95) -- (6.56, 1.74) -- (7.34, 1.54);
+        \draw[green!55!black, line width=0.9pt]
+            (1.10, 3.86) -- (1.88, 3.61) -- (2.66, 3.16) -- (3.44, 2.75) -- (4.22, 2.54) -- (5.00, 2.24) -- (5.78, 2.03) -- (6.56, 1.82) -- (7.34, 1.61);
+        \draw[orange!85!black, line width=1.05pt]
+            (1.10, 3.97) -- (1.88, 3.58) -- (2.66, 3.23) -- (3.44, 2.86) -- (4.22, 2.59) -- (5.00, 2.33) -- (5.78, 2.15) -- (6.56, 1.94) -- (7.34, 1.73);
+        \foreach \x/\y in {1.10/3.97, 1.88/3.58, 2.66/3.23, 3.44/2.86, 4.22/2.59, 5.00/2.33, 5.78/2.15, 6.56/1.94, 7.34/1.73} {
+            \fill[orange!85!black] (\x,\y) ++(-1.2pt,-1.2pt) rectangle ++(2.4pt,2.4pt);
+        }
+        \draw[blue!75!black, line width=1.6pt]
+            (1.10, 4.83) -- (1.88, 4.69) -- (2.66, 4.58) -- (3.44, 4.39) -- (4.22, 4.33) -- (5.00, 4.32) -- (5.78, 4.30) -- (6.56, 4.25) -- (7.34, 4.10);
+        \foreach \x/\y in {1.10/4.83, 1.88/4.69, 2.66/4.58, 3.44/4.39, 4.22/4.33, 5.00/4.32, 5.78/4.30, 6.56/4.25, 7.34/4.10} {
+            \fill[blue!75!black] (\x,\y) circle (1.8pt);
+        }
+        % Ghi chú giá trị cuối CIFAR-100
+        \node[anchor=south east, font=\scriptsize\bfseries, text=blue!75!black] at (7.48, 4.26) {76,97\%};
+        \node[anchor=south east, font=\scriptsize, text=orange!85!black] at (7.48, 1.92) {53,32\%};
+
+        % ===== (b) CUB-200: x = 9.30 + i*0.63 (i=0..10), y = 0.90 + (A-20)*4.50/65 =====
+        \node[font=\footnotesize\bfseries] at (12.45, 5.78) {(b) CUB-200 (10-way 5-shot)};
+        % Lưới ngang
+        \foreach \val/\yy in {20/0.90, 30/1.59, 40/2.28, 50/2.98, 60/3.67, 70/4.36, 80/5.05} {
+            \draw[gray!22, line width=0.45pt] (9.10, \yy) -- (15.85, \yy);
+            \draw[black!65, line width=0.5pt] (9.10, \yy) -- (9.02, \yy);
+            \node[anchor=east, font=\scriptsize] at (9.00, \yy) {\val};
+        }
+        % Khung trục
+        \draw[black!75, line width=0.7pt] (9.10, 0.90) rectangle (15.85, 5.40);
+        % Nhãn trục X
+        \foreach \i/\xx in {0/9.30, 2/10.56, 4/11.82, 6/13.08, 8/14.34, 10/15.60} {
+            \draw[black!65, line width=0.5pt] (\xx, 0.90) -- (\xx, 0.82);
+            \node[anchor=north, font=\scriptsize] at (\xx, 0.78) {\(S_{\i}\)};
+        }
+        \foreach \xx in {9.93, 11.19, 12.45, 13.71, 14.97} {
+            \draw[black!45, line width=0.45pt] (\xx, 0.90) -- (\xx, 0.84);
+        }
+        \node[font=\scriptsize] at (12.48, 0.25) {Phiên học};
+
+        % Các đường CUB-200
+        \draw[red!70!black, line width=1.0pt, densely dotted]
+            (9.30, 4.27) -- (9.93, 3.84) -- (10.56, 3.31) -- (11.19, 2.98) -- (11.82, 2.65) -- (12.45, 2.38) -- (13.08, 2.17) -- (13.71, 1.96) -- (14.34, 1.75) -- (14.97, 1.48) -- (15.60, 1.33);
+        \draw[gray!80!black, line width=0.9pt, dashed]
+            (9.30, 4.77) -- (9.93, 4.50) -- (10.56, 4.26) -- (11.19, 3.91) -- (11.82, 3.84) -- (12.45, 3.55) -- (13.08, 3.51) -- (13.71, 3.38) -- (14.34, 3.31) -- (14.97, 3.22) -- (15.60, 3.13);
+        \draw[green!55!black, line width=0.9pt]
+            (9.30, 4.77) -- (9.93, 4.59) -- (10.56, 4.42) -- (11.19, 4.09) -- (11.82, 4.05) -- (12.45, 3.82) -- (13.08, 3.79) -- (13.71, 3.66) -- (14.34, 3.56) -- (14.97, 3.52) -- (15.60, 3.46);
+        \draw[violet!75!black, line width=0.9pt]
+            (9.30, 4.98) -- (9.93, 4.75) -- (10.56, 4.52) -- (11.19, 4.27) -- (11.82, 4.17) -- (12.45, 3.96) -- (13.08, 3.88) -- (13.71, 3.80) -- (14.34, 3.68) -- (14.97, 3.61) -- (15.60, 3.58);
+        \draw[teal!80!black, line width=0.9pt]
+            (9.30, 5.02) -- (9.93, 4.78) -- (10.56, 4.57) -- (11.19, 4.35) -- (11.82, 4.21) -- (12.45, 4.05) -- (13.08, 3.94) -- (13.71, 3.85) -- (14.34, 3.71) -- (14.97, 3.69) -- (15.60, 3.64);
+        \draw[orange!85!black, line width=1.05pt]
+            (9.30, 5.01) -- (9.93, 4.77) -- (10.56, 4.60) -- (11.19, 4.39) -- (11.82, 4.31) -- (12.45, 4.17) -- (13.08, 4.14) -- (13.71, 4.06) -- (14.34, 3.95) -- (14.97, 3.95) -- (15.60, 3.92);
+        \foreach \x/\y in {9.30/5.01, 9.93/4.77, 10.56/4.60, 11.19/4.39, 11.82/4.31, 12.45/4.17, 13.08/4.14, 13.71/4.06, 14.34/3.95, 14.97/3.95, 15.60/3.92} {
+            \fill[orange!85!black] (\x,\y) ++(-1.2pt,-1.2pt) rectangle ++(2.4pt,2.4pt);
+        }
+        \draw[blue!75!black, line width=1.6pt]
+            (9.30, 4.45) -- (9.93, 4.25) -- (10.56, 4.19) -- (11.19, 4.15) -- (11.82, 4.05) -- (12.45, 3.91) -- (13.08, 3.85) -- (13.71, 3.75) -- (14.34, 3.69) -- (14.97, 3.69) -- (15.60, 3.69);
+        \foreach \x/\y in {9.30/4.45, 9.93/4.25, 10.56/4.19, 11.19/4.15, 11.82/4.05, 12.45/3.91, 13.08/3.85, 13.71/3.75, 14.34/3.69, 14.97/3.69, 15.60/3.69} {
+            \fill[blue!75!black] (\x,\y) circle (1.8pt);
+        }
+        % Ghi chú giá trị cuối CUB-200 (đặt ngoài mép phải để không đè đường)
+        \node[anchor=west, font=\scriptsize, text=orange!85!black] at (15.90, 4.00) {63,58\%};
+        \node[anchor=west, font=\scriptsize\bfseries, text=blue!75!black] at (15.90, 3.65) {60,30\%};
+        \node[anchor=west, font=\scriptsize, text=red!70!black] at (15.90, 1.33) {26,26\%};
+    \end{tikzpicture}%
+    }
+    \caption{So sánh đường cong độ chính xác Top-1 (\%) qua các phiên học trên CIFAR-100 (a) và CUB-200 (b).}
+    \label{fig:session-curves}
+\end{figure}
+
+Hình~\ref{fig:session-curves} cho thấy sự khác biệt rõ rệt về độ dốc giữa FCET-FSCIL và các phương pháp đối chiếu. Trên CIFAR-100, đường cong của FCET-FSCIL nằm tách biệt phía trên và gần như đi ngang qua các phiên cuối, trong khi năm phương pháp nền đều giảm nhanh theo số phiên. Trên CUB-200, dù xuất phát thấp hơn nhóm dẫn đầu tại \(S_0\), độ dốc nhỏ hơn giúp đường FCET-FSCIL lần lượt vượt qua CEC, FACT, GKEAL và CLOM ở các phiên sau để giữ vị trí thứ hai tại \(S_{10}\).
+
+Để tổng hợp đồng thời cả ba miền dữ liệu (ảnh tự nhiên CIFAR-100, phân loại tinh CUB-200 và ảnh đa phong cách ImageNet-R), Bảng~\ref{tab:summary-three-datasets} đối chiếu độ chính xác khởi điểm \(A_0\), độ chính xác phiên cuối \(A_T\) và mức suy giảm hiệu năng \(\mathrm{PD}\) của FCET-FSCIL cùng năm phương pháp nền tiêu biểu.
+
+\begin{table}[!htbp]
+    \centering
+    \caption{Tổng hợp so sánh độ chính xác khởi điểm (\(A_0\)), độ chính xác phiên cuối (\(A_T\)) và mức suy giảm hiệu năng (\(\mathrm{PD}\)) trên cả ba bộ dữ liệu CIFAR-100, CUB-200 và ImageNet-R (đơn vị: \%; giá trị tốt nhất theo từng cột được in đậm).}
+    \label{tab:summary-three-datasets}
+    \setlength{\tabcolsep}{4pt}
+    \renewcommand{\arraystretch}{1.15}
+    \resizebox{\textwidth}{!}{%
+    \begin{tabular}{@{}lccccccccc@{}}
+        \toprule
+        \multirow{2}{*}{\textbf{Phương pháp}}
+        & \multicolumn{3}{c}{\textbf{CIFAR-100}}
+        & \multicolumn{3}{c}{\textbf{CUB-200}}
+        & \multicolumn{3}{c}{\textbf{ImageNet-R}} \\
+        \cmidrule(lr){2-4} \cmidrule(lr){5-7} \cmidrule(lr){8-10}
+        & \(A_0\) (\(\uparrow\)) & \(A_8\) (\(\uparrow\)) & \(\mathrm{PD}\) (\(\downarrow\))
+        & \(A_0\) (\(\uparrow\)) & \(A_{10}\) (\(\uparrow\)) & \(\mathrm{PD}\) (\(\downarrow\))
+        & \(A_0\) (\(\uparrow\)) & \(A_{10}\) (\(\uparrow\)) & \(\mathrm{PD}\) (\(\downarrow\)) \\
+        \midrule
+        CEC~\cite{zhang2021cec}      & 73,07 & 49,14 & 23,93 & 75,85 & 52,28 & 23,57 & 72,00 & 47,63 & 24,37 \\
+        CLOM~\cite{zou2022clom}      & 74,20 & 50,25 & 23,95 & \textbf{79,57} & 59,58 & 19,99 & 73,08 & 48,00 & 25,08 \\
+        GKEAL~\cite{zhuang2023gkeal} & 74,01 & 51,40 & 22,61 & 78,88 & 58,67 & 20,21 & 73,59 & 51,31 & 22,28 \\
+        FACT~\cite{zhou2022fact}     & 74,60 & 52,10 & 22,50 & 75,90 & 56,94 & 18,96 & 71,50 & 52,40 & 19,10 \\
+        CLOSER~\cite{wang2024closer} & 75,72 & 53,32 & 22,40 & 79,40 & \textbf{63,58} & 15,82 & \textbf{76,02} & 53,33 & 22,69 \\
+        \midrule
+        \textbf{FCET-FSCIL (Đề xuất)}
+        & \textbf{84,32} & \textbf{76,97} & \textbf{7,35}
+        & 71,23 & 60,30 & \textbf{10,93}
+        & 70,50 & \textbf{62,80} & \textbf{7,70} \\
+        \bottomrule
+    \end{tabular}%
+    }
+\end{table}
+
+Bảng~\ref{tab:summary-three-datasets} cho thấy đặc điểm nhất quán nhất của FCET-FSCIL trên cả ba bộ dữ liệu là mức suy giảm hiệu năng \(\mathrm{PD}\) luôn thấp nhất: \(7{,}35\%\) trên CIFAR-100, \(10{,}93\%\) trên CUB-200 và \(7{,}70\%\) trên ImageNet-R, trong khi các phương pháp đối chiếu có \(\mathrm{PD}\) từ \(15{,}82\%\) đến \(25{,}08\%\). Xét độ chính xác ở phiên cuối \(A_T\), FCET-FSCIL đứng đầu trên CIFAR-100 (\(76{,}97\%\), cao hơn CLOSER \(23{,}65\) điểm phần trăm) và ImageNet-R (\(62{,}80\%\), cao hơn CLOSER \(9{,}47\) điểm phần trăm dù xuất phát thấp hơn tại \(S_0\)). Riêng trên CUB-200, do hạn chế về đặc trưng cục bộ ở phiên cơ sở (\(A_0 = 71{,}23\%\)), phương pháp đạt \(A_{10} = 60{,}30\%\), cao hơn CEC, FACT, GKEAL, CLOM và chỉ đứng sau CLOSER (\(63{,}58\%\)).
+
+\section{Phân tích kết quả, thảo luận và khả năng triển khai}
+\label{sec:phan-tich}
+
+\subsection{Nhận xét hành vi của từng thành phần theo loại dữ liệu}
+Khi ghép kết quả trên cả ba bộ dữ liệu lại với nhau, có thể thấy rõ vai trò của từng phần trong FCET-FSCIL. Trước hết, việc khóa hoàn toàn ResNet-50 và chỉ học mạng quan hệ mờ \(r_\omega\) giúp không gian đặc trưng không bị dịch chuyển qua các phiên, nhờ đó \(\mathrm{PD}\) luôn ở mức thấp nhất bảng (\(7{,}35\%\) trên CIFAR-100, \(10{,}93\%\) trên CUB-200 và \(7{,}70\%\) trên ImageNet-R).
+
+Tiếp theo, trên CIFAR-100 và nhất là ImageNet-R (nơi mỗi lớp có đủ kiểu tranh vẽ, phác họa, tượng...), 5 ảnh mẫu ban đầu khó đại diện hết sự đa dạng của lớp. Việc dùng CLIP gợi ý các lớp cơ sở gần nghĩa rồi lọc lại bằng \(\eta_\omega\) và ngưỡng \(\tau_{\mathrm{div}}\) giúp bổ sung các mẫu tham chiếu phù hợp, giữ độ chính xác phiên cuối đạt \(76{,}97\%\) trên CIFAR-100 và \(62{,}80\%\) trên ImageNet-R. Đến các phiên cuối khi số lớp tăng dày, tầng tinh chỉnh KAN \(h_\psi\) giúp tách tốt hơn các lớp ứng viên sát điểm nhau nên đường cong độ chính xác gần như đi ngang.
+
+Tuy vậy, nhược điểm của đặc trưng toàn cục cũng lộ rõ trên CUB-200. Nhiều loài chim cùng họ có thân hình và nền cành lá gần giống hệt nhau, chỉ khác ở mỏ, viền mắt hay vệt lông cổ. Phép gộp trung bình toàn cục (GAP) của ResNet-50 đóng băng dễ làm mờ các chi tiết nhỏ đó, khiến \(A_0\) chỉ dừng ở \(71{,}23\%\) và làm giảm độ chính xác trung bình dù khả năng chống quên rất tốt.
+
+\subsection{Ảnh hưởng của CLIP và các dạng lỗi nhận dạng chính}
+Thông tin ngữ nghĩa từ CLIP giúp ích khá nhiều cho các lớp 5-shot, nhưng trên các tập phân loại tinh như CUB-200, mô tả văn bản của hai loài chim gần nhau lại có độ tương đồng cosine rất sát. Nếu thiếu bước kiểm duyệt cấp ảnh bằng \(\eta_\omega\) hoặc chọn giới hạn chuyển giao \(M_{\mathrm{tr}}\) quá lớn, các mẫu mượn từ lớp cơ sở dễ làm loãng đặc trưng thật của lớp mới và kéo kết quả lệch về lớp cũ. Bảng~\ref{tab:error-taxonomy} tóm gọn bốn nhóm lỗi nhận dạng thường gặp cùng nguyên nhân và hướng xử lý tương ứng.
+
+\begin{table}[!htbp]
+    \centering
+    \small
+    \setstretch{1.1}
+    \setlength{\tabcolsep}{4pt}
+    \caption{Phân loại bốn nhóm lỗi nhận dạng tiêu biểu của FCET-FSCIL và hướng cải thiện tương ứng.}
+    \label{tab:error-taxonomy}
+    \begin{tabular}{@{}
+        >{\raggedright\arraybackslash}p{2.9cm}
+        >{\raggedright\arraybackslash}p{3.6cm}
+        >{\raggedright\arraybackslash}p{3.8cm}
+        >{\raggedright\arraybackslash}p{3.8cm}@{}}
+        \toprule
+        \textbf{Nhóm lỗi} & \textbf{Biểu hiện nhận dạng} & \textbf{Nguyên nhân chính} & \textbf{Hướng cải thiện kỹ thuật} \\
+        \midrule
+        1. Chồng lấn đặc trưng backbone & Lớp sai đạt độ tương đồng thô cao hơn lớp đúng ngay từ tầng đặc trưng & Gộp toàn cục (GAP) của ResNet-50 đóng băng làm mờ chi tiết cục bộ nhỏ & Bổ sung đặc trưng vùng bộ phận hoặc Adapter nhẹ đóng băng sau \(S_0\) \\
+        \addlinespace[4pt]
+        2. Truy hồi ngữ nghĩa chưa sát & Lớp cơ sở gần về hình thái bị bỏ sót ngoài top-\(K_{\mathrm{rel}}\) của CLIP & Mô tả văn bản lớp còn tổng quát hoặc tên loài chuyên ngành ít phổ biến & Chuẩn hóa mô tả theo thuộc tính thị giác cụ thể và tinh chỉnh \(K_{\mathrm{rel}}\) \\
+        \addlinespace[4pt]
+        3. Thiếu bao phủ hoặc dư mẫu chuyển giao & Ảnh truy vấn có góc nhìn hiếm đạt điểm thấp, hoặc lớp mới bị hút về lớp cơ sở & Bộ nhớ \(\mathcal{X}_y \cup \widetilde{E}_y\) chưa cân bằng giữa mẫu gốc và mẫu chuyển giao & Điều chỉnh chặt ngân sách \(M_{\mathrm{tr}}\) cùng ngưỡng lọc đa dạng \(\tau_{\mathrm{div}}\) \\
+        \addlinespace[4pt]
+        4. Cạnh tranh cục bộ sát biên & Nhãn thật nằm trong top-\(K_{\mathrm{cls}}\) với điểm sát nhau nhưng KAN chọn nhầm lớp kề cận & Ranh giới spline trên không gian ứng viên chưa tách đủ rõ cặp lớp rất gần & Tối ưu kích thước \(K_{\mathrm{cls}}\) và độ mịn lưới B-spline của mạng KAN \\
+        \bottomrule
+    \end{tabular}
+\end{table}
+
+\subsection{Khả năng triển khai thực tế}
+Xét về ứng dụng thực tế trong ngành Kỹ thuật điều khiển và Tự động hóa, kiến trúc FCET-FSCIL có điểm thuận lợi là không phải huấn luyện lại mạng khi thêm mã sản phẩm hay vật thể mới: chỉ cần vài ảnh mẫu và chạy các phép tính xuôi để cập nhật bộ nhớ, đồng thời kết quả không bị ảnh hưởng bởi thứ tự đưa lớp mới vào. Bên cạnh đó, bộ nhớ exemplar chỉ lưu vectơ đặc trưng và dùng chung tham chiếu cho các mẫu chuyển giao nên tốn ít dung lượng lưu trữ, phù hợp với các hệ thống kiểm tra sản phẩm trên dây chuyền hoặc robot di động cần cập nhật nhanh mà không làm gián đoạn vận hành.
+
+\section{Tổng kết chương}
+Chương 3 đã trình bày môi trường thử nghiệm, kết quả theo từng phiên trên CIFAR-100, CUB-200 và ImageNet-R, cùng biểu đồ trực quan đường cong độ chính xác của FCET-FSCIL và các phương pháp đối chiếu. Kết quả cho thấy ưu thế ổn định lâu dài của mô hình với mức suy giảm \(\mathrm{PD}\) thấp nhất trên cả ba bộ dữ liệu, đồng thời phần phân tích lỗi cũng làm rõ hạn chế của đặc trưng toàn cục đóng băng trên bài toán phân loại tinh và các hướng cải thiện tiếp theo.
+
+% =============================================================================
+% KẾT LUẬN VÀ HƯỚNG PHÁT TRIỂN
+% =============================================================================
+\mucdau{KẾT LUẬN VÀ HƯỚNG PHÁT TRIỂN}
+
+\muckhongso{1. Kết quả đạt được}
+Trong phạm vi đồ án tốt nghiệp, đề tài đã tìm hiểu bài toán học liên tục lớp với ít mẫu (FSCIL), cài đặt kiến trúc \textbf{FCET-FSCIL} và tiến hành đánh giá đối chiếu trên ba bộ dữ liệu chuẩn. Về mặt lý thuyết và thiết kế, đồ án đã phân tích rõ nguyên nhân gây quên lớp cũ, hiện tượng quá khớp khi tinh chỉnh trên 5 ảnh mẫu và hạn chế của nguyên mẫu đơn tâm, từ đó xây dựng quy trình ba giai đoạn trên nền ResNet-50 đóng băng: học mạng quan hệ mờ \(r_\omega\) bằng hàm mất mát đích mềm FRL để chọn tập exemplar cơ sở, chuyển giao exemplar hai cấp nhờ CLIP và lọc đa dạng \(\tau_{\mathrm{div}}\) cho các lớp 5-shot, cuối cùng là tinh chỉnh nhóm top-\(K_{\mathrm{cls}}\) lớp ứng viên bằng mạng KAN \(h_\psi\).
+
+Qua thực nghiệm đối chiếu với TOPIC, CEC, FACT, CLOM, GKEAL và CLOSER, điểm mạnh rõ nhất của FCET-FSCIL là tốc độ suy giảm hiệu năng chậm nhất trên cả ba miền dữ liệu:
+\begin{itemize}
+    \item Trên \textbf{CIFAR-100} (60 lớp cơ sở + 8 phiên 5-way 5-shot), mô hình đạt \(A_0 = 84{,}32\%\), phiên cuối \(A_8 = 76{,}97\%\), trung bình \(A_{\mathrm{avg}} = 80{,}20\%\) và \(\mathrm{PD} = 7{,}35\%\) (giảm hơn 3 lần so với mức \(22{,}40\%\text{--}23{,}95\%\) của các phương pháp nền).
+    \item Trên \textbf{CUB-200} (100 lớp cơ sở + 10 phiên 10-way 5-shot), dù khởi đầu ở mức \(71{,}23\%\) do khóa đặc trưng toàn cục, mức suy giảm \(\mathrm{PD}\) chỉ là \(10{,}93\%\) giúp mô hình giữ vị trí thứ hai tại phiên cuối với \(A_{10} = 60{,}30\%\), chỉ sau CLOSER (\(63{,}58\%\)).
+    \item Trên \textbf{ImageNet-R} (100 lớp cơ sở + 10 phiên 10-way 5-shot), từ điểm xuất phát \(70{,}50\%\), mô hình chỉ giảm \(\mathrm{PD} = 7{,}70\%\) và đạt \(A_{10} = 62{,}80\%\), cao hơn CLOSER (\(53{,}33\%\)) là \(9{,}47\) điểm phần trăm.
+\end{itemize}
+Nhờ không phải chạy lan truyền ngược khi bổ sung lớp mới, lưu trữ gọn bằng vectơ đặc trưng chia sẻ tham chiếu và không phụ thuộc thứ tự nạp lớp, mô hình thuận tiện khi áp dụng vào các hệ thống nhận dạng mở rộng trong thực tế.
+
+\muckhongso{2. Hạn chế còn tồn tại}
+Nhìn lại toàn bộ kết quả cài đặt và thử nghiệm, hệ thống hiện tại vẫn còn một số hạn chế cần tiếp tục khắc phục. Thứ nhất, trên bài toán phân loại tinh như CUB-200, việc giữ đóng băng đặc trưng gộp toàn cục của ResNet-50 làm mờ nhiều chi tiết nhỏ, dẫn tới độ chính xác phiên cơ sở \(A_0\) còn thấp hơn các mô hình có tinh chỉnh đặc trưng. Thứ hai, chất lượng bước truy hồi lớp nguồn phụ thuộc vào độ chính xác của mô tả lớp \(d_c\) và khả năng nhận diện của CLIP đối với các đối tượng chuyên ngành; nếu đặt ngân sách chuyển giao \(M_{\mathrm{tr}}\) quá cao, lớp mới dễ bị kéo lệch về lớp cơ sở.
+
+Thứ ba, số phép so sánh qua mạng quan hệ mờ vẫn tăng tuyến tính theo tổng số lớp tích lũy \(L_t\), có thể gây chậm khi số lớp rất lớn. Cuối cùng, do hạn chế về thời gian, một số thí nghiệm bổ trợ như tách riêng độ chính xác lớp cơ sở--lớp mới (\(A_t^{\mathrm{base}}, A_t^{\mathrm{inc}}, \mathrm{HM}_t\)), thí nghiệm loại bỏ chi tiết từng mô-đun (so sánh trực tiếp KAN với MLP, tách riêng FRL), chạy lặp nhiều hạt giống ngẫu nhiên và đo độ trễ trên phần cứng nhúng vẫn chưa thực hiện đầy đủ.
+
+\muckhongso{3. Hướng phát triển tiếp theo}
+Trong thời gian tới, đề tài có thể mở rộng theo các hướng cụ thể sau:
+\begin{enumerate}
+    \item \textbf{Cải thiện đặc trưng cục bộ cho bài toán phân loại tinh}: Kết hợp nhánh chú ý vùng bộ phận hoặc các tầng thích nghi nhẹ (Adapter/LoRA) chỉ huấn luyện tại \(S_0\) rồi giữ cố định ở các phiên sau nhằm nâng điểm khởi đầu trên CUB-200 mà vẫn hạn chế quên.
+    \item \textbf{Bổ sung đầy đủ các thí nghiệm kiểm chứng}: Chạy lại thí nghiệm tách nhóm lớp cũ--mới, thí nghiệm loại bỏ từng khối (FRL, CLIP, lọc đa dạng \(\tau_{\mathrm{div}}\), đối chứng KAN với MLP) và khảo sát độ nhạy của bộ siêu tham số \((M_c, M_{\mathrm{tr}}, \tau, \tau_{\mathrm{div}}, K_{\mathrm{rel}}, K_{\mathrm{cls}})\) trên nhiều hạt giống ngẫu nhiên.
+    \item \textbf{Tăng tốc suy luận và mở rộng sang nhận dạng tập mở}: Áp dụng tìm kiếm lân cận gần nhất xấp xỉ (như HNSW) để rút ngắn thời gian đối sánh khi số lớp lớn lên hàng nghìn, tận dụng tính chất điểm thuộc mờ không ép tổng bằng \(1\) để phát hiện lớp lạ (\textit{Open-set FSCIL}), và thử nghiệm triển khai trên thiết bị biên như NVIDIA Jetson cho dây chuyền sản xuất hoặc robot di động.
+\end{enumerate}
+
+% =============================================================================
+% TÀI LIỆU THAM KHẢO (33 CÔNG TRÌNH CHUẨN IEEE)
+% =============================================================================
+\clearpage
+\phantomsection
+\addcontentsline{toc}{chapter}{\bibname}
+\begin{thebibliography}{99}
+\interlinepenalty=10000
+\setlength{\itemsep}{3bp}\setlength{\parskip}{0pt}\setlength{\parsep}{0pt}
+
+\bibitem{tao2020fscil}
+X. Tao, X. Hong, X. Chang, S. Dong, X. Wei, and Y. Gong, ``Few-shot class-incremental learning,'' in \textit{Proc. IEEE/CVF Conf. Comput. Vis. Pattern Recognit. (CVPR)}, 2020, pp. 12183--12192.
+
+\bibitem{cui2022flm}
+J. Cui and J. Liang, ``Fuzzy learning machine,'' in \textit{Adv. Neural Inf. Process. Syst. (NeurIPS)}, vol. 35, 2022, pp. 15105--15118.
+
+\bibitem{he2016resnet}
+K. He, X. Zhang, S. Ren, and J. Sun, ``Deep residual learning for image recognition,'' in \textit{Proc. IEEE Conf. Comput. Vis. Pattern Recognit. (CVPR)}, 2016, pp. 770--778.
+
+\bibitem{deng2009imagenet}
+J. Deng, W. Dong, R. Socher, L.-J. Li, K. Li, and L. Fei-Fei, ``ImageNet: A large-scale hierarchical image database,'' in \textit{Proc. IEEE Conf. Comput. Vis. Pattern Recognit. (CVPR)}, 2009, pp. 248--255.
+
+\bibitem{liu2025kan}
+Z. Liu, Y. Wang, S. Vaidya, F. Ruehle, J. Halverson, M. Solja\v{c}i\'{c}, T. Y. Hou, and M. Tegmark, ``KAN: Kolmogorov--Arnold networks,'' in \textit{Proc. Int. Conf. Learn. Represent. (ICLR)}, 2025.
+
+\bibitem{krizhevsky2009cifar}
+A. Krizhevsky, ``Learning multiple layers of features from tiny images,'' Univ. of Toronto, Toronto, ON, Canada, Tech. Rep., 2009.
+
+\bibitem{wah2011cub}
+C. Wah, S. Branson, P. Welinder, P. Perona, and S. Belongie, ``The Caltech-UCSD Birds-200-2011 dataset,'' California Inst. of Technol., Pasadena, CA, USA, Tech. Rep. CNS-TR-2011-001, 2011.
+
+\bibitem{hendrycks2021imagenetr}
+D. Hendrycks \textit{et al.}, ``The many faces of robustness: A critical analysis of out-of-distribution generalization,'' in \textit{Proc. IEEE/CVF Int. Conf. Comput. Vis. (ICCV)}, 2021, pp. 8340--8349.
+
+\bibitem{zhang2021cec}
+C. Zhang, N. Song, G. Lin, Y. Zheng, P. Pan, and Y. Xu, ``Few-shot incremental learning with continually evolved classifiers,'' in \textit{Proc. IEEE/CVF Conf. Comput. Vis. Pattern Recognit. (CVPR)}, 2021, pp. 12455--12464.
+
+\bibitem{zhou2022fact}
+D.-W. Zhou, F.-Y. Wang, H.-J. Ye, L. Ma, S. Pu, and D.-C. Zhan, ``Forward compatible few-shot class-incremental learning,'' in \textit{Proc. IEEE/CVF Conf. Comput. Vis. Pattern Recognit. (CVPR)}, 2022, pp. 9046--9056.
+
+\bibitem{hersche2022cfscil}
+M. Hersche, G. Karunaratne, G. Cherubini, L. Benini, A. Sebastian, and A. Rahimi, ``Constrained few-shot class-incremental learning,'' in \textit{Proc. IEEE/CVF Conf. Comput. Vis. Pattern Recognit. (CVPR)}, 2022, pp. 9057--9067.
+
+\bibitem{zou2022clom}
+Y. Zou, S. Zhang, Y. Li, and R. Li, ``Margin-based few-shot class-incremental learning with class-level overfitting mitigation,'' in \textit{Adv. Neural Inf. Process. Syst. (NeurIPS)}, vol. 35, 2022, pp. 27267--27279.
+
+\bibitem{zhuang2023gkeal}
+H. Zhuang, Z. Weng, R. He, Z. Lin, and Z. Zeng, ``GKEAL: Gaussian kernel embedded analytic learning for few-shot class-incremental learning,'' in \textit{Proc. IEEE/CVF Conf. Comput. Vis. Pattern Recognit. (CVPR)}, 2023, pp. 7746--7755.
+
+\bibitem{wang2024closer}
+Y. Wang, L. Su, Y. Zhang, C. Miao, F. Wang, and X. S. Wu, ``CLOSER: A class-specific logit-shifting strategy for few-shot class-incremental learning,'' in \textit{Proc. Eur. Conf. Comput. Vis. (ECCV)}, 2024.
+
+\bibitem{zadeh1965fuzzy}
+L. A. Zadeh, ``Fuzzy sets,'' \textit{Inf. Control}, vol. 8, no. 3, pp. 338--353, 1965.
+
+\bibitem{klir1995fuzzy}
+G. J. Klir and B. Yuan, \textit{Fuzzy Sets and Fuzzy Logic: Theory and Applications}. Upper Saddle River, NJ, USA: Prentice Hall, 1995.
+
+\bibitem{nosofsky1986exemplar}
+R. M. Nosofsky, ``Attention, similarity, and the identification--categorization relationship,'' \textit{J. Exp. Psychol. Gen.}, vol. 115, no. 1, pp. 39--57, 1986.
+
+\bibitem{vinyals2016matching}
+O. Vinyals, C. Blundell, T. Lillicrap, K. Kavukcuoglu, and D. Wierstra, ``Matching networks for one shot learning,'' in \textit{Adv. Neural Inf. Process. Syst. (NeurIPS)}, vol. 29, 2016, pp. 3630--3638.
+
+\bibitem{snell2017proto}
+J. Snell, K. Swersky, and R. Zemel, ``Prototypical networks for few-shot learning,'' in \textit{Adv. Neural Inf. Process. Syst. (NeurIPS)}, vol. 30, 2017, pp. 4077--4087.
+
+\bibitem{finn2017maml}
+C. Finn, P. Abbeel, and S. Levine, ``Model-agnostic meta-learning for fast adaptation of deep networks,'' in \textit{Proc. Int. Conf. Mach. Learn. (ICML)}, vol. 70, 2017, pp. 1126--1135.
+
+\bibitem{sung2018relation}
+F. Sung, Y. Yang, L. Zhang, T. Xiang, P. H. S. Torr, and T. M. Hospedales, ``Learning to compare: Relation network for few-shot learning,'' in \textit{Proc. IEEE/CVF Conf. Comput. Vis. Pattern Recognit. (CVPR)}, 2018, pp. 1199--1208.
+
+\bibitem{chen2019closerfsl}
+W.-Y. Chen, Y.-C. Liu, Z. Kira, Y.-C. F. Wang, and J.-B. Huang, ``A closer look at few-shot classification,'' in \textit{Proc. Int. Conf. Learn. Represent. (ICLR)}, 2019.
+
+\bibitem{mccloskey1989catastrophic}
+M. McCloskey and N. J. Cohen, ``Catastrophic interference in connectionist networks: The sequential learning problem,'' in \textit{Psychol. Learn. Motiv.}, vol. 24, 1989, pp. 109--165.
+
+\bibitem{vandeven2019scenarios}
+G. M. van de Ven and A. S. Tolias, ``Three scenarios for continual learning,'' \textit{arXiv preprint arXiv:1904.07734}, 2019.
+
+\bibitem{kirkpatrick2017ewc}
+J. Kirkpatrick \textit{et al.}, ``Overcoming catastrophic forgetting in neural networks,'' \textit{Proc. Nat. Acad. Sci. (PNAS)}, vol. 114, no. 13, pp. 3521--3526, 2017.
+
+\bibitem{zenke2017si}
+F. Zenke, B. Poole, and S. Ganguli, ``Continual learning through synaptic intelligence,'' in \textit{Proc. Int. Conf. Mach. Learn. (ICML)}, vol. 70, 2017, pp. 3987--3995.
+
+\bibitem{li2017lwf}
+Z. Li and D. Hoiem, ``Learning without forgetting,'' \textit{IEEE Trans. Pattern Anal. Mach. Intell. (TPAMI)}, vol. 40, no. 12, pp. 2935--2947, 2018.
+
+\bibitem{rebuffi2017icarl}
+S.-A. Rebuffi, A. Kolesnikov, G. Sperl, and C. H. Lampert, ``iCaRL: Incremental classifier and representation learning,'' in \textit{Proc. IEEE Conf. Comput. Vis. Pattern Recognit. (CVPR)}, 2017, pp. 2001--2010.
+
+\bibitem{wu2019bic}
+Y. Wu \textit{et al.}, ``Large scale incremental learning,'' in \textit{Proc. IEEE/CVF Conf. Comput. Vis. Pattern Recognit. (CVPR)}, 2019, pp. 374--382.
+
+\bibitem{lopezpaz2017gem}
+D. Lopez-Paz and M. Ranzato, ``Gradient episodic memory for continual learning,'' in \textit{Adv. Neural Inf. Process. Syst. (NeurIPS)}, vol. 30, 2017, pp. 6467--6476.
+
+\bibitem{radford2021clip}
+A. Radford \textit{et al.}, ``Learning transferable visual models from natural language supervision,'' in \textit{Proc. Int. Conf. Mach. Learn. (ICML)}, vol. 139, 2021, pp. 8748--8763.
+
+\bibitem{guo2017calibration}
+C. Guo, G. Pleiss, Y. Sun, and K. Q. Weinberger, ``On calibration of modern neural networks,'' in \textit{Proc. Int. Conf. Mach. Learn. (ICML)}, vol. 70, 2017, pp. 1321--1330.
+
+\bibitem{kingma2015adam}
+D. P. Kingma and J. Ba, ``Adam: A method for stochastic optimization,'' in \textit{Proc. Int. Conf. Learn. Represent. (ICLR)}, 2015.
+
+\end{thebibliography}
+
+% =============================================================================
+% PHỤ LỤC A
+% =============================================================================
+% =============================================================================
+% PHỤ LỤC
+% =============================================================================
+\appendix
+\addtocontents{toc}{\protect\renewcommand{\protect\NhanChuong}{PHỤ LỤC}}
+\renewcommand{\chaptername}{PHỤ LỤC}
+
+\chapter[MÃ NGUỒN THỰC NGHIỆM\texorpdfstring{\newline}{ }VÀ MÔ TẢ NGỮ NGHĨA LỚP]{MÃ NGUỒN THỰC NGHIỆM VÀ~MÔ~TẢ~NGỮ~NGHĨA~LỚP}
+
+\section{Tổ chức mã nguồn thực nghiệm}
+\noindent\textbf{Kho mã nguồn:}\quad\url{https://github.com/duy295/local-vision-showcase}
+
+Toàn bộ mã nguồn cài đặt, cấu hình môi trường và hướng dẫn chạy chi tiết cho từng bộ dữ liệu được lưu trong kho mã nguồn trên (phiên bản Git \texttt{5e88532}). Bảng~\ref{tab:code-structure} tóm tắt chức năng của các tệp chính trong dự án.
+
+\begin{table}[!htbp]
+    \centering
+    \small
+    \setstretch{1.1}
+    \setlength{\tabcolsep}{4pt}
+    \caption{Các mô-đun chính của hệ thống FCET-FSCIL.}
+    \label{tab:code-structure}
+    \begin{tabular}{@{}>{\raggedright\arraybackslash}p{6.4cm}>{\raggedright\arraybackslash}p{8.1cm}@{}}
+        \toprule
+        \textbf{Tệp mã nguồn} & \textbf{Chức năng} \\
+        \midrule
+        \path{Prompt/prompts.py}\newline\path{src/generate-feature.py} & Định nghĩa mẫu câu lệnh và sinh mô tả thị giác cho từng lớp. \\
+        \addlinespace[4pt]
+        \path{src/process_embeddings.py} & Mã hóa mô tả văn bản bằng CLIP. \\
+        \addlinespace[4pt]
+        \path{backbone/feature_extract.py}\newline\path{Model/FuzzyModel.py} & Trích đặc trưng ảnh, tính quan hệ mờ và kết hợp điểm số. \\
+        \addlinespace[4pt]
+        \path{train/main.py}\newline\path{train/Ec_generate.py} & Huấn luyện trên các lớp cơ sở và chọn bộ nhớ exemplar \(E_c\). \\
+        \addlinespace[4pt]
+        \path{train/Ec_synthesizer.py}\newline\path{train/predict_all.py} & Tổng hợp exemplar cho lớp mới và đánh giá trên các lớp đã học. \\
+        \addlinespace[4pt]
+        \path{Model/RelationKAN.py}\newline\path{train/relation_kan_features.py} & Định nghĩa mạng KAN và xây dựng đặc trưng đầu vào cho bước tinh chỉnh. \\
+        \bottomrule
+    \end{tabular}
+\end{table}
+
+\section{Ví dụ mô tả ngữ nghĩa lớp phục vụ truy hồi CLIP}
+Mô-đun \path{src/generate-feature.py} thay biến \verb|{CLASS_NAME}| trong mẫu \path{USER_PROMPT_TEMPLATE} của tệp \path{Prompt/prompts.py} bằng tên lớp (đã đổi dấu gạch dưới thành khoảng trắng). Chẳng hạn, với lớp \textit{Cardinal}, phần mở đầu câu lệnh có dạng:
+\begin{quote}
+    \small\itshape
+    Describe the visual appearance of the class: “Cardinal”.
+
+    Use the optional variables if provided. Treat compound labels as a single visual concept. Structure your response as a STRICTLY VALID JSON object following this schema:
+\end{quote}
+
+Trường \path{global_description} trong đầu ra JSON mô tả hình dáng tổng thể, màu sắc chủ đạo và kết cấu bề mặt của đối tượng. Bảng~\ref{tab:prompt-examples} trích nguyên văn ba ví dụ điển hình từ thư mục \path{LLM-description/} tương ứng với ba bộ dữ liệu. Trước khi đưa vào bộ mã hóa văn bản của CLIP, mô-đun \path{src/process_embeddings.py} ghép câu giới thiệu tên lớp (ví dụ “A photo of a Cardinal.”) vào trước đoạn mô tả \(d_c\).
+
+\begin{table}[!htbp]
+    \centering
+    \small
+    \setstretch{1.1}
+    \setlength{\tabcolsep}{4pt}
+    \caption{Mô tả đặc trưng thị giác \(d_c\) của ba lớp dùng cho mã hóa văn bản CLIP.}
+    \label{tab:prompt-examples}
+    \begin{tabular}{@{}>{\raggedright\arraybackslash}p{2.4cm}>{\raggedright\arraybackslash}p{2.1cm}>{\raggedright\arraybackslash}p{9.8cm}@{}}
+        \toprule
+        \textbf{Bộ dữ liệu} & \textbf{Tên lớp} & \textbf{Mô tả đặc trưng thị giác \(d_c\)} \\
+        \midrule
+        CIFAR-100 & leopard & Medium-sized wild cat with a muscular, sleek body, covered in golden-yellow fur with distinctive black rosettes and spots. It has a broad head, powerful limbs, and a long tail. The fur is short and dense, providing camouflage in its natural habitat. \\
+        \addlinespace[6pt]
+        CUB-200 & Cardinal & A small, robust songbird with a distinctive crest and a stout, conical beak. The male is vibrant red with a black mask around the face, while the female is pale brown with reddish tinges. Both have a smooth, glossy plumage and a medium-length tail. \\
+        \addlinespace[6pt]
+        ImageNet-R & airplane & Large flying vehicle with elongated fuselage, wide wings, typically metallic with white or silver finish, featuring engines, tail fin, and landing gear. \\
+        \bottomrule
+    \end{tabular}
+\end{table}
+
+\end{document}

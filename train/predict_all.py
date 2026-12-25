@@ -1,6 +1,7 @@
 ﻿import argparse
 import glob
 import json
+import math
 import os
 import re
 import sys
@@ -52,6 +53,8 @@ def _normalize_class_name(name):
     """
     if not name:
         return ""
+    if re.fullmatch(r"[0-9]{5}", str(name).strip()):
+        return str(name).strip()
     return re.sub(r"^\s*\d+\s*[\.\-_]*\s*", "", str(name)).strip()
 
 
@@ -93,11 +96,23 @@ def _load_clip_results(clip_topk_json: str) -> List[dict]:
     return []
 
 
-def _index_clip_results(clip_results: List[dict]) -> Tuple[Dict[str, dict], Dict[str, List[dict]]]:
+def _exact_path(path: str) -> str:
+    return os.path.normcase(os.path.realpath(path))
+
+
+def _index_clip_results(clip_results: List[dict], exact=False) -> Tuple[Dict[str, dict], Dict[str, List[dict]]]:
     by_path: Dict[str, dict] = {}
     by_base: Dict[str, List[dict]] = {}
     for item in clip_results:
         p = item.get("image_path", "") or ""
+        if exact:
+            if not isinstance(p, str) or not os.path.isabs(p):
+                raise ValueError("Manifest prediction requires absolute image_path in CLIP rows")
+            key = _exact_path(p)
+            if key in by_path:
+                raise ValueError(f"Duplicate CLIP image path: {p}")
+            by_path[key] = item
+            continue
         if p:
             by_path[_norm_path(p)] = item
             base = os.path.basename(p).lower()
@@ -256,14 +271,14 @@ def get_class_exemplars_from_ec_json(ec_json_dir, num_segments=5, image_per_ec=0
     return class_exemplars
 
 
-def _load_exemplars(args, cosine=False):
+def _load_exemplars(args, cosine=False, strict=False):
     if args.ec_json_dir:
         if not os.path.isdir(args.ec_json_dir):
             print(f"Ec json dir not found: {args.ec_json_dir}")
             return {}
         exemplars = get_class_exemplars_from_ec_json(
             args.ec_json_dir, num_segments=0 if cosine else args.num_segments,
-            image_per_ec=args.image_per_ec, strict=cosine
+            image_per_ec=args.image_per_ec, strict=cosine or strict
         )
         print(f"Using EC JSON from: {args.ec_json_dir}")
     elif args.support_dir:
@@ -284,7 +299,7 @@ def _load_exemplars(args, cosine=False):
     novel_dir = getattr(args, "novel_ec_dir", "")
     if novel_dir:
         novel = get_class_exemplars_from_ec_json(
-            novel_dir, args.num_segments, args.image_per_ec, novel=True, strict=cosine)
+            novel_dir, args.num_segments, args.image_per_ec, novel=True, strict=cosine or strict)
         if not novel:
             raise ValueError(f"No novel EC JSON found in {novel_dir}")
         base_keys = {_canonical_class_key(name) for name in exemplars}
@@ -350,7 +365,10 @@ def _score_query_features_subset(
     relation,
     combiner,
     allowed_class_names: List[str],
+    flat_support=None,
 ):
+    if flat_support is not None:
+        return flat_support.score((q_feat, q_global, q_patch), relation, allowed_class_names)
     results = []
     all_scores_sum = 0.0
     all_scores_count = 0
@@ -389,6 +407,31 @@ def _score_query_features_subset(
     return results, all_scores_sum, all_scores_count
 
 
+class _FlatFuzzySupport:
+    """Score all prepared supports in one fuzzy call for each batch query."""
+    def __init__(self, support_cache):
+        self.names = {name: i for i, name in enumerate(support_cache)}
+        self.counts = [entry["k"] for entry in support_cache.values()]
+        self.features = tuple(
+            torch.cat([entry[key] for entry in support_cache.values()])
+            for key in ("s_feat", "s_global", "s_patch")
+        )
+        counts = torch.tensor(self.counts, device=self.features[0].device)
+        self.classes = torch.repeat_interleave(torch.arange(len(counts), device=counts.device), counts)
+
+    @torch.no_grad()
+    def score(self, query, relation, allowed):
+        scores = relation.score_features(query, self.features)
+        totals = scores.new_zeros(len(self.counts)).scatter_add_(0, self.classes, scores).tolist()
+        results = []
+        for name in allowed:
+            index = self.names[name]
+            count, total = self.counts[index], totals[index]
+            results.append((name, total / count, total, count))
+        results.sort(key=lambda row: row[1], reverse=True)
+        return results, sum(row[2] for row in results), sum(row[3] for row in results)
+
+
 def _predict_single_image_scores(query_path, backbone, relation, combiner, support_cache):
     query_img = transform(Image.open(query_path).convert("RGB")).unsqueeze(0).to(device)
 
@@ -417,13 +460,15 @@ def _predict_single_image_scores_on_classes(
     combiner,
     support_cache: dict,
     allowed_class_names: List[str],
+    flat_support=None,
 ):
-    query_img = transform(Image.open(query_path).convert("RGB")).unsqueeze(0).to(device)
+    with Image.open(query_path) as image:
+        query_img = transform(image.convert("RGB")).unsqueeze(0).to(device)
     with torch.no_grad():
         q_feat, q_global, q_patch = backbone(query_img)
 
     results, all_scores_sum, all_scores_count = _score_query_features_subset(
-        q_feat, q_global, q_patch, support_cache, relation, combiner, allowed_class_names
+        q_feat, q_global, q_patch, support_cache, relation, combiner, allowed_class_names, flat_support
     )
     if not results or all_scores_count == 0:
         return None
@@ -503,23 +548,50 @@ def _collect_test_samples(test_dir, test_class_limit=0, test_images_per_class=0)
     return samples, class_folders
 
 
-def _predict_on_test_dir(args, backbone, relation, combiner, support_cache):
-    if not os.path.isdir(args.test_dir):
-        print(f"Test dir not found: {args.test_dir}")
-        return
+def _collect_manifest_samples(path):
+    with open(path, encoding="utf-8") as stream:
+        rows = json.load(stream)
+    if not isinstance(rows, list) or not rows:
+        raise ValueError("Test manifest must be a nonempty JSON list of {image_path, true_class}")
 
-    samples, selected_class_folders = _collect_test_samples(
-        args.test_dir,
-        test_class_limit=args.test_class_limit,
-        test_images_per_class=args.test_images_per_class,
-    )
+    root = os.path.dirname(os.path.abspath(path))
+    samples, seen = [], set()
+    for index, item in enumerate(rows, 1):
+        if not isinstance(item, dict):
+            raise ValueError(f"Invalid test manifest row {index}")
+        raw_path = item.get("image_path")
+        label = item.get("true_class")
+        if not isinstance(raw_path, str) or not raw_path.strip() or not isinstance(label, str) or not label.strip():
+            raise ValueError(f"Test manifest row {index} needs an image_path and a true_class")
+        image_path = os.path.realpath(os.path.join(root, raw_path))
+        key = _exact_path(image_path)
+        if key in seen or not os.path.isfile(image_path):
+            raise ValueError(f"Missing or duplicate test manifest image: {image_path}")
+        seen.add(key)
+        samples.append((image_path, label))
+    return samples, sorted({label for _, label in samples})
+
+
+def _predict_on_test_dir(args, backbone, relation, combiner, support_cache):
+    manifest = getattr(args, "test_manifest", "")
+    if manifest:
+        samples, selected_class_folders = _collect_manifest_samples(manifest)
+    else:
+        if not os.path.isdir(args.test_dir):
+            print(f"Test dir not found: {args.test_dir}")
+            return
+        samples, selected_class_folders = _collect_test_samples(
+            args.test_dir,
+            test_class_limit=args.test_class_limit,
+            test_images_per_class=args.test_images_per_class,
+        )
     if not samples:
         print("No image files found under test_dir class folders.")
         return
 
     print(
         f"Selected {len(selected_class_folders)} classes, "
-        f"found {len(samples)} test images in {args.test_dir}"
+        f"found {len(samples)} test images in {manifest or args.test_dir}"
     )
     all_items = []
     skipped_items = []
@@ -530,13 +602,21 @@ def _predict_on_test_dir(args, backbone, relation, combiner, support_cache):
     clip_by_path = None
     clip_by_base = None
     canonical_to_support_name: Dict[str, str] = {}
+    flat_support = _FlatFuzzySupport(support_cache) if manifest and isinstance(relation, FuzzyModel) else None
     if args.clip_topk_json:
         clip_results = _load_clip_results(args.clip_topk_json)
-        clip_by_path, clip_by_base = _index_clip_results(clip_results)
+        clip_by_path, clip_by_base = _index_clip_results(clip_results, exact=bool(manifest))
         for support_class_name in support_cache.keys():
             key = _canonical_class_key(support_class_name)
             if key and key not in canonical_to_support_name:
                 canonical_to_support_name[key] = support_class_name
+        if manifest:
+            for path, label in samples:
+                clip_item = clip_by_path.get(_exact_path(path))
+                if clip_item is None:
+                    raise ValueError(f"No exact CLIP top-K row for manifest image: {path}")
+                if clip_item.get("true_class_raw") != label:
+                    raise ValueError(f"CLIP raw label differs from test manifest label for {path}")
         print(
             f"[INFO] Using CLIP top-k filter from: {args.clip_topk_json} "
             f"(compare both final_topk and global_topk)"
@@ -544,14 +624,16 @@ def _predict_on_test_dir(args, backbone, relation, combiner, support_cache):
 
     num_correct_final_top1 = 0
     num_correct_global_top1 = 0
+    num_global_scored = 0
 
     for image_path, true_class_raw in tqdm(samples, desc="Predicting test images"):
         try:
             if args.clip_topk_json:
                 clip_item = None
                 if clip_by_path is not None:
-                    clip_item = clip_by_path.get(_norm_path(image_path))
-                if clip_item is None and clip_by_base is not None:
+                    key = _exact_path(image_path) if manifest else _norm_path(image_path)
+                    clip_item = clip_by_path.get(key)
+                if not manifest and clip_item is None and clip_by_base is not None:
                     cands = clip_by_base.get(os.path.basename(image_path).lower(), [])
                     clip_item = cands[0] if len(cands) == 1 else None
                 if clip_item is None:
@@ -562,6 +644,10 @@ def _predict_on_test_dir(args, backbone, relation, combiner, support_cache):
 
                 def _build_allowed_and_predict(source_key: str):
                     topk_list = clip_item.get(source_key, []) or []
+                    if manifest and source_key == "global_topk" and not topk_list:
+                        return None, [], {}, []
+                    if manifest and not isinstance(topk_list, list):
+                        raise ValueError(f"Invalid {source_key} candidate list for {image_path}")
                     clip_candidates = [
                         {
                             "clip_rank": int(x.get("rank", i + 1)),
@@ -582,6 +668,13 @@ def _predict_on_test_dir(args, backbone, relation, combiner, support_cache):
                             clip_info_by_support[support_name] = c
                             allowed.append(support_name)
 
+                    if manifest:
+                        required = min(args.top_k, len(support_cache)) if source_key == "final_topk" else 1
+                        if (len(allowed) < required or len(allowed) != len(topk_list)
+                                or any(not math.isfinite(c["clip_similarity"]) for c in clip_candidates)):
+                            raise ValueError(f"Incomplete or invalid {source_key} candidates for {image_path}: "
+                                             f"{len(allowed)} matched, at least {required} required")
+
                     # Fallback: if CLIP candidates don't match any support cache class,
                     # use all support cache classes instead of skipping.
                     if not allowed:
@@ -589,13 +682,15 @@ def _predict_on_test_dir(args, backbone, relation, combiner, support_cache):
                         clip_info_by_support = {}
 
                     pred = _predict_single_image_scores_on_classes(
-                        image_path, backbone, relation, combiner, support_cache, allowed
+                        image_path, backbone, relation, combiner, support_cache, allowed, flat_support
                     )
                     return pred, allowed, clip_info_by_support, topk_list
 
                 pred_final, allowed_final, clip_info_final, topk_list_final = _build_allowed_and_predict("final_topk")
                 pred_global, allowed_global, clip_info_global, topk_list_global = _build_allowed_and_predict("global_topk")
 
+                if manifest and (pred_final is None or (allowed_global and pred_global is None)):
+                    raise ValueError(f"No valid fuzzy score for manifest image: {image_path}")
                 if pred_final is None and pred_global is None:
                     skipped_items.append(
                         {"image_path": image_path, "reason": "no_valid_scores"}
@@ -641,6 +736,7 @@ def _predict_on_test_dir(args, backbone, relation, combiner, support_cache):
                     num_correct_final_top1 += 1
                 if is_correct_global:
                     num_correct_global_top1 += 1
+                num_global_scored += int(pred_global is not None)
 
                 item_out = {
                     "image_path": image_path,
@@ -671,6 +767,8 @@ def _predict_on_test_dir(args, backbone, relation, combiner, support_cache):
                     image_path, backbone, relation, combiner, support_cache
                 )
                 if pred is None:
+                    if manifest:
+                        raise ValueError(f"No valid fuzzy score for manifest image: {image_path}")
                     skipped_items.append({"image_path": image_path, "reason": "no_valid_scores"})
                     continue
                 top1_class_raw = pred["results"][0][0]
@@ -701,6 +799,8 @@ def _predict_on_test_dir(args, backbone, relation, combiner, support_cache):
                 }
                 all_items.append(item_out)
         except Exception as exc:
+            if manifest:
+                raise RuntimeError(f"Prediction failed for manifest image {image_path}: {exc}") from exc
             skipped_items.append({"image_path": image_path, "reason": str(exc)})
             continue
 
@@ -733,6 +833,14 @@ def _predict_on_test_dir(args, backbone, relation, combiner, support_cache):
         "skipped": skipped_items,
         "results": all_items,
     }
+    if manifest:
+        output_payload.pop("test_dir")
+        output_payload["mode"] = "test_manifest"
+        output_payload["test_manifest"] = os.path.abspath(manifest)
+        if num_images != len(samples) or skipped_items:
+            raise RuntimeError(f"Test manifest requires exactly {len(samples)} valid predictions, got {num_images}")
+        if args.clip_topk_json and not num_global_scored:
+            top1_accuracy_global = None
     if args.clip_topk_json:
         output_payload["num_correct_final_top1"] = num_correct_final_top1
         output_payload["num_correct_global_top1"] = num_correct_global_top1
@@ -749,7 +857,10 @@ def _predict_on_test_dir(args, backbone, relation, combiner, support_cache):
     print(f"Processed images: {num_images}")
     if args.clip_topk_json:
         print(f"Final top-k:  correct={num_correct_final_top1}, accuracy={top1_accuracy_final:.4f}")
-        print(f"Global top-k: correct={num_correct_global_top1}, accuracy={top1_accuracy_global:.4f}")
+        if top1_accuracy_global is None:
+            print("Global top-k: no input bank")
+        else:
+            print(f"Global top-k: correct={num_correct_global_top1}, accuracy={top1_accuracy_global:.4f}")
     else:
         print(f"Top-1 correct: {num_correct_top1}")
         print(f"Top-1 accuracy: {top1_accuracy:.4f}")
@@ -759,6 +870,7 @@ def _predict_on_test_dir(args, backbone, relation, combiner, support_cache):
 
 
 def predict(args):
+    manifest = getattr(args, "test_manifest", "")
     if args.k_shot is not None:
         if args.image_per_ec == 0:
             args.image_per_ec = args.k_shot
@@ -781,20 +893,24 @@ def predict(args):
                     raise ValueError("Cosine matching uses the full selected base EC; omit --image_per_ec")
                 print(f"Cosine matching with the selected base EC and backbone {cosine_backbone}")
 
-    exemplars = _load_exemplars(args, cosine=cosine_backbone is not None)
+    exemplars = _load_exemplars(args, cosine=cosine_backbone is not None, strict=bool(manifest))
     if not exemplars:
+        if manifest:
+            raise ValueError("No EC support classes loaded for test manifest")
         print("No class exemplars loaded.")
         return
 
     backbone, relation, combiner = load_models(args.weights, cosine_backbone)
-    support_cache = _build_support_cache(exemplars, backbone, strict=cosine_backbone is not None)
+    support_cache = _build_support_cache(exemplars, backbone, strict=cosine_backbone is not None or bool(manifest))
+    if manifest and set(support_cache) != set(exemplars):
+        raise ValueError("Some manifest EC classes have no usable support images")
     if not support_cache:
         print("No valid support features were prepared.")
         return
 
     print(f"Ready to predict with {len(support_cache)} classes.")
 
-    if args.test_dir:
+    if args.test_dir or manifest:
         _predict_on_test_dir(args, backbone, relation, combiner, support_cache)
         return
 
@@ -826,6 +942,11 @@ if __name__ == "__main__":
         type=str,
         default="",
         help="Path to test root dir containing class folders (batch mode)",
+    )
+    parser.add_argument(
+        "--test_manifest",
+        default="",
+        help="JSON list of {image_path, true_class} used as the exact batch query set",
     )
     parser.add_argument(
         "--output_json",
@@ -910,10 +1031,10 @@ if __name__ == "__main__":
 
     args = parser.parse_args()
 
-    if not args.test_image and not args.test_dir:
-        parser.error("Please provide one of --test_image or --test_dir")
-    if args.test_image and args.test_dir:
-        parser.error("Please provide only one of --test_image or --test_dir")
+    if sum(bool(source) for source in (args.test_image, args.test_dir, args.test_manifest)) != 1:
+        parser.error("Please provide exactly one of --test_image, --test_dir, or --test_manifest")
+    if args.test_manifest and (args.test_class_limit or args.test_images_per_class):
+        parser.error("Test manifest mode does not use directory sampling limits")
     if args.num_segments < 0:
         parser.error("--num_segments must be >= 0")
     if args.image_per_ec < 0:
